@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 init python:
-    ns611_ost_path = "mods/Nier sovyonok/audio/ost/"
+    ns611_ost_path = ns_asset_root + "audio/ost/"
     ns611_ost_defaults = {
         "my_daily_life": "gentle_breeze",
         "so_good_to_be_careless": "coffee_jelly",

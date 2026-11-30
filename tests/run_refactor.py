@@ -30,6 +30,7 @@ def main():
         env.pop(key,None)
     env.pop('PYTHONPATH',None)  # Keep Python 3 test dependencies out of RenPy's Python 2.
     env.update(NS_LAUNCH_SMOKE=str(output),RENPY_PERFORMANCE_TEST='0')
+    if args.case=='platform':env['RENPY_VARIANT']='touch pc'
     if label:env['NS_REFACTOR_CASE']=label
     else:env['NS_AUDIO_API_QA']='1'
     try:

@@ -281,7 +281,7 @@ init 36 python:
 
         def asset(self, filename):
             if filename not in self.images:
-                self.images[filename] = Image("mods/Nier sovyonok/cg/animated/"+filename)
+                self.images[filename] = Image(ns_asset_root + "cg/animated/"+filename)
             return self.images[filename]
 
         def tile(self, frame):

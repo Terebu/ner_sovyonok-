@@ -1,0 +1,48 @@
+# -*- coding: utf-8 -*-
+init 100030 python:
+    class RfPlatform(object):
+        original_name = None
+
+label ns_refactor_platform:
+    $ main_menu = False
+    $ nier_enter_interface()
+    $ ns_reset_story()
+    $ rf_check(abs(ns_scale(.92)-.92)<.00001,"desktop scale unchanged")
+    $ rf_check(abs(ns_scale(75,viewport=(1280,720))-50)<.00001,"720p scaling")
+    $ rf_check(abs(ns_scale(75,viewport=(2560,1080))-75)<.00001,"ultrawide preserves height")
+    $ rf_dimensions = (config.screen_width,config.screen_height)
+    $ rf_check(renpy.variant("touch"),"native touch variant")
+    $ ns_v611_first_bg = False
+    $ ns_background("ext_camp_entrance_day",transition=None)
+    $ ns_show("2b","idle_neutral",transition=None)
+    show screen nier_quick_menu
+    $ renpy.pause(.4,hard=True)
+    $ rf_capture("touch_quick_menu")
+    hide screen nier_quick_menu
+    $ RfPlatform.original_name = store.FileSaveName
+    $ FileSaveName = lambda slot: u"Очень длинное русское название сохранения: первый день, встреча у ворот, дорога к клубам и разговор с новыми знакомыми"
+    show screen nier_slots("load")
+    $ renpy.pause(.4,hard=True)
+    python:
+        rf_title=renpy.get_widget("nier_slots","ns_slot_name_1")
+        rf_title_render=renpy.render(rf_title,int(config.screen_width*.24),120,0,0)
+        rf_size=rf_title_render.get_size()
+        rf_check(rf_size[0]<=int(config.screen_width*.24) and rf_size[1]<=72,("title fits",rf_size))
+        rf_capture("long_russian_save_names")
+    $ rf_check(renpy.get_screen("nier_slots") is not None,"native slots opened")
+    hide screen nier_slots
+    $ FileSaveName = RfPlatform.original_name
+    show screen nier_settings
+    $ renpy.pause(.3,hard=True)
+    $ rf_capture("touch_settings")
+    hide screen nier_settings
+    python:
+        rf_available=set(renpy.list_files())
+        rf_paths=set(ns611_ost_path+row[5]+".ogg" for row in ns611_ost_credits)|set(ns_sound_files.values())|set(ns_v611_ambience_files.values())
+        for filename in rf_paths:
+            if filename.startswith(ns_asset_root):
+                rf_check(filename in rf_available,("exact resource case",filename))
+        rf_check(rf_dimensions==(config.screen_width,config.screen_height),"global resolution unchanged")
+        rf_report("platform",dict(ok=True,touch=True,title_size=rf_size,resource_paths=len(rf_paths),virtual_resolution=rf_dimensions,scale_720p=ns_scale(75,viewport=(1280,720)),scale_ultrawide=ns_scale(75,viewport=(2560,1080)),apk_tested=False))
+    $ nier_leave_interface()
+    $ renpy.quit()

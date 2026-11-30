@@ -10,7 +10,7 @@ init python:
         renpy.image("ns_d1_bg v33_" + ns33_bg, "images/bg/" + ns33_bg + ".jpg")
     for ns33_key, ns33_info in ns_v33_assets["sprites"].items():
         ns33_person, ns33_expression = ns33_key.split(" ", 1)
-        ns33_path = "mods/Nier sovyonok/sp/" + ns33_info["archive_entry"]
+        ns33_path = ns_asset_root + "sp/" + ns33_info["archive_entry"]
         renpy.image("ns_d1_" + ns_v33_cast_map[ns33_person] + " v33_" + ns33_expression,
                     im.Scale(ns33_path, 945, 1680))
 

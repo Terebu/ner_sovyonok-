@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 # Реестр спрайтов. Порядок атрибутов: поза, эмоция, необязательный calm.
 init -8 python:
-    ns_sprite_asset_root = "mods/Nier sovyonok/nier_sprite_demo/game/ns_sprite_anim/art/"
+    ns_sprite_asset_root = ns_asset_root + "nier_sprite_demo/game/ns_sprite_anim/art/"
     ns_sprite_catalog = {}
 
     def ns_sprite_register(who, pose, size, bottom, origin, area, body, face, wind, emotions, seed):

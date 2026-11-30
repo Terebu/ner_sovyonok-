@@ -120,7 +120,7 @@ screen nier_quick_menu():
         yalign 1.0
         yoffset -8
         spacing 8
-        style_prefix "nier_quick"
+        style_prefix ("nier_quick_touch" if renpy.variant("touch") else "nier_quick")
         textbutton "Назад" action Rollback()
         textbutton "Пропуск" action Skip() alternate Skip(fast=True, confirm=True)
         textbutton "Авто" action Preference("auto-forward", "toggle")
@@ -274,16 +274,17 @@ screen nier_pause():
     key "game_menu" action Return()
 
 screen nier_slots(mode="save"):
+    # Same native slots; reserve three title lines rather than stretching thumbnails.
     tag menu
     use nier_menu_shell("СОХРАНЕНИЕ" if mode == "save" else "ЗАГРУЗКА")
     grid 3 2:
-        align (0.5, 0.48)
+        align (0.5, 0.50)
         spacing 22
         for slot in range(1, 7):
             button:
                 style "nier_ui_button"
                 xsize int(config.screen_width * 0.26)
-                ysize int(config.screen_height * 0.30)
+                ysize int(config.screen_height * 0.32)
                 action (FileSave(slot) if mode == "save" else FileLoad(slot))
                 padding (12, 8)
                 vbox:
@@ -294,7 +295,12 @@ screen nier_slots(mode="save"):
                         fit "contain"
                         xalign 0.5
                     text FileTime(slot, format="%d.%m.%Y  %H:%M", empty="Нет данных") style "nier_ui_button_text" size 20
-                    text FileSaveName(slot) style "nier_ui_button_text" size 16 xsize int(config.screen_width * 0.24)
+                    text FileSaveName(slot):
+                        id ("ns_slot_name_%d" % slot)
+                        style "nier_ui_button_text"
+                        size (14 if len(FileSaveName(slot)) > 80 else 16)
+                        xsize int(config.screen_width * 0.24)
+                        layout "subtitle"
                 key "save_delete" action FileDelete(slot)
     hbox:
         align (0.5, 0.88)
@@ -321,17 +327,17 @@ screen nier_settings():
     use nier_menu_shell("НАСТРОЙКИ")
     vbox:
         align (0.5, 0.49)
-        spacing 17
+        spacing (8 if renpy.variant("touch") else 17)
         text "Музыка" style "nier_ui_text"
-        bar value MixerValue("nier_music") style "nier_slider"
+        bar value MixerValue("nier_music") style ("nier_touch_slider" if renpy.variant("touch") else "nier_slider")
         text "Звуки" style "nier_ui_text"
-        bar value MixerValue("nier_sfx") style "nier_slider"
+        bar value MixerValue("nier_sfx") style ("nier_touch_slider" if renpy.variant("touch") else "nier_slider")
         text "Природа и автобус" style "nier_ui_text"
-        bar value MixerValue("nier_ambience") style "nier_slider"
+        bar value MixerValue("nier_ambience") style ("nier_touch_slider" if renpy.variant("touch") else "nier_slider")
         text "Скорость текста" style "nier_ui_text"
-        bar value Preference("text speed") style "nier_slider"
+        bar value Preference("text speed") style ("nier_touch_slider" if renpy.variant("touch") else "nier_slider")
         text "Пауза при авточтении" style "nier_ui_text"
-        bar value Preference("auto-forward time") style "nier_slider"
+        bar value Preference("auto-forward time") style ("nier_touch_slider" if renpy.variant("touch") else "nier_slider")
         hbox:
             spacing 12
             text "CG" style "nier_ui_text" yalign .5
@@ -351,3 +357,15 @@ screen nier_settings():
             textbutton "Оконный" action Preference("display", "window")
             textbutton "Полный экран" action Preference("display", "fullscreen")
     key "game_menu" action Return()
+
+# Touch targets reuse the approved panel art and colors; no hover is required.
+style nier_quick_touch_button is nier_quick_button:
+    yminimum 64
+    padding (18, 14)
+style nier_quick_touch_button_text is nier_quick_button_text:
+    size 24
+style nier_touch_slider is nier_slider:
+    ysize 40
+style nier_ui_button:
+    variant "touch"
+    yminimum 64

@@ -121,23 +121,23 @@ init python:
 transform ns_far(pos=0.5):
     xpos pos
     xanchor 0.5
-    ypos 170
+    ypos ns_scale(170)
     yanchor 0.0
-    zoom 0.52
+    zoom ns_scale(0.52)
 
 transform ns_middle(pos=0.5):
     xpos pos
     xanchor 0.5
-    ypos 75
+    ypos ns_scale(75)
     yanchor 0.0
-    zoom 0.92
+    zoom ns_scale(0.92)
 
 transform ns_close(pos=0.5):
     xpos pos
     xanchor 0.5
-    ypos 20
+    ypos ns_scale(20)
     yanchor 0.0
-    zoom 1.08
+    zoom ns_scale(1.08)
 
 screen ns_day1_clock():
     zorder 5

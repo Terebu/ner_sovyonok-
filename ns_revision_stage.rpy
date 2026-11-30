@@ -7,9 +7,9 @@ default ns_stage_manual = ns_state_copy.deepcopy(ns_story_defaults['ns_stage_man
 transform ns_revision_slide(previous, target):
     xpos previous
     xanchor 0.5
-    ypos 75
+    ypos ns_scale(75)
     yanchor 0.0
-    zoom 0.92
+    zoom ns_scale(.92)
     ease 0.55 xpos target
 
 init python:
@@ -97,8 +97,8 @@ init python:
             elif not auto_layout and person in before and not cleared:
                 at_list, order = renpy.get_at_list(tag) or [], None
             elif len(cast) > 3:
-                scale = min(.92, config.screen_width * .95 / (len(cast) * 945.0))
-                at_list = [Transform(xpos=target, xanchor=.5, ypos=75, yanchor=0.0, zoom=scale)]
+                scale = min(ns_scale(.92), config.screen_width * .95 / (len(cast) * 945.0))
+                at_list = [Transform(xpos=target, xanchor=.5, ypos=ns_scale(75), yanchor=0.0, zoom=scale)]
                 order = None
             else:
                 previous = old_positions.get(person)
