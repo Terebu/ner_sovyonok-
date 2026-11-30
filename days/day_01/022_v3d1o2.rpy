@@ -3,9 +3,9 @@ label ns611_V3D1O2:
     $ ns_v611_scene = 'V3D1O2'
     $ save_name = "RC4 · Пробный заброс"
     window auto
-    $ ns_v611_bg('ext_boathouse_day', 'fade')
+    $ ns_background('ext_boathouse_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_boat_station_day')
-    $ ns_v33_show('o6', 'idle_curious', 'center')
+    $ ns_show('o6', 'idle_curious', 'center')
     "У самой воды пахло тиной, нагретыми досками пристани и ещё чем-то сладковатым от камыша."
     "6O вывалила снасти на траву и первым делом уселась подальше от кромки берега."
     ns_sixo "У меня есть плохая привычка наклоняться за тем, что падает."

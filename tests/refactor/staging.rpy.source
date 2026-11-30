@@ -1,0 +1,103 @@
+# -*- coding: utf-8 -*-
+init 100020 python:
+    import time as rf_time
+    class RfFrames(object):
+        next_capture = 0
+
+    def rf_transition_frame():
+        if not getattr(store, "rf_collect", False) or rf_time.time() < RfFrames.next_capture:
+            return
+        RfFrames.next_capture = rf_time.time() + .10
+        renpy.screenshot(ns_launch_dir + "/" + store.rf_prefix + "_%02d.bmp" % store.rf_frame)
+        store.rf_frame += 1
+
+    config.periodic_callbacks.append(rf_transition_frame)
+
+screen rf_transition_driver():
+    zorder 3000
+    timer .12 repeat True action Function(rf_transition_frame)
+
+label ns_refactor_staging:
+    $ main_menu = False
+    $ nier_enter_interface()
+    $ ns_reset_day1()
+    $ ns_v33_reset()
+    $ ns_v611_first_bg = False
+    $ config.skipping = None
+    $ ns_day_silence()
+    window hide
+    $ ns_background("ext_camp_entrance_day", transition=None)
+    $ renpy.pause(.2, hard=True)
+    $ rf_capture("gates")
+    $ rf_prefix, rf_frame = "dissolve", 0
+    $ rf_collect = True
+    $ rf_started = rf_time.time()
+    $ ns_background("ext_square_day", transition=Dissolve(.8))
+    $ rf_dissolve = rf_time.time() - rf_started
+    $ rf_collect = False
+    $ rf_check(rf_dissolve > .7 and rf_frame >= 2, ("dissolve", rf_dissolve, rf_frame))
+    $ renpy.pause(.2, hard=True)
+    $ rf_capture("square_after")
+    $ rf_prefix, rf_frame = "fade", 0
+    $ rf_collect = True
+    $ rf_started = rf_time.time()
+    $ ns_background("ext_library_day", transition=Fade(.25,.15,.25))
+    $ rf_fade = rf_time.time() - rf_started
+    $ rf_collect = False
+    $ rf_check(rf_fade > .55 and rf_frame >= 2, ("fade",rf_fade,rf_frame))
+    $ rf_started = rf_time.time()
+    $ ns_v611_bg("ext_square_day", "cut")
+    $ rf_cut = rf_time.time() - rf_started
+    $ rf_check(rf_cut < .3, ("legacy cut",rf_cut))
+    $ ns_show("2b", "idle_neutral", position="left", transition=None)
+    $ ns_show("9s", "idle_neutral", position="center", transition=None)
+    $ ns_show("a2", "idle_neutral", position="right", transition=None)
+    $ ns_show("white", "idle_neutral", transition=None)
+    $ renpy.pause(.4, hard=True)
+    $ rf_check(len(ns_d1_cast) == 4, "four character cast")
+    $ rf_capture("four_characters")
+    $ ns_show("6o", "idle_neutral", transition=Dissolve(.3))
+    $ rf_check(len(ns_d1_cast) == 5, "five character cast")
+    $ renpy.pause(.2, hard=True)
+    $ rf_capture("five_characters")
+    $ rf_manual = Transform(xpos=.17, xanchor=.5, ypos=.05, yanchor=0.0, zoom=.7)
+    $ ns_show("2b", "idle_neutral", at=rf_manual, zorder=35, transition=None)
+    $ ns_show("2b", "arms_crossed_neutral", transition=None)
+    $ ns_background("ext_houses_day", transition=None, keep_cast=True)
+    $ renpy.ui.timer(.2, action=Return())
+    $ renpy.pause()
+    if not rf_os.path.exists(ns_launch_dir + "/manual_loaded"):
+        $ renpy.save("__ns_refactor_manual_stage")
+        $ open(ns_launch_dir + "/manual_loaded", "w").write("1")
+        $ renpy.scene()
+        $ renpy.load("__ns_refactor_manual_stage")
+    $ renpy.ui.timer(.3, action=Return())
+    $ renpy.pause()
+    $ renpy.unlink_save("__ns_refactor_manual_stage")
+    $ rf_check(len(ns_d1_cast)==5 and dict(renpy.get_zorder_list("master"))["ns_d1_twob"]==35, "manual zorder retained")
+    $ rf_check(ns_stage_manual["twob"]["at"] == [rf_manual], "manual ATL retained after emotion/background")
+    $ renpy.pause(.2, hard=True)
+    $ rf_capture("manual_atl")
+    $ renpy.hide("ns_d1_twob")
+    $ ns_stage([("emotion","twob","v33_idle_neutral")], transition=None)
+    $ rf_check(not renpy.showing("ns_d1_twob") and "twob" not in ns_d1_cast, "native hide must not resurrect")
+    $ ns_background("ext_square_day", transition=None, keep_cast=False)
+    $ rf_check(not ns_d1_cast and not ns_stage_manual, "clear cast")
+    $ ns_show("2b", "idle_neutral", transition=None)
+    $ ns_v611_cg("cg_v6_dev_campfire_story", Fade(.1,0,.1))
+    $ ns_v611_cg("OFF", Dissolve(.2))
+    $ rf_check(renpy.showing("ns_d1_twob") and ns_v33_cg is None, "legacy CG restores cast")
+    $ ns_cg(6, transition=Dissolve(.2))
+    $ renpy.pause(.2, hard=True)
+    $ ns_cg(transition=Dissolve(.2))
+    $ rf_check(not renpy.showing("ns611_cg_cutaway"), "cutaway hidden")
+    $ rf_check(ns_v611_backgrounds["ext_boathouse_sunset"] != ns_v611_backgrounds["ext_boathouse_night"], "pier tags independent")
+    $ ns_background("ext_boathouse_night", transition=None)
+    $ renpy.pause(.2, hard=True)
+    $ rf_capture("pier_night")
+    $ ns_background("ext_boathouse_sunset", transition=None)
+    $ renpy.pause(.2, hard=True)
+    $ rf_capture("pier_evening")
+    $ rf_report("staging", dict(ok=True,dissolve_seconds=rf_dissolve,fade_seconds=rf_fade,cut_seconds=rf_cut,four_and_five=True,manual_atl=True,native_hide=True,cg_restore=True,pier_tags=True))
+    $ nier_leave_interface()
+    $ renpy.quit()

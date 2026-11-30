@@ -3,11 +3,11 @@ label ns611_V3D1N2:
     $ ns_v611_scene = 'V3D1N2'
     $ save_name = "RC4 · Нежелательная экспертиза"
     window auto
-    $ ns_v611_bg('ext_square_day', 'fade')
+    $ ns_background('ext_square_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_center_day')
-    $ ns_v33_show('n9', 'idle_embarrassed', 'left')
-    $ ns_v33_show('dev', 'idle_sly_smile', 'center')
-    $ ns_v33_show('pop', 'idle_gentle_smile', 'right')
+    $ ns_show('n9', 'idle_embarrassed', 'left')
+    $ ns_show('dev', 'idle_sly_smile', 'center')
+    $ ns_show('pop', 'idle_gentle_smile', 'right')
     "Девола подошла первой — лёгким, пружинящим шагом, с таким видом, словно заранее знала, к чему прицепиться."
     "Попола несла шуршащий пакет с бумажными стаканчиками и держалась на полшага позади."
     ns_devola "Уже нашли способ не работать?"

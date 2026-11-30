@@ -3,16 +3,16 @@ label ns611_V3P03A:
     $ ns_v611_scene = 'V3P03A'
     $ save_name = "RC4 · Сначала разберёмся"
     window auto
-    $ ns_v611_bg('ext_camp_entrance_day', 'fade')
+    $ ns_background('ext_camp_entrance_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_entrance_day')
-    $ ns_v33_show('b2', 'arms_crossed_neutral', 'center')
+    $ ns_show('b2', 'arms_crossed_neutral', 'center')
     "Спорить с утра пораньше, на голодный желудок и с гудящей шеей, было верным способом испортить остаток дня ещё до завтрака."
     "Я выдохнул, перехватил сумку поудобнее и кивнул в сторону распахнутых створок."
     ns_semyon "Хорошо."
     ns_semyon "Показывай дорогу."
     ns_twob "Иди за мной."
-    $ ns_v33_hide('b2')
-    $ ns_v611_bg('ext_clubs_day', 'dissolve')
+    $ ns_hide('b2')
+    $ ns_background('ext_clubs_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_center_day')
     "Она не рванула с места, а дождалась, пока я выйду на середину проезда, и только потом развернулась к лагерю."
     "Я шагнул следом и в первые же три шага чуть не уткнулся ей в спину — по привычке ждал, что человек с таким собранным тоном пойдёт размашистым шагом."
@@ -22,7 +22,7 @@ label ns611_V3P03A:
     "На деле мы просто молча шли по утоптанному песку, подбирая удобную скорость для двух незнакомых людей."
     "Молчание, однако, быстро стало давить, и я решил осторожно прощупать почву — хотя бы понять, как здесь устроена встреча приезжих."
     ns_semyon "Слушай, ты специально за мной к воротам пришла?"
-    $ ns_v33_show('b2', 'arms_crossed_neutral', 'center')
+    $ ns_show('b2', 'arms_crossed_neutral', 'center')
     ns_twob "Начальница заметила автобус."
     ns_twob "Я была ближе всех к воротам. — Она ответила без паузы, не поворачивая головы, глядя вперёд на развилку за кустами сирени. — У нас принято встречать сразу, чтобы новенькие не бродили по территории с вещами."
     "Прекрасно."
@@ -59,11 +59,11 @@ label ns611_V3P03A:
     ns_semyon "Всё, порядок."
     ns_semyon "Можно идти."
     "2B снова двинулась вперёд."
-    $ ns_v33_hide('b2')
-    $ ns_v611_bg('ext_square_day', 'dissolve')
+    $ ns_hide('b2')
+    $ ns_background('ext_square_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_center_day')
     "Мы миновали край площади и свернули на узкую песчаную дорожку между соснами, ведущую к жилым домикам."
-    $ ns_v611_bg('ext_houses_day', 'dissolve')
+    $ ns_background('ext_houses_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_center_day')
     "И вот тут, когда первые деревянные крыши показались за ветками, ноги у меня сами вспомнили поворот раньше, чем я успел об этом подумать."
     jump ns611_V3P04

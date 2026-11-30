@@ -318,12 +318,17 @@ init 36 python:
             renpy.redraw(self, 1.0 / 30.0)
             return result
 
-    def ns_cg_cutaway(number=None):
+    def ns_cg(number=None, transition=Dissolve(.65)):
+        """Show/hide a full-screen animated cutaway above the scene; returns None."""
         if number is None:
             renpy.hide("ns611_cg_cutaway")
         else:
             renpy.show("ns611_cg_cutaway", what=NsAnimatedCg(number), zorder=100)
-        renpy.with_statement(Dissolve(.65), always=True)
+        transition = _ns_transition(transition)
+        if transition is not None:
+            renpy.with_statement(transition, always=True)
+
+    ns_cg_cutaway = ns_cg
 
     ns_v611_cg_files["cg_v6_dev_campfire_story"] = NsAnimatedCg(45)
 

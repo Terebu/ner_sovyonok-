@@ -42,6 +42,17 @@ init 20 python:
                     "ns_v33_background and ns_v33_background.startswith('ext_')", ns_anim_wind,
                     "True", ns_anim_calm, predict_all=False))
 
+    # Expose all supplied animated poses to the public stage API without
+    # replacing any existing, artist-approved story registration.
+    for ns_catalog_short, ns_catalog_who in ns_sprite_story_cast.items():
+        for ns_catalog_pose, ns_catalog_emotions in ns_sprite_catalog.get(ns_catalog_who, ()):
+            for ns_catalog_emotion in ns_catalog_emotions:
+                ns_catalog_image = "ns_d1_" + ns_v33_cast_map[ns_catalog_short] + " v33_" + ns_catalog_pose + "_" + ns_catalog_emotion
+                if not renpy.has_image(ns_catalog_image, exact=True):
+                    renpy.image(ns_catalog_image, ConditionSwitch(
+                        "ns_v33_background and ns_v33_background.startswith('ext_')", ns_sprite_tag(ns_catalog_who,ns_catalog_pose,ns_catalog_emotion),
+                        "True", ns_sprite_tag(ns_catalog_who,ns_catalog_pose,ns_catalog_emotion,True), predict_all=False))
+
 screen ns_sprite_preview(character_index, pose_index, emotion_index, calm, close):
     $ who, character_name = ns_sprite_characters[character_index]
     $ poses = ns_sprite_catalog[who]

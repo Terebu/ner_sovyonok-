@@ -3,11 +3,11 @@ label ns611_V3D1D:
     $ ns_v611_scene = 'V3D1D'
     $ save_name = "RC4 · Котлеты спасены"
     window auto
-    $ ns_v611_bg('int_dining_hall_people_day', 'fade')
+    $ ns_background('int_dining_hall_people_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_dining_hall_full')
     $ ns_play_music('so_good_to_be_careless', 'fadein 2')
-    $ ns_v33_show('dev', 'idle_cheerful', 'left')
-    $ ns_v33_show('pop', 'idle_gentle_smile', 'right')
+    $ ns_show('dev', 'idle_cheerful', 'left')
+    $ ns_show('pop', 'idle_gentle_smile', 'right')
     "В столовой стоял густой обеденный гул: звякали алюминиевые ложки о фаянс, кто-то с грохотом двигал лавку, а из раздаточного окна тянуло жареным луком и сладким компотом."
     "Я пробрался к дальнему столу и застал сестёр в разгаре мирного, но уже привычно шумного спора."
     ns_devola "Докладывай."
@@ -51,9 +51,9 @@ label ns611_V3D1D:
     ns_devola "Уже пригодился."
     ns_devola "Приходи после полдника, будешь читать надписи — если раньше не сбежишь."
     "Она сказала это так легко и буднично, что я кивнул слишком неопределённо — сам не понял, согласился ли я или просто проглотил фразу вместе с компотом — и очень удобно об этом забыл."
-    $ ns_v611_bg('ext_square_day', 'fade')
+    $ ns_background('ext_square_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_center_day')
-    $ ns_v33_show('b2', 'neutral', 'center')
+    $ ns_show('b2', 'neutral', 'center')
     "После обеда солнце припекало по-настоящему, от клумб пахло нагретой землёй и бархатцами."
     "Я выбрал тенистую скамейку у площади, но посидеть на ней не успел: ветер сорвал с доски объявлений несколько листов и погнал по плитке, а 2B, сметавшая с дорожки сухие листья, попросила их собрать."
     ns_twob "Только не мни."
@@ -69,9 +69,9 @@ label ns611_V3D1D:
     "На тихий час я вернулся в домик и, к собственному удивлению, уснул сразу."
     "Разбудили меня голоса на соседнем крыльце."
     "На полднике Девола помахала мне через весь зал пустым стаканом — и только тогда я вспомнил, что занятие на остаток дня мне уже придумали."
-    $ ns_v611_bg('ext_aidpost_day', 'fade')
+    $ ns_background('ext_aidpost_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_center_day')
-    $ ns_v33_show('pop', 'idle_neutral', 'center')
+    $ ns_show('pop', 'idle_neutral', 'center')
     "Возле двери медпункта стояла стопка перевязанных шпагатом картонных коробок."
     "Попола как раз отодвинула первую ногой, придерживая дверь плечом, и обернулась на мои шаги."
     ns_popola "Ты помочь?"

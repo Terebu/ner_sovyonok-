@@ -3,10 +3,10 @@ label ns611_V3C1N:
     $ ns_v611_scene = 'V3C1N'
     $ save_name = "RC4 · Наш домик"
     window auto
-    $ ns_v611_bg('int_house_of_un_night', 'fade')
+    $ ns_background('int_house_of_un_night', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_int_cabin_night')
     $ ns_play_music('STOP', 'fadeout 2')
-    $ ns_v33_show('n9', 'thoughtful', 'center')
+    $ ns_show('n9', 'thoughtful', 'center')
     "В домике было тепло."
     "За день дерево успело нагреться так, что даже после проветривания от стены тянуло сухим летним запахом."
     "На столе стояли две кружки, на тумбочке — будильник, а у шкафа лежала отвёртка с потёртой ручкой."
@@ -136,6 +136,6 @@ label ns611_V3C1N:
     ns_semyon "Да."
     "Он щёлкнул выключателем."
     "В темноте комната ещё несколько секунд сохраняла очертания, потом остался только свет окна."
-    $ ns_v33_hide('n9')
+    $ ns_hide('n9')
     jump ns611_V5D1NIGHT
     jump ns_rc4_continued

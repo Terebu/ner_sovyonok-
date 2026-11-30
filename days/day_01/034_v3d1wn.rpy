@@ -3,9 +3,9 @@ label ns611_V3D1WN:
     $ ns_v611_scene = 'V3D1WN'
     $ save_name = "RC4 · Страница на двоих"
     window auto
-    $ ns_v611_bg('ext_houses_sunset', 'fade')
+    $ ns_background('ext_houses_sunset', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_center_evening')
-    $ ns_v33_show('n9', 'idle_gentle_smile', 'center')
+    $ ns_show('n9', 'idle_gentle_smile', 'center')
     "9S догнал меня у домика."
     "Под мышкой у него была книга, в ладони — отвёртка, а на рубашке возле локтя темнело маленькое пятно чая."
     ns_semyon "На тебя напали?"

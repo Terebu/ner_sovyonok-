@@ -4,9 +4,9 @@ label ns611_V3D1ANO:
     $ save_name = "RC4 · Не мешать"
     window auto
     $ v3_a2_walk = "separate"
-    $ ns_v611_bg('int_dining_hall_people_day', 'fade')
+    $ ns_background('int_dining_hall_people_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_dining_hall_full')
-    $ ns_v33_show('a2', 'idle_neutral', 'center')
+    $ ns_show('a2', 'idle_neutral', 'center')
     "Я посмотрел на свой почти нетронутый обед, потом на её пустую тарелку и решил не навязываться."
     "Насильно мил не будешь, а делать вид, что ничего не произошло, получалось уже плохо."
     ns_semyon "Ладно."
@@ -24,12 +24,12 @@ label ns611_V3D1ANO:
     ns_semyon "Просто пропускаю."
     "A2 кивнула и прошла мимо."
     "Я сдал свой поднос следом и вышел на крыльцо."
-    $ ns_v611_bg('ext_dining_hall_near_day', 'fade')
+    $ ns_background('ext_dining_hall_near_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_center_day')
     "Снаружи, на воздухе, пахнущем нагретой хвоей, я наконец выдохнул."
     "Ничего страшного не случилось — не каждый разговор обязан заканчиваться прогулкой."
     "И всё равно, спускаясь со ступенек, я поймал себя на мелком желании оглянуться и проверить, куда она пошла; на площадке перед столовой A2 уже не было."
-    $ ns_v611_bg('ext_square_day', 'fade')
+    $ ns_background('ext_square_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_center_day')
     "Я устроился на дальней скамейке."
     "Вскоре выяснилось, что оставаться одному тоже надо уметь."

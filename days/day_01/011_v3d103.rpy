@@ -3,11 +3,11 @@ label ns611_V3D103:
     $ ns_v611_scene = 'V3D103'
     $ save_name = "RC4 · Приём без записи"
     window auto
-    $ ns_v611_bg('ext_aidpost_day', 'fade')
+    $ ns_background('ext_aidpost_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_center_day')
     $ ns_play_music('so_good_to_be_careless', 'fadein 2')
-    $ ns_v33_show('dev', 'idle_cheerful', 'left')
-    $ ns_v33_show('pop', 'idle_neutral', 'right')
+    $ ns_show('dev', 'idle_cheerful', 'left')
+    $ ns_show('pop', 'idle_neutral', 'right')
     "Медпункт стоял в двух шагах от библиотеки, за низкой живой изгородью из акации, и я дошёл до него раньше, чем успел решить, нужно ли мне туда вообще."
     "Здание было всё то же: белёные стены, зелёная дверь с красным крестом, нарисованным от руки, и окно, в котором между занавесками виднелись медицинские весы с гирьками."
     "На верёвке у крыльца сушились белые полотенца, хлопая на слабом ветру, как флаги капитуляции перед жарой."

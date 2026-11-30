@@ -6,40 +6,48 @@ define ns_v611_voice = Character(u"Голос", screen="say")
 define ns_v611_door_voice = Character(u"Голос за дверью", screen="say")
 
 init python:
-    def ns_v611_cg_transition():
-        return Dissolve(.75)
-
-    def ns_v611_bg(key, mode, keep_cast=False):
-        location = ns_v611_backgrounds[key]
+    def ns_background(key, transition=Dissolve(.75), keep_cast=False):
+        """Show a registered background with a native transition/None; optionally retain cast. Returns None."""
+        location = ns_v611_backgrounds.get(key, key)
+        if not renpy.has_image("ns_d1_bg v611_" + location, exact=True):
+            raise ValueError("Unknown background: " + str(key))
         keep_cast = keep_cast and not store.ns_v33_cg
         ns_room_ambience(location)
         store.ns_v33_background = location
         store.ns_v33_cg = None
-        operations = [] if keep_cast else [("hide", person) for person in store.ns_d1_cast]
-        operations.append(("bg", "v611_" + location, keep_cast))
-        transition = None if store.ns_v611_first_bg else Dissolve(.75)
-        ns_revision_stage(operations, transition)
+        transition = None if store.ns_v611_first_bg else _ns_transition(transition)
+        ns_stage([("bg", "v611_" + location, keep_cast)], transition, auto_layout=not keep_cast)
 
-    def ns_v611_reveal_opening():
+    def ns_reveal_opening():
         if store.ns_v611_first_bg:
             renpy.with_statement(Dissolve(.76), always=True)
             store.ns_v611_first_bg = False
 
+    def ns_v611_bg(key, mode, keep_cast=False):
+        ns_background(key, transition=_ns_transition(mode), keep_cast=keep_cast)
+
     def ns_v611_cg(cue, mode):
-        transition = ns_v611_cg_transition()
+        # Compatibility with the older full-scene CG API, distinct from cutaways.
+        transition = _ns_transition(mode)
+        people, moods, positions = list(store.ns_d1_cast), dict(store.ns_revision_moods), dict(store.ns_revision_positions)
         if cue == "OFF":
             store.ns_v33_cg = None
+            renpy.scene()
             if store.ns_v33_background:
-                ns_revision_stage([("bg", "v611_" + store.ns_v33_background)], transition)
+                operations = [("bg", "v611_" + store.ns_v33_background, True)]
+                operations += [("show", p, moods.get(p,"neutral"), positions.get(p,.5)) for p in people]
+                ns_stage(operations, transition)
             return
         store.ns_v33_cg = cue
         renpy.scene()
-        cg = ns_v611_cg_files.get(cue)
         renpy.show("black")
+        cg = ns_v611_cg_files.get(cue)
         if cg:
             renpy.show("ns611_cg", what=renpy.easy.displayable(cg))
         if transition is not None:
             renpy.with_statement(transition, always=True)
+
+    ns_v611_reveal_opening = ns_reveal_opening
 
 screen ns_v611_end_screen():
     modal True

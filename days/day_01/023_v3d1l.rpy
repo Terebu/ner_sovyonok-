@@ -3,18 +3,18 @@ label ns611_V3D1L:
     $ ns_v611_scene = 'V3D1L'
     $ save_name = "RC4 · Без абонемента"
     window auto
-    $ ns_v611_bg('int_dining_hall_people_day', 'fade')
+    $ ns_background('int_dining_hall_people_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_dining_hall_full')
     $ ns_play_music('STOP', 'fadeout 2')
-    $ ns_v33_show('o21', 'idle_neutral', 'center')
-    $ ns_cg_cutaway(4)
+    $ ns_show('o21', 'idle_neutral', 'center')
+    $ ns_cg(4)
     "21O перехватила мой взгляд и одним движением сдвинула тонкий журнал подальше от края подноса."
     ns_twentyone "Это не список должников."
     ns_semyon "А лицо у меня настолько виноватое?"
     ns_twentyone "Ты уже третий человек, который на него косится."
     "Я сел напротив."
     "Она ела неторопливо и аккуратно, время от времени поглядывая на широкий подоконник у окна, где лежала раскрытая книга — проверяла, не добралась ли туда полоса дневного солнца."
-    $ ns_cg_cutaway()
+    $ ns_cg()
     ns_semyon "Та, которую сушили, спаслась?"
     ns_twentyone "Часть страниц."
     ns_twentyone "Вечером посмотрю."
@@ -62,9 +62,9 @@ label ns611_V3D1L:
     ns_semyon "Я время запоминаю."
     ns_twentyone "Через полчаса."
     ns_twentyone "Не сейчас."
-    $ ns_v611_bg('int_library_day', 'fade')
+    $ ns_background('int_library_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_library_day')
-    $ ns_v33_show('o21', 'idle_neutral', 'center')
+    $ ns_show('o21', 'idle_neutral', 'center')
     "Через полчаса в прохладном полумраке библиотеки, пахнущем старой бумагой и пылью, 21O выдала мне стопку нарезанной чистой бумаги и показала, как прокладывать листы."
     "Первая попытка вышла топорной: отсыревшая бумага оказалась тяжёлой, рыхлой и словно цеплялась за соседний лист."
     "Я замер с краем в пальцах, боясь надорвать разворот, но 21O не отогнала меня — показала кончиком пальца, куда перенести упор."

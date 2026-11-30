@@ -3,10 +3,10 @@ label ns611_V3D1WD:
     $ ns_v611_scene = 'V3D1WD'
     $ save_name = "RC4 · Третья кружка"
     window auto
-    $ ns_v611_bg('ext_aidpost_sunset', 'fade')
+    $ ns_background('ext_aidpost_sunset', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_center_evening')
-    $ ns_v33_show('dev', 'idle_cheerful', 'left')
-    $ ns_v33_show('pop', 'idle_gentle_smile', 'right')
+    $ ns_show('dev', 'idle_cheerful', 'left')
+    $ ns_show('pop', 'idle_gentle_smile', 'right')
     "На перилах медпункта стояли три кружки."
     "Рядом с ними лежала закрытая пачка печенья, а на ступеньке — гитара в чехле."
     "Девола сидела боком к дорожке; Попола пыталась разорвать упаковку по шву и явно проигрывала."

@@ -3,9 +3,9 @@ label ns611_V3D1WO:
     $ ns_v611_scene = 'V3D1WO'
     $ save_name = "RC4 · То что осталось в альбоме"
     window auto
-    $ ns_v611_bg('ext_square_sunset', 'fade')
+    $ ns_background('ext_square_sunset', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_center_evening')
-    $ ns_v33_show('o6', 'idle_happy', 'center')
+    $ ns_show('o6', 'idle_happy', 'center')
     "6O сидела на скамейке, поджав одну ногу."
     "Карандаши лежали на крышке коробки, альбом — на коленях."
     "Когда я подошёл, она не вскочила, а только подвинула коробку."
@@ -83,7 +83,7 @@ label ns611_V3D1WO:
     $ ns_reveal_name('twentyone')
     "К скамейке подошла 21O. В руках у неё было два тонких тома, прижатых корешками к ладони."
     "Она остановилась, посмотрев на разложенные карандаши."
-    $ ns_v33_show('o21', 'idle_neutral', 'left')
+    $ ns_show('o21', 'idle_neutral', 'left')
     ns_twentyone "Вы после себя всё соберёте?"
     ns_sixo "Да."
     ns_sixo "Я тут цветок рисую."
@@ -106,7 +106,7 @@ label ns611_V3D1WO:
     "21O пошла дальше."
     "6O проводила её взглядом, затем взяла карандаш и приписала время."
     "Цифры получились крупнее названия цветка."
-    $ ns_v33_hide('o21')
+    $ ns_hide('o21')
     ns_semyon "Завтра теперь тоже занят."
     ns_sixo "Только кусочек."
     ns_sixo "Остальное можно потом."

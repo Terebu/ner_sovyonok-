@@ -3,10 +3,10 @@ label ns611_V3D101:
     $ ns_v611_scene = 'V3D101'
     $ save_name = "RC4 · Ничейный молоток"
     window auto
-    $ ns_v611_bg('ext_clubs_day', 'fade')
+    $ ns_background('ext_clubs_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_center_day')
-    $ ns_v33_show('a2', 'idle_neutral', 'left')
-    $ ns_v33_show('o6', 'idle_curious', 'right')
+    $ ns_show('a2', 'idle_neutral', 'left')
+    $ ns_show('o6', 'idle_curious', 'right')
     "От столовой к кружкам вела широкая аллея мимо площади."
     "Солнце уже взялось за дело всерьёз: асфальт у памятника Генде отдавал теплом, а тень под липами сжалась до узких тёмных лоскутов."
     "Навстречу мне с полотенцами через плечо пронеслась стайка девчонок — на пляж, судя по визгу и по тому, как одна из них размахивала надувным кругом."

@@ -3,14 +3,14 @@ label ns611_V3D1B2:
     $ ns_v611_scene = 'V3D1B2'
     $ save_name = "RC4 · Две метлы"
     window auto
-    $ ns_v611_bg('ext_square_day', 'fade')
+    $ ns_background('ext_square_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_center_day')
-    $ ns_v33_show('b2', 'arms_crossed_thoughtful', 'center')
-    $ ns_cg_cutaway(2)
+    $ ns_show('b2', 'arms_crossed_thoughtful', 'center')
+    $ ns_cg(2)
     "Солнце стояло высоко над площадью, когда мы вышли из хозпостройки с двумя мётлами."
     "При первом же энергичном взмахе сухие берёзовые прутья предательски соскочили с моего черенка и улетели вперёд."
     "2B чудом перехватила пучок на лету, прежде чем я успел окончательно подмести голой палкой нагретый воздух."
-    $ ns_cg_cutaway()
+    $ ns_cg()
     ns_twob "Этой нельзя."
     ns_twob "Развалится."
     ns_semyon "Признаться, я тоже начинаю сомневаться в своей квалификации."
@@ -149,9 +149,9 @@ label ns611_V3D1B2:
     ns_semyon "И чей-то черновик."
     ns_twob "Черновик объявления."
     ns_twob "Основной участок готов, — произнесла она так серьёзно, будто закрывала важную ведомость, и я невольно усмехнулся."
-    $ ns_v611_bg('ext_washstand_day', 'fade')
+    $ ns_background('ext_washstand_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_center_day')
-    $ ns_v33_show('b2', 'arms_crossed_thoughtful', 'center')
+    $ ns_show('b2', 'arms_crossed_thoughtful', 'center')
     play sound ns_sound_files['sfx_open_water_sink'] noloop fadeout 0 volume ns_sound_gains['sfx_open_water_sink']
     "Возле длинного металлического умывальника 2B первой открутила тугой вентиль — кран фыркнул ржавой водой и пошёл чистой струёй — и отступила в сторону, пропуская меня."
     ns_semyon "Спасибо."

@@ -4,10 +4,10 @@ label ns611_V3D1DNO:
     $ save_name = "RC4 · Нормальный отказ"
     window auto
     $ v3_sisters_help = "refused"
-    $ ns_v611_bg('ext_aidpost_day', 'fade')
+    $ ns_background('ext_aidpost_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_center_day')
-    $ ns_v33_show('dev', 'idle_serious', 'left')
-    $ ns_v33_show('pop', 'idle_neutral', 'right')
+    $ ns_show('dev', 'idle_serious', 'left')
+    $ ns_show('pop', 'idle_neutral', 'right')
     "Я посмотрел на перевязанные коробки и решил хотя бы раз за день сказать прямо."
     ns_semyon "Я сегодня не буду."
     ns_semyon "Честно — уже находился."

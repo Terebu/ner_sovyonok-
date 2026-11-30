@@ -85,29 +85,13 @@ init python:
         if "library" in bg and store.ns_v33_scene in ("V3L2", "V3D1L2"):
             ns_v33_effect("page_turn")
 
-    def ns_v33_show(person, mood, position):
-        person = ns_v33_cast_map[person]
-        x = {"left":0.25, "right":0.75, "center":0.5}[position]
-        if store.ns_v33_cg:
-            if person not in store.ns_d1_cast:
-                store.ns_d1_cast = list(store.ns_d1_cast) + [person]
-            store.ns_revision_moods = dict(store.ns_revision_moods, **{person: "v33_" + mood})
-            store.ns_revision_positions = dict(store.ns_revision_positions, **{person: x})
-        else:
-            ns_revision_stage([("show", person, "v33_" + mood, x)])
-
-    def ns_v33_hide(person):
-        person = ns_v33_cast_map[person]
-        if store.ns_v33_cg:
-            store.ns_d1_cast = [p for p in store.ns_d1_cast if p != person]
-        else:
-            ns_revision_stage([("hide", person)])
-
     def ns_v33_show_cg(cg):
         if cg == "OFF":
             store.ns_v33_cg = None
             if store.ns_v33_background:
-                ns_revision_stage([("bg", "v33_" + store.ns_v33_background)])
+                operations = [("bg", "v33_" + store.ns_v33_background, True)] + [("show", p, store.ns_revision_moods.get(p,"neutral"), store.ns_revision_positions.get(p,.5)) for p in store.ns_d1_cast]
+                renpy.scene()
+                ns_stage(operations)
         else:
             store.ns_v33_cg = cg
             renpy.scene()

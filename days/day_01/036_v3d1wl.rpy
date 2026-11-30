@@ -3,9 +3,9 @@ label ns611_V3D1WL:
     $ ns_v611_scene = 'V3D1WL'
     $ save_name = "RC4 · Не последняя страница"
     window auto
-    $ ns_v611_bg('ext_houses_sunset', 'fade')
+    $ ns_background('ext_houses_sunset', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_center_evening')
-    $ ns_v33_show('o21', 'idle_neutral', 'center')
+    $ ns_show('o21', 'idle_neutral', 'center')
     "У библиотеки ещё горел свет."
     "Я остановился на крыльце, не решаясь стучать: на двери висела табличка с часами работы, и выдача давно закончилась."
     "Карандаш можно было забрать завтра."
@@ -31,7 +31,7 @@ label ns611_V3D1WL:
     ns_semyon "Если ты не торопишься."
     "21O оглянулась на закрытую дверь, словно проверяя, закончила ли всё на самом деле."
     ns_twentyone "Немного."
-    $ ns_v611_bg('ext_houses_sunset', 'fade')
+    $ ns_background('ext_houses_sunset', transition=Dissolve(.75))
     "Мы сели на ближайшей скамейке."
     "Журнал она оставила на коленях."
     "Снаружи библиотечная тишина не исчезла совсем: только стала шире, с далёкими голосами и шагами по песку."

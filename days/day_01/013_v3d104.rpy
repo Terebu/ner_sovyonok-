@@ -3,7 +3,7 @@ label ns611_V3D104:
     $ ns_v611_scene = 'V3D104'
     $ save_name = "RC4 · Свободное место"
     window auto
-    $ ns_v611_bg('int_dining_hall_people_day', 'fade')
+    $ ns_background('int_dining_hall_people_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_dining_hall_full')
     $ ns_play_music('my_daily_life', 'fadein 2')
     "Горн на обед протрубил, когда у эстрады ещё спорили, кому нести последний стул, и к столовой я добрался в самом хвосте общей волны."

@@ -3,10 +3,10 @@ label ns611_V3D1B:
     $ ns_v611_scene = 'V3D1B'
     $ save_name = "RC4 · Котлета по уставу"
     window auto
-    $ ns_v611_bg('int_dining_hall_people_day', 'fade')
+    $ ns_background('int_dining_hall_people_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_dining_hall_full')
     $ ns_play_music('my_daily_life', 'fadein 2')
-    $ ns_v33_show('b2', 'arms_crossed_neutral', 'center')
+    $ ns_show('b2', 'arms_crossed_neutral', 'center')
     "Я подошёл к столу у окна и остановился с подносом на весу."
     ns_semyon "Тут свободно?"
     ns_twob "Да."

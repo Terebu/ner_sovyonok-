@@ -3,11 +3,11 @@ label ns611_V3C1S:
     $ ns_v611_scene = 'V3C1S'
     $ save_name = "RC4 · Третью жалко"
     window auto
-    $ ns_v611_bg('ext_aidpost_sunset', 'fade')
+    $ ns_background('ext_aidpost_sunset', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_center_evening')
     $ ns_play_music('STOP', 'fadeout 2')
-    $ ns_v33_show('dev', 'cheerful', 'left')
-    $ ns_v33_show('pop', 'neutral', 'right')
+    $ ns_show('dev', 'cheerful', 'left')
+    $ ns_show('pop', 'neutral', 'right')
     "Гитарный перебор вывел меня к медпункту, как нитка из лабиринта."
     "После лесной глухоты любой нормальный звук казался подарком: звякнула о ведро кружка, хлопнула дверь, кто-то на волейбольной площадке взвыл от досады."
     "Я шёл и нарочно наступал на каждую сухую ветку, только чтобы слышать, как она хрустит."
@@ -77,7 +77,7 @@ label ns611_V3C1S:
     "Внезапный порыв ветра вырвал край листа у меня из-под пальцев и звонко шлёпнул Деволу бумагой прямо по подбородку раньше, чем я успел что-то сказать."
     "Все трое расхохотались."
     "Со стороны столовой как раз потянуло горячей картошкой и запеканкой, и мы, прихватив чехол, вместе двинулись на ужин."
-    $ ns_v33_hide('dev')
-    $ ns_v33_hide('pop')
+    $ ns_hide('dev')
+    $ ns_hide('pop')
     jump ns611_V3D1DINNER
     jump ns_rc4_continued

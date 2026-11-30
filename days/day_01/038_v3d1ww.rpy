@@ -3,9 +3,9 @@ label ns611_V3D1WW:
     $ ns_v611_scene = 'V3D1WW'
     $ save_name = "RC4 · Десять минут без журнала"
     window auto
-    $ ns_v611_bg('int_house_of_mt_sunset', 'fade')
+    $ ns_background('int_house_of_mt_sunset', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_int_cabin_evening')
-    $ ns_v33_show('white', 'idle_neutral', 'center')
+    $ ns_show('white', 'idle_neutral', 'center')
     "Белая сидела за столом, положив ладонь на закрытый журнал."
     "Рядом лежал исправленный список, а сверху — маленькая бумажка 6O. На этот раз галочки сопровождались словами."
     ns_white "Стало понятнее."
@@ -38,7 +38,7 @@ label ns611_V3D1WW:
     "Я сказал, что двух кусочков хватит, потом добавил третий, решив не портить первое неслужебное чаепитие показной умеренностью."
     "Белая открыла дверь на веранду."
     "Мы остались у порога: внутри ещё было душно, а снаружи ветер шевелил сирень и поднимал от песка едва заметную прохладу."
-    $ ns_v611_bg('ext_houses_sunset', 'fade')
+    $ ns_background('ext_houses_sunset', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_center_evening')
     ns_semyon "У вас день вообще когда-нибудь заканчивается?"
     ns_white "Когда закрываю журнал."

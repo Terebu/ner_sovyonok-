@@ -19,7 +19,7 @@ init 35 python:
         'ext_beach_sunset': 'ext_beach_sunset',
         'ext_boathouse_day': 'ext_boathouse_day',
         'ext_boathouse_night': 'ext_boathouse_night',
-        'ext_boathouse_sunset': 'ext_boathouse_night',
+        'ext_boathouse_sunset': 'ext_boathouse_sunset',
         'ext_camp_entrance_day': 'ext_camp_entrance_day',
         'ext_clubs_day': 'ext_clubs_day',
         'ext_dining_hall_day': 'ext_dining_hall_near_day',

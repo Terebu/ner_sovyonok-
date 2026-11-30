@@ -3,9 +3,9 @@ label ns611_V3D1WA:
     $ ns_v611_scene = 'V3D1WA'
     $ save_name = "RC4 · На крыльце"
     window auto
-    $ ns_v611_bg('ext_clubs_sunset', 'fade')
+    $ ns_background('ext_clubs_sunset', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_center_evening')
-    $ ns_v33_show('a2', 'idle_neutral', 'center')
+    $ ns_show('a2', 'idle_neutral', 'center')
     "У мастерской было светлее, чем на аллее."
     "Закат ложился на стену, и моя длинная тень первой добралась до ступенек."
     "A2 сидела у столба и вертела в пальцах маленький деревянный обрезок."
@@ -49,7 +49,7 @@ label ns611_V3D1WA:
     "Я решил не вытягивать из этой разницы никакого признания."
     "По дорожке прошла 2B. Остановилась у крыльца и спросила, где ключ от подсобки."
     "A2 показала на карман своей рубашки, достала связку и протянула."
-    $ ns_v33_show('b2', 'arms_crossed_neutral', 'left')
+    $ ns_show('b2', 'arms_crossed_neutral', 'left')
     ns_twob "Завтра лучше оставляй на крючке."
     ns_twob "Я тебя у домиков искала."
     ns_a2 "С крючка её днём кто-то унёс."
@@ -66,7 +66,7 @@ label ns611_V3D1WA:
     ns_a2 "Скажу."
     "2B ушла со связкой."
     "A2 проводила её взглядом и потёрла лоб тыльной стороной ладони."
-    $ ns_v33_hide('b2')
+    $ ns_hide('b2')
     ns_semyon "Я решил, сейчас поругаетесь."
     ns_a2 "Из-за ключа?"
     ns_semyon "Не знаю."
