@@ -1,5 +1,7 @@
 # -*- coding: utf-8 -*-
 # Cropped layer positions are exported from the supplied layers.json.
+default persistent.ns_cg_quality = "high"
+
 init 36 python:
     import math as ns_cg_math
 
@@ -262,7 +264,13 @@ init 36 python:
            ['67/rays.png', 856, 0, 1020, 993]])}
 
     class NsAnimatedCg(renpy.Displayable):
-        def __init__(self, number):
+        def __init__(self, number, quality=None):
+            if number not in ns_cg_layer_data:
+                raise ValueError("Unknown CG: " + str(number))
+            if quality not in (None, "high", "low", "static"):
+                raise ValueError("CG quality must be high, low or static")
+            self.number = number
+            self.quality_override = quality
             super(NsAnimatedCg, self).__init__()
             base, breath, eyes, effects = ns_cg_layer_data[number]
             self.images = {}
@@ -280,12 +288,29 @@ init 36 python:
             filename, x, y, _, _ = frame
             return self.asset(filename), x, y
 
+        def quality(self):
+            value = getattr(self, "quality_override", None) or getattr(persistent, "ns_cg_quality", "high")
+            return value if value in ("high", "low", "static") else "high"
+
+        def per_interact(self):
+            # A static CG must respond when the user's quality setting changes.
+            renpy.redraw(self, 0)
+
         def visit(self):
-            return list(self.images.values())
+            if self.quality() == "high":
+                return list(self.images.values())
+            if self.quality() == "static":
+                return [self.base]
+            return ([self.base] + [tile[0] for group in self.breath for tile in group]
+                    + [tile[0] for group in self.eyes for eye in group for tile in eye]
+                    + [tile[0] for tile in self.effects[:1]])
 
         def render(self, width, height, st, at):
             result = renpy.Render(1920, 1080)
             result.blit(renpy.render(self.base, 1920, 1080, st, at), (0, 0))
+            quality = self.quality()
+            if quality == "static":
+                return result
 
             def draw(tile, opacity=1.0, dx=0.0, dy=0.0):
                 image, x, y = tile
@@ -308,22 +333,22 @@ init 36 python:
                     for eye in group:
                         draw(eye[state])
 
-            for i, tile in enumerate(self.effects):
+            for i, tile in enumerate(self.effects if quality == "high" else self.effects[:1]):
                 opacity = .64 + .22 * ns_cg_math.sin(st * (.8 + i * .34) + i)
                 # The preview drifts its second overlay, typically dust.
                 dx = ns_cg_math.sin(st * .66) * 8 if i == 1 else 0
                 dy = ns_cg_math.sin(st * .78) * 11 if i == 1 else 0
                 draw(tile, opacity, dx, dy)
 
-            renpy.redraw(self, 1.0 / 30.0)
+            renpy.redraw(self, 1.0 / (30.0 if quality == "high" else 15.0))
             return result
 
-    def ns_cg(number=None, transition=Dissolve(.65)):
+    def ns_cg(number=None, transition=Dissolve(.65), quality=None):
         """Show/hide a full-screen animated cutaway above the scene; returns None."""
         if number is None:
             renpy.hide("ns611_cg_cutaway")
         else:
-            renpy.show("ns611_cg_cutaway", what=NsAnimatedCg(number), zorder=100)
+            renpy.show("ns611_cg_cutaway", what=Transform(NsAnimatedCg(number, quality=quality), xsize=config.screen_width, ysize=config.screen_height, fit="contain", xalign=.5, yalign=.5), zorder=100)
         transition = _ns_transition(transition)
         if transition is not None:
             renpy.with_statement(transition, always=True)
@@ -352,5 +377,12 @@ init 36 python:
         (u"Травы, чай и старый плед", 67),
     ]
 
-    def ns_cg_gallery_image(number, scale):
-        return Transform(NsAnimatedCg(number), zoom=scale)
+screen ns_cg_preview(number, size):
+    # This scope owns one current preview. Changing page drops the old instance.
+    default displayed_cg = None
+    if displayed_cg is None or getattr(displayed_cg, "number", None) != number:
+        $ displayed_cg = NsAnimatedCg(number)
+    add displayed_cg:
+        id "cg_preview_image"
+        xysize size
+        fit "contain"

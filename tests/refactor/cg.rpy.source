@@ -1,0 +1,176 @@
+# -*- coding: utf-8 -*-
+init 100020 python:
+    import gc as rf_gc
+    import ctypes as rf_ctypes
+    import time as rf_cg_time
+    class RfBaselineCg(renpy.Displayable):
+        def __init__(self, number):
+            super(RfBaselineCg, self).__init__()
+            base, breath, eyes, effects = ns_cg_layer_data[number]
+            self.images = {}
+            self.base = self.asset(base)
+            self.breath = [[self.tile(frame) for frame in frames] for frames in breath]
+            self.eyes = [[[self.tile(frame) for frame in eye] for eye in group] for group in eyes]
+            self.effects = [self.tile(frame) for frame in effects]
+
+        def asset(self, filename):
+            if filename not in self.images:
+                self.images[filename] = Image("mods/Nier sovyonok/cg/animated/"+filename)
+            return self.images[filename]
+
+        def tile(self, frame):
+            filename, x, y, _, _ = frame
+            return self.asset(filename), x, y
+
+        def visit(self):
+            return list(self.images.values())
+
+        def render(self, width, height, st, at):
+            result = renpy.Render(1920, 1080)
+            result.blit(renpy.render(self.base, 1920, 1080, st, at), (0, 0))
+
+            def draw(tile, opacity=1.0, dx=0.0, dy=0.0):
+                image, x, y = tile
+                if opacity < 1.0:
+                    image = Transform(image, alpha=opacity)
+                result.subpixel_blit(renpy.render(image, 1920, 1080, st, at),
+                                     (x + dx, y + dy))
+
+            for i, frames in enumerate(self.breath):
+                phase = 2.0 - 2.0 * ns_cg_math.cos(st * 2.0 * ns_cg_math.pi / (3.9 + .37 * i) + i * .8)
+                index = int(ns_cg_math.ceil(phase)) - 1
+                if index >= 0:
+                    draw(frames[index], phase / (index + 1))
+
+            for i, group in enumerate(self.eyes):
+                period = 4.4 + i * .77
+                age = (st - 1.15 + i * .71) % period
+                if age < .21:
+                    state = 1 if .044 < age < .137 else 0
+                    for eye in group:
+                        draw(eye[state])
+
+            for i, tile in enumerate(self.effects):
+                opacity = .64 + .22 * ns_cg_math.sin(st * (.8 + i * .34) + i)
+                # The preview drifts its second overlay, typically dust.
+                dx = ns_cg_math.sin(st * .66) * 8 if i == 1 else 0
+                dy = ns_cg_math.sin(st * .78) * 11 if i == 1 else 0
+                draw(tile, opacity, dx, dy)
+
+            renpy.redraw(self, 1.0 / 30.0)
+            return result
+
+    class RfFixedClock(renpy.Displayable):
+        def __init__(self, child):
+            super(RfFixedClock,self).__init__()
+            self.child=child
+        def visit(self):
+            return [self.child]
+        def render(self,width,height,st,at):
+            return renpy.render(self.child,width,height,1.3,1.3)
+
+    class RfCountCg(NsAnimatedCg):
+        def __init__(self, number, quality):
+            super(RfCountCg,self).__init__(number,quality)
+            self.calls=0
+        def render(self,width,height,st,at):
+            self.calls+=1
+            return super(RfCountCg,self).render(width,height,st,at)
+
+    class RfMemory(rf_ctypes.Structure):
+        _fields_=[("cb",rf_ctypes.c_ulong),("faults",rf_ctypes.c_ulong)]+[(n,rf_ctypes.c_size_t) for n in ("peak_ws","working_set","peak_paged","paged","peak_nonpaged","nonpaged","pagefile","peak_pagefile","private")]
+
+    def rf_memory():
+        stats=RfMemory()
+        stats.cb=rf_ctypes.sizeof(stats)
+        rf_ctypes.windll.kernel32.GetCurrentProcess.restype=rf_ctypes.c_void_p
+        handle=rf_ctypes.windll.kernel32.GetCurrentProcess()
+        rf_ctypes.windll.psapi.GetProcessMemoryInfo.argtypes=[rf_ctypes.c_void_p,rf_ctypes.c_void_p,rf_ctypes.c_ulong]
+        if not rf_ctypes.windll.psapi.GetProcessMemoryInfo(handle,rf_ctypes.byref(stats),stats.cb):
+            raise RuntimeError("GetProcessMemoryInfo failed")
+        return dict(working_set=stats.working_set,private_bytes=stats.private)
+
+    def rf_find_cg(displayable):
+        if isinstance(displayable,NsAnimatedCg):
+            return displayable
+        for child in displayable.visit():
+            found=rf_find_cg(child)
+            if found is not None:
+                return found
+        return None
+
+label ns_refactor_cg:
+    $ main_menu = False
+    $ nier_enter_interface()
+    $ ns_reset_day1()
+    $ ns_v33_reset()
+    $ ns_v611_first_bg = False
+    $ ns_day_silence()
+    window hide
+    scene black
+    $ rf_check(persistent.ns_cg_quality in ("high","low","static"), "quality default")
+    $ renpy.show("rf_cg", what=RfFixedClock(RfBaselineCg(6)))
+    $ renpy.pause(.4, hard=True)
+    $ rf_capture("original_high")
+    $ renpy.show("rf_cg", what=RfFixedClock(NsAnimatedCg(6,quality="high")))
+    $ renpy.pause(.4, hard=True)
+    $ rf_capture("refactored_high")
+    $ renpy.hide("rf_cg")
+    $ rf_rates = {}
+    python:
+        rf_report("process", dict(pid=rf_os.getpid(),renderer=renpy.get_renderer_info()))
+        for profile in ("high","low","static"):
+            rf_counted=RfCountCg(6,profile)
+            renpy.show("rf_cg",what=rf_counted)
+            renpy.pause(.3,hard=True)
+            rf_before=rf_counted.calls
+            renpy.pause(1.2,hard=True)
+            rf_rates[profile]=rf_counted.calls-rf_before
+        rf_check(rf_rates["static"]<=2, ("static redraw",rf_rates))
+        rf_check(rf_rates["high"]>rf_rates["low"] and rf_rates["low"]>rf_rates["static"], ("profile redraw rates",rf_rates))
+    $ renpy.hide("rf_cg")
+    $ rf_memories = []
+    python:
+        for number in sorted(ns_cg_layer_data):
+            ns_cg(number,transition=None,quality="high")
+            renpy.pause(.16,hard=True)
+            rf_check(renpy.showing("ns611_cg_cutaway"), ("CG show",number))
+            ns_cg(transition=None)
+            renpy.pause(.08,hard=True)
+            rf_check(not renpy.showing("ns611_cg_cutaway"), ("CG hide",number))
+        rf_gc.collect()
+        rf_memories.append(rf_memory())
+        rf_instances_before=sum(isinstance(obj,NsAnimatedCg) for obj in rf_gc.get_objects())
+        for cycle in range(20):
+            ns_cg(6,transition=None,quality="high")
+            renpy.pause(.08,hard=True)
+            ns_cg(transition=None)
+            renpy.pause(.04,hard=True)
+            if cycle in (9,19):
+                rf_gc.collect()
+                rf_memories.append(rf_memory())
+        rf_gc.collect()
+        rf_instances_after=sum(isinstance(obj,NsAnimatedCg) for obj in rf_gc.get_objects())
+        rf_check(rf_instances_after<=rf_instances_before+1, ("CG instance accumulation",rf_instances_before,rf_instances_after))
+        rf_check(rf_memories[-1]["private_bytes"]-rf_memories[-2]["private_bytes"] < 64*1024*1024, ("unbounded CG memory growth",rf_memories))
+    $ renpy.show("rf_cg", what=Transform(NsAnimatedCg(6,quality="high"), xsize=1280,ysize=720,fit="contain"))
+    $ renpy.pause(.2,hard=True)
+    $ rf_capture("viewport_1280_720")
+    $ renpy.hide("rf_cg")
+    show screen ns_background_gallery
+    $ renpy.pause(.2,hard=True)
+    $ ns_launch_press("ns_background_gallery","gallery_scenes")
+    $ renpy.pause(.3,hard=True)
+    $ rf_gallery_cg = rf_find_cg(renpy.get_widget("ns_background_gallery","cg_preview_image"))
+    $ rf_check(rf_gallery_cg is not None, "gallery preview")
+    $ renpy.restart_interaction()
+    $ renpy.pause(.2,hard=True)
+    $ rf_check(rf_find_cg(renpy.get_widget("ns_background_gallery","cg_preview_image")) is rf_gallery_cg, "gallery instance reused")
+    $ ns_launch_press("ns_background_gallery","gallery_next_page")
+    $ renpy.pause(.2,hard=True)
+    $ rf_check(rf_find_cg(renpy.get_widget("ns_background_gallery","cg_preview_image")) is not rf_gallery_cg, "gallery page replaces preview")
+    hide screen ns_background_gallery
+    $ rf_report("cg",dict(ok=True,all_cg=17,profiles=rf_rates,memory=rf_memories,instances_before=rf_instances_before,instances_after=rf_instances_after,gallery_reuse=True,viewport=True,high_pixel_comparison="external PNG check"))
+    $ nier_leave_interface()
+    $ renpy.quit()
+

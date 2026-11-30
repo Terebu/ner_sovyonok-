@@ -77,10 +77,13 @@ screen ns_background_gallery():
     $ next_page = page_start + 6
 
     if fullscreen:
-        add (ns_cg_gallery_image(current[1], 1.0) if category == "scenes" else current[1]):
-            pos (0, 0)
-            anchor (0, 0)
-            xysize (config.screen_width, config.screen_height)
+        if category == "scenes":
+            use ns_cg_preview(current[1], (config.screen_width, config.screen_height))
+        else:
+            add current[1]:
+                pos (0, 0)
+                anchor (0, 0)
+                xysize (config.screen_width, config.screen_height)
         hbox:
             align (0.5, 0.97)
             spacing 14
@@ -216,12 +219,15 @@ screen ns_background_gallery():
                 xpos .318
                 ypos .211
                 xysize (int(config.screen_width * .639), int(config.screen_height * .639))
-            add (ns_cg_gallery_image(current[1], .635) if category == "scenes" else current[1]):
-                xanchor 0.0
-                yanchor 0.0
+            fixed:
                 xpos .32
                 ypos .215
                 xysize (int(config.screen_width * .635), int(config.screen_height * .635))
+                if category == "scenes":
+                    use ns_cg_preview(current[1], (int(config.screen_width * .635), int(config.screen_height * .635)))
+                else:
+                    add current[1]:
+                        xysize (int(config.screen_width * .635), int(config.screen_height * .635))
             text current[0]:
                 style "nier_ui_text"
                 xpos .32

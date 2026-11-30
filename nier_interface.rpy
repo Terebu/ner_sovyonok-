@@ -332,6 +332,15 @@ screen nier_settings():
         bar value Preference("text speed") style "nier_slider"
         text "Пауза при авточтении" style "nier_ui_text"
         bar value Preference("auto-forward time") style "nier_slider"
+        hbox:
+            spacing 12
+            text "CG" style "nier_ui_text" yalign .5
+            for profile, title in (("high", "High"), ("low", "Low"), ("static", "Static")):
+                textbutton title:
+                    style "nier_ui_button"
+                    text_style "nier_ui_button_text"
+                    selected persistent.ns_cg_quality == profile
+                    action SetField(persistent, "ns_cg_quality", profile)
         textbutton ("Анимация спрайтов: выкл." if persistent.ns_sprite_reduce_fx else "Анимация спрайтов: вкл."):
             style "nier_ui_button"
             text_style "nier_ui_button_text"
