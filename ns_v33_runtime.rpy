@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-default ns_v33_track = None
-default ns_v33_choice = ""
-default ns_v33_routes_seen = []
+default ns_v33_track = ns_state_copy.deepcopy(ns_story_defaults['ns_v33_track'])
+default ns_v33_choice = ns_state_copy.deepcopy(ns_story_defaults['ns_v33_choice'])
+default ns_v33_routes_seen = ns_state_copy.deepcopy(ns_story_defaults['ns_v33_routes_seen'])
 
 init python:
     ns_v33_cast_map = {"b2":"twob", "n9":"nines", "a2":"a2", "o6":"sixo",
@@ -13,17 +13,6 @@ init python:
         ns33_path = "mods/Nier sovyonok/sp/" + ns33_info["archive_entry"]
         renpy.image("ns_d1_" + ns_v33_cast_map[ns33_person] + " v33_" + ns33_expression,
                     im.Scale(ns33_path, 945, 1680))
-
-    def ns_v33_reset():
-        for variable in ns_v33_variables:
-            setattr(store, variable, "none")
-        store.ns_v33_day = 0
-        store.ns_v33_finished = False
-        store.ns_v33_cg = None
-        store.ns_v33_background = None
-        store.ns_v33_track = None
-        store.ns_v33_choice = ""
-        renpy.music.stop(channel="nier_crowd")
 
     def ns_v33_scene_music(ident):
         data = ns_v33_meta[ident]

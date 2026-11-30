@@ -1,7 +1,6 @@
 # -*- coding: utf-8 -*-
 
-# Original Everlasting Summer OST, Sergey Eybog / Bright Side.
-# Use the installed game's archive; no duplicate audio files are required.
+# Purrple Cat OST aliases. Attribution and source links: MUSIC_CREDITS.md.
 define ns_music_memories = "mods/Nier sovyonok/audio/ost/remembering_all_the_good_times.ogg"
 define ns_music_routine = "mods/Nier sovyonok/audio/ost/gentle_breeze.ogg"
 define ns_music_farewell = "mods/Nier sovyonok/audio/ost/lullaby.ogg"

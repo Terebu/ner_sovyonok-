@@ -1,9 +1,12 @@
 # -*- coding: utf-8 -*-
-init 100010 python:
+init 9998 python:
     import os as rf_os
     import json as rf_json
-    if rf_os.environ.get("NS_REFACTOR_CASE"):
-        config.label_overrides["splashscreen"] = rf_os.environ["NS_REFACTOR_CASE"]
+    ns_launch_dir = rf_os.environ.get("NS_LAUNCH_SMOKE", "")
+    ns_launch_os, ns_launch_json = rf_os, rf_json
+
+    class NsLaunchStoryHooks(object):
+        pass
 
     def rf_check(condition, message):
         if not condition:
@@ -16,3 +19,37 @@ init 100010 python:
     def rf_capture(name):
         renpy.screenshot(ns_launch_dir + "/" + name + ".png")
 
+    def rf_button(screen_name, widget):
+        screen = renpy.get_screen(screen_name)
+        target = renpy.get_widget(screen_name, widget)
+        rf_check(screen is not None and target is not None, (screen_name,widget))
+        pending = [(screen,None)]
+        while pending:
+            current, button = pending.pop()
+            if isinstance(current, renpy.display.behavior.Button):
+                button = current
+            if current is target:
+                rf_check(button is not None, ("not a button",widget))
+                return button
+            pending.extend((child,button) for child in current.visit())
+        raise RuntimeError("Widget not found in screen: " + widget)
+
+    def rf_press(screen_name, widget):
+        button = rf_button(screen_name,widget)
+        rf_check(button.clicked is not None, ("disabled",widget))
+        renpy.display.screen.push_current_screen(renpy.get_screen(screen_name))
+        try:
+            return renpy.run(button.clicked)
+        finally:
+            renpy.display.screen.pop_current_screen()
+
+    def rf_error(short, full, traceback_fn):
+        rf_report("result",dict(ok=False,traceback=full))
+        rf_os._exit(3)
+
+    ns_launch_capture = rf_capture
+    ns_launch_press = rf_press
+    if ns_launch_dir:
+        config.exception_handler = rf_error
+        if rf_os.environ.get("NS_REFACTOR_CASE"):
+            config.label_overrides["splashscreen"] = rf_os.environ["NS_REFACTOR_CASE"]

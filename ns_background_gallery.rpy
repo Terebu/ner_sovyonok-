@@ -47,16 +47,6 @@ init 40 python:
     ns_background_gallery_items["static"].extend(
         (ns_evening_titles[key], path) for key, path in sorted(ns_evening_background_files.items()))
 
-init python:
-    def ns_gallery_play_track(track):
-        renpy.music.play(ns611_ost_path + track + ".ogg", channel="music",
-                         loop=True, fadeout=.35, fadein=.35,
-                         relative_volume=.60, if_changed=True)
-
-    def ns_gallery_resume_menu():
-        renpy.music.play(nier_menu_music, channel="music", loop=True,
-                         fadeout=.35, fadein=.45, relative_volume=.60, if_changed=True)
-
 screen ns_background_gallery():
     modal True
     zorder 350
@@ -69,7 +59,8 @@ screen ns_background_gallery():
     default sprite_emotion = 0
     default sprite_calm = False
     default sprite_close = False
-    $ end_preview = [Function(ns_gallery_resume_menu), SetScreenVariable("music_preview", None)] if music_preview else []
+    $ menu_audio = Function(renpy.music.play, nier_menu_music, channel="music", loop=True, fadeout=.35, fadein=.45, relative_volume=.60, if_changed=True)
+    $ end_preview = [menu_audio, SetScreenVariable("music_preview", None)] if music_preview else []
     $ entries = ns_cg_gallery_items if category == "scenes" else ns_background_gallery_items["static"]
     $ current = entries[picture]
     $ page_start = (picture // 6) * 6
@@ -167,7 +158,7 @@ screen ns_background_gallery():
                                 text_xalign 0.0
                                 xsize 640
                                 selected music_preview == track_id
-                                action [Function(ns_gallery_play_track, track_id), SetScreenVariable("music_preview", track_id)]
+                                action [Function(renpy.music.play, ns611_ost_path + track_id + ".ogg", channel="music", loop=True, fadeout=.35, fadein=.35, relative_volume=.60, if_changed=True), SetScreenVariable("music_preview", track_id)]
                             textbutton "Источник ↗":
                                 id ("gallery_source_" + track_id)
                                 style "nier_ui_button"

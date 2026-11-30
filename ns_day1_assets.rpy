@@ -11,31 +11,31 @@ define ns_popola = Character("ns_name('popola')", dynamic=True, screen="say")
 # A nameless extra: never a redacted identity.
 define ns_pioneer = Character(u"Пионер", screen="say")
 
-default r_nines = 0
-default r_twob = 0
-default r_a2 = 0
-default r_white = 0
-default r_sixo = 0
-default r_twentyone = 0
-default r_devola = 0
-default r_popola = 0
-default first_visit_d1 = None
-default lunch_d1 = None
-default work_d1 = None
-default nines_first_friendship = False
-default twob_respect_work = False
-default a2_first_contact = False
-default commander_first_task = False
-default library_known = False
-default met_a2 = False
-default met_sixo = False
-default met_twentyone = False
-default ns_d1_cast = []
-default ns_d1_distances = {}
-default ns_d1_time = "10:30"
-default ns_d1_scene_name = ""
-default ns_d1_finished = False
-default ns_d1_music = None
+default r_nines = ns_state_copy.deepcopy(ns_story_defaults['r_nines'])
+default r_twob = ns_state_copy.deepcopy(ns_story_defaults['r_twob'])
+default r_a2 = ns_state_copy.deepcopy(ns_story_defaults['r_a2'])
+default r_white = ns_state_copy.deepcopy(ns_story_defaults['r_white'])
+default r_sixo = ns_state_copy.deepcopy(ns_story_defaults['r_sixo'])
+default r_twentyone = ns_state_copy.deepcopy(ns_story_defaults['r_twentyone'])
+default r_devola = ns_state_copy.deepcopy(ns_story_defaults['r_devola'])
+default r_popola = ns_state_copy.deepcopy(ns_story_defaults['r_popola'])
+default first_visit_d1 = ns_state_copy.deepcopy(ns_story_defaults['first_visit_d1'])
+default lunch_d1 = ns_state_copy.deepcopy(ns_story_defaults['lunch_d1'])
+default work_d1 = ns_state_copy.deepcopy(ns_story_defaults['work_d1'])
+default nines_first_friendship = ns_state_copy.deepcopy(ns_story_defaults['nines_first_friendship'])
+default twob_respect_work = ns_state_copy.deepcopy(ns_story_defaults['twob_respect_work'])
+default a2_first_contact = ns_state_copy.deepcopy(ns_story_defaults['a2_first_contact'])
+default commander_first_task = ns_state_copy.deepcopy(ns_story_defaults['commander_first_task'])
+default library_known = ns_state_copy.deepcopy(ns_story_defaults['library_known'])
+default met_a2 = ns_state_copy.deepcopy(ns_story_defaults['met_a2'])
+default met_sixo = ns_state_copy.deepcopy(ns_story_defaults['met_sixo'])
+default met_twentyone = ns_state_copy.deepcopy(ns_story_defaults['met_twentyone'])
+default ns_d1_cast = ns_state_copy.deepcopy(ns_story_defaults['ns_d1_cast'])
+default ns_d1_distances = ns_state_copy.deepcopy(ns_story_defaults['ns_d1_distances'])
+default ns_d1_time = ns_state_copy.deepcopy(ns_story_defaults['ns_d1_time'])
+default ns_d1_scene_name = ns_state_copy.deepcopy(ns_story_defaults['ns_d1_scene_name'])
+default ns_d1_finished = ns_state_copy.deepcopy(ns_story_defaults['ns_d1_finished'])
+default ns_d1_music = ns_state_copy.deepcopy(ns_story_defaults['ns_d1_music'])
 
 init python:
     ns_d1_bg_files = {
@@ -95,60 +95,6 @@ init python:
                 im.Scale(ns_path, int(ns_width * 1680.0 / ns_height), 1680))
 
     ns_d1_work_labels = {"nines": "ns_d1_s9a", "twob": "ns_d1_s9b", "a2": "ns_d1_s9c", "sixo": "ns_d1_s9d", "twentyone": "ns_d1_s9e", "twins": "ns_d1_s9f"}
-
-    def ns_reset_day1():
-        store.ns_audio_levels = {}
-        store.ns_known_names = []
-        store.ns_revision_positions = {}
-        store.ns_revision_moods = {}
-        for key in ("r_nines", "r_twob", "r_a2", "r_white", "r_sixo", "r_twentyone", "r_devola", "r_popola"):
-            setattr(store, key, 0)
-        for key in ("first_visit_d1", "lunch_d1", "work_d1"):
-            setattr(store, key, None)
-        for key in ("nines_first_friendship", "twob_respect_work", "a2_first_contact", "commander_first_task", "library_known", "met_a2", "met_sixo", "met_twentyone", "ns_d1_finished"):
-            setattr(store, key, False)
-        store.ns_d1_cast = []
-        store.ns_d1_distances = {}
-        store.ns_d1_music = None
-
-    def ns_d1_set_cast(people, transition=True):
-        for person in store.ns_d1_cast:
-            if person in ns_d1_sprite_sets:
-                renpy.hide("ns_d1_" + person)
-        store.ns_d1_cast = list(people)
-        store.ns_d1_distances = {person: "middle" for person in people}
-        visible = [person for person in people if person in ns_d1_sprite_sets]
-        positions = {1: [0.5], 2: [0.29, 0.71], 3: [0.19, 0.5, 0.81]}.get(len(visible), [])
-        for person, position in zip(visible, positions):
-            renpy.show("ns_d1_" + person + " neutral", at_list=[ns_middle(position)])
-        if transition:
-            renpy.with_statement(Dissolve(0.25))
-
-    def ns_d1_shot(person, distance="middle", mood="neutral"):
-        if person not in store.ns_d1_cast or person not in ns_d1_sprite_sets:
-            return
-        visible = [p for p in store.ns_d1_cast if p in ns_d1_sprite_sets]
-        positions = {1: [0.5], 2: [0.29, 0.71], 3: [0.19, 0.5, 0.81]}[len(visible)]
-        position = positions[visible.index(person)]
-        shot = {"far": ns_far, "middle": ns_middle, "close": ns_close}[distance]
-        store.ns_d1_distances[person] = distance
-        renpy.show("ns_d1_" + person + " " + mood, at_list=[shot(position)])
-        renpy.with_statement(Dissolve(0.25))
-
-    def ns_d1_expression(person, mood):
-        if person in store.ns_d1_cast and person in ns_d1_sprite_sets:
-            if renpy.get_attributes("ns_d1_" + person) == (mood,):
-                return
-            renpy.show("ns_d1_" + person + " " + mood)
-            renpy.with_statement(Dissolve(0.18))
-
-    def ns_d1_location(background, people, time=None):
-        renpy.scene()
-        renpy.show("ns_d1_bg " + background)
-        ns_d1_set_cast(people, transition=False)
-        if time:
-            store.ns_d1_time = time
-        renpy.with_statement(Dissolve(0.35))
 
     def ns_d1_audio(music, ambience, interior=False):
         # Music marks only a few scenes; None fades the current track out so

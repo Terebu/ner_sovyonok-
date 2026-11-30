@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-default ns_v611_last_underscore = None
+default ns_v611_last_underscore = ns_state_copy.deepcopy(ns_story_defaults['ns_v611_last_underscore'])
 
 define ns_v611_machine = Character(u"Машина", screen="say")
 define ns_v611_voice = Character(u"Голос", screen="say")
@@ -22,32 +22,6 @@ init python:
         if store.ns_v611_first_bg:
             renpy.with_statement(Dissolve(.76), always=True)
             store.ns_v611_first_bg = False
-
-    def ns_v611_bg(key, mode, keep_cast=False):
-        ns_background(key, transition=_ns_transition(mode), keep_cast=keep_cast)
-
-    def ns_v611_cg(cue, mode):
-        # Compatibility with the older full-scene CG API, distinct from cutaways.
-        transition = _ns_transition(mode)
-        people, moods, positions = list(store.ns_d1_cast), dict(store.ns_revision_moods), dict(store.ns_revision_positions)
-        if cue == "OFF":
-            store.ns_v33_cg = None
-            renpy.scene()
-            if store.ns_v33_background:
-                operations = [("bg", "v611_" + store.ns_v33_background, True)]
-                operations += [("show", p, moods.get(p,"neutral"), positions.get(p,.5)) for p in people]
-                ns_stage(operations, transition)
-            return
-        store.ns_v33_cg = cue
-        renpy.scene()
-        renpy.show("black")
-        cg = ns_v611_cg_files.get(cue)
-        if cg:
-            renpy.show("ns611_cg", what=renpy.easy.displayable(cg))
-        if transition is not None:
-            renpy.with_statement(transition, always=True)
-
-    ns_v611_reveal_opening = ns_reveal_opening
 
 screen ns_v611_end_screen():
     modal True

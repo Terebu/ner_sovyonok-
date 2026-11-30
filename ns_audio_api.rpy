@@ -49,8 +49,7 @@ init 40 python:
         if renpy.audio.audio.get_channel(channel).context.secondary_volume != level:
             renpy.music.set_volume(level, delay=delay, channel=channel)
 
-    def _ns_play_track(cue, path, channel, gain, volume, fadein, fadeout, loop, restart=False):
-        volume, fadein, fadeout = _ns_audio_options(volume, fadein, fadeout, loop, restart)
+    def _ns_play_track(path, channel, gain, volume, fadein, fadeout, loop, restart=False):
         relative = gain * volume
         _ns_audio_apply_volume(channel, path=path)
         same = (renpy.music.get_playing(channel=channel) == path
@@ -141,13 +140,13 @@ init 40 python:
         path, gain = _ns_audio_resolve(nature_cue, ns_v611_ambience_files, ns_v611_amb_gains)
         if cue == "ns_amb_departure":
             crowd = volume if crowd_volume is None else crowd_volume
-            _ns_play_track(cue, ns_pioneer_chatter, "nier_crowd", ns_v611_amb_gains[cue],
+            _ns_play_track(ns_pioneer_chatter, "nier_crowd", ns_v611_amb_gains[cue],
                            crowd, fadein, fadeout, loop, restart)
         elif cue != "ns_amb_bus" or store.ns_v33_background not in ("int_bus_people_day", "int_bus_people_sunset", "int_bus_window_sunset"):
             ns_audio_stop("nier_crowd", fadeout)
         elif crowd_volume is not None:
-            _ns_play_track(cue, ns_pioneer_chatter, "nier_crowd", ns_v611_amb_gains["ns_amb_departure"], crowd_volume, fadein, fadeout, loop, False)
-        _ns_play_track(nature_cue, path, "ambience", gain, volume, fadein, fadeout, loop, restart)
+            _ns_play_track(ns_pioneer_chatter, "nier_crowd", ns_v611_amb_gains["ns_amb_departure"], crowd_volume, fadein, fadeout, loop, False)
+        _ns_play_track(path, "ambience", gain, volume, fadein, fadeout, loop, restart)
 
     def ns_play_music(cue, direction=None, volume=1.0, fadein=None,
                       fadeout=None, loop=False, restart=False):
@@ -182,7 +181,7 @@ init 40 python:
                 and store.ns_v611_last_underscore in (track, path)
                 and renpy.music.get_playing(channel="music") is None):
             return
-        _ns_play_track(cue, path, "music", gain, volume, fadein, fadeout, loop, restart)
+        _ns_play_track(path, "music", gain, volume, fadein, fadeout, loop, restart)
         store.ns_v611_last_underscore = None if cue.startswith("dev_") else path
 
     def ns_play_sound(cue, volume=1.0, fadein=0, fadeout=0, loop=False, restart=True):
@@ -192,13 +191,5 @@ init 40 python:
             ns_audio_stop("sound", fadeout)
             return
         path, gain = _ns_audio_resolve(cue, ns_v611_sfx_files, ns_v611_sfx_gains)
-        _ns_play_track(cue, path, "sound", gain, volume, fadein, fadeout, loop, restart)
+        _ns_play_track(path, "sound", gain, volume, fadein, fadeout, loop, restart)
 
-    # Old global names remain valid for saved actions and legacy scripts.
-    ns_v611_amb = ns_play_ambience
-    ns_v611_music = ns_play_music
-    ns_v611_sfx = ns_play_sound
-    ns_audio_volume = ns_set_volume
-    ns_audio_stop = ns_stop_audio
-    ns_audio_pause = ns_pause_audio
-    ns_audio_restore = ns_restore_audio

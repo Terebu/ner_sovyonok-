@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
-default ns_revision_positions = {}
-default ns_revision_moods = {}
+default ns_revision_positions = ns_state_copy.deepcopy(ns_story_defaults['ns_revision_positions'])
+default ns_revision_moods = ns_state_copy.deepcopy(ns_story_defaults['ns_revision_moods'])
 # Authored manual placement intent, including deferred legacy CG scenes.
-default ns_stage_manual = {}
+default ns_stage_manual = ns_state_copy.deepcopy(ns_story_defaults['ns_stage_manual'])
 
 transform ns_revision_slide(previous, target):
     xpos previous
@@ -149,9 +149,3 @@ init python:
         else:
             ns_stage([("hide",person)], transition)
 
-    def ns_v33_show(person, mood, position):
-        # Saved/legacy calls keep their original argument names.
-        ns_show(person, emotion=mood, position=position)
-
-    ns_v33_hide = ns_hide
-    ns_revision_stage = ns_stage

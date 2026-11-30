@@ -173,7 +173,7 @@ screen say(who, what, side_image=None, two_window=False):
                     fixed:
                         xysize (200, 34)
                         text "" id "who" size 27
-                        add ns_unknown_name_displayable()
+                        add DynamicDisplayable(ns_unknown_name_frame)
                 else:
                     text who:
                         id "who"

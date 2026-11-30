@@ -1,32 +1,29 @@
 # -*- coding: utf-8 -*-
 # Generated native RenPy from the PDF attachment.
 
-default v22_dev_intent = "none"
-default v22_dev_outcome = "none"
-default v22_dev_view = "none"
-default v2_b2_fix = "none"
-default v2_b2_intent = "none"
-default v2_b2_outcome = "none"
-default v2_n9_attend = "none"
-default v2_n9_intent = "none"
-default v2_n9_outcome = "none"
-default v3_a2_talk = "none"
-default v3_a2_walk = "none"
-default v3_d1 = "none"
-default v3_intent = "none"
-default v3_list_fix = "none"
-default v3_o21_fix = "none"
-default v3_o6_plan = "none"
-default v3_outcome = "none"
-default v3_pop_play = "none"
-default v3_route = "none"
-default v3_sisters_help = "none"
-default v3_white_plan = "none"
-default ns_v33_day = 0
-default ns_v33_scene = ""
-default ns_v33_finished = False
-default ns_v33_cg = None
-default ns_v33_background = None
+default v22_dev_intent = ns_state_copy.deepcopy(ns_story_defaults['v22_dev_intent'])
+default v22_dev_outcome = ns_state_copy.deepcopy(ns_story_defaults['v22_dev_outcome'])
+default v22_dev_view = ns_state_copy.deepcopy(ns_story_defaults['v22_dev_view'])
+default v2_b2_fix = ns_state_copy.deepcopy(ns_story_defaults['v2_b2_fix'])
+default v2_b2_intent = ns_state_copy.deepcopy(ns_story_defaults['v2_b2_intent'])
+default v2_b2_outcome = ns_state_copy.deepcopy(ns_story_defaults['v2_b2_outcome'])
+default v2_n9_attend = ns_state_copy.deepcopy(ns_story_defaults['v2_n9_attend'])
+default v2_n9_intent = ns_state_copy.deepcopy(ns_story_defaults['v2_n9_intent'])
+default v2_n9_outcome = ns_state_copy.deepcopy(ns_story_defaults['v2_n9_outcome'])
+default v3_a2_talk = ns_state_copy.deepcopy(ns_story_defaults['v3_a2_talk'])
+default v3_intent = ns_state_copy.deepcopy(ns_story_defaults['v3_intent'])
+default v3_list_fix = ns_state_copy.deepcopy(ns_story_defaults['v3_list_fix'])
+default v3_o21_fix = ns_state_copy.deepcopy(ns_story_defaults['v3_o21_fix'])
+default v3_o6_plan = ns_state_copy.deepcopy(ns_story_defaults['v3_o6_plan'])
+default v3_outcome = ns_state_copy.deepcopy(ns_story_defaults['v3_outcome'])
+default v3_pop_play = ns_state_copy.deepcopy(ns_story_defaults['v3_pop_play'])
+default v3_route = ns_state_copy.deepcopy(ns_story_defaults['v3_route'])
+default v3_white_plan = ns_state_copy.deepcopy(ns_story_defaults['v3_white_plan'])
+default ns_v33_day = ns_state_copy.deepcopy(ns_story_defaults['ns_v33_day'])
+default ns_v33_scene = ns_state_copy.deepcopy(ns_story_defaults['ns_v33_scene'])
+default ns_v33_finished = ns_state_copy.deepcopy(ns_story_defaults['ns_v33_finished'])
+default ns_v33_cg = ns_state_copy.deepcopy(ns_story_defaults['ns_v33_cg'])
+default ns_v33_background = ns_state_copy.deepcopy(ns_story_defaults['ns_v33_background'])
 
 define ns_v33_unknown = Character(ns_unknown_name, screen="say")
 

@@ -1,0 +1,77 @@
+# -*- coding: utf-8 -*-
+init 9999 python:
+    def ns_rc4_choose(items, *args, **kwargs):
+        options=[(label,value) for label,condition,value in items if value is not None and renpy.python.py_eval(condition)]
+        choice=store.ns_rc4_plans[store.ns_rc4_run]["choices"][store.ns_rc4_choice]
+        store.ns_rc4_choice+=1
+        return options[choice][1]
+
+    def ns_rc4_end_check():
+        if renpy.get_screen("ns_rc4_continued_card") and not store.ns_rc4_card_seen:
+            for channel in ("music","ambience","sound","nier_crowd"):
+                rf_check(not renpy.music.is_playing(channel=channel), ("continued silence",channel))
+            rf_capture("to_be_continued")
+            store.ns_rc4_card_seen=True
+        elif store.ns_rc4_card_seen and renpy.get_screen("nier_sovyonok_main_menu"):
+            rf_check(renpy.music.get_playing(channel="music")==nier_menu_music,"Cold_Porcelain preserved")
+            rf_check(store.ns_rc4_run==40 and len(store.rf_visited)==40,("route/scene coverage",store.ns_rc4_run,len(store.rf_visited)))
+            rf_capture("returned_to_menu")
+            rf_report("rc4_result",dict(ok=True,completed_routes=store.ns_rc4_run,scenes=len(store.rf_visited),individual_routes=sorted(store.rf_routes),all_route_states_checked=True,continued_card_checked=True,menu_theme=True))
+            renpy.quit()
+
+    def rf_route_label(name, abnormal):
+        if name.startswith("ns611_") and name[6:] in store.rf_expected_scenes:
+            store.rf_visited=set(store.rf_visited)|{name[6:]}
+        if NsLaunchStoryHooks.label_callback:
+            NsLaunchStoryHooks.label_callback(name,abnormal)
+
+screen ns_rc4_end_driver():
+    zorder 3000
+    timer .6 repeat True action Function(ns_rc4_end_check)
+
+label ns_launch_fast_day(day_number, subtitle=""):
+    return
+
+label ns_rc4_qa:
+    python:
+        ns_rc4_plans=rf_json.load(renpy.file("mods/Nier sovyonok/tests/rc4_choice_paths.json"))
+        ns_rc4_run,ns_rc4_choice=0,0
+        ns_rc4_card_seen=False
+        rf_visited,rf_routes=set(),set()
+        rf_expected_scenes=set(scene for plan in ns_rc4_plans for scene in plan["scenes"])
+        NsLaunchStoryHooks.say=staticmethod(renpy.exports.say)
+        NsLaunchStoryHooks.menu=staticmethod(renpy.exports.menu)
+        NsLaunchStoryHooks.transition=staticmethod(renpy.with_statement)
+        NsLaunchStoryHooks.label_callback=staticmethod(config.label_callback) if config.label_callback else None
+        renpy.exports.say=lambda *args,**kwargs:None
+        renpy.exports.menu=ns_rc4_choose
+        renpy.exports.with_statement=lambda *args,**kwargs:None
+        renpy.with_statement=renpy.exports.with_statement
+        config.label_callback=rf_route_label
+        config.label_overrides["ns_day_intro"]="ns_launch_fast_day"
+        config.label_overrides["ns_rc4_continued"]="ns_rc4_qa_route_end"
+    jump ns_v611_start
+
+label ns_rc4_qa_route_end:
+    python:
+        plan=ns_rc4_plans[ns_rc4_run]
+        rf_check(ns_rc4_choice==len(plan["choices"]),(ns_rc4_run,"choice count"))
+        for key,value in plan["state"].items():
+            rf_check(getattr(store,key)==value,(ns_rc4_run,key,getattr(store,key),value))
+        rf_routes=set(rf_routes)|{plan["state"]["v3_d1"]}
+        ns_rc4_run+=1
+        ns_rc4_choice=0
+    if ns_rc4_run<len(ns_rc4_plans):
+        jump ns_v611_start
+    python:
+        rf_check(len(rf_routes)==7,("individual directions",rf_routes))
+        renpy.exports.say=NsLaunchStoryHooks.say
+        renpy.exports.menu=NsLaunchStoryHooks.menu
+        renpy.exports.with_statement=NsLaunchStoryHooks.transition
+        renpy.with_statement=NsLaunchStoryHooks.transition
+        config.label_callback=NsLaunchStoryHooks.label_callback
+        config.label_overrides.pop("ns_day_intro",None)
+        config.label_overrides.pop("ns_rc4_continued",None)
+        config.skipping=None
+    show screen ns_rc4_end_driver
+    jump ns_rc4_continued

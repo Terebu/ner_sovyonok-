@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # Saved, rollback-aware introductions; names never leak into dialogue history.
-default ns_known_names = []
+default ns_known_names = ns_state_copy.deepcopy(ns_story_defaults['ns_known_names'])
 
 init python:
     ns_unknown_name = u"████"
@@ -35,5 +35,3 @@ init python:
             parts.append(Solid("#72c9c0", xpos=4, ypos=27, xsize=150, ysize=1))
         return Fixed(*parts, xysize=(200, 34)), 1.0 / 18.0
 
-    def ns_unknown_name_displayable():
-        return DynamicDisplayable(ns_unknown_name_frame)
