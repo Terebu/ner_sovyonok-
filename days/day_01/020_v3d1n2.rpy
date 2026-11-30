@@ -4,7 +4,7 @@ label ns611_V3D1N2:
     $ save_name = "RC4 · Нежелательная экспертиза"
     window auto
     $ ns_v611_bg('ext_square_day', 'fade')
-    $ ns_v611_amb('ambience_camp_center_day')
+    $ ns_play_ambience('ambience_camp_center_day')
     $ ns_v33_show('n9', 'idle_embarrassed', 'left')
     $ ns_v33_show('dev', 'idle_sly_smile', 'center')
     $ ns_v33_show('pop', 'idle_gentle_smile', 'right')

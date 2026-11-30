@@ -4,7 +4,7 @@ label ns611_V3D101:
     $ save_name = "RC4 · Ничейный молоток"
     window auto
     $ ns_v611_bg('ext_clubs_day', 'fade')
-    $ ns_v611_amb('ambience_camp_center_day')
+    $ ns_play_ambience('ambience_camp_center_day')
     $ ns_v33_show('a2', 'idle_neutral', 'left')
     $ ns_v33_show('o6', 'idle_curious', 'right')
     "От столовой к кружкам вела широкая аллея мимо площади."

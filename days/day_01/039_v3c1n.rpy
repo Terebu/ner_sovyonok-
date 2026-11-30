@@ -4,8 +4,8 @@ label ns611_V3C1N:
     $ save_name = "RC4 · Наш домик"
     window auto
     $ ns_v611_bg('int_house_of_un_night', 'fade')
-    $ ns_v611_amb('ambience_int_cabin_night')
-    $ ns_v611_music('STOP', 'fadeout 2')
+    $ ns_play_ambience('ambience_int_cabin_night')
+    $ ns_play_music('STOP', 'fadeout 2')
     $ ns_v33_show('n9', 'thoughtful', 'center')
     "В домике было тепло."
     "За день дерево успело нагреться так, что даже после проветривания от стены тянуло сухим летним запахом."

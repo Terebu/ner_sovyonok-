@@ -4,8 +4,8 @@ label ns611_V3D1O:
     $ save_name = "RC4 · Слишком много планов"
     window auto
     $ ns_v611_bg('int_dining_hall_people_day', 'fade')
-    $ ns_v611_amb('ambience_dining_hall_full')
-    $ ns_v611_music('so_good_to_be_careless', 'fadein 2')
+    $ ns_play_ambience('ambience_dining_hall_full')
+    $ ns_play_music('so_good_to_be_careless', 'fadein 2')
     $ ns_v33_show('o6', 'idle_happy', 'center')
     "6O выдвинула свободный стул ещё до того, как я успел подойти к столу и открыть рот."
     ns_sixo "Ты только сразу скажи, если я мешаю есть."

@@ -4,7 +4,6 @@ default ns_current_day = 1
 
 init python:
     def ns_day_silence():
-        store.ns_active_ambience_cue = "STOP"
         for channel in ("music", "ambience", "sound", "audio", "voice",
                         "nier_crowd", "nier_intro", "nier_menu_video"):
             if renpy.music.channel_defined(channel):

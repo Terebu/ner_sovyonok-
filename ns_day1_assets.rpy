@@ -97,6 +97,7 @@ init python:
     ns_d1_work_labels = {"nines": "ns_d1_s9a", "twob": "ns_d1_s9b", "a2": "ns_d1_s9c", "sixo": "ns_d1_s9d", "twentyone": "ns_d1_s9e", "twins": "ns_d1_s9f"}
 
     def ns_reset_day1():
+        store.ns_audio_levels = {}
         store.ns_known_names = []
         store.ns_revision_positions = {}
         store.ns_revision_moods = {}

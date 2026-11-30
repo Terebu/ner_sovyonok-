@@ -4,7 +4,7 @@ label ns611_V3D1B2:
     $ save_name = "RC4 · Две метлы"
     window auto
     $ ns_v611_bg('ext_square_day', 'fade')
-    $ ns_v611_amb('ambience_camp_center_day')
+    $ ns_play_ambience('ambience_camp_center_day')
     $ ns_v33_show('b2', 'arms_crossed_thoughtful', 'center')
     $ ns_cg_cutaway(2)
     "Солнце стояло высоко над площадью, когда мы вышли из хозпостройки с двумя мётлами."
@@ -17,7 +17,7 @@ label ns611_V3D1B2:
     ns_semyon "Это какой-то диверсионный инвентарь."
     "Пока 2B прикручивала прутья обратно тонкой проволокой, мне достались её собственная метла и широкий участок плитки возле скамейки."
     "Первые пару минут я размахивал широко, от плеча, пытаясь захватить сразу полплощади, и всякий раз поднимал в воздух облако серой пыли, от которого приходилось отступать и чихать."
-    $ ns_v611_sfx('sfx_broom_sweep')
+    play sound ns_sound_files['sfx_broom_sweep'] noloop fadeout 0 volume ns_sound_gains['sfx_broom_sweep']
     "2B отложила проволоку и посмотрела, как очередная пылевая завеса опускается на мои кеды."
     ns_twob "Короткими движениями."
     ns_twob "Сначала веди к себе, не размахивай."
@@ -150,9 +150,9 @@ label ns611_V3D1B2:
     ns_twob "Черновик объявления."
     ns_twob "Основной участок готов, — произнесла она так серьёзно, будто закрывала важную ведомость, и я невольно усмехнулся."
     $ ns_v611_bg('ext_washstand_day', 'fade')
-    $ ns_v611_amb('ambience_camp_center_day')
+    $ ns_play_ambience('ambience_camp_center_day')
     $ ns_v33_show('b2', 'arms_crossed_thoughtful', 'center')
-    $ ns_v611_sfx('sfx_open_water_sink')
+    play sound ns_sound_files['sfx_open_water_sink'] noloop fadeout 0 volume ns_sound_gains['sfx_open_water_sink']
     "Возле длинного металлического умывальника 2B первой открутила тугой вентиль — кран фыркнул ржавой водой и пошёл чистой струёй — и отступила в сторону, пропуская меня."
     ns_semyon "Спасибо."
     ns_twob "За площадь — это тебе спасибо."

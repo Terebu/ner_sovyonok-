@@ -4,8 +4,8 @@ label ns611_V3D1B:
     $ save_name = "RC4 · Котлета по уставу"
     window auto
     $ ns_v611_bg('int_dining_hall_people_day', 'fade')
-    $ ns_v611_amb('ambience_dining_hall_full')
-    $ ns_v611_music('my_daily_life', 'fadein 2')
+    $ ns_play_ambience('ambience_dining_hall_full')
+    $ ns_play_music('my_daily_life', 'fadein 2')
     $ ns_v33_show('b2', 'arms_crossed_neutral', 'center')
     "Я подошёл к столу у окна и остановился с подносом на весу."
     ns_semyon "Тут свободно?"

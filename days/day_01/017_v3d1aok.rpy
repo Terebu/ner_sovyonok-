@@ -5,7 +5,7 @@ label ns611_V3D1AOK:
     window auto
     $ v3_a2_walk = "walked"
     $ ns_v611_bg('int_dining_hall_people_day', 'fade')
-    $ ns_v611_amb('ambience_dining_hall_full')
+    $ ns_play_ambience('ambience_dining_hall_full')
     $ ns_v33_show('a2', 'idle_neutral', 'center')
     "Я покрутил в пальцах хлебную корку, положил её на край блюдца и посмотрел прямо на A2."
     "Отступать с шуткой было бы проще всего, но от этого уже самого начинало подташнивать."
@@ -18,7 +18,7 @@ label ns611_V3D1AOK:
     ns_a2 "Десять минут."
     ns_a2 "Мне ещё молоток вернуть."
     $ ns_v611_bg('ext_path_day', 'fade')
-    $ ns_v611_amb('ambience_forest_day')
+    $ ns_play_ambience('ambience_forest_day')
     $ ns_v33_show('a2', 'idle_neutral', 'center')
     "Мы вышли на узкую тропинку позади жилых домиков, где трава пахла нагретой пылью, а из кустов тянуло прохладой."
     "A2 шла неспешно, но на каждом разветвлении безошибочно выбирала повороты, где не попадались другие отряды."

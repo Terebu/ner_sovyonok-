@@ -4,7 +4,7 @@ label ns611_V2C021:
     $ save_name = "RC4 · Репетиция зрителя"
     window auto
     $ ns_v611_bg('ext_stage_normal_day', 'cut')
-    $ ns_v611_amb('ambience_camp_center_day')
+    $ ns_play_ambience('ambience_camp_center_day')
     $ ns_v33_show('b2', 'neutral', 'right')
     $ ns_v33_show('n9', 'thoughtful', 'center')
     $ ns_v33_show('a2', 'neutral', 'left')

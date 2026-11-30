@@ -1,0 +1,58 @@
+# -*- coding: utf-8 -*-
+label ns_refactor_audio_state:
+    $ main_menu = False
+    $ nier_enter_interface()
+    $ ns_reset_day1()
+    $ ns_v33_reset()
+    $ ns_v33_background = "int_bus"
+    $ ns_play_ambience("ns_amb_bus", fadein=0)
+    $ renpy.pause(.3, hard=True)
+    # Actual old-format save data with native path/gain and RC4.2 scene multiplier.
+    $ ns_audio_levels = None
+    $ ns_audio_channels = {"ambience": {"path": ns_bus_nature, "volume": .5, "channel_volume": 1.0, "loop": True, "active": True}}
+    $ renpy.music.set_volume(.04, channel="ambience")
+    $ renpy.ui.timer(.2, action=Return())
+    $ renpy.pause()
+    if not rf_os.path.exists(ns_launch_dir + "/migration_loaded"):
+        $ rf_check(not renpy.can_load("__ns_refactor_migration"), "reserved migration slot must be unused")
+        $ renpy.save("__ns_refactor_migration")
+        $ open(ns_launch_dir + "/migration_loaded", "w").write("1")
+        $ renpy.music.stop(channel="ambience", fadeout=0)
+        $ renpy.load("__ns_refactor_migration")
+    $ renpy.ui.timer(.4, action=Return())
+    $ renpy.pause()
+    $ rf_check(ns_audio_levels.get("ambience") == 1.0, "old channel level migrated")
+    $ rf_check(abs(renpy.audio.audio.get_channel("ambience").context.tertiary_volume - ns_v611_amb_gains["ns_amb_bus"] * .5) < .00001, "old scene level migrated once")
+    $ rf_check(renpy.audio.audio.get_channel("ambience").context.secondary_volume == .08, "room multiplier applied after migration")
+    $ rf_check(renpy.music.get_pos(channel="ambience") is not None, "migrated playback actually advances")
+    $ rf_check(not ns_audio_channels, "old mirror cleared")
+    $ renpy.unlink_save("__ns_refactor_migration")
+    # A native STOP in a real save must never be resurrected by migration.
+    $ renpy.music.stop(channel="ambience", fadeout=0)
+    $ renpy.ui.timer(.2, action=Return())
+    $ renpy.pause()
+    if not rf_os.path.exists(ns_launch_dir + "/stop_loaded"):
+        $ renpy.save("__ns_refactor_stop")
+        $ open(ns_launch_dir + "/stop_loaded", "w").write("1")
+        $ ns_play_ambience("ns_amb_bus", fadein=0)
+        $ renpy.load("__ns_refactor_stop")
+    $ renpy.ui.timer(.3, action=Return())
+    $ renpy.pause()
+    $ rf_check(not renpy.music.is_playing(channel="ambience"), "native STOP survives actual load")
+    $ renpy.unlink_save("__ns_refactor_stop")
+    # Rollback of the logical channel fader and native playback context.
+    $ config.rollback_enabled = True
+    $ _rollback = True
+    $ ns_set_volume("ambience", .4, delay=0)
+    $ renpy.ui.timer(.2, action=Return())
+    $ renpy.pause()
+    if not rf_os.path.exists(ns_launch_dir + "/rolled_back"):
+        $ ns_set_volume("ambience", .8, delay=0)
+        $ rf_check(ns_audio_levels["ambience"] == .8, "changed fader before rollback")
+        $ open(ns_launch_dir + "/rolled_back", "w").write("1")
+        $ renpy.rollback(force=True, checkpoints=1)
+    $ rf_check(ns_audio_levels["ambience"] == .4, "channel fader rollback")
+    $ ns_day_silence()
+    $ nier_leave_interface()
+    $ rf_report("audio_state", dict(ok=True,old_schema_save_load=True,native_stop_save_load=True,rollback=True))
+    $ renpy.quit()

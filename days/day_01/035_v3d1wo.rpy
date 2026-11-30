@@ -4,7 +4,7 @@ label ns611_V3D1WO:
     $ save_name = "RC4 · То что осталось в альбоме"
     window auto
     $ ns_v611_bg('ext_square_sunset', 'fade')
-    $ ns_v611_amb('ambience_camp_center_evening')
+    $ ns_play_ambience('ambience_camp_center_evening')
     $ ns_v33_show('o6', 'idle_happy', 'center')
     "6O сидела на скамейке, поджав одну ногу."
     "Карандаши лежали на крышке коробки, альбом — на коленях."

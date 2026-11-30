@@ -5,7 +5,7 @@ label ns611_V3D1DNO:
     window auto
     $ v3_sisters_help = "refused"
     $ ns_v611_bg('ext_aidpost_day', 'fade')
-    $ ns_v611_amb('ambience_camp_center_day')
+    $ ns_play_ambience('ambience_camp_center_day')
     $ ns_v33_show('dev', 'idle_serious', 'left')
     $ ns_v33_show('pop', 'idle_neutral', 'right')
     "Я посмотрел на перевязанные коробки и решил хотя бы раз за день сказать прямо."

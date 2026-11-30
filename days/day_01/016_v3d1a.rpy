@@ -4,8 +4,8 @@ label ns611_V3D1A:
     $ save_name = "RC4 · Стул у стены"
     window auto
     $ ns_v611_bg('int_dining_hall_people_day', 'fade')
-    $ ns_v611_amb('ambience_dining_hall_full')
-    $ ns_v611_music('get_to_know_me_better', 'fadein 2')
+    $ ns_play_ambience('ambience_dining_hall_full')
+    $ ns_play_music('get_to_know_me_better', 'fadein 2')
     $ ns_v33_show('a2', 'idle_skeptical', 'center')
     "Я остановился у самого края углового стола, держа поднос на весу."
     "От тарелки поднимался кисловатый пар столовской подливки, за спиной гремели стулья — обед был в самом разгаре."

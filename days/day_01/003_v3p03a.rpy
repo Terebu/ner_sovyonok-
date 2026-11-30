@@ -4,7 +4,7 @@ label ns611_V3P03A:
     $ save_name = "RC4 · Сначала разберёмся"
     window auto
     $ ns_v611_bg('ext_camp_entrance_day', 'fade')
-    $ ns_v611_amb('ambience_camp_entrance_day')
+    $ ns_play_ambience('ambience_camp_entrance_day')
     $ ns_v33_show('b2', 'arms_crossed_neutral', 'center')
     "Спорить с утра пораньше, на голодный желудок и с гудящей шеей, было верным способом испортить остаток дня ещё до завтрака."
     "Я выдохнул, перехватил сумку поудобнее и кивнул в сторону распахнутых створок."
@@ -13,7 +13,7 @@ label ns611_V3P03A:
     ns_twob "Иди за мной."
     $ ns_v33_hide('b2')
     $ ns_v611_bg('ext_clubs_day', 'dissolve')
-    $ ns_v611_amb('ambience_camp_center_day')
+    $ ns_play_ambience('ambience_camp_center_day')
     "Она не рванула с места, а дождалась, пока я выйду на середину проезда, и только потом развернулась к лагерю."
     "Я шагнул следом и в первые же три шага чуть не уткнулся ей в спину — по привычке ждал, что человек с таким собранным тоном пойдёт размашистым шагом."
     "Пришлось притормозить, выровнять темп и пристроиться чуть сбоку, чтобы не наступать на пятки."
@@ -61,10 +61,10 @@ label ns611_V3P03A:
     "2B снова двинулась вперёд."
     $ ns_v33_hide('b2')
     $ ns_v611_bg('ext_square_day', 'dissolve')
-    $ ns_v611_amb('ambience_camp_center_day')
+    $ ns_play_ambience('ambience_camp_center_day')
     "Мы миновали край площади и свернули на узкую песчаную дорожку между соснами, ведущую к жилым домикам."
     $ ns_v611_bg('ext_houses_day', 'dissolve')
-    $ ns_v611_amb('ambience_camp_center_day')
+    $ ns_play_ambience('ambience_camp_center_day')
     "И вот тут, когда первые деревянные крыши показались за ветками, ноги у меня сами вспомнили поворот раньше, чем я успел об этом подумать."
     jump ns611_V3P04
     jump ns_rc4_continued

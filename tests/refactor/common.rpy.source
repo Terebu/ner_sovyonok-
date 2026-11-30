@@ -1,0 +1,18 @@
+# -*- coding: utf-8 -*-
+init 100010 python:
+    import os as rf_os
+    import json as rf_json
+    if rf_os.environ.get("NS_REFACTOR_CASE"):
+        config.label_overrides["splashscreen"] = rf_os.environ["NS_REFACTOR_CASE"]
+
+    def rf_check(condition, message):
+        if not condition:
+            raise RuntimeError("RC4 regression: " + repr(message))
+
+    def rf_report(name, data):
+        with open(ns_launch_dir + "/" + name + ".json", "w") as report:
+            rf_json.dump(data, report)
+
+    def rf_capture(name):
+        renpy.screenshot(ns_launch_dir + "/" + name + ".png")
+

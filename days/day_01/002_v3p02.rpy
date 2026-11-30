@@ -4,8 +4,8 @@ label ns611_V3P02:
     $ save_name = "RC4 · Вместо Слави"
     window auto
     $ ns_v611_bg('ext_camp_entrance_day', 'fade')
-    $ ns_v611_amb('ambience_camp_entrance_day')
-    $ ns_v611_music('a_promise_from_distant_days', 'fadein 2')
+    $ ns_play_ambience('ambience_camp_entrance_day')
+    $ ns_play_music('a_promise_from_distant_days', 'fadein 2')
     "Сумка тут же съехала с плеча, стоило мне двинуться по обочине от заглушённого «Икаруса» к воротам."
     "Я чертыхнулся, перехватил ремень ладонью и поднял голову, уже заранее зная, кого увижу впереди."
     $ ns_cg_cutaway(6)

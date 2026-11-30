@@ -4,7 +4,7 @@ label ns611_V3D1WD:
     $ save_name = "RC4 · Третья кружка"
     window auto
     $ ns_v611_bg('ext_aidpost_sunset', 'fade')
-    $ ns_v611_amb('ambience_camp_center_evening')
+    $ ns_play_ambience('ambience_camp_center_evening')
     $ ns_v33_show('dev', 'idle_cheerful', 'left')
     $ ns_v33_show('pop', 'idle_gentle_smile', 'right')
     "На перилах медпункта стояли три кружки."

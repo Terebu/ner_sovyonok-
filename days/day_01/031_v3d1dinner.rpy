@@ -4,8 +4,8 @@ label ns611_V3D1DINNER:
     $ save_name = "RC4 · Общий стол"
     window auto
     $ ns_v611_bg('int_dining_hall_people_sunset', 'fade')
-    $ ns_v611_amb('ambience_dining_hall_full')
-    $ ns_v611_music('my_daily_life', 'fadein 2')
+    $ ns_play_ambience('ambience_dining_hall_full')
+    $ ns_play_music('my_daily_life', 'fadein 2')
     $ ns_v33_show('n9', 'idle_happy', 'left')
     $ ns_v33_show('o6', 'idle_happy', 'right')
     "Горн на ужин прозвучал как-то по-вечернему — ниже и протяжнее, или просто у горниста к вечеру устали губы."

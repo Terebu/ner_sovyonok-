@@ -4,7 +4,7 @@ label ns611_V3D1WW:
     $ save_name = "RC4 · Десять минут без журнала"
     window auto
     $ ns_v611_bg('int_house_of_mt_sunset', 'fade')
-    $ ns_v611_amb('ambience_int_cabin_evening')
+    $ ns_play_ambience('ambience_int_cabin_evening')
     $ ns_v33_show('white', 'idle_neutral', 'center')
     "Белая сидела за столом, положив ладонь на закрытый журнал."
     "Рядом лежал исправленный список, а сверху — маленькая бумажка 6O. На этот раз галочки сопровождались словами."
@@ -39,7 +39,7 @@ label ns611_V3D1WW:
     "Белая открыла дверь на веранду."
     "Мы остались у порога: внутри ещё было душно, а снаружи ветер шевелил сирень и поднимал от песка едва заметную прохладу."
     $ ns_v611_bg('ext_houses_sunset', 'fade')
-    $ ns_v611_amb('ambience_camp_center_evening')
+    $ ns_play_ambience('ambience_camp_center_evening')
     ns_semyon "У вас день вообще когда-нибудь заканчивается?"
     ns_white "Когда закрываю журнал."
     ns_semyon "Вы сейчас так посмотрели, будто он умеет сам открываться."

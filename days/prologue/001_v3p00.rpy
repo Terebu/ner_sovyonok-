@@ -14,8 +14,8 @@ label ns611_V3P00:
     $ v6_signal_theory = "none"
     $ v6_d5_ending = "none"
     $ ns_v611_bg('ext_square_sunset', 'fade')
-    $ ns_v611_amb('ambience_camp_center_evening')
-    $ ns_v611_music('a_promise_from_distant_days', 'fadein 2')
+    $ ns_play_ambience('ambience_camp_center_evening')
+    $ ns_play_music('a_promise_from_distant_days', 'fadein 2')
     $ ns_v611_reveal_opening()
     "К вечеру площадь вымерла."
     "Ещё час назад здесь было не протолкнуться — чемоданы, крики, вспышки чужих «Зенитов», кто-то уже штурмовал автобус, боясь остаться без места у окна, а кто-то в десятый раз переписывал адреса в блокнот."
@@ -139,7 +139,7 @@ label ns611_V3P00:
     $ ns_v611_bg('ext_camp_entrance_day', 'dissolve', keep_cast=True)
     "Перехватив сумку поудобнее, я пошёл к воротам."
     $ ns_v611_bg('ext_bus_sunset', 'dissolve', keep_cast=True)
-    $ ns_v611_amb('ns_amb_departure')
+    $ ns_play_ambience('ns_amb_departure')
     "Ближе к стоянке воздух снова наполнился гамом."
     "Пионеры толкались у открытых люков багажника, перекрикивались, искали потерянные панамки и спорили, чей рюкзак лежит сверху."
     "Кто-то опять обнимался, хотя через пять минут им предстояло сидеть через проход друг от друга."
@@ -168,7 +168,7 @@ label ns611_V3P00:
     "Я оборвал себя на полуслове."
     "Хватит с меня дурных предчувствий на один вечер."
     $ ns_v611_bg('int_bus_people_sunset', 'fade')
-    $ ns_v611_amb('ns_amb_bus')
+    $ ns_play_ambience('ns_amb_bus')
     "В салоне было душно, как в закрытой теплице."
     "Воздух за день пропитался запахом нагретого дерматина, дорожной пыли и старого металла, а с улицы уже тянуло чьим-то одеколоном и яблоками в дорогу."
     "Народ рассаживался с шумом."

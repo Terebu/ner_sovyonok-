@@ -4,7 +4,7 @@ label ns611_V3D1L2:
     $ save_name = "RC4 · Две минуты прошли"
     window auto
     $ ns_v611_bg('int_library_day', 'fade')
-    $ ns_v611_amb('ambience_library_day')
+    $ ns_play_ambience('ambience_library_day')
     $ ns_v33_show('o21', 'idle_subtle_smile', 'center')
     "Через полчаса я уже сбился со счёту страниц."
     "Движения стали почти механическими: 21O меняла набухшую от влаги бумагу на сухую, а я перекладывал отработанные листы в отдельную картонную коробку."

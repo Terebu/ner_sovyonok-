@@ -14,7 +14,6 @@ define ns_ui_click = "mods/Nier sovyonok/audio/ui/click.ogg"
 define ns_ui_confirm = "mods/Nier sovyonok/audio/ui/confirm.ogg"
 define ns_ui_start = "mods/Nier sovyonok/audio/ui/start.ogg"
 
-default ns_active_ambience_cue = None
 
 init python:
     renpy.music.register_channel("nier_intro", mixer="sfx", loop=False)
@@ -52,6 +51,8 @@ init python:
             if not NierAudioScope.previous_volumes:
                 for channel in ns_audio_control_channels:
                     NierAudioScope.previous_volumes[channel] = renpy.audio.audio.get_channel(channel).get_context().secondary_volume
+            for channel in ns_audio_control_channels:
+                _ns_audio_apply_volume(channel)
             # Original BL's ambience channel uses the voice mixer, not sfx.
             for target, source in [("nier_music", "music"), ("nier_sfx", "sfx"),
                                    ("nier_ambience", "voice")]:
@@ -79,7 +80,3 @@ init python:
             if leaving:
                 renpy.save_persistent()
 
-    def ns_restore_audio_after_load():
-        if not getattr(store, "nier_ui_active", False) or getattr(store, "main_menu", False):
-            return
-        ns_audio_restore()

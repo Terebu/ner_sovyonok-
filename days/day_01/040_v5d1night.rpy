@@ -4,8 +4,8 @@ label ns611_V5D1NIGHT:
     $ save_name = "RC4 · Вопрос в темноте"
     window auto
     $ ns_v611_bg('int_house_of_un_night', 'fade')
-    $ ns_v611_amb('ambience_int_cabin_night')
-    $ ns_v611_music('STOP', 'fadeout 2')
+    $ ns_play_ambience('ambience_int_cabin_night')
+    $ ns_play_music('STOP', 'fadeout 2')
     $ ns_v33_show('n9', 'thoughtful', 'right')
     "Я уже успел перевернуться на другой бок и натянуть простыню до подбородка, когда окончательно понял: нормального сна сейчас не будет."
     "Стоило закрыть глаза, как в темноте перед лицом слишком отчётливо всплывала та серая стена: пустые чёрные провалы окон, корни дерева на бетоне, сухая трава из трещины в асфальте."

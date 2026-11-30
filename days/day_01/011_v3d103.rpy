@@ -4,8 +4,8 @@ label ns611_V3D103:
     $ save_name = "RC4 · Приём без записи"
     window auto
     $ ns_v611_bg('ext_aidpost_day', 'fade')
-    $ ns_v611_amb('ambience_camp_center_day')
-    $ ns_v611_music('so_good_to_be_careless', 'fadein 2')
+    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_music('so_good_to_be_careless', 'fadein 2')
     $ ns_v33_show('dev', 'idle_cheerful', 'left')
     $ ns_v33_show('pop', 'idle_neutral', 'right')
     "Медпункт стоял в двух шагах от библиотеки, за низкой живой изгородью из акации, и я дошёл до него раньше, чем успел решить, нужно ли мне туда вообще."

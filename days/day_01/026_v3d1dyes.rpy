@@ -5,7 +5,7 @@ label ns611_V3D1DYES:
     window auto
     $ v3_sisters_help = "helped"
     $ ns_v611_bg('int_aidpost_day', 'fade')
-    $ ns_v611_amb('ambience_medstation_inside_day')
+    $ ns_play_ambience('ambience_medstation_inside_day')
     $ ns_v33_show('dev', 'idle_neutral', 'left')
     $ ns_v33_show('pop', 'idle_gentle_smile', 'right')
     $ ns_cg_cutaway(8)

@@ -51,7 +51,8 @@ init 990 python:
             if not NierAudioScope.previous_volumes:
                 NierAudioScope.previous_volumes.update(NierAudioScope.outside_volumes)
         nier_sync_interface()
-        ns_restore_audio_after_load()
+        if getattr(store, "nier_ui_active", False) and not getattr(store, "main_menu", False):
+            ns_restore_audio()
 
     # Re-select after loading, rollback, or returning to the base game's menu.
     config.interact_callbacks.append(nier_sync_interface)

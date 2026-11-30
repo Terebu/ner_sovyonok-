@@ -4,8 +4,8 @@ label ns611_V3D100:
     $ save_name = "RC4 · Каша по расписанию"
     window auto
     $ ns_v611_bg('ext_dining_hall_near_day', 'fade')
-    $ ns_v611_amb('ambience_dining_hall_full')
-    $ ns_v611_music('my_daily_life', 'fadein 2')
+    $ ns_play_ambience('ambience_dining_hall_full')
+    $ ns_play_music('my_daily_life', 'fadein 2')
     $ ns_v33_show('n9', 'idle_happy', 'center')
     "Горн на завтрак догнал нас на полпути — короткий, деловитый, без утренних фокусов с верхней нотой."
     "Со всех дорожек к столовой сразу потянулись ручейки пионеров, и мы с 9S оказались в одном из них, зажатые между двумя мальчишками, спорившими о футболе, и девочкой, которая на ходу заплетала косу, держа резинку в зубах."

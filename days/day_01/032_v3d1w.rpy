@@ -4,7 +4,7 @@ label ns611_V3D1W:
     $ save_name = "RC4 · Без третьей метлы"
     window auto
     $ ns_v611_bg('ext_washstand_sunset', 'fade')
-    $ ns_v611_amb('ambience_camp_center_evening')
+    $ ns_play_ambience('ambience_camp_center_evening')
     $ ns_v33_show('b2', 'arms_crossed_neutral', 'center')
     "2B ждала возле умывальника."
     "Папка лежала у неё под рукой на сухом краю скамьи, рядом стоял пустой стакан."
@@ -164,7 +164,7 @@ label ns611_V3D1W:
     ns_semyon "Мы."
     "Она чуть улыбнулась и пошла к столовой возвращать стакан."
     $ ns_v611_bg('int_house_of_mt_sunset', 'fade')
-    $ ns_v611_amb('ambience_int_cabin_evening')
+    $ ns_play_ambience('ambience_int_cabin_evening')
     $ ns_v33_show('white', 'idle_neutral', 'center')
     "Белая приняла папку у порога."
     "В кабинет я заходить не стал."

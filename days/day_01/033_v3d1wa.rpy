@@ -4,7 +4,7 @@ label ns611_V3D1WA:
     $ save_name = "RC4 · На крыльце"
     window auto
     $ ns_v611_bg('ext_clubs_sunset', 'fade')
-    $ ns_v611_amb('ambience_camp_center_evening')
+    $ ns_play_ambience('ambience_camp_center_evening')
     $ ns_v33_show('a2', 'idle_neutral', 'center')
     "У мастерской было светлее, чем на аллее."
     "Закат ложился на стену, и моя длинная тень первой добралась до ступенек."

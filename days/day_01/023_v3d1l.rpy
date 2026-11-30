@@ -4,8 +4,8 @@ label ns611_V3D1L:
     $ save_name = "RC4 · Без абонемента"
     window auto
     $ ns_v611_bg('int_dining_hall_people_day', 'fade')
-    $ ns_v611_amb('ambience_dining_hall_full')
-    $ ns_v611_music('STOP', 'fadeout 2')
+    $ ns_play_ambience('ambience_dining_hall_full')
+    $ ns_play_music('STOP', 'fadeout 2')
     $ ns_v33_show('o21', 'idle_neutral', 'center')
     $ ns_cg_cutaway(4)
     "21O перехватила мой взгляд и одним движением сдвинула тонкий журнал подальше от края подноса."
@@ -63,7 +63,7 @@ label ns611_V3D1L:
     ns_twentyone "Через полчаса."
     ns_twentyone "Не сейчас."
     $ ns_v611_bg('int_library_day', 'fade')
-    $ ns_v611_amb('ambience_library_day')
+    $ ns_play_ambience('ambience_library_day')
     $ ns_v33_show('o21', 'idle_neutral', 'center')
     "Через полчаса в прохладном полумраке библиотеки, пахнущем старой бумагой и пылью, 21O выдала мне стопку нарезанной чистой бумаги и показала, как прокладывать листы."
     "Первая попытка вышла топорной: отсыревшая бумага оказалась тяжёлой, рыхлой и словно цеплялась за соседний лист."

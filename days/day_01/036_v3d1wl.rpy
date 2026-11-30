@@ -4,7 +4,7 @@ label ns611_V3D1WL:
     $ save_name = "RC4 · Не последняя страница"
     window auto
     $ ns_v611_bg('ext_houses_sunset', 'fade')
-    $ ns_v611_amb('ambience_camp_center_evening')
+    $ ns_play_ambience('ambience_camp_center_evening')
     $ ns_v33_show('o21', 'idle_neutral', 'center')
     "У библиотеки ещё горел свет."
     "Я остановился на крыльце, не решаясь стучать: на двери висела табличка с часами работы, и выдача давно закончилась."
