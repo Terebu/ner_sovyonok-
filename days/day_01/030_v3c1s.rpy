@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 label ns611_V3C1S:
     $ ns_v611_scene = 'V3C1S'
-    $ save_name = "RC4 · Третью жалко"
+    $ save_name = "RC6 · Третью жалко"
     window auto
     $ ns_background('ext_aidpost_sunset', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_center_evening')
@@ -80,4 +80,3 @@ label ns611_V3C1S:
     $ ns_hide('dev')
     $ ns_hide('pop')
     jump ns611_V3D1DINNER
-    jump ns_rc4_continued

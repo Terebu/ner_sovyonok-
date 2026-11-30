@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 label ns611_V3P03B:
     $ ns_v611_scene = 'V3P03B'
-    $ save_name = "RC4 · По стойке смирно"
+    $ save_name = "RC6 · По стойке смирно"
     window auto
     $ ns_background('ext_camp_entrance_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_entrance_day')
@@ -56,4 +56,3 @@ label ns611_V3P03B:
     ns_twob "Тогда пять."
     "Она сказала это совершенно серьёзно, но мне показалось, что поправку она приняла с удовольствием — как человек, который ценит точность даже в чужих шутках."
     jump ns611_V3P04
-    jump ns_rc4_continued

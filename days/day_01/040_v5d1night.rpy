@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 label ns611_V5D1NIGHT:
     $ ns_v611_scene = 'V5D1NIGHT'
-    $ save_name = "RC4 · Вопрос в темноте"
+    $ save_name = "RC6 · Вопрос в темноте"
     window auto
     $ ns_background('int_house_of_un_night', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_int_cabin_night')
@@ -143,5 +143,4 @@ label ns611_V5D1NIGHT:
     "Если держаться за них покрепче, может быть, и всё остальное как-нибудь уложится."
     "Под этот звук я наконец уснул."
     $ ns_hide('n9')
-    jump ns611_V3C2M
     jump ns_rc4_continued

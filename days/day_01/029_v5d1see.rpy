@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 label ns611_V5D1SEE:
     $ ns_v611_scene = 'V5D1SEE'
-    $ save_name = "RC4 · Дом между деревьями"
+    $ save_name = "RC6 · Дом между деревьями"
     window auto
     $ ns_background('ext_path2_sunset', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_forest_day')
@@ -70,4 +70,3 @@ label ns611_V5D1SEE:
     "На подходе к жилым домикам я уже снова был способен думать о еде — только всякий раз, замечая вдалеке между тёмными стволами светлое пятно неба, невольно задерживал на нём взгляд."
     "Со стороны медпункта донёсся гитарный перебор, и я свернул туда — всё равно по дороге к столовой."
     jump ns611_V3C1S
-    jump ns_rc4_continued

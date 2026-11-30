@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 label ns611_V3P05:
     $ ns_v611_scene = 'V3P05'
-    $ save_name = "RC4 · Белая"
+    $ save_name = "RC6 · Белая"
     window auto
     $ ns_background('int_house_of_mt_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_int_cabin_day')
@@ -118,4 +118,3 @@ label ns611_V3P05:
     "Я посмотрел в ту сторону дольше, чем было нужно, как смотрят на дверь, за которой только что оставили что-то важное и никак не могут вспомнить, что именно."
     "Потом поправил сумку на плече и пошёл искать свой домик."
     jump ns611_V3P06
-    jump ns_rc4_continued

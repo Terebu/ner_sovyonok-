@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 label ns611_V3P03A:
     $ ns_v611_scene = 'V3P03A'
-    $ save_name = "RC4 · Сначала разберёмся"
+    $ save_name = "RC6 · Сначала разберёмся"
     window auto
     $ ns_background('ext_camp_entrance_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_entrance_day')
@@ -67,4 +67,3 @@ label ns611_V3P03A:
     $ ns_play_ambience('ambience_camp_center_day')
     "И вот тут, когда первые деревянные крыши показались за ветками, ноги у меня сами вспомнили поворот раньше, чем я успел об этом подумать."
     jump ns611_V3P04
-    jump ns_rc4_continued

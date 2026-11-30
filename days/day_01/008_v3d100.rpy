@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 label ns611_V3D100:
     $ ns_v611_scene = 'V3D100'
-    $ save_name = "RC4 · Каша по расписанию"
+    $ save_name = "RC6 · Каша по расписанию"
     window auto
     $ ns_background('ext_dining_hall_near_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_dining_hall_full')
@@ -115,4 +115,3 @@ label ns611_V3D100:
     "До обеда оставалось ещё порядочно свободного времени: 9S свернул к главному домику узнать про паяльник, а я решил пройтись по лагерю и осмотреться."
     "Со стороны кружков как раз донёсся звонкий, размеренный стук молотка, и я пошёл на звук."
     jump ns611_V3D101
-    jump ns_rc4_continued

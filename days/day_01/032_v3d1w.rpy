@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 label ns611_V3D1W:
     $ ns_v611_scene = 'V3D1W'
-    $ save_name = "RC4 · Без третьей метлы"
+    $ save_name = "RC6 · Без третьей метлы"
     window auto
     $ ns_background('ext_washstand_sunset', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_center_evening')
@@ -182,4 +182,3 @@ label ns611_V3D1W:
     "До домика дошёл обычным шагом."
     "Папка больше не тянула руку, и именно отсутствие этой небольшой тяжести заставляло вспоминать скамейку, на которой мы сидели рядом."
     jump ns611_V3C1N
-    jump ns_rc4_continued

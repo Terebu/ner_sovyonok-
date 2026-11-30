@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 label ns611_V3D104:
     $ ns_v611_scene = 'V3D104'
-    $ save_name = "RC4 · Свободное место"
+    $ save_name = "RC6 · Свободное место"
     window auto
     $ ns_background('int_dining_hall_people_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_dining_hall_full')
@@ -61,4 +61,3 @@ label ns611_V3D104:
         "Сесть к Белой":
             $ v3_d1 = "white"
             jump ns611_V3D1WHITE
-    jump ns_rc4_continued

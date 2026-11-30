@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 label ns611_V3D1A:
     $ ns_v611_scene = 'V3D1A'
-    $ save_name = "RC4 · Стул у стены"
+    $ save_name = "RC6 · Стул у стены"
     window auto
     $ ns_background('int_dining_hall_people_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_dining_hall_full')
@@ -46,4 +46,3 @@ label ns611_V3D1A:
             jump ns611_V3D1AOK
         "Закончить обед и дать ей побыть одной":
             jump ns611_V3D1ANO
-    jump ns_rc4_continued

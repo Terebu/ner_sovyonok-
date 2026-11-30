@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 label ns611_V3D101:
     $ ns_v611_scene = 'V3D101'
-    $ save_name = "RC4 · Ничейный молоток"
+    $ save_name = "RC6 · Ничейный молоток"
     window auto
     $ ns_background('ext_clubs_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_center_day')
@@ -108,4 +108,3 @@ label ns611_V3D101:
     "До обеда оставалось ещё больше часа."
     "Пока A2 собирала инструмент на ступеньке, я попрощался и свернул по знакомой тенистой дорожке в сторону библиотеки — хотелось немного перевести дух и заодно посмотреть, кто теперь заведует книжными полками."
     jump ns611_V3D102
-    jump ns_rc4_continued

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 label ns611_V3C1N:
     $ ns_v611_scene = 'V3C1N'
-    $ save_name = "RC4 · Наш домик"
+    $ save_name = "RC6 · Наш домик"
     window auto
     $ ns_background('int_house_of_un_night', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_int_cabin_night')
@@ -103,6 +103,11 @@ label ns611_V3C1N:
     if v3_d1 == "white":
         ns_semyon "Вот это завтра точно нужно принести."
         ns_semyon "Исправленный список у Белой, а этот она просила сохранить."
+    elif v3_d1 == "n9":
+        ns_semyon "Вот этот утром и понесём."
+        ns_semyon "Как договорились."
+        ns_nines "Угу."
+        ns_nines "Только не забудь его на тумбочке."
     else:
         ns_semyon "Завтра напомни про список."
         ns_semyon "Я его у сцены сократил так, что теперь придётся возвращать половину смысла."
@@ -138,4 +143,3 @@ label ns611_V3C1N:
     "В темноте комната ещё несколько секунд сохраняла очертания, потом остался только свет окна."
     $ ns_hide('n9')
     jump ns611_V5D1NIGHT
-    jump ns_rc4_continued

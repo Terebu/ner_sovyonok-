@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 label ns611_V3D1O:
     $ ns_v611_scene = 'V3D1O'
-    $ save_name = "RC4 · Слишком много планов"
+    $ save_name = "RC6 · Слишком много планов"
     window auto
     $ ns_background('int_dining_hall_people_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_dining_hall_full')
@@ -79,4 +79,3 @@ label ns611_V3D1O:
     "Так нас и отпустили к лодочной станции до тихого часа — 6O дважды повторила точное время вслух, чтобы ненароком не вылетело из головы."
     "С ней, похоже, достаточно один раз сказать «да», а всё остальное расписание соберётся само."
     jump ns611_V3D1O2
-    jump ns_rc4_continued

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 label ns611_V3D1N:
     $ ns_v611_scene = 'V3D1N'
-    $ save_name = "RC4 · Место для книги"
+    $ save_name = "RC6 · Место для книги"
     window auto
     $ ns_background('int_dining_hall_people_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_dining_hall_full')
@@ -106,4 +106,3 @@ label ns611_V3D1N:
     "Уже через полминуты, дойдя до нижнего абзаца, 9S вопросительно покосился на меня; я ткнул пальцем в строчку, на которой застрял."
     "Он не стал расспрашивать про вчерашний отъезд — осторожно перевернул лист и развернул корешок чуть сильнее в мою сторону."
     jump ns611_V3D1N2
-    jump ns_rc4_continued

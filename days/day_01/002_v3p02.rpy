@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 label ns611_V3P02:
     $ ns_v611_scene = 'V3P02'
-    $ save_name = "RC4 · Вместо Слави"
+    $ save_name = "RC6 · Вместо Слави"
     window auto
     $ ns_background('ext_camp_entrance_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_camp_entrance_day')
@@ -107,4 +107,3 @@ label ns611_V3P02:
         "Пошутить про строгую дисциплину":
             $ v0_gate = "joke"
             jump ns611_V3P03B
-    jump ns_rc4_continued

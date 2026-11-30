@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 label ns611_V3D1D:
     $ ns_v611_scene = 'V3D1D'
-    $ save_name = "RC4 · Котлеты спасены"
+    $ save_name = "RC6 · Котлеты спасены"
     window auto
     $ ns_background('int_dining_hall_people_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_dining_hall_full')
@@ -82,4 +82,3 @@ label ns611_V3D1D:
             jump ns611_V3D1DYES
         "Прямо отказаться от работы":
             jump ns611_V3D1DNO
-    jump ns_rc4_continued

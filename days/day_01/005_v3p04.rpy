@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 label ns611_V3P04:
     $ ns_v611_scene = 'V3P04'
-    $ save_name = "RC4 · Дорогу я помню"
+    $ save_name = "RC6 · Дорогу я помню"
     window auto
     if ns_v33_background != 'ext_houses_day':
         $ ns_background('ext_clubs_day', transition=Dissolve(.75))
@@ -74,4 +74,3 @@ label ns611_V3P04:
     "Вторая, как и раньше, прогнулась под ногой с жалобным скрипом."
     "Хоть кто-то здесь меня помнил."
     jump ns611_V3P05
-    jump ns_rc4_continued
