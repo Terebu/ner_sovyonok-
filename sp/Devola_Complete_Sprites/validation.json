@@ -1,0 +1,543 @@
+{
+  "sprites": [
+    {
+      "file": "laugh/devola_laugh_neutral.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 9204,
+      "face_alignment": {
+        "already_aligned": true
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 235,
+      "sha256": "ba0e04fcb7666a1beca6278e08305401aacb6b6d7fac3e5943bdaa00d43aa383"
+    },
+    {
+      "file": "laugh/devola_laugh_cheerful.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 9271,
+      "face_alignment": {
+        "hair_registration": [
+          0.9682527515112106,
+          0,
+          28.070492069612623,
+          0,
+          0.9630779685499592,
+          -1.1194822960374102
+        ],
+        "match_error": 0.001392467050742781
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 281,
+      "sha256": "99c1fbe5389e505e9cb50d642a4e95cb3fb6073b2f7e62da097434197ef528f6"
+    },
+    {
+      "file": "laugh/devola_laugh_sly_smile.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 9322,
+      "face_alignment": {
+        "hair_registration": [
+          0.9576530454395216,
+          0,
+          41.99082189111889,
+          0,
+          0.9581368554189874,
+          0.6082879646056947
+        ],
+        "match_error": 0.0016982617216822875
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 166,
+      "sha256": "f041d4973a0595d45156538d911e735306a14f810f918fad4e90c69c327aae88"
+    },
+    {
+      "file": "laugh/devola_laugh_laughing.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 9338,
+      "face_alignment": {
+        "hair_registration": [
+          1.0000959965771692,
+          0,
+          -0.02041020381332747,
+          0,
+          0.9992682579423475,
+          0.06959295629286485
+        ],
+        "match_error": 0.0010014298767927756
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 0,
+      "sha256": "e672d1b595c30660712a232497d0f413745c67b267b87dbe9b1f06d3573ecceb"
+    },
+    {
+      "file": "laugh/devola_laugh_surprised.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 9360,
+      "face_alignment": {
+        "hair_registration": [
+          1.0019014679712779,
+          0,
+          -0.780720207260811,
+          0,
+          0.999902953063714,
+          -0.47535083975570425
+        ],
+        "match_error": 0.0018640020920166396
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 294,
+      "sha256": "5482ca71613b4af415558e94cdead7f6580fb3270c9805584370df7efdf9d9ca"
+    },
+    {
+      "file": "laugh/devola_laugh_embarrassed.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 9384,
+      "face_alignment": {
+        "hair_registration": [
+          0.9674914554486606,
+          0,
+          25.04225482197426,
+          0,
+          0.9643002976349951,
+          -2.038290527304783
+        ],
+        "match_error": 0.0035292124940887164
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 180,
+      "sha256": "e9c90f5bacf8705a9dad7fcbb4d7b88132bd72e6d472af4623d2ee824c4d8220"
+    },
+    {
+      "file": "laugh/devola_laugh_serious.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 9340,
+      "face_alignment": {
+        "hair_registration": [
+          1.0014900969759142,
+          0,
+          -0.6147407173413064,
+          0,
+          0.9987639056819783,
+          0.059332341137203926
+        ],
+        "match_error": 0.0010317553122593842
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 230,
+      "sha256": "35a6aef1cf322b1d6aa3605ab2e8d2d1dbe430bf8fbdb510fc806d2c41a82349"
+    },
+    {
+      "file": "teasing/devola_teasing_neutral.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 8983,
+      "face_alignment": {
+        "already_aligned": true
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 192,
+      "sha256": "11ae95a733a1e1d3c33b651951e26cbe32c22e50b5f5950286b246c9f45edcd1"
+    },
+    {
+      "file": "teasing/devola_teasing_cheerful.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 9082,
+      "face_alignment": {
+        "hair_registration": [
+          0.9612680710423768,
+          0,
+          29.330915870146086,
+          0,
+          0.9637489843061863,
+          -1.5213950437491617
+        ],
+        "match_error": 0.002110376536880571
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 248,
+      "sha256": "c513dd755445a6d79d59a71d7d3c0dd407c8246d35e0f574af51911fbc6789b8"
+    },
+    {
+      "file": "teasing/devola_teasing_sly_smile.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 9170,
+      "face_alignment": {
+        "hair_registration": [
+          1.0000911333567768,
+          0,
+          -0.04183009814275446,
+          0,
+          1.0017089096837701,
+          -0.14867382431023352
+        ],
+        "match_error": 0.0009999763558828062
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 120,
+      "sha256": "4dc1a78ca7d4c5a00553f828b19a7885706e9ce3351c8ba9a59604fb6410e8ea"
+    },
+    {
+      "file": "teasing/devola_teasing_laughing.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 9132,
+      "face_alignment": {
+        "hair_registration": [
+          1.0018074498702898,
+          0,
+          -0.5432844151729321,
+          0,
+          1.0009362471908292,
+          -0.18256636457504927
+        ],
+        "match_error": 0.0012801084149738733
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 0,
+      "sha256": "d2d13b94ffaf9918258ad01827f635496500cd945db913b1243cef13a85c40ea"
+    },
+    {
+      "file": "teasing/devola_teasing_surprised.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 9126,
+      "face_alignment": {
+        "hair_registration": [
+          1.0014953714912083,
+          0,
+          -0.5559571991826575,
+          0,
+          0.9996570826975453,
+          -0.7777031924193173
+        ],
+        "match_error": 0.0018271343144464862
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 334,
+      "sha256": "0e90fa630a8a8ff3ff1e52f3c7969912a66fd1be1a207841c64aa05a385bdaf1"
+    },
+    {
+      "file": "teasing/devola_teasing_embarrassed.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 9145,
+      "face_alignment": {
+        "hair_registration": [
+          0.9645171013695785,
+          0,
+          25.734998643480264,
+          0,
+          0.9612042326018866,
+          -1.0702470938125908
+        ],
+        "match_error": 0.0023914385833372423
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 190,
+      "sha256": "f983e2205276c10c684536260e4bfe6a2cbc28a0f16d6a218aa7f297870896e2"
+    },
+    {
+      "file": "teasing/devola_teasing_serious.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 9161,
+      "face_alignment": {
+        "hair_registration": [
+          1.001312355498626,
+          0,
+          -0.5411268401950223,
+          0,
+          1.0005855347214816,
+          -0.0649576888152608
+        ],
+        "match_error": 0.001143553388962886
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 191,
+      "sha256": "df8a9333b53b964be5fa9108b9c7b316b99740e07a447aabb8eef0d47db36b7a"
+    },
+    {
+      "file": "idle/devola_idle_neutral.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 8444,
+      "face_alignment": {
+        "already_aligned": true
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 252,
+      "sha256": "45d082b42d929c4e3ffa0fe7de4ab724b703527625fbe0467d11c92694a07ab6"
+    },
+    {
+      "file": "idle/devola_idle_cheerful.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 8643,
+      "face_alignment": {
+        "hair_registration": [
+          0.9593853877984978,
+          0,
+          30.518381615291602,
+          0,
+          0.9620349743787875,
+          -1.0308893169654025
+        ],
+        "match_error": 0.0013325552459225575
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 307,
+      "sha256": "cc63f35508de4825ecfda23dacb90d7c8a9990b9d7c04ff17c1eb8a099a99f55"
+    },
+    {
+      "file": "idle/devola_idle_sly_smile.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 8652,
+      "face_alignment": {
+        "hair_registration": [
+          0.9793477841955515,
+          0,
+          38.18216383612107,
+          0,
+          0.9654386623959316,
+          -0.04176615140391515
+        ],
+        "match_error": 0.0022664343852434902
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 178,
+      "sha256": "2be5e614c7dddac3b445ed44ff9fa876715419514cb9bc4bf2d5d425b3f46c13"
+    },
+    {
+      "file": "idle/devola_idle_laughing.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 8641,
+      "face_alignment": {
+        "hair_registration": [
+          0.9704327051590432,
+          0,
+          25.418204215657493,
+          0,
+          0.9665881069212935,
+          -1.5099284866943234
+        ],
+        "match_error": 0.001458478066613517
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 0,
+      "sha256": "2f3ac9a29ba65fbd22527bc52e09310b464de8bf1b75acbf400ea6441466ee1e"
+    },
+    {
+      "file": "idle/devola_idle_surprised.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 8580,
+      "face_alignment": {
+        "hair_registration": [
+          1.0017343229947187,
+          0,
+          -0.7462157562446585,
+          0,
+          1.0020226678070618,
+          -0.783178035565837
+        ],
+        "match_error": 0.0012985856892038814
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 369,
+      "sha256": "1e0163d317164de41a3e917b2f1542835750a6c6a28d74de1f7ce5e812b8aac5"
+    },
+    {
+      "file": "idle/devola_idle_embarrassed.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 8658,
+      "face_alignment": {
+        "hair_registration": [
+          1.0031644042807397,
+          0,
+          -1.2290542709768295,
+          0,
+          1.0029209387196778,
+          -0.77115200808182
+        ],
+        "match_error": 0.0011563075114837756
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 191,
+      "sha256": "c263250f31342d20be840029a988fc1b7e0d024b85739833784c67202328764b"
+    },
+    {
+      "file": "idle/devola_idle_serious.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 8622,
+      "face_alignment": {
+        "hair_registration": [
+          1.002151481295408,
+          0,
+          -0.6030750153308767,
+          0,
+          1.0000826948483157,
+          -0.06761754695781522
+        ],
+        "match_error": 0.0010729271163160113
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 237,
+      "sha256": "5779da12dec138b6374a66451fe22da76cc37221fd93142f087e456b31f1955a"
+    }
+  ],
+  "source_cleanup": [
+    {
+      "pose": "laugh",
+      "removed_alpha_pixels": 12875,
+      "remaining_opaque_pixels": 433541
+    },
+    {
+      "pose": "teasing",
+      "removed_alpha_pixels": 9087,
+      "remaining_opaque_pixels": 428286
+    },
+    {
+      "pose": "idle",
+      "removed_alpha_pixels": 14976,
+      "remaining_opaque_pixels": 418028
+    }
+  ]
+}

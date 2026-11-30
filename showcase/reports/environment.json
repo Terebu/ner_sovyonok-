@@ -1,0 +1,18 @@
+{
+  "source": "D:\\stean\\steamapps\\common\\Everlasting Summer\\game\\mods\\Nier sovyonok",
+  "sandbox": "D:\\NieR_Sovyonok_Technical_Showcase",
+  "python": "C:\\Users\\Admin\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+  "renpy_python": "D:\\NieR_Sovyonok_Technical_Showcase\\lib\\windows-x86_64\\python.exe",
+  "sdk": "D:/renpy/renpy-8.4.1-sdk",
+  "ffmpeg": "C:\\Users\\Admin\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v9.0.2.exe",
+  "capture": "RenPy screenshot_to_bytes -> PNG pipe -> FFmpeg, no desktop recording",
+  "packages": {
+    "PIL": true,
+    "numpy": true,
+    "cv2": true,
+    "imageio_ffmpeg": true,
+    "mss": false
+  },
+  "capture_fps": 20,
+  "engine_version": "7.4.11.2266"
+}

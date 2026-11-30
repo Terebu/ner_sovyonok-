@@ -1,0 +1,19 @@
+# Runtime caches and supplied media stay in place; refactoring tracks source only.
+*.rpyc
+*.rpyc.disabled
+__pycache__/
+*.pyc
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.ogg
+*.mp3
+*.wav
+*.mp4
+*.webm
+*.zip
+*.docx
+*.pdf
+*.psd
+*.bak

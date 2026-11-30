@@ -1,0 +1,162 @@
+[
+  {
+    "start": 0,
+    "duration": 3,
+    "clip": "menu",
+    "mode": "intro",
+    "chapter": "00",
+    "title": [
+      "ONE DEVELOPER."
+    ],
+    "sub": "Знакомый движок. Другой интерфейс."
+  },
+  {
+    "start": 3,
+    "duration": 3,
+    "clip": "menu",
+    "mode": "ui",
+    "chapter": "01",
+    "title": [
+      "CUSTOM UI"
+    ],
+    "sub": "Видеоменю / собственная визуальная система"
+  },
+  {
+    "start": 6,
+    "duration": 1.25,
+    "clip": "settings",
+    "mode": "system",
+    "chapter": "01",
+    "title": [
+      "CUSTOM UI"
+    ],
+    "sub": "Настройки"
+  },
+  {
+    "start": 7.25,
+    "duration": 1.25,
+    "clip": "save_slots",
+    "mode": "system",
+    "chapter": "01",
+    "title": [
+      "CUSTOM UI"
+    ],
+    "sub": "Сохранение"
+  },
+  {
+    "start": 8.5,
+    "duration": 1.25,
+    "clip": "load_slots",
+    "mode": "system",
+    "chapter": "01",
+    "title": [
+      "CUSTOM UI"
+    ],
+    "sub": "Загрузка"
+  },
+  {
+    "start": 9.75,
+    "duration": 3.75,
+    "clip": "day_splash",
+    "mode": "glitch",
+    "chapter": "02",
+    "title": [
+      "GLITCH",
+      "EFFECTS"
+    ],
+    "sub": "Шейдеры сигнала / анимация текста"
+  },
+  {
+    "start": 13.5,
+    "duration": 2,
+    "clip": "dialogue_unknown",
+    "mode": "dialogue",
+    "chapter": "03",
+    "title": [
+      "DYNAMIC",
+      "DIALOGUES"
+    ],
+    "sub": "Имя скрыто до знакомства"
+  },
+  {
+    "start": 15.5,
+    "duration": 2,
+    "clip": "dialogue_named",
+    "mode": "dialogue",
+    "chapter": "03",
+    "title": [
+      "DYNAMIC",
+      "DIALOGUES"
+    ],
+    "sub": "Имя раскрывается в ходе сцены"
+  },
+  {
+    "start": 17.5,
+    "duration": 3.75,
+    "clip": "expressions_2b",
+    "mode": "expression",
+    "chapter": "04",
+    "title": [
+      "CHARACTER",
+      "EXPRESSIONS"
+    ],
+    "sub": "2B / смена эмоций без смены позы"
+  },
+  {
+    "start": 21.25,
+    "duration": 2.25,
+    "clip": "expressions_6o",
+    "mode": "expression",
+    "chapter": "04",
+    "title": [
+      "CHARACTER",
+      "EXPRESSIONS"
+    ],
+    "sub": "6O / тот же механизм, другой характер"
+  },
+  {
+    "start": 23.5,
+    "duration": 3,
+    "clip": "relationship_choice",
+    "mode": "choice",
+    "chapter": "05",
+    "title": [
+      "RELATIONSHIP",
+      "SYSTEM"
+    ],
+    "sub": "Оригинальный выбор из первого дня"
+  },
+  {
+    "start": 26.5,
+    "duration": 3.5,
+    "clip": "relationship_response",
+    "mode": "response",
+    "chapter": "05",
+    "title": [
+      "RELATIONSHIP",
+      "SYSTEM"
+    ],
+    "sub": "Предыдущее общение меняет ответ"
+  },
+  {
+    "start": 30,
+    "duration": 4,
+    "clip": "sunset",
+    "mode": "powered",
+    "chapter": "06",
+    "title": [
+      "POWERED",
+      "BY REN'PY"
+    ],
+    "sub": "Стандартный движок. Авторские эксперименты."
+  },
+  {
+    "start": 34,
+    "duration": 6,
+    "clip": "menu",
+    "mode": "end",
+    "chapter": "07",
+    "title": [],
+    "sub": ""
+  }
+]

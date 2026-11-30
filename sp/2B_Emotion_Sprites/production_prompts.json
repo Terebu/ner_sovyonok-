@@ -1,0 +1,162 @@
+{
+  "method": "Built-in image generation edits; deterministic face-mask compositing onto original full-body sources; no API/CLI generation",
+  "base_prompt": "Use case: precise-object-edit. Create ONE COMPLETE FULL-BODY transparent PNG sprite by editing the attached 941x1672 image of ADULT 2B, age 25, in a pioneer costume for an adult visual novel. This is a FACE-ONLY LOCAL CHANGE within the full-body output. Add a refined mature anime face to the currently blank skin area: NEUTRAL expression, calm cool gray-blue eyes with dark delicate lashes, silver-white eyebrows, small natural nose, subtle closed unsmiling mouth, tiny beauty mark below her mouth. Preserve the bangs occlusion: the eye on viewer-right is mostly covered, draw only naturally visible parts, do not move hair. Match head perspective and source pale peach skin. Character's body, hair, headband, uniform, scarf, badges, skirt, belt, hands, legs, stockings, shoes and shading must remain exactly as supplied. Preserve pose, original pixel position, image dimensions and full-body scale with both shoes included. Only facial features may change; no redrawing rest of image. Real transparent alpha background, no text, no extra props, no blindfold, no collage or sheet. Return one full-body sprite.",
+  "emotion_instructions": {
+    "strict": "STRICT, serious and authoritative: lower the silver brow slightly, narrow eyelid distinctly, firm flat closed mouth; disciplined focused gaze. Not a neutral face.",
+    "annoyed": "ANNOYED, visibly irritated and impatient: knit silver eyebrow toward nose, noticeably lowered and narrowed upper eyelid, sharp displeased sideways gaze, small downward mouth corners, pressed lips. No screaming.",
+    "surprised": "SURPRISED: noticeably widen the visible gray-blue eye, raise the silver brow, small clearly OPEN mouth in a restrained oval shape; no cartoon symbols.",
+    "thoughtful": "THOUGHTFUL: visible gray-blue iris distinctly looking sideways toward viewer-left, contemplative subtly uneven eyebrows, closed small pensive mouth. Do not rotate or tilt head.",
+    "soft_smile": "SOFT SMILE: small but clearly visible upward-curved closed smile, relaxed slightly softened visible eye and brow, sincere warmth. No teeth or wide grin.",
+    "blush": "EMBARRASSED: visible soft pink blush across both cheeks, shy averted gray-blue gaze down toward viewer-left, slightly worried raised inner eyebrow, tiny shy slightly parted mouth. No symbols."
+  },
+  "source_mapping": [
+    {
+      "group": "idle",
+      "source_file": "Аниме-пионерка в белых волосах-4(1).png",
+      "actual_pose": "standing, both arms down",
+      "source_sha256": "61cc2125b2d9df7e007a2b66f3b2553ab93743473b3be147d7766ba8bf38971c"
+    },
+    {
+      "group": "arms_crossed",
+      "source_file": "Андроид-пионерка в форме-3(1).png",
+      "actual_pose": "standing, both arms down",
+      "source_sha256": "7ad57c9f6a42ac3874233965580445006e135c9b46d753b973e24248bf8a9297"
+    },
+    {
+      "group": "clipboard",
+      "source_file": "Аниме-пионерка с белыми волосами-2(1).png",
+      "actual_pose": "standing, both arms down",
+      "source_sha256": "3f823b5b1c13824dfa608e6baac15c0c68cd236f4c2cd9d4967c12faec354637"
+    },
+    {
+      "group": "relaxed",
+      "source_file": "Андроид-пионерка в форме и фуражке-1(1).png",
+      "actual_pose": "standing, both arms down",
+      "source_sha256": "c3080b054f0c537f06f3d57e6c85212ef2fee95fb9ef308c062573e55330e99f"
+    }
+  ],
+  "padding": {
+    "canvas": [
+      945,
+      1680
+    ],
+    "source_offset": [
+      2,
+      4
+    ]
+  },
+  "variants": [
+    {
+      "file": "idle/2b_idle_neutral.png",
+      "prompt": "Use case: precise-object-edit. Create ONE COMPLETE FULL-BODY transparent PNG sprite by editing the attached 941x1672 image of ADULT 2B, age 25, in a pioneer costume for an adult visual novel. This is a FACE-ONLY LOCAL CHANGE within the full-body output. Add a refined mature anime face to the currently blank skin area: NEUTRAL expression, calm cool gray-blue eyes with dark delicate lashes, silver-white eyebrows, small natural nose, subtle closed unsmiling mouth, tiny beauty mark below her mouth. Preserve the bangs occlusion: the eye on viewer-right is mostly covered, draw only naturally visible parts, do not move hair. Match head perspective and source pale peach skin. Character's body, hair, headband, uniform, scarf, badges, skirt, belt, hands, legs, stockings, shoes and shading must remain exactly as supplied. Preserve pose, original pixel position, image dimensions and full-body scale with both shoes included. Only facial features may change; no redrawing rest of image. Real transparent alpha background, no text, no extra props, no blindfold, no collage or sheet. Return one full-body sprite."
+    },
+    {
+      "file": "clipboard/2b_clipboard_neutral.png",
+      "prompt": "Use case: precise-object-edit. Create ONE COMPLETE FULL-BODY transparent PNG sprite by editing the attached 941x1672 image of ADULT 2B, age 25, in a pioneer costume for an adult visual novel. This is a FACE-ONLY LOCAL CHANGE within the full-body output. Add a refined mature anime face to the currently blank skin area: NEUTRAL expression, calm cool gray-blue eyes with dark delicate lashes, silver-white eyebrows, small natural nose, subtle closed unsmiling mouth, tiny beauty mark below her mouth. Preserve the bangs occlusion: the eye on viewer-right is mostly covered, draw only naturally visible parts, do not move hair. Match head perspective and source pale peach skin. Character's body, hair, headband, uniform, scarf, badges, skirt, belt, hands, legs, stockings, shoes and shading must remain exactly as supplied. Preserve pose, original pixel position, image dimensions and full-body scale with both shoes included. Only facial features may change; no redrawing rest of image. Real transparent alpha background, no text, no extra props, no blindfold, no collage or sheet. Return one full-body sprite."
+    },
+    {
+      "file": "arms_crossed/2b_arms_crossed_neutral.png",
+      "prompt": "Use case: precise-object-edit. Create ONE COMPLETE FULL-BODY transparent PNG sprite by editing the attached 941x1672 image of ADULT 2B, age 25, in a pioneer costume for an adult visual novel. This is a FACE-ONLY LOCAL CHANGE within the full-body output. Add a refined mature anime face to the currently blank skin area: NEUTRAL expression, calm cool gray-blue eyes with dark delicate lashes, silver-white eyebrows, small natural nose, subtle closed unsmiling mouth, tiny beauty mark below her mouth. Preserve the bangs occlusion: the eye on viewer-right is mostly covered, draw only naturally visible parts, do not move hair. Match head perspective and source pale peach skin. Character's body, hair, headband, uniform, scarf, badges, skirt, belt, hands, legs, stockings, shoes and shading must remain exactly as supplied. Preserve pose, original pixel position, image dimensions and full-body scale with both shoes included. Only facial features may change; no redrawing rest of image. Real transparent alpha background, no text, no extra props, no blindfold, no collage or sheet. Return one full-body sprite."
+    },
+    {
+      "file": "relaxed/2b_relaxed_neutral.png",
+      "prompt": "Use case: precise-object-edit. Create ONE COMPLETE FULL-BODY transparent PNG sprite by editing the attached 941x1672 image of ADULT 2B, age 25, in a pioneer costume for an adult visual novel. This is a FACE-ONLY LOCAL CHANGE within the full-body output. Add a refined mature anime face to the currently blank skin area: NEUTRAL expression, calm cool gray-blue eyes with dark delicate lashes, silver-white eyebrows, small natural nose, subtle closed unsmiling mouth, tiny beauty mark below her mouth. Preserve the bangs occlusion: the eye on viewer-right is mostly covered, draw only naturally visible parts, do not move hair. Match head perspective and source pale peach skin. Character's body, hair, headband, uniform, scarf, badges, skirt, belt, hands, legs, stockings, shoes and shading must remain exactly as supplied. Preserve pose, original pixel position, image dimensions and full-body scale with both shoes included. Only facial features may change; no redrawing rest of image. Real transparent alpha background, no text, no extra props, no blindfold, no collage or sheet. Return one full-body sprite."
+    },
+    {
+      "file": "idle/2b_idle_strict.png",
+      "prompt": "Use case: precise-object-edit. Create ONE COMPLETE FULL-BODY transparent PNG sprite by editing the attached 941x1672 image of ADULT 2B, age 25, in a pioneer costume for an adult visual novel. This is a FACE-ONLY LOCAL CHANGE within the full-body output. Add a refined mature anime face to the currently blank skin area: NEUTRAL expression, calm cool gray-blue eyes with dark delicate lashes, silver-white eyebrows, small natural nose, subtle closed unsmiling mouth, tiny beauty mark below her mouth. Preserve the bangs occlusion: the eye on viewer-right is mostly covered, draw only naturally visible parts, do not move hair. Match head perspective and source pale peach skin. Character's body, hair, headband, uniform, scarf, badges, skirt, belt, hands, legs, stockings, shoes and shading must remain exactly as supplied. Preserve pose, original pixel position, image dimensions and full-body scale with both shoes included. Only facial features may change; no redrawing rest of image. Real transparent alpha background, no text, no extra props, no blindfold, no collage or sheet. Return one full-body sprite."
+    },
+    {
+      "file": "idle/2b_idle_surprised.png",
+      "prompt": "Use case: precise-object-edit. Edit this ONE FULL-BODY transparent sprite of ADULT 2B (age 25) in pioneer costume. Change ONLY facial expression to: SURPRISED: noticeably widen the visible gray-blue eye, raise the silver brow, small clearly OPEN mouth in a restrained oval shape; no cartoon symbols.. Keep exactly same facial anatomy, eye position, nose and lips size as the neutral base. Preserve cool gray-blue iris and mature elegant anime features. Preserve hair overlapping viewer-right eye; DO NOT move bangs. BODY AND HAIR ARE LOCKED: exact same complete body, hands, arms down, clothing folds, badges, scarf, skirt, belt, stockings and shoes; exact same canvas, position, scale and head orientation. No props. NO blindfold. Return one independent full-body transparent PNG, with entire hairstyle and both shoes intact; no sheets, no collage, no text. This is a local expression edit, not a redraw."
+    },
+    {
+      "file": "idle/2b_idle_annoyed.png",
+      "prompt": "Use case: precise-object-edit. Edit this ONE FULL-BODY transparent sprite of ADULT 2B (age 25) in pioneer costume. Change ONLY facial expression to: ANNOYED, visibly irritated and impatient: knit silver eyebrow toward nose, noticeably lowered and narrowed upper eyelid, sharp displeased sideways gaze, small downward mouth corners, pressed lips. No screaming.. Keep exactly same facial anatomy, eye position, nose and lips size as the neutral base. Preserve cool gray-blue iris and mature elegant anime features. Preserve hair overlapping viewer-right eye; DO NOT move bangs. BODY AND HAIR ARE LOCKED: exact same complete body, hands, arms down, clothing folds, badges, scarf, skirt, belt, stockings and shoes; exact same canvas, position, scale and head orientation. No props. NO blindfold. Return one independent full-body transparent PNG, with entire hairstyle and both shoes intact; no sheets, no collage, no text. This is a local expression edit, not a redraw."
+    },
+    {
+      "file": "idle/2b_idle_thoughtful.png",
+      "prompt": "Use case: precise-object-edit. Edit this ONE FULL-BODY transparent sprite of ADULT 2B (age 25) in pioneer costume. Change ONLY facial expression to: THOUGHTFUL: visible gray-blue iris distinctly looking sideways toward viewer-left, contemplative subtly uneven eyebrows, closed small pensive mouth. Do not rotate or tilt head.. Keep exactly same facial anatomy, eye position, nose and lips size as the neutral base. Preserve cool gray-blue iris and mature elegant anime features. Preserve hair overlapping viewer-right eye; DO NOT move bangs. BODY AND HAIR ARE LOCKED: exact same complete body, hands, arms down, clothing folds, badges, scarf, skirt, belt, stockings and shoes; exact same canvas, position, scale and head orientation. No props. NO blindfold. Return one independent full-body transparent PNG, with entire hairstyle and both shoes intact; no sheets, no collage, no text. This is a local expression edit, not a redraw."
+    },
+    {
+      "file": "idle/2b_idle_soft_smile.png",
+      "prompt": "Use case: precise-object-edit. Edit this ONE FULL-BODY transparent sprite of ADULT 2B (age 25) in pioneer costume. Change ONLY facial expression to: SOFT SMILE: small but clearly visible upward-curved closed smile, relaxed slightly softened visible eye and brow, sincere warmth. No teeth or wide grin.. Keep exactly same facial anatomy, eye position, nose and lips size as the neutral base. Preserve cool gray-blue iris and mature elegant anime features. Preserve hair overlapping viewer-right eye; DO NOT move bangs. BODY AND HAIR ARE LOCKED: exact same complete body, hands, arms down, clothing folds, badges, scarf, skirt, belt, stockings and shoes; exact same canvas, position, scale and head orientation. No props. NO blindfold. Return one independent full-body transparent PNG, with entire hairstyle and both shoes intact; no sheets, no collage, no text. This is a local expression edit, not a redraw."
+    },
+    {
+      "file": "arms_crossed/2b_arms_crossed_strict.png",
+      "prompt": "Use case: precise-object-edit. Edit this ONE FULL-BODY transparent sprite of ADULT 2B (age 25) in a pioneer costume. Change ONLY facial expression to: STRICT, serious and authoritative: lower the silver brow slightly, narrow eyelid distinctly, firm flat closed mouth; disciplined focused gaze. Not a neutral face.. Keep same facial anatomy, position, nose/lip size, mature refined anime style, pale skin, cool gray-blue iris. Preserve bangs over viewer-right eye. LOCK ALL ELSE: hair and headband, head orientation, complete body, arms down, hands, costume folds and badges, scarf, skirt, belt, stockings, shoes, exact canvas and full-body position/scale. No new props, no blindfold, no sheets or collage. Return one full-body PNG with real transparent alpha, entire hairstyle and both shoes included. Change face only, no other redraw."
+    },
+    {
+      "file": "idle/2b_idle_blush.png",
+      "prompt": "Use case: precise-object-edit. Edit this ONE FULL-BODY transparent sprite of ADULT 2B (age 25) in a pioneer costume. Change ONLY facial expression to: EMBARRASSED: visible soft pink blush across both cheeks, shy averted gray-blue gaze down toward viewer-left, slightly worried raised inner eyebrow, tiny shy slightly parted mouth. No symbols.. Keep same facial anatomy, position, nose/lip size, mature refined anime style, pale skin, cool gray-blue iris. Preserve bangs over viewer-right eye. LOCK ALL ELSE: hair and headband, head orientation, complete body, arms down, hands, costume folds and badges, scarf, skirt, belt, stockings, shoes, exact canvas and full-body position/scale. No new props, no blindfold, no sheets or collage. Return one full-body PNG with real transparent alpha, entire hairstyle and both shoes included. Change face only, no other redraw."
+    },
+    {
+      "file": "clipboard/2b_clipboard_strict.png",
+      "prompt": "Use case: precise-object-edit. Edit this ONE FULL-BODY transparent sprite of ADULT 2B (age 25) in a pioneer costume. Change ONLY facial expression to: STRICT, serious and authoritative: lower the silver brow slightly, narrow eyelid distinctly, firm flat closed mouth; disciplined focused gaze. Not a neutral face.. Keep same facial anatomy, position, nose/lip size, mature refined anime style, pale skin, cool gray-blue iris. Preserve bangs over viewer-right eye. LOCK ALL ELSE: hair and headband, head orientation, complete body, arms down, hands, costume folds and badges, scarf, skirt, belt, stockings, shoes, exact canvas and full-body position/scale. No new props, no blindfold, no sheets or collage. Return one full-body PNG with real transparent alpha, entire hairstyle and both shoes included. Change face only, no other redraw."
+    },
+    {
+      "file": "relaxed/2b_relaxed_strict.png",
+      "prompt": "Use case: precise-object-edit. Edit this ONE FULL-BODY transparent sprite of ADULT 2B (age 25) in a pioneer costume. Change ONLY facial expression to: STRICT, serious and authoritative: lower the silver brow slightly, narrow eyelid distinctly, firm flat closed mouth; disciplined focused gaze. Not a neutral face.. Keep same facial anatomy, position, nose/lip size, mature refined anime style, pale skin, cool gray-blue iris. Preserve bangs over viewer-right eye. LOCK ALL ELSE: hair and headband, head orientation, complete body, arms down, hands, costume folds and badges, scarf, skirt, belt, stockings, shoes, exact canvas and full-body position/scale. No new props, no blindfold, no sheets or collage. Return one full-body PNG with real transparent alpha, entire hairstyle and both shoes included. Change face only, no other redraw."
+    },
+    {
+      "file": "arms_crossed/2b_arms_crossed_annoyed.png",
+      "prompt": "Use case: precise-object-edit. Edit this ONE FULL-BODY transparent sprite of ADULT 2B (age 25) in a pioneer costume. Change ONLY facial expression to: ANNOYED, visibly irritated and impatient: knit silver eyebrow toward nose, noticeably lowered and narrowed upper eyelid, sharp displeased sideways gaze, small downward mouth corners, pressed lips. No screaming.. Keep same facial anatomy, position, nose/lip size, mature refined anime style, pale skin, cool gray-blue iris. Preserve bangs over viewer-right eye. LOCK ALL ELSE: hair and headband, head orientation, complete body, arms down, hands, costume folds and badges, scarf, skirt, belt, stockings, shoes, exact canvas and full-body position/scale. No new props, no blindfold, no sheets or collage. Return one full-body PNG with real transparent alpha, entire hairstyle and both shoes included. Change face only, no other redraw."
+    },
+    {
+      "file": "clipboard/2b_clipboard_annoyed.png",
+      "prompt": "Use case: precise-object-edit. Edit this ONE FULL-BODY transparent sprite of ADULT 2B (age 25) in a pioneer costume. Change ONLY facial expression to: ANNOYED, visibly irritated and impatient: knit silver eyebrow toward nose, noticeably lowered and narrowed upper eyelid, sharp displeased sideways gaze, small downward mouth corners, pressed lips. No screaming.. Keep same facial anatomy, position, nose/lip size, mature refined anime style, pale skin, cool gray-blue iris. Preserve bangs over viewer-right eye. LOCK ALL ELSE: hair and headband, head orientation, complete body, arms down, hands, costume folds and badges, scarf, skirt, belt, stockings, shoes, exact canvas and full-body position/scale. No new props, no blindfold, no sheets or collage. Return one full-body PNG with real transparent alpha, entire hairstyle and both shoes included. Change face only, no other redraw."
+    },
+    {
+      "file": "relaxed/2b_relaxed_annoyed.png",
+      "prompt": "Use case: precise-object-edit. Edit this ONE FULL-BODY transparent sprite of ADULT 2B (age 25) in a pioneer costume. Change ONLY facial expression to: ANNOYED, visibly irritated and impatient: knit silver eyebrow toward nose, noticeably lowered and narrowed upper eyelid, sharp displeased sideways gaze, small downward mouth corners, pressed lips. No screaming.. Keep same facial anatomy, position, nose/lip size, mature refined anime style, pale skin, cool gray-blue iris. Preserve bangs over viewer-right eye. LOCK ALL ELSE: hair and headband, head orientation, complete body, arms down, hands, costume folds and badges, scarf, skirt, belt, stockings, shoes, exact canvas and full-body position/scale. No new props, no blindfold, no sheets or collage. Return one full-body PNG with real transparent alpha, entire hairstyle and both shoes included. Change face only, no other redraw."
+    },
+    {
+      "file": "arms_crossed/2b_arms_crossed_surprised.png",
+      "prompt": "Use case: precise-object-edit. Edit this ONE FULL-BODY transparent sprite of ADULT 2B (age 25) in a pioneer costume. Change ONLY facial expression to: SURPRISED: noticeably widen the visible gray-blue eye, raise the silver brow, small clearly OPEN mouth in a restrained oval shape; no cartoon symbols.. Keep same facial anatomy, position, nose/lip size, mature refined anime style, pale skin, cool gray-blue iris. Preserve bangs over viewer-right eye. LOCK ALL ELSE: hair and headband, head orientation, complete body, arms down, hands, costume folds and badges, scarf, skirt, belt, stockings, shoes, exact canvas and full-body position/scale. No new props, no blindfold, no sheets or collage. Return one full-body PNG with real transparent alpha, entire hairstyle and both shoes included. Change face only, no other redraw."
+    },
+    {
+      "file": "clipboard/2b_clipboard_surprised.png",
+      "prompt": "Use case: precise-object-edit. Edit this ONE FULL-BODY transparent sprite of ADULT 2B (age 25) in a pioneer costume. Change ONLY facial expression to: SURPRISED: noticeably widen the visible gray-blue eye, raise the silver brow, small clearly OPEN mouth in a restrained oval shape; no cartoon symbols.. Keep same facial anatomy, position, nose/lip size, mature refined anime style, pale skin, cool gray-blue iris. Preserve bangs over viewer-right eye. LOCK ALL ELSE: hair and headband, head orientation, complete body, arms down, hands, costume folds and badges, scarf, skirt, belt, stockings, shoes, exact canvas and full-body position/scale. No new props, no blindfold, no sheets or collage. Return one full-body PNG with real transparent alpha, entire hairstyle and both shoes included. Change face only, no other redraw."
+    },
+    {
+      "file": "relaxed/2b_relaxed_surprised.png",
+      "prompt": "Use case: precise-object-edit. Edit this ONE FULL-BODY transparent sprite of ADULT 2B (age 25) in a pioneer costume. Change ONLY facial expression to: SURPRISED: noticeably widen the visible gray-blue eye, raise the silver brow, small clearly OPEN mouth in a restrained oval shape; no cartoon symbols.. Keep same facial anatomy, position, nose/lip size, mature refined anime style, pale skin, cool gray-blue iris. Preserve bangs over viewer-right eye. LOCK ALL ELSE: hair and headband, head orientation, complete body, arms down, hands, costume folds and badges, scarf, skirt, belt, stockings, shoes, exact canvas and full-body position/scale. No new props, no blindfold, no sheets or collage. Return one full-body PNG with real transparent alpha, entire hairstyle and both shoes included. Change face only, no other redraw."
+    },
+    {
+      "file": "arms_crossed/2b_arms_crossed_thoughtful.png",
+      "prompt": "Use case: precise-object-edit. Edit this ONE FULL-BODY transparent sprite of ADULT 2B (age 25) in a pioneer costume. Change ONLY facial expression to: THOUGHTFUL: visible gray-blue iris distinctly looking sideways toward viewer-left, contemplative subtly uneven eyebrows, closed small pensive mouth. Do not rotate or tilt head.. Keep same facial anatomy, position, nose/lip size, mature refined anime style, pale skin, cool gray-blue iris. Preserve bangs over viewer-right eye. LOCK ALL ELSE: hair and headband, head orientation, complete body, arms down, hands, costume folds and badges, scarf, skirt, belt, stockings, shoes, exact canvas and full-body position/scale. No new props, no blindfold, no sheets or collage. Return one full-body PNG with real transparent alpha, entire hairstyle and both shoes included. Change face only, no other redraw."
+    },
+    {
+      "file": "clipboard/2b_clipboard_thoughtful.png",
+      "prompt": "Use case: precise-object-edit. Edit this ONE FULL-BODY transparent sprite of ADULT 2B (age 25) in a pioneer costume. Change ONLY facial expression to: THOUGHTFUL: visible gray-blue iris distinctly looking sideways toward viewer-left, contemplative subtly uneven eyebrows, closed small pensive mouth. Do not rotate or tilt head.. Keep same facial anatomy, position, nose/lip size, mature refined anime style, pale skin, cool gray-blue iris. Preserve bangs over viewer-right eye. LOCK ALL ELSE: hair and headband, head orientation, complete body, arms down, hands, costume folds and badges, scarf, skirt, belt, stockings, shoes, exact canvas and full-body position/scale. No new props, no blindfold, no sheets or collage. Return one full-body PNG with real transparent alpha, entire hairstyle and both shoes included. Change face only, no other redraw."
+    },
+    {
+      "file": "relaxed/2b_relaxed_thoughtful.png",
+      "prompt": "Use case: precise-object-edit. Edit this ONE FULL-BODY transparent sprite of ADULT 2B (age 25) in a pioneer costume. Change ONLY facial expression to: THOUGHTFUL: visible gray-blue iris distinctly looking sideways toward viewer-left, contemplative subtly uneven eyebrows, closed small pensive mouth. Do not rotate or tilt head.. Keep same facial anatomy, position, nose/lip size, mature refined anime style, pale skin, cool gray-blue iris. Preserve bangs over viewer-right eye. LOCK ALL ELSE: hair and headband, head orientation, complete body, arms down, hands, costume folds and badges, scarf, skirt, belt, stockings, shoes, exact canvas and full-body position/scale. No new props, no blindfold, no sheets or collage. Return one full-body PNG with real transparent alpha, entire hairstyle and both shoes included. Change face only, no other redraw."
+    },
+    {
+      "file": "arms_crossed/2b_arms_crossed_soft_smile.png",
+      "prompt": "Use case: precise-object-edit. Edit this ONE FULL-BODY transparent sprite of ADULT 2B (age 25) in a pioneer costume. Change ONLY facial expression to: SOFT SMILE: small but clearly visible upward-curved closed smile, relaxed slightly softened visible eye and brow, sincere warmth. No teeth or wide grin.. Keep same facial anatomy, position, nose/lip size, mature refined anime style, pale skin, cool gray-blue iris. Preserve bangs over viewer-right eye. LOCK ALL ELSE: hair and headband, head orientation, complete body, arms down, hands, costume folds and badges, scarf, skirt, belt, stockings, shoes, exact canvas and full-body position/scale. No new props, no blindfold, no sheets or collage. Return one full-body PNG with real transparent alpha, entire hairstyle and both shoes included. Change face only, no other redraw."
+    },
+    {
+      "file": "clipboard/2b_clipboard_soft_smile.png",
+      "prompt": "Use case: precise-object-edit. Edit this ONE FULL-BODY transparent sprite of ADULT 2B (age 25) in a pioneer costume. Change ONLY facial expression to: SOFT SMILE: small but clearly visible upward-curved closed smile, relaxed slightly softened visible eye and brow, sincere warmth. No teeth or wide grin.. Keep same facial anatomy, position, nose/lip size, mature refined anime style, pale skin, cool gray-blue iris. Preserve bangs over viewer-right eye. LOCK ALL ELSE: hair and headband, head orientation, complete body, arms down, hands, costume folds and badges, scarf, skirt, belt, stockings, shoes, exact canvas and full-body position/scale. No new props, no blindfold, no sheets or collage. Return one full-body PNG with real transparent alpha, entire hairstyle and both shoes included. Change face only, no other redraw."
+    },
+    {
+      "file": "relaxed/2b_relaxed_soft_smile.png",
+      "prompt": "Use case: precise-object-edit. Edit this ONE FULL-BODY transparent sprite of ADULT 2B (age 25) in a pioneer costume. Change ONLY facial expression to: SOFT SMILE: small but clearly visible upward-curved closed smile, relaxed slightly softened visible eye and brow, sincere warmth. No teeth or wide grin.. Keep same facial anatomy, position, nose/lip size, mature refined anime style, pale skin, cool gray-blue iris. Preserve bangs over viewer-right eye. LOCK ALL ELSE: hair and headband, head orientation, complete body, arms down, hands, costume folds and badges, scarf, skirt, belt, stockings, shoes, exact canvas and full-body position/scale. No new props, no blindfold, no sheets or collage. Return one full-body PNG with real transparent alpha, entire hairstyle and both shoes included. Change face only, no other redraw."
+    },
+    {
+      "file": "arms_crossed/2b_arms_crossed_blush.png",
+      "prompt": "Use case: precise-object-edit. Edit this ONE FULL-BODY transparent sprite of ADULT 2B (age 25) in a pioneer costume. Change ONLY facial expression to: EMBARRASSED: visible soft pink blush across both cheeks, shy averted gray-blue gaze down toward viewer-left, slightly worried raised inner eyebrow, tiny shy slightly parted mouth. No symbols.. Keep same facial anatomy, position, nose/lip size, mature refined anime style, pale skin, cool gray-blue iris. Preserve bangs over viewer-right eye. LOCK ALL ELSE: hair and headband, head orientation, complete body, arms down, hands, costume folds and badges, scarf, skirt, belt, stockings, shoes, exact canvas and full-body position/scale. No new props, no blindfold, no sheets or collage. Return one full-body PNG with real transparent alpha, entire hairstyle and both shoes included. Change face only, no other redraw."
+    },
+    {
+      "file": "clipboard/2b_clipboard_blush.png",
+      "prompt": "Use case: precise-object-edit. Edit this ONE FULL-BODY transparent sprite of ADULT 2B (age 25) in a pioneer costume. Change ONLY facial expression to: EMBARRASSED: visible soft pink blush across both cheeks, shy averted gray-blue gaze down toward viewer-left, slightly worried raised inner eyebrow, tiny shy slightly parted mouth. No symbols.. Keep same facial anatomy, position, nose/lip size, mature refined anime style, pale skin, cool gray-blue iris. Preserve bangs over viewer-right eye. LOCK ALL ELSE: hair and headband, head orientation, complete body, arms down, hands, costume folds and badges, scarf, skirt, belt, stockings, shoes, exact canvas and full-body position/scale. No new props, no blindfold, no sheets or collage. Return one full-body PNG with real transparent alpha, entire hairstyle and both shoes included. Change face only, no other redraw."
+    },
+    {
+      "file": "relaxed/2b_relaxed_blush.png",
+      "prompt": "Use case: precise-object-edit. Edit this ONE FULL-BODY transparent sprite of ADULT 2B (age 25) in a pioneer costume. Change ONLY facial expression to: EMBARRASSED: visible soft pink blush across both cheeks, shy averted gray-blue gaze down toward viewer-left, slightly worried raised inner eyebrow, tiny shy slightly parted mouth. No symbols.. Keep same facial anatomy, position, nose/lip size, mature refined anime style, pale skin, cool gray-blue iris. Preserve bangs over viewer-right eye. LOCK ALL ELSE: hair and headband, head orientation, complete body, arms down, hands, costume folds and badges, scarf, skirt, belt, stockings, shoes, exact canvas and full-body position/scale. No new props, no blindfold, no sheets or collage. Return one full-body PNG with real transparent alpha, entire hairstyle and both shoes included. Change face only, no other redraw."
+    }
+  ]
+}

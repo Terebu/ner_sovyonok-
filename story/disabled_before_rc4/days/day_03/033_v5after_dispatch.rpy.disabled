@@ -1,0 +1,27 @@
+# -*- coding: utf-8 -*-
+label ns611_V5AFTER_DISPATCH:
+    $ ns_v611_scene = 'V5AFTER_DISPATCH'
+    $ save_name = "6.1.3 · После возвращения"
+    if ns_v33_day != 3:
+        $ ns_v33_day = 3
+        call ns_day_intro(3, "Перелом") from ns611_intro_V5AFTER_DISPATCH
+        show screen ns_v33_clock
+    window auto
+    if v3_route == "b2":
+        jump ns611_V5AFTER_B2
+    if v3_route == "n9":
+        jump ns611_V5AFTER_N9
+    if v3_route == "a2":
+        jump ns611_V5AFTER_A2
+    if v3_route == "o6":
+        jump ns611_V5AFTER_O6
+    if v3_route == "o21":
+        jump ns611_V5AFTER_O21
+    if v3_route == "white":
+        jump ns611_V5AFTER_WHITE
+    if v3_route == "dev":
+        jump ns611_V5AFTER_DEV
+    else:
+        jump ns611_V5AFTER_POP
+    jump ns_v611_invalid_exit
+

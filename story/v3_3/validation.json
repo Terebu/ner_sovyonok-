@@ -1,0 +1,94 @@
+{
+  "paths": 1280,
+  "scenes": 73,
+  "cg": 8,
+  "outcomes": [
+    [
+      "a2",
+      "distance"
+    ],
+    [
+      "a2",
+      "friendship"
+    ],
+    [
+      "a2",
+      "romance"
+    ],
+    [
+      "b2",
+      "friendship"
+    ],
+    [
+      "b2",
+      "romance"
+    ],
+    [
+      "dev",
+      "friendship"
+    ],
+    [
+      "dev",
+      "romance"
+    ],
+    [
+      "n9",
+      "friendship"
+    ],
+    [
+      "n9",
+      "romance"
+    ],
+    [
+      "o21",
+      "friendship"
+    ],
+    [
+      "o21",
+      "romance"
+    ],
+    [
+      "o6",
+      "friendship"
+    ],
+    [
+      "o6",
+      "romance"
+    ],
+    [
+      "pop",
+      "friendship"
+    ],
+    [
+      "pop",
+      "romance"
+    ],
+    [
+      "white",
+      "friendship"
+    ],
+    [
+      "white",
+      "interest"
+    ]
+  ],
+  "matrix": {
+    "a2/distance": 128,
+    "a2/friendship": 64,
+    "a2/romance": 64,
+    "b2/friendship": 64,
+    "b2/romance": 64,
+    "dev/friendship": 64,
+    "dev/romance": 64,
+    "n9/friendship": 64,
+    "n9/romance": 64,
+    "o21/friendship": 64,
+    "o21/romance": 64,
+    "o6/friendship": 64,
+    "o6/romance": 64,
+    "pop/friendship": 128,
+    "pop/romance": 128,
+    "white/friendship": 64,
+    "white/interest": 64
+  }
+}

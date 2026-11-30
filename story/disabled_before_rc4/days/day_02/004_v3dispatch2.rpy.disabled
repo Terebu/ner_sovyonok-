@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+label ns611_V3DISPATCH2:
+    $ ns_v611_scene = 'V3DISPATCH2'
+    $ save_name = "6.1.3 · Предупредить о перемене планов"
+    if ns_v33_day != 2:
+        $ ns_v33_day = 2
+        call ns_day_intro(2, "Сближение") from ns611_intro_V3DISPATCH2
+        show screen ns_v33_clock
+    window auto
+    if v3_d1 == "o6":
+        if v3_route == "o6":
+            "6O поймала меня у выхода, ещё раз спросив про воду."
+            "На этот раз я уже шёл с ней."
+        else:
+            "За обедом я предупредил 6O, что сегодня пойду на другую встречу."
+            "Она попросила сразу так и говорить и отправилась с карточками к 21O."
+    if v3_d1 == "o21":
+        if v3_route == "o21":
+            "Я вспомнил, что обещал узнать про корешок книги, и пошёл в библиотеку вовремя."
+        else:
+            "По дороге от столовой я заглянул спросить про книгу и предупредил 21O, что сегодня не задержусь."
+            "Она показала сохнущий корешок и назвала срок, когда можно будет взять книгу."
+            "Никакой второй встречи я ей не обещал."
+    if v3_route == "b2":
+        jump ns611_V5D2B2
+    if v3_route == "n9":
+        jump ns611_V5D2N9
+    if v3_route == "a2":
+        jump ns611_V5D2A2
+    if v3_route == "o6":
+        jump ns611_V5D2O6
+    if v3_route == "o21":
+        jump ns611_V5D2O21
+    if v3_route == "white":
+        jump ns611_V5D2WHITE
+    if v3_route == "dev":
+        jump ns611_V5D2DEV
+    if v3_route == "pop":
+        jump ns611_V5D2POP
+    jump ns_v611_invalid_exit
+

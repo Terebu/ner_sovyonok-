@@ -1,0 +1,95 @@
+{
+  "file": "D:\\stean\\steamapps\\common\\Everlasting Summer\\game\\mods\\Nier sovyonok\\showcase\\output\\trailer_9x16.mp4",
+  "bytes": 6916806,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60.0,
+  "frames": 2400,
+  "duration": 40.0,
+  "full_decode_exit": 0,
+  "decode_errors": "",
+  "h264": true,
+  "aac": true,
+  "yuv420p": true,
+  "audio_peak": 0.17293274402618408,
+  "rec709": true,
+  "audio_clipped_samples": 0,
+  "atoms": [
+    "ftyp",
+    "moov",
+    "free",
+    "mdat"
+  ],
+  "faststart": true,
+  "samples": [
+    {
+      "time": 1.5,
+      "mean_luma": 175.9020842978395
+    },
+    {
+      "time": 4.5,
+      "mean_luma": 171.84239342206791
+    },
+    {
+      "time": 6.5,
+      "mean_luma": 201.83896894290123
+    },
+    {
+      "time": 7.8,
+      "mean_luma": 204.27376687885803
+    },
+    {
+      "time": 9,
+      "mean_luma": 204.34390528549383
+    },
+    {
+      "time": 11.5,
+      "mean_luma": 37.52886766975308
+    },
+    {
+      "time": 14.5,
+      "mean_luma": 179.54382330246915
+    },
+    {
+      "time": 16.5,
+      "mean_luma": 179.3149652777778
+    },
+    {
+      "time": 19,
+      "mean_luma": 175.85004726080246
+    },
+    {
+      "time": 22.25,
+      "mean_luma": 175.2438884066358
+    },
+    {
+      "time": 25,
+      "mean_luma": 189.93380304783952
+    },
+    {
+      "time": 28,
+      "mean_luma": 180.88624807098765
+    },
+    {
+      "time": 32,
+      "mean_luma": 70.5636646412037
+    },
+    {
+      "time": 37,
+      "mean_luma": 46.03729793595679
+    }
+  ],
+  "actual_friendship_state": {
+    "first_visit_d1": "nines",
+    "name": "actual_friendship_state",
+    "r_nines": 1
+  },
+  "actual_lunch_state": {
+    "name": "actual_lunch_state",
+    "lunch_d1": "nines",
+    "r_nines": 2
+  },
+  "capture_models": true,
+  "source_fps": 20,
+  "ok": true
+}

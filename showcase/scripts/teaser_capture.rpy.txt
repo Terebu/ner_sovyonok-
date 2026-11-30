@@ -1,0 +1,68 @@
+# -*- coding: utf-8 -*-
+# Installed ONLY into the isolated sandbox copy. Records real backgrounds + sprites
+# through the project's own ns_d1_* functions. No story or mechanics are modified.
+init 1001 python:
+    import os as tz_os
+    import time as tz_time
+    if tz_os.environ.get("NS_TEASER") == "1":
+        config.label_overrides["splashscreen"] = "teaser_capture"
+        TZ_SIZE = (1920, 1080)
+        def tz_frame():
+            if not SC.enabled:
+                return
+            data = renpy.screenshot_to_bytes(TZ_SIZE)
+            want = int((tz_time.time() - SC.started) * 20) + 1
+            while SC.frames < want:       # wall-clock accurate: fill dropped frames
+                SC.queue.put(data, timeout=10)
+                SC.frames += 1
+        SC.frame = staticmethod(tz_frame)
+
+    def tz_beat(name, bg, cast, events, dur):
+        ns_d1_location(bg, cast)
+        renpy.pause(0.5, hard=True)
+        SC.begin(name)
+        t0 = tz_time.time()
+        for ev in sorted(events, key=lambda e: e[0]):
+            wait = ev[0] - (tz_time.time() - t0)
+            if wait > 0:
+                renpy.pause(wait, hard=True)
+            if ev[1] == "shot":
+                ns_d1_shot(ev[2], ev[3], ev[4])
+            else:
+                ns_d1_expression(ev[2], ev[3])
+        wait = dur - (tz_time.time() - t0)
+        if wait > 0:
+            renpy.pause(wait, hard=True)
+        SC.end()
+
+label teaser_capture:
+    $ _preferences.fullscreen = False
+    $ renpy.set_physical_size((1920, 1080))
+    $ nier_enter_interface()
+    $ ns_reset_day1()
+    $ renpy.music.stop(channel="music")
+    $ renpy.music.stop(channel="ambience")
+    window hide
+    scene black
+    $ ns_known_names = ["twob", "nines", "a2", "white", "sixo", "twentyone", "devola", "popola"]
+    $ tz_beat("t_hook", "gate", ["twob"], [(0.0,"shot","twob","close","neutral"),(1.0,"expr","twob","strict"),(2.0,"expr","twob","annoyed")], 3.0)
+    $ tz_beat("t_pioneer", "gate", ["twob"], [(0.0,"shot","twob","middle","neutral"),(1.0,"expr","twob","strict"),(2.0,"expr","twob","neutral")], 3.0)
+    $ tz_beat("t_nines", "cabin", ["nines"], [(0.0,"shot","nines","middle","neutral"),(1.1,"expr","nines","blush")], 3.0)
+    $ tz_beat("t_a2", "square", ["a2"], [(0.0,"shot","a2","close","annoyed"),(1.6,"expr","a2","smile")], 3.2)
+    $ tz_beat("t_sixo", "square", ["sixo", "twob"], [(0.0,"expr","sixo","surprised"),(0.0,"expr","twob","strict"),(1.2,"expr","sixo","smile")], 2.8)
+    $ tz_beat("t_twins", "square", ["devola", "popola"], [(0.0,"expr","devola","smile"),(0.9,"expr","devola","thoughtful"),(1.6,"expr","popola","annoyed")], 3.2)
+    $ tz_beat("t_white", "admin", ["white"], [(0.0,"shot","white","close","strict"),(1.7,"expr","white","annoyed")], 3.0)
+    $ tz_beat("t_21o", "dining", ["twentyone"], [(0.0,"shot","twentyone","close","neutral"),(1.5,"expr","twentyone","smile")], 3.0)
+    $ tz_beat("t_end", "sunset", ["a2"], [(0.0,"shot","a2","middle","smile")], 4.0)
+    # The author's real lunch menu, unmodified; only the jump after the pick is redirected.
+    $ config.label_overrides["ns_d1_s8a"] = "tz_after_choice"
+    $ SC.begin("t_choice")
+    $ SC.select_at = tz_time.time() + 5.6
+    call ns_d1_s08
+    $ config.label_overrides.pop("ns_d1_s8a", None)
+    $ SC.flush()
+    $ renpy.quit()
+
+label tz_after_choice:
+    $ SC.end()
+    return

@@ -1,0 +1,174 @@
+{
+  "clips": [
+    {
+      "state": {
+        "first_visit_d1": null, 
+        "lunch_d1": null, 
+        "r_nines": 0
+      }, 
+      "name": "menu", 
+      "frames": 119, 
+      "encoded_duration": 5.95, 
+      "exit_code": 0, 
+      "elapsed": 6.093411922454834
+    }, 
+    {
+      "state": {
+        "first_visit_d1": null, 
+        "lunch_d1": null, 
+        "r_nines": 0
+      }, 
+      "name": "day_splash", 
+      "frames": 76, 
+      "encoded_duration": 3.8, 
+      "exit_code": 0, 
+      "elapsed": 3.8945858478546143
+    }, 
+    {
+      "state": {
+        "first_visit_d1": null, 
+        "lunch_d1": null, 
+        "r_nines": 0
+      }, 
+      "name": "dialogue_unknown", 
+      "frames": 43, 
+      "encoded_duration": 2.15, 
+      "exit_code": 0, 
+      "elapsed": 2.2694661617279053
+    }, 
+    {
+      "state": {
+        "first_visit_d1": null, 
+        "lunch_d1": null, 
+        "r_nines": 0
+      }, 
+      "name": "dialogue_named", 
+      "frames": 57, 
+      "encoded_duration": 2.85, 
+      "exit_code": 0, 
+      "elapsed": 2.951641082763672
+    }, 
+    {
+      "state": {
+        "first_visit_d1": null, 
+        "lunch_d1": null, 
+        "r_nines": 0
+      }, 
+      "name": "expressions_2b", 
+      "frames": 84, 
+      "encoded_duration": 4.2, 
+      "exit_code": 0, 
+      "elapsed": 4.306537866592407
+    }, 
+    {
+      "state": {
+        "first_visit_d1": null, 
+        "lunch_d1": null, 
+        "r_nines": 0
+      }, 
+      "name": "expressions_6o", 
+      "frames": 68, 
+      "encoded_duration": 3.4, 
+      "exit_code": 0, 
+      "elapsed": 3.5713069438934326
+    }, 
+    {
+      "first_visit_d1": "nines", 
+      "name": "actual_friendship_state", 
+      "r_nines": 1
+    }, 
+    {
+      "state": {
+        "first_visit_d1": "nines", 
+        "lunch_d1": null, 
+        "r_nines": 1
+      }, 
+      "name": "relationship_choice", 
+      "frames": 82, 
+      "encoded_duration": 4.1, 
+      "exit_code": 0, 
+      "elapsed": 4.643348932266235
+    }, 
+    {
+      "state": {
+        "first_visit_d1": "nines", 
+        "lunch_d1": null, 
+        "r_nines": 1
+      }, 
+      "name": "relationship_response", 
+      "frames": 47, 
+      "encoded_duration": 2.35, 
+      "exit_code": 0, 
+      "elapsed": 2.4585628509521484
+    }, 
+    {
+      "name": "actual_lunch_state", 
+      "lunch_d1": "nines", 
+      "r_nines": 2
+    }, 
+    {
+      "state": {
+        "first_visit_d1": "nines", 
+        "lunch_d1": "nines", 
+        "r_nines": 2
+      }, 
+      "name": "settings", 
+      "frames": 44, 
+      "encoded_duration": 2.2, 
+      "exit_code": 0, 
+      "elapsed": 2.266235828399658
+    }, 
+    {
+      "state": {
+        "first_visit_d1": "nines", 
+        "lunch_d1": "nines", 
+        "r_nines": 2
+      }, 
+      "name": "save_slots", 
+      "frames": 44, 
+      "encoded_duration": 2.2, 
+      "exit_code": 0, 
+      "elapsed": 2.263044834136963
+    }, 
+    {
+      "state": {
+        "first_visit_d1": "nines", 
+        "lunch_d1": "nines", 
+        "r_nines": 2
+      }, 
+      "name": "load_slots", 
+      "frames": 44, 
+      "encoded_duration": 2.2, 
+      "exit_code": 0, 
+      "elapsed": 2.271838903427124
+    }, 
+    {
+      "state": {
+        "first_visit_d1": "nines", 
+        "lunch_d1": "nines", 
+        "r_nines": 2
+      }, 
+      "name": "sunset", 
+      "frames": 49, 
+      "encoded_duration": 2.45, 
+      "exit_code": 0, 
+      "elapsed": 2.569445848464966
+    }
+  ], 
+  "resolution": [
+    1280, 
+    720
+  ], 
+  "pipe_fps": 20, 
+  "renderer": {
+    "models": true, 
+    "max_window_size": [
+      2379, 
+      1338
+    ], 
+    "additive": true, 
+    "renderer": "gl2", 
+    "resizable": true
+  }, 
+  "writer_error": null
+}

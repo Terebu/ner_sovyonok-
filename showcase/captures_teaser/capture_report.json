@@ -1,0 +1,140 @@
+{
+  "clips": [
+    {
+      "state": {
+        "first_visit_d1": null, 
+        "lunch_d1": null, 
+        "r_nines": 0
+      }, 
+      "name": "t_hook", 
+      "frames": 64, 
+      "encoded_duration": 3.2, 
+      "exit_code": 0, 
+      "elapsed": 3.3035500049591064
+    }, 
+    {
+      "state": {
+        "first_visit_d1": null, 
+        "lunch_d1": null, 
+        "r_nines": 0
+      }, 
+      "name": "t_pioneer", 
+      "frames": 64, 
+      "encoded_duration": 3.2, 
+      "exit_code": 0, 
+      "elapsed": 3.3013579845428467
+    }, 
+    {
+      "state": {
+        "first_visit_d1": null, 
+        "lunch_d1": null, 
+        "r_nines": 0
+      }, 
+      "name": "t_nines", 
+      "frames": 63, 
+      "encoded_duration": 3.15, 
+      "exit_code": 0, 
+      "elapsed": 3.259993076324463
+    }, 
+    {
+      "state": {
+        "first_visit_d1": null, 
+        "lunch_d1": null, 
+        "r_nines": 0
+      }, 
+      "name": "t_a2", 
+      "frames": 68, 
+      "encoded_duration": 3.4, 
+      "exit_code": 0, 
+      "elapsed": 3.510246992111206
+    }, 
+    {
+      "state": {
+        "first_visit_d1": null, 
+        "lunch_d1": null, 
+        "r_nines": 0
+      }, 
+      "name": "t_sixo", 
+      "frames": 60, 
+      "encoded_duration": 3.0, 
+      "exit_code": 0, 
+      "elapsed": 3.08332896232605
+    }, 
+    {
+      "state": {
+        "first_visit_d1": null, 
+        "lunch_d1": null, 
+        "r_nines": 0
+      }, 
+      "name": "t_twins", 
+      "frames": 68, 
+      "encoded_duration": 3.4, 
+      "exit_code": 0, 
+      "elapsed": 3.488798141479492
+    }, 
+    {
+      "state": {
+        "first_visit_d1": null, 
+        "lunch_d1": null, 
+        "r_nines": 0
+      }, 
+      "name": "t_white", 
+      "frames": 64, 
+      "encoded_duration": 3.2, 
+      "exit_code": 0, 
+      "elapsed": 3.3116579055786133
+    }, 
+    {
+      "state": {
+        "first_visit_d1": null, 
+        "lunch_d1": null, 
+        "r_nines": 0
+      }, 
+      "name": "t_21o", 
+      "frames": 64, 
+      "encoded_duration": 3.2, 
+      "exit_code": 0, 
+      "elapsed": 3.3113739490509033
+    }, 
+    {
+      "state": {
+        "first_visit_d1": null, 
+        "lunch_d1": null, 
+        "r_nines": 0
+      }, 
+      "name": "t_end", 
+      "frames": 84, 
+      "encoded_duration": 4.2, 
+      "exit_code": 0, 
+      "elapsed": 4.304893970489502
+    }, 
+    {
+      "state": {
+        "first_visit_d1": null, 
+        "lunch_d1": null, 
+        "r_nines": 0
+      }, 
+      "name": "t_choice", 
+      "frames": 114, 
+      "encoded_duration": 5.7, 
+      "exit_code": 0, 
+      "elapsed": 5.781807899475098
+    }
+  ], 
+  "resolution": [
+    1280, 
+    720
+  ], 
+  "pipe_fps": 20, 
+  "renderer": {
+    "models": true, 
+    "max_window_size": [
+      2379, 
+      1338
+    ], 
+    "additive": true, 
+    "renderer": "gl2", 
+    "resizable": true
+  }, 
+  "writer_error": null
+}

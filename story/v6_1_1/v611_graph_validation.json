@@ -1,0 +1,29 @@
+{
+  "scenes": 157,
+  "reachable_scenes": 157,
+  "unreachable_scenes": [],
+  "states_checked": 205542,
+  "reachable_transitions": 254950,
+  "choices": 44,
+  "endings": [
+    "V6_A2_DISTANCE",
+    "V6_A2_FRIENDSHIP",
+    "V6_A2_ROMANCE",
+    "V6_B2_FRIENDSHIP",
+    "V6_B2_ROMANCE",
+    "V6_DEV_FRIENDSHIP",
+    "V6_DEV_ROMANCE",
+    "V6_N9_FRIENDSHIP",
+    "V6_N9_ROMANCE",
+    "V6_O21_FRIENDSHIP",
+    "V6_O21_ROMANCE",
+    "V6_O6_FRIENDSHIP",
+    "V6_O6_ROMANCE",
+    "V6_POP_FRIENDSHIP",
+    "V6_POP_ROMANCE",
+    "V6_WHITE_FRIENDSHIP",
+    "V6_WHITE_ROMANCE"
+  ],
+  "maximum_cast": 3,
+  "fallthroughs": []
+}

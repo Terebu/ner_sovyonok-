@@ -1,0 +1,113 @@
+{
+  "files": [
+    {
+      "file": "audio\\stock\\cards.ogg",
+      "sha256": "b436de1290d815b8f12eb4c0088b2cfaac9586535dcb3536434c7511e3c7e576"
+    },
+    {
+      "file": "audio\\stock\\dimly_lit.ogg",
+      "sha256": "6e84b81d893ac803b97bc15d2de8678ab1f4c956120d8f464924853cb99df620"
+    },
+    {
+      "file": "audio\\stock\\happy_day.ogg",
+      "sha256": "431677166e6c1ea48e8cd69873b1e11e260191ee11b76cdbaebfe8c678a3b3d6"
+    },
+    {
+      "file": "audio\\stock\\ooame.ogg",
+      "sha256": "63eef7a19d5b910d2f50b7fab304af5d9dc90003d6bd4134284c5af1d2286441"
+    },
+    {
+      "file": "audio\\stock\\page_turn.ogg",
+      "sha256": "953e5a36e37d9d287eed7ce26d0e398d3d214c511479f8657a4baf107e0b2fb2"
+    },
+    {
+      "file": "audio\\stock\\sources.json",
+      "sha256": "99fa64c1715bfc45992b8e0d38b80a3ab70a75c645b33dff4e1512ac01b04d1f"
+    },
+    {
+      "file": "audio\\stock\\SOURCES.md",
+      "sha256": "b530b0fb0b4b164fb7453e3ad320608d7b035db95ac4cad3fd8e3c343bc23f9f"
+    },
+    {
+      "file": "GRAPHICS_NEEDED.md",
+      "sha256": "8ccc0504fba2ea298d15043ede5974fc3b9090e09f4a7fc7d5bef9183cd736f1"
+    },
+    {
+      "file": "nier_menu.rpy",
+      "sha256": "28728ad97ab39c96f7fecdacc855f2c0e81c7467389ebb9ecccc69443735a7e0"
+    },
+    {
+      "file": "ns_v33_assets.rpy",
+      "sha256": "28770b4d02235e1b1b872779e09f76df782704aec4c88a2a283256e14f522543"
+    },
+    {
+      "file": "ns_v33_credits.rpy",
+      "sha256": "9bf0b3c4fab0b3e4907981e42074d4e15bcb470576286545276c7d9df22166a1"
+    },
+    {
+      "file": "ns_v33_runtime.rpy",
+      "sha256": "5ea406954dcead7be8bed824a5feaf772c90392d8c00e73b1cb745e08095fde1"
+    },
+    {
+      "file": "ns_v33_story.rpy",
+      "sha256": "73cff1f5acd2b877c663a5befa87ce9f7c82de3351e88d488d63cbd56f682366"
+    },
+    {
+      "file": "README_V3_3.md",
+      "sha256": "79ab29be7ecc360ac577e688eb32e4f6d2fe537b9f01e464a95b0a99098d5389"
+    },
+    {
+      "file": "story\\v3_3\\assets.json",
+      "sha256": "0d3e30b5999f2a292889b0e852b9c5e275714a98f1e126537a38a7e04f9ce512"
+    },
+    {
+      "file": "story\\v3_3\\audio_validation.json",
+      "sha256": "77284fbb3d78ed391df6397f469941408f0f406cd7753228a1ac5018dadd8a80"
+    },
+    {
+      "file": "story\\v3_3\\canon.json",
+      "sha256": "1b8af95c96840069e6b1fbc0238e3d86f3ed05e61cf6bdfc14ad28fc322a7c48"
+    },
+    {
+      "file": "story\\v3_3\\click_pacing.md",
+      "sha256": "26854a7c0dd9ff13beea79ee665c4fcaaeda83d87cd3735d7201991d7e7dbc1b"
+    },
+    {
+      "file": "story\\v3_3\\coverage.json",
+      "sha256": "9cde6a00f2b59aa5921f1d2556438e475e0289bcfdfa586663ece0fa37de91ba"
+    },
+    {
+      "file": "story\\v3_3\\graph.json",
+      "sha256": "819768241a1c498ba012b516dc56867f0cda5562e9e3bef8c3a336f2eaefe2e9"
+    },
+    {
+      "file": "story\\v3_3\\integration_results.json",
+      "sha256": "1e22504356774ea56d97ce8059a2f199cf54fa2772fe10de9ecc250fe4851fb3"
+    },
+    {
+      "file": "story\\v3_3\\music_cues.json",
+      "sha256": "d45747f60f8b83fab398e941a62f39c26d1220979757317182b29c1cc6d8e16f"
+    },
+    {
+      "file": "story\\v3_3\\native_results.json",
+      "sha256": "0f1f68ec025a0e60999898ea013d2145d90c6fe250523eb00e23fa9e556215bc"
+    },
+    {
+      "file": "story\\v3_3\\path_checks.json",
+      "sha256": "3edc037579ba8090bee99b51cd0576264fb69b42eb3e6e5bcc6908c77de16111"
+    },
+    {
+      "file": "story\\v3_3\\path_results.json",
+      "sha256": "e56e0380c7547150820cfb82291eb76d22ae9ab619ad3da0e7c383236e116be0"
+    },
+    {
+      "file": "story\\v3_3\\scenario_v3_3.txt",
+      "sha256": "fb36a19cf1d07188c7350908dead64944e8e6587032611bac1668380d3a76f75"
+    },
+    {
+      "file": "story\\v3_3\\validation.json",
+      "sha256": "2f22a4cbcadc743682de5d0cd51164583fdc3648ed67293033ec15d8a09090c5"
+    }
+  ],
+  "backup": "D:\\stean\\steamapps\\common\\Everlasting Summer\\game\\mods\\Nier sovyonok\\backups\\before_v3_3_20261115_203905.zip"
+}

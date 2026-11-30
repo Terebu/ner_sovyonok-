@@ -1,0 +1,15 @@
+# -*- coding: utf-8 -*-
+label ns611_V3C2N:
+    $ ns_v611_scene = 'V3C2N'
+    $ save_name = "6.1.3 · Вторая ночь"
+    if ns_v33_day != 2:
+        $ ns_v33_day = 2
+        call ns_day_intro(2, "Сближение") from ns611_intro_V3C2N
+        show screen ns_v33_clock
+    window auto
+    if v3_route == "n9":
+        jump ns611_V2N202
+    else:
+        jump ns611_V3C2N_OTHER
+    jump ns_v611_invalid_exit
+

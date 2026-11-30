@@ -1,0 +1,17 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'D:\stean\steamapps\common\Everlasting Summer\game\mods\Nier sovyonok\showcase\output\trailer_9x16.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    title           : NieR: Sovyonok - A Technical Experiment
+    encoder         : Lavf63.1.102
+    comment         : Unofficial technical showcase. Actual RenPy captures; editorial portrait composition. No music.
+  Duration: 00:00:40.00, start: 0.000000, bitrate: 1383 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920, 1343 kb/s, 60 fps, 60 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc63.1.102 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 26 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+At least one output file must be specified

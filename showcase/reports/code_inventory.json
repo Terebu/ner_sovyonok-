@@ -1,0 +1,681 @@
+{
+  "nier_audio.rpy": {
+    "lines": 53,
+    "definitions": [
+      {
+        "line": 5,
+        "code": "define ns_music_memories = \"sound/music/a_promise_from_distant_days.ogg\""
+      },
+      {
+        "line": 6,
+        "code": "define ns_music_routine = \"sound/music/my_daily_life.ogg\""
+      },
+      {
+        "line": 7,
+        "code": "define ns_music_farewell = \"sound/music/farewell_to_the_past.ogg\""
+      },
+      {
+        "line": 13,
+        "code": "define ns_ui_hover = \"mods/Nier sovyonok/audio/ui/hover.ogg\""
+      },
+      {
+        "line": 14,
+        "code": "define ns_ui_click = \"mods/Nier sovyonok/audio/ui/click.ogg\""
+      },
+      {
+        "line": 15,
+        "code": "define ns_ui_confirm = \"mods/Nier sovyonok/audio/ui/confirm.ogg\""
+      },
+      {
+        "line": 16,
+        "code": "define ns_ui_start = \"mods/Nier sovyonok/audio/ui/start.ogg\""
+      },
+      {
+        "line": 23,
+        "code": "define ns_ambience_gain = 0.35"
+      },
+      {
+        "line": 24,
+        "code": "define ns_music_gain = 0.8"
+      },
+      {
+        "line": 25,
+        "code": "define ns_bus_effect_gain = 0.40"
+      },
+      {
+        "line": 28,
+        "code": "class NierAudioScope(object):"
+      },
+      {
+        "line": 35,
+        "code": "def nier_sync_audio(active):"
+      }
+    ]
+  },
+  "nier_interface.rpy": {
+    "lines": 290,
+    "definitions": [
+      {
+        "line": 3,
+        "code": "default nier_ui_active = False"
+      },
+      {
+        "line": 4,
+        "code": "default nier_previous_game_menu = None"
+      },
+      {
+        "line": 5,
+        "code": "default nier_previous_mouse = \"default\""
+      },
+      {
+        "line": 14,
+        "code": "def nier_sync_interface():"
+      },
+      {
+        "line": 25,
+        "code": "def nier_enter_interface():"
+      },
+      {
+        "line": 33,
+        "code": "def nier_leave_interface():"
+      },
+      {
+        "line": 38,
+        "code": "def nier_prepare_say():"
+      },
+      {
+        "line": 99,
+        "code": "transform nier_continue_pulse:"
+      },
+      {
+        "line": 105,
+        "code": "screen nier_quick_menu():"
+      },
+      {
+        "line": 119,
+        "code": "screen say(who, what, side_image=None, two_window=False):"
+      },
+      {
+        "line": 175,
+        "code": "screen choice(items):"
+      },
+      {
+        "line": 191,
+        "code": "screen nier_menu_shell(title):"
+      },
+      {
+        "line": 217,
+        "code": "screen nier_pause():"
+      },
+      {
+        "line": 231,
+        "code": "screen nier_slots(mode=\"save\"):"
+      },
+      {
+        "line": 268,
+        "code": "screen nier_settings():"
+      }
+    ]
+  },
+  "nier_menu.rpy": {
+    "lines": 144,
+    "definitions": [
+      {
+        "line": 8,
+        "code": "define nier_menu_music = \"mods/Nier sovyonok/mm_filess/Cold_Porcelain.mp3\""
+      },
+      {
+        "line": 9,
+        "code": "define nier_menu_movie = \"mods/Nier sovyonok/mm_filess/menu_background.webm\""
+      },
+      {
+        "line": 12,
+        "code": "image nier_menu_background = Movie(play=nier_menu_movie,"
+      },
+      {
+        "line": 16,
+        "code": "transform nier_menu_glitch:"
+      },
+      {
+        "line": 32,
+        "code": "transform nier_menu_chromatic(direction=1, active=False):"
+      },
+      {
+        "line": 50,
+        "code": "screen nier_sovyonok_main_menu():"
+      },
+      {
+        "line": 127,
+        "code": "label nier_sovyonok_menu:"
+      },
+      {
+        "line": 143,
+        "code": "label nier_sovyonok_first:"
+      }
+    ]
+  },
+  "nier_signal.rpy": {
+    "lines": 82,
+    "definitions": [
+      {
+        "line": 52,
+        "code": "def nier_signal_clock(trans, st, at):"
+      },
+      {
+        "line": 56,
+        "code": "transform nier_signal_effect:"
+      },
+      {
+        "line": 61,
+        "code": "transform nier_signal_sweep:"
+      },
+      {
+        "line": 71,
+        "code": "screen nier_signal_background():"
+      }
+    ]
+  },
+  "nier_text_reveal.rpy": {
+    "lines": 102,
+    "definitions": [
+      {
+        "line": 6,
+        "code": "class NierRevealTiming(object):"
+      },
+      {
+        "line": 15,
+        "code": "def nier_reset_speech_reveal():"
+      },
+      {
+        "line": 18,
+        "code": "def nier_reset_credit_reveal():"
+      },
+      {
+        "line": 21,
+        "code": "def nier_speech_reveal_event(event, **kwargs):"
+      },
+      {
+        "line": 29,
+        "code": "def nier_update_reveal(trans, started):"
+      },
+      {
+        "line": 39,
+        "code": "def nier_speech_reveal_clock(trans, st, at):"
+      },
+      {
+        "line": 45,
+        "code": "def nier_credit_reveal_clock(trans, st, at):"
+      },
+      {
+        "line": 94,
+        "code": "transform nier_speech_text_reveal:"
+      },
+      {
+        "line": 99,
+        "code": "transform nier_credit_text_reveal:"
+      }
+    ]
+  },
+  "ns_day1.rpy": {
+    "lines": 3471,
+    "definitions": [
+      {
+        "line": 5,
+        "code": "label ns_scene_1:"
+      },
+      {
+        "line": 14,
+        "code": "label ns_d1_s01:"
+      },
+      {
+        "line": 73,
+        "code": "label ns_d1_s02:"
+      },
+      {
+        "line": 206,
+        "code": "label ns_d1_s03:"
+      },
+      {
+        "line": 315,
+        "code": "label ns_d1_s04:"
+      },
+      {
+        "line": 430,
+        "code": "label ns_d1_s05:"
+      },
+      {
+        "line": 589,
+        "code": "label ns_d1_s6a:"
+      },
+      {
+        "line": 796,
+        "code": "label ns_d1_s6b:"
+      },
+      {
+        "line": 1018,
+        "code": "label ns_d1_s6c:"
+      },
+      {
+        "line": 1262,
+        "code": "label ns_d1_s6d:"
+      },
+      {
+        "line": 1463,
+        "code": "label ns_d1_s07:"
+      },
+      {
+        "line": 1596,
+        "code": "label ns_d1_s08:"
+      },
+      {
+        "line": 1618,
+        "code": "label ns_d1_s8a:"
+      },
+      {
+        "line": 1764,
+        "code": "label ns_d1_s8b:"
+      },
+      {
+        "line": 1887,
+        "code": "label ns_d1_s8c:"
+      },
+      {
+        "line": 2007,
+        "code": "label ns_d1_s8d:"
+      },
+      {
+        "line": 2146,
+        "code": "label ns_d1_s8e:"
+      },
+      {
+        "line": 2251,
+        "code": "label ns_d1_s8f:"
+      },
+      {
+        "line": 2416,
+        "code": "label ns_d1_s09:"
+      },
+      {
+        "line": 2500,
+        "code": "label ns_d1_s9a:"
+      },
+      {
+        "line": 2582,
+        "code": "label ns_d1_s9b:"
+      },
+      {
+        "line": 2679,
+        "code": "label ns_d1_s9c:"
+      },
+      {
+        "line": 2766,
+        "code": "label ns_d1_s9d:"
+      },
+      {
+        "line": 2844,
+        "code": "label ns_d1_s9e:"
+      },
+      {
+        "line": 2936,
+        "code": "label ns_d1_s9f:"
+      },
+      {
+        "line": 3019,
+        "code": "label ns_d1_s10:"
+      },
+      {
+        "line": 3130,
+        "code": "label ns_d1_s11:"
+      },
+      {
+        "line": 3326,
+        "code": "label ns_d1_s12:"
+      },
+      {
+        "line": 3408,
+        "code": "label ns_d1_s13:"
+      },
+      {
+        "line": 3460,
+        "code": "label ns_d1_after:"
+      }
+    ]
+  },
+  "ns_day1_assets.rpy": {
+    "lines": 203,
+    "definitions": [
+      {
+        "line": 3,
+        "code": "define ns_twob = Character(\"ns_name('twob')\", dynamic=True, screen=\"say\")"
+      },
+      {
+        "line": 4,
+        "code": "define ns_nines = Character(\"ns_name('nines')\", dynamic=True, screen=\"say\")"
+      },
+      {
+        "line": 5,
+        "code": "define ns_a2 = Character(\"ns_name('a2')\", dynamic=True, screen=\"say\")"
+      },
+      {
+        "line": 6,
+        "code": "define ns_white = Character(\"ns_name('white')\", dynamic=True, screen=\"say\")"
+      },
+      {
+        "line": 7,
+        "code": "define ns_sixo = Character(\"ns_name('sixo')\", dynamic=True, screen=\"say\")"
+      },
+      {
+        "line": 8,
+        "code": "define ns_twentyone = Character(\"ns_name('twentyone')\", dynamic=True, screen=\"say\")"
+      },
+      {
+        "line": 9,
+        "code": "define ns_devola = Character(\"ns_name('devola')\", dynamic=True, screen=\"say\")"
+      },
+      {
+        "line": 10,
+        "code": "define ns_popola = Character(\"ns_name('popola')\", dynamic=True, screen=\"say\")"
+      },
+      {
+        "line": 12,
+        "code": "define ns_pioneer = Character(u\"Пионер\", screen=\"say\")"
+      },
+      {
+        "line": 14,
+        "code": "default r_nines = 0"
+      },
+      {
+        "line": 15,
+        "code": "default r_twob = 0"
+      },
+      {
+        "line": 16,
+        "code": "default r_a2 = 0"
+      },
+      {
+        "line": 17,
+        "code": "default r_white = 0"
+      },
+      {
+        "line": 18,
+        "code": "default r_sixo = 0"
+      },
+      {
+        "line": 19,
+        "code": "default r_twentyone = 0"
+      },
+      {
+        "line": 20,
+        "code": "default r_devola = 0"
+      },
+      {
+        "line": 21,
+        "code": "default r_popola = 0"
+      },
+      {
+        "line": 22,
+        "code": "default first_visit_d1 = None"
+      },
+      {
+        "line": 23,
+        "code": "default lunch_d1 = None"
+      },
+      {
+        "line": 24,
+        "code": "default work_d1 = None"
+      },
+      {
+        "line": 25,
+        "code": "default nines_first_friendship = False"
+      },
+      {
+        "line": 26,
+        "code": "default twob_respect_work = False"
+      },
+      {
+        "line": 27,
+        "code": "default a2_first_contact = False"
+      },
+      {
+        "line": 28,
+        "code": "default commander_first_task = False"
+      },
+      {
+        "line": 29,
+        "code": "default library_known = False"
+      },
+      {
+        "line": 30,
+        "code": "default met_a2 = False"
+      },
+      {
+        "line": 31,
+        "code": "default met_sixo = False"
+      },
+      {
+        "line": 32,
+        "code": "default met_twentyone = False"
+      },
+      {
+        "line": 33,
+        "code": "default ns_d1_cast = []"
+      },
+      {
+        "line": 34,
+        "code": "default ns_d1_distances = {}"
+      },
+      {
+        "line": 35,
+        "code": "default ns_d1_time = \"10:30\""
+      },
+      {
+        "line": 36,
+        "code": "default ns_d1_scene_name = \"\""
+      },
+      {
+        "line": 37,
+        "code": "default ns_d1_finished = False"
+      },
+      {
+        "line": 38,
+        "code": "default ns_d1_music = None"
+      },
+      {
+        "line": 92,
+        "code": "def ns_reset_day1():"
+      },
+      {
+        "line": 104,
+        "code": "def ns_d1_set_cast(people, transition=True):"
+      },
+      {
+        "line": 117,
+        "code": "def ns_d1_shot(person, distance=\"middle\", mood=\"neutral\"):"
+      },
+      {
+        "line": 128,
+        "code": "def ns_d1_expression(person, mood):"
+      },
+      {
+        "line": 135,
+        "code": "def ns_d1_location(background, people, time=None):"
+      },
+      {
+        "line": 143,
+        "code": "def ns_d1_audio(music, ambience):"
+      },
+      {
+        "line": 164,
+        "code": "transform ns_far(pos=0.5):"
+      },
+      {
+        "line": 171,
+        "code": "transform ns_middle(pos=0.5):"
+      },
+      {
+        "line": 178,
+        "code": "transform ns_close(pos=0.5):"
+      },
+      {
+        "line": 185,
+        "code": "screen ns_day1_clock():"
+      },
+      {
+        "line": 195,
+        "code": "screen ns_day1_complete():"
+      }
+    ]
+  },
+  "ns_day_intro.rpy": {
+    "lines": 86,
+    "definitions": [
+      {
+        "line": 3,
+        "code": "default ns_current_day = 1"
+      },
+      {
+        "line": 6,
+        "code": "def ns_day_glitch_clock(trans, st, at):"
+      },
+      {
+        "line": 20,
+        "code": "transform ns_day_title_signal:"
+      },
+      {
+        "line": 25,
+        "code": "transform ns_day_caption_in:"
+      },
+      {
+        "line": 31,
+        "code": "screen ns_day_splash(day_number, subtitle=\"\", duration=3.8):"
+      },
+      {
+        "line": 76,
+        "code": "label ns_day_intro(day_number, subtitle=\"\"):"
+      }
+    ]
+  },
+  "ns_identity.rpy": {
+    "lines": 39,
+    "definitions": [
+      {
+        "line": 3,
+        "code": "default ns_known_names = []"
+      },
+      {
+        "line": 12,
+        "code": "def ns_name(person):"
+      },
+      {
+        "line": 17,
+        "code": "def ns_reveal_name(*people):"
+      },
+      {
+        "line": 20,
+        "code": "def ns_unknown_name_frame(st, at):"
+      },
+      {
+        "line": 38,
+        "code": "def ns_unknown_name_displayable():"
+      }
+    ]
+  },
+  "ns_prologue.rpy": {
+    "lines": 187,
+    "definitions": [
+      {
+        "line": 3,
+        "code": "define ns_semyon = Character(u\"Семён\", screen=\"say\")"
+      },
+      {
+        "line": 4,
+        "code": "define ns_olga_previous = Character(u\"Ольга Дмитриевна\", screen=\"say\")"
+      },
+      {
+        "line": 7,
+        "code": "image ns_bg bus_stop_evening = im.MatrixColor(\"images/bg/ext_bus.jpg\","
+      },
+      {
+        "line": 9,
+        "code": "image ns_bg bus_inside_evening = im.MatrixColor(\"images/bg/int_bus_people_day.jpg\","
+      },
+      {
+        "line": 12,
+        "code": "image ns_olga previous = im.MatrixColor(im.Composite((900, 1080),"
+      },
+      {
+        "line": 19,
+        "code": "transform ns_olga_at_gate:"
+      },
+      {
+        "line": 24,
+        "code": "transform ns_credit_band_in:"
+      },
+      {
+        "line": 32,
+        "code": "transform ns_bus_departure:"
+      },
+      {
+        "line": 39,
+        "code": "screen ns_cinema_bars():"
+      },
+      {
+        "line": 45,
+        "code": "screen ns_prologue_credits():"
+      },
+      {
+        "line": 88,
+        "code": "screen ns_prologue_complete():"
+      },
+      {
+        "line": 103,
+        "code": "label ns_prologue:"
+      },
+      {
+        "line": 182,
+        "code": "label ns_prologue_after:"
+      }
+    ]
+  },
+  "tests/ns_selftest.rpy": {
+    "lines": 204,
+    "definitions": [
+      {
+        "line": 30,
+        "code": "label ns_selftest_intro(day_number, subtitle=\"\"):"
+      },
+      {
+        "line": 34,
+        "code": "label ns_selftest_day_end:"
+      },
+      {
+        "line": 38,
+        "code": "default ns_test_reached_end = False"
+      },
+      {
+        "line": 45,
+        "code": "def ns_test_static():"
+      },
+      {
+        "line": 82,
+        "code": "def ns_test_assets():"
+      },
+      {
+        "line": 117,
+        "code": "def ns_test_menu(items):"
+      },
+      {
+        "line": 123,
+        "code": "def ns_test_route(label, picks):"
+      },
+      {
+        "line": 144,
+        "code": "def ns_test_screen(name, *args):"
+      },
+      {
+        "line": 154,
+        "code": "label ns_selftest:"
+      }
+    ]
+  }
+}
