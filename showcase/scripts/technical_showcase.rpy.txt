@@ -1,0 +1,275 @@
+# -*- coding: utf-8 -*-
+# Installed ONLY into the isolated copy by prepare.py. Original mechanics intact.
+init -999 python:
+    import os as sc_os
+    if sc_os.environ.get("NS_SHOWCASE") == "1":
+        config.savedir = sc_os.path.join(config.basedir, "private_saves")
+        config.save_directory = "NieR_Sovyonok_Showcase_ISOLATED"
+        config.label_overrides["splashscreen"] = "technical_showcase"
+        config.has_autosave = False
+        config.autosave_on_quit = False
+        config.autosave_on_choice = False
+        config.window_title = "NieR Sovyonok - Isolated Technical Capture"
+        config.gl_resize = True
+
+init 1000 python:
+    import io as sc_io
+    import json as sc_json
+    import time as sc_time
+    import subprocess as sc_subprocess
+    import threading as sc_threading
+    import Queue as sc_queue
+    import pygame_sdl2 as sc_pygame
+
+    class SC(object):
+        process = None
+        queue = None
+        worker = None
+        rows = []
+        frames = 0
+        started = 0
+        enabled = False
+        auto = False
+        choice = False
+        active_shot = ""
+        writer_error = None
+        select_at = None
+        advance_at = None
+        out = sc_os.environ.get("NS_SHOWCASE_OUT", "")
+
+        @staticmethod
+        def flush():
+            with sc_io.open(sc_os.path.join(SC.out, "capture_report.json"), "w", encoding="utf-8") as f:
+                f.write(sc_json.dumps(dict(clips=SC.rows, renderer=renpy.get_renderer_info(),
+                    resolution=[1280, 720], pipe_fps=20, writer_error=SC.writer_error), ensure_ascii=False, indent=2))
+
+        @staticmethod
+        def begin(name):
+            SC.end()
+            SC.active_shot = name
+            SC.frames = 0
+            SC.writer_error = None
+            SC.started = sc_time.time()
+            ff = sc_os.environ["NS_SHOWCASE_FFMPEG"]
+            log = open(sc_os.path.join(SC.out, name + "_ffmpeg.log"), "wb")
+            flags = 0x08000000 if sc_os.name == "nt" else 0
+            SC.process = sc_subprocess.Popen([ff, "-y", "-hide_banner", "-loglevel", "warning",
+                "-f", "image2pipe", "-vcodec", "png",
+                "-framerate", "20", "-i", "pipe:0", "-an", "-c:v", "libx264", "-preset", "veryfast",
+                "-crf", "16", "-pix_fmt", "yuv420p", sc_os.path.join(SC.out, name + ".mp4")],
+                stdin=sc_subprocess.PIPE, stdout=log, stderr=log, creationflags=flags)
+            SC.queue = sc_queue.Queue(120)
+            def write():
+                try:
+                    while True:
+                        data = SC.queue.get()
+                        if data is None:
+                            break
+                        SC.process.stdin.write(data)
+                except Exception as e:
+                    SC.writer_error = repr(e)
+            SC.worker = sc_threading.Thread(target=write)
+            SC.worker.daemon = True
+            SC.worker.start()
+            SC.enabled = True
+
+        @staticmethod
+        def frame():
+            if not SC.enabled:
+                return
+            data = renpy.screenshot_to_bytes((1280, 720))
+            if SC.writer_error:
+                raise Exception(SC.writer_error)
+            SC.queue.put(data, timeout=10)
+            SC.frames += 1
+
+        @staticmethod
+        def end():
+            if not SC.enabled:
+                return
+            SC.enabled = False
+            SC.queue.put(None, timeout=10)
+            SC.worker.join(30)
+            SC.process.stdin.close()
+            code = SC.process.wait()
+            SC.rows.append(dict(name=SC.active_shot, frames=SC.frames,
+                elapsed=sc_time.time()-SC.started, encoded_duration=SC.frames/20.0, exit_code=code,
+                state=dict(r_nines=store.r_nines, lunch_d1=store.lunch_d1,
+                           first_visit_d1=store.first_visit_d1)))
+            SC.flush()
+            if code:
+                raise Exception("FFmpeg capture failed: %s" % code)
+
+    def sc_crash(short, full, traceback_fn):
+        if SC.out:
+            with sc_io.open(sc_os.path.join(SC.out, "crash.txt"), "w", encoding="utf-8") as f:
+                f.write(full)
+        sc_os._exit(3)
+
+    if sc_os.environ.get("NS_SHOWCASE") == "1":
+        config.exception_handler = sc_crash
+
+    def sc_periodic():
+        if SC.enabled:
+            SC.frame()
+        if SC.select_at is not None and sc_time.time() >= SC.select_at and renpy.get_screen("choice"):
+            SC.select_at = None
+            choices = renpy.get_screen("choice").scope["items"]
+            for item in choices:
+                if item.action is not None:
+                    renpy.end_interaction(renpy.display.behavior.run(item.action))
+                    break
+        elif SC.advance_at is not None and sc_time.time() >= SC.advance_at:
+            SC.advance_at = None
+            renpy.end_interaction(True)
+
+    if sc_os.environ.get("NS_SHOWCASE") == "1":
+        config.periodic_callbacks.append(sc_periodic)
+
+    def sc_auto_dialogue(event, interact=True, **kwargs):
+        if event != "show_done" or not interact or not SC.auto:
+            return
+        screen = renpy.get_screen("say")
+        text = screen.scope.get("what", "") if screen else ""
+        duration = 0.09
+        if u"Конечно, садись!" in text:
+            duration = 2.4
+            SC.begin("relationship_response")
+        elif SC.active_shot == "relationship_response" and SC.enabled:
+            SC.end()
+        SC.advance_at = sc_time.time() + duration
+
+    config.all_character_callbacks.append(sc_auto_dialogue)
+
+screen sc_capture():
+    zorder 1000
+    timer (1.0/30.0) repeat True action Function(SC.frame)
+
+screen sc_auto_advance(duration):
+    timer duration action Return()
+
+screen sc_choose_first():
+    timer 2.8 action [Hide("sc_choose_first"), Return(0)]
+
+screen sc_close(duration=2.0):
+    timer duration action Return()
+
+label sc_friendship_done:
+    return
+
+label sc_lunch_done:
+    return
+
+label technical_showcase:
+    $ _preferences.fullscreen = False
+    $ _preferences.physical_size = (1280, 720)
+    $ _preferences.text_cps = 40
+    $ _preferences.afm_enable = False
+    $ renpy.set_physical_size((1280, 720))
+    $ nier_enter_interface()
+    $ ns_reset_day1()
+    $ renpy.music.stop(channel="music")
+    $ renpy.music.stop(channel="ambience")
+    $ renpy.music.set_volume(0.0, channel="nier_menu_video")
+    if sc_os.environ.get("NS_SHOWCASE_STAGE") == "relationships":
+        $ SC.rows = [r for r in sc_json.load(sc_io.open(sc_os.path.join(SC.out, "capture_report.json"), encoding="utf-8"))["clips"] if r["name"] in ("menu", "day_splash", "dialogue_unknown", "dialogue_named", "expressions_2b", "expressions_6o")]
+        show screen ns_day1_clock
+        jump sc_relationship_capture
+    window hide
+    scene black
+    show screen nier_sovyonok_main_menu
+    $ renpy.pause(0.6, hard=True)
+    $ SC.begin("menu")
+    $ renpy.pause(6.0, hard=True)
+    $ SC.end()
+    hide screen nier_sovyonok_main_menu
+    $ renpy.music.stop(channel="nier_menu_video")
+
+    $ SC.begin("day_splash")
+    call screen ns_day_splash(1, "Слава человечеству и котлетам", duration=3.8)
+    $ SC.end()
+
+    $ ns_d1_location("gate", ["twob"], "10:40")
+    show screen ns_day1_clock
+    $ SC.begin("dialogue_unknown")
+    ns_twob "Назовите себя.{w=1.8}{nw}"
+    $ SC.end()
+    $ ns_reveal_name("twob")
+    $ SC.begin("dialogue_named")
+    ns_twob "Следуйте за мной. Вас ожидает руководитель лагеря.{w=1.6}{nw}"
+    $ SC.end()
+    window hide
+
+    $ SC.begin("expressions_2b")
+    $ ns_d1_shot("twob", "close", "neutral")
+    $ renpy.pause(0.8, hard=True)
+    $ ns_d1_expression("twob", "strict")
+    $ renpy.pause(0.8, hard=True)
+    $ ns_d1_expression("twob", "smile")
+    $ renpy.pause(0.8, hard=True)
+    $ ns_d1_expression("twob", "blush")
+    $ renpy.pause(0.8, hard=True)
+    $ SC.end()
+
+    $ ns_d1_location("radio", ["sixo"], "15:00")
+    $ SC.begin("expressions_6o")
+    $ ns_d1_shot("sixo", "close", "neutral")
+    $ renpy.pause(0.6, hard=True)
+    $ ns_d1_expression("sixo", "surprised")
+    $ renpy.pause(0.6, hard=True)
+    $ ns_d1_expression("sixo", "smile")
+    $ renpy.pause(0.6, hard=True)
+    $ ns_d1_expression("sixo", "blush")
+    $ renpy.pause(0.6, hard=True)
+    $ SC.end()
+
+label sc_relationship_capture:
+    # Execute the author's actual friendship route. Its original +1 is retained.
+    # Only the next-scene jump is redirected back into this capture harness.
+    $ config.label_overrides["ns_d1_s07"] = "sc_friendship_done"
+    $ _preferences.skip_unseen = True
+    $ config.skipping = "fast"
+    call ns_d1_s6a
+    $ config.skipping = None
+    $ config.label_overrides.pop("ns_d1_s07", None)
+    $ ns_reveal_name("nines")
+    $ SC.rows.append(dict(name="actual_friendship_state", r_nines=r_nines, first_visit_d1=first_visit_d1))
+
+    # The real lunch menu and its original conditional response, not a facsimile.
+    $ config.label_overrides["ns_d1_s09"] = "sc_lunch_done"
+    $ SC.choice = True
+    $ SC.auto = True
+    $ SC.begin("relationship_choice")
+    $ SC.select_at = sc_time.time() + 3.2
+    call ns_d1_s08
+    $ SC.end()
+    $ SC.choice = False
+    $ SC.auto = False
+    hide screen sc_choose_first
+    hide screen sc_auto_advance
+    $ config.label_overrides.pop("ns_d1_s09", None)
+    $ SC.rows.append(dict(name="actual_lunch_state", r_nines=r_nines, lunch_d1=lunch_d1))
+    window hide
+
+    $ SC.begin("settings")
+    show screen nier_settings
+    $ renpy.pause(2.2, hard=True)
+    hide screen nier_settings
+    $ SC.end()
+    $ SC.begin("save_slots")
+    show screen nier_slots(mode="save")
+    $ renpy.pause(2.2, hard=True)
+    hide screen nier_slots
+    $ SC.end()
+    $ SC.begin("load_slots")
+    show screen nier_slots(mode="load")
+    $ renpy.pause(2.2, hard=True)
+    hide screen nier_slots
+    $ SC.end()
+    $ ns_d1_location("sunset", ["a2"], "19:30")
+    $ SC.begin("sunset")
+    $ ns_d1_shot("a2", "middle", "smile")
+    $ renpy.pause(2.2, hard=True)
+    $ SC.end()
+    $ SC.flush()
+    $ renpy.quit()

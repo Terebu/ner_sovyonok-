@@ -1,0 +1,255 @@
+{
+  "duration": 24.86055776892431,
+  "beat": 0.47808764940239046,
+  "music_start": 36.15989243027889,
+  "clips": [
+    {
+      "n": "hook",
+      "f": "t_hook",
+      "b": 5,
+      "lines": [
+        [
+          0,
+          "СЕМЁН",
+          "Двоечка?"
+        ],
+        [
+          0.75,
+          "2B",
+          "Нет."
+        ],
+        [
+          1.35,
+          "СЕМЁН",
+          "Бибика?"
+        ]
+      ],
+      "dur": 2.3904382470119523,
+      "t0": 0.0
+    },
+    {
+      "n": "pioneer",
+      "f": "t_pioneer",
+      "b": 5,
+      "lines": [
+        [
+          0,
+          "2B",
+          "Я не пограничник."
+        ],
+        [
+          0.95,
+          "СЕМЁН",
+          "А кто?"
+        ],
+        [
+          1.45,
+          "2B",
+          "Пионерка."
+        ]
+      ],
+      "dur": 2.3904382470119523,
+      "t0": 2.3904382470119523
+    },
+    {
+      "n": "nines",
+      "f": "t_nines",
+      "b": 5,
+      "lines": [
+        [
+          0,
+          "СЕМЁН",
+          "Ты мальчик или девочка?"
+        ],
+        [
+          1.25,
+          "9S",
+          "М-мальчик…"
+        ]
+      ],
+      "dur": 2.3904382470119523,
+      "t0": 4.780876494023905
+    },
+    {
+      "n": "a2",
+      "f": "t_a2",
+      "b": 4,
+      "lines": [
+        [
+          0,
+          "A2",
+          "Отвали."
+        ],
+        [
+          0.85,
+          "СЕМЁН",
+          "И тебе доброго утра."
+        ]
+      ],
+      "dur": 1.9123505976095618,
+      "t0": 7.171314741035857
+    },
+    {
+      "n": "sixo",
+      "f": "t_sixo",
+      "b": 4,
+      "lines": [
+        [
+          0,
+          "6O",
+          "Подождите, этот не выбрасывайте!"
+        ],
+        [
+          0.95,
+          "2B",
+          "6O, нам же сказали убрать площадь."
+        ]
+      ],
+      "dur": 1.9123505976095618,
+      "t0": 9.08366533864542
+    },
+    {
+      "n": "twins",
+      "f": "t_twins",
+      "b": 6,
+      "lines": [
+        [
+          0,
+          "ДЕВОЛА",
+          "Слушай, Попола, а он симпатичный."
+        ],
+        [
+          1.25,
+          "ПОПОЛА",
+          "Девола…"
+        ],
+        [
+          1.95,
+          "ДЕВОЛА",
+          "Что? Я просто отметила!"
+        ]
+      ],
+      "dur": 2.8685258964143427,
+      "t0": 10.996015936254981
+    },
+    {
+      "n": "white",
+      "f": "t_white",
+      "b": 5,
+      "lines": [
+        [
+          0,
+          "КОМАНДИР БЕЛАЯ",
+          "Жалобы?"
+        ],
+        [
+          0.75,
+          "СЕМЁН",
+          "На отсутствие свободы передвижения."
+        ]
+      ],
+      "dur": 2.3904382470119523,
+      "t0": 13.864541832669325
+    },
+    {
+      "n": "21o",
+      "f": "t_21o",
+      "b": 5,
+      "lines": [
+        [
+          0,
+          "СЕМЁН",
+          "Что читаешь?"
+        ],
+        [
+          0.8,
+          "21O",
+          "Книгу."
+        ],
+        [
+          1.5,
+          "СЕМЁН",
+          "Логично."
+        ]
+      ],
+      "dur": 2.3904382470119523,
+      "t0": 16.25498007968128
+    },
+    {
+      "n": "choice",
+      "f": "t_choice",
+      "b": 7,
+      "lines": [],
+      "dur": 3.346613545816733,
+      "t0": 18.645418326693232
+    },
+    {
+      "n": "title",
+      "f": "t_end",
+      "b": 6,
+      "lines": [],
+      "dur": 2.8685258964143427,
+      "t0": 21.992031872509965
+    }
+  ],
+  "ffmpeg": [
+    "C:\\Users\\Admin\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v9.0.2.exe",
+    "-y",
+    "-hide_banner",
+    "-loglevel",
+    "warning",
+    "-f",
+    "rawvideo",
+    "-pixel_format",
+    "rgb24",
+    "-video_size",
+    "1080x1920",
+    "-framerate",
+    "60",
+    "-i",
+    "pipe:0",
+    "-i",
+    "D:\\stean\\steamapps\\common\\Everlasting Summer\\game\\mods\\Nier sovyonok\\mm_filess\\Cold_Porcelain.mp3",
+    "-i",
+    "D:\\stean\\steamapps\\common\\Everlasting Summer\\game\\mods\\Nier sovyonok\\showcase\\output\\teaser_sfx.wav",
+    "-filter_complex",
+    "[1:a]atrim=start=36.15989243027889:duration=24.86055776892431,asetpts=PTS-STARTPTS,afade=t=in:d=0.12,afade=t=out:st=23.46055776892431:d=1.4,volume=0.95[m];[2:a]volume=0.8[s];[m][s]amix=inputs=2:normalize=0,alimiter=limit=0.95[a]",
+    "-map",
+    "0:v:0",
+    "-map",
+    "[a]",
+    "-vf",
+    "scale=out_color_matrix=bt709",
+    "-c:v",
+    "libx264",
+    "-preset",
+    "medium",
+    "-crf",
+    "17",
+    "-profile:v",
+    "high",
+    "-pix_fmt",
+    "yuv420p",
+    "-r",
+    "60",
+    "-color_primaries",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-colorspace",
+    "bt709",
+    "-c:a",
+    "aac",
+    "-b:a",
+    "192k",
+    "-ar",
+    "48000",
+    "-movflags",
+    "+faststart",
+    "-t",
+    "24.861",
+    "-metadata",
+    "title=NieR: Sovyonok - teaser",
+    "D:\\stean\\steamapps\\common\\Everlasting Summer\\game\\mods\\Nier sovyonok\\showcase\\output\\nier_sovyonok_teaser.mp4"
+  ]
+}

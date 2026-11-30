@@ -1,0 +1,1946 @@
+{
+  "extension_counts": {
+    ".rpy": 11,
+    ".rpyc": 11,
+    ".ogg": 4,
+    ".txt": 11,
+    ".json": 18,
+    ".md": 2,
+    ".zip": 3,
+    ".mp3": 1,
+    ".mp4": 1,
+    ".webm": 1,
+    ".jpg": 9,
+    ".png": 233,
+    ".py": 1
+  },
+  "decoded_images": 239,
+  "image_errors": [
+    {
+      "path": "sp/2B_Emotion_Sprites/clipboard/2b_clipboard_blush.png",
+      "error": "cannot identify image file 'D:\\\\stean\\\\steamapps\\\\common\\\\Everlasting Summer\\\\game\\\\mods\\\\Nier sovyonok\\\\sp\\\\2B_Emotion_Sprites\\\\clipboard\\\\2b_clipboard_blush.png'"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/idle/2b_idle_neutral.png",
+      "error": "image file is truncated"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/relaxed/2b_relaxed_surprised.png",
+      "error": "image file is truncated"
+    }
+  ],
+  "images": [
+    {
+      "path": "sp/21O_Complete_Sprites/21o_all_emotions_preview.jpg",
+      "size": [
+        1680,
+        1200
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/21o_formal_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/21o_idle_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/21o_relaxed_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/21o_reserved_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/formal/21o_formal_annoyed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/formal/21o_formal_embarrassed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/formal/21o_formal_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/formal/21o_formal_strict.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/formal/21o_formal_subtle_smile.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/formal/21o_formal_surprised.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/formal/21o_formal_thoughtful.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/idle/21o_idle_annoyed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/idle/21o_idle_embarrassed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/idle/21o_idle_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/idle/21o_idle_strict.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/idle/21o_idle_subtle_smile.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/idle/21o_idle_surprised.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/idle/21o_idle_thoughtful.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/relaxed/21o_relaxed_annoyed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/relaxed/21o_relaxed_embarrassed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/relaxed/21o_relaxed_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/relaxed/21o_relaxed_strict.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/relaxed/21o_relaxed_subtle_smile.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/relaxed/21o_relaxed_surprised.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/relaxed/21o_relaxed_thoughtful.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/reserved/21o_reserved_annoyed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/reserved/21o_reserved_embarrassed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/reserved/21o_reserved_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/reserved/21o_reserved_strict.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/reserved/21o_reserved_subtle_smile.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/reserved/21o_reserved_surprised.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/21O_Complete_Sprites/reserved/21o_reserved_thoughtful.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/preview_emotions.jpg",
+      "size": [
+        1680,
+        1190
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/preview_full_body.jpg",
+      "size": [
+        1680,
+        2010
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/arms_crossed/2b_arms_crossed_annoyed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/arms_crossed/2b_arms_crossed_blush.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/arms_crossed/2b_arms_crossed_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/arms_crossed/2b_arms_crossed_soft_smile.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/arms_crossed/2b_arms_crossed_strict.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/arms_crossed/2b_arms_crossed_surprised.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/arms_crossed/2b_arms_crossed_thoughtful.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/clipboard/2b_clipboard_annoyed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/clipboard/2b_clipboard_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/clipboard/2b_clipboard_soft_smile.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/clipboard/2b_clipboard_strict.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/clipboard/2b_clipboard_surprised.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/clipboard/2b_clipboard_thoughtful.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/idle/2b_idle_annoyed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/idle/2b_idle_blush.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/idle/2b_idle_soft_smile.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/idle/2b_idle_strict.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/idle/2b_idle_surprised.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/idle/2b_idle_thoughtful.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/relaxed/2b_relaxed_annoyed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/relaxed/2b_relaxed_blush.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/relaxed/2b_relaxed_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/relaxed/2b_relaxed_soft_smile.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/relaxed/2b_relaxed_strict.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/2B_Emotion_Sprites/relaxed/2b_relaxed_thoughtful.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/6o_all_emotions_preview.jpg",
+      "size": [
+        1680,
+        1200
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/6o_excited_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/6o_happy_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/6o_idle_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/6o_shy_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/excited/6o_excited_curious.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/excited/6o_excited_delighted.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/excited/6o_excited_embarrassed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/excited/6o_excited_happy.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/excited/6o_excited_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/excited/6o_excited_surprised.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/excited/6o_excited_upset.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/happy/6o_happy_curious.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/happy/6o_happy_delighted.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/happy/6o_happy_embarrassed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/happy/6o_happy_happy.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/happy/6o_happy_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/happy/6o_happy_surprised.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/happy/6o_happy_upset.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/idle/6o_idle_curious.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/idle/6o_idle_delighted.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/idle/6o_idle_embarrassed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/idle/6o_idle_happy.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/idle/6o_idle_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/idle/6o_idle_surprised.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/idle/6o_idle_upset.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/shy/6o_shy_curious.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/shy/6o_shy_delighted.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/shy/6o_shy_embarrassed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/shy/6o_shy_happy.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/shy/6o_shy_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/shy/6o_shy_surprised.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/6O_Complete_Sprites/shy/6o_shy_upset.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/9s_all_emotions_preview.jpg",
+      "size": [
+        1680,
+        1200
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/9S_Sprites/9s_idle_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/9S_Sprites/9s_reading_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/9S_Sprites/9s_shy_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/9S_Sprites/9s_thinking_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/9S_Sprites/idle/9s_idle_embarrassed.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/idle/9s_idle_gentle_smile.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/idle/9s_idle_happy.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/idle/9s_idle_neutral.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/idle/9s_idle_surprised.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/idle/9s_idle_thoughtful.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/idle/9s_idle_worried.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/reading/9s_reading_embarrassed.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/reading/9s_reading_gentle_smile.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/reading/9s_reading_happy.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/reading/9s_reading_neutral.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/reading/9s_reading_surprised.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/reading/9s_reading_thoughtful.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/reading/9s_reading_worried.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/shy/9s_shy_embarrassed.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/shy/9s_shy_gentle_smile.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/shy/9s_shy_happy.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/shy/9s_shy_neutral.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/shy/9s_shy_surprised.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/shy/9s_shy_thoughtful.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/shy/9s_shy_worried.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/thinking/9s_thinking_embarrassed.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/thinking/9s_thinking_gentle_smile.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/thinking/9s_thinking_happy.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/thinking/9s_thinking_neutral.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/thinking/9s_thinking_surprised.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/thinking/9s_thinking_thoughtful.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/9S_Sprites/thinking/9s_thinking_worried.png",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/a2_all_emotions_preview.jpg",
+      "size": [
+        1680,
+        1200
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/a2_annoyed_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/a2_arms_crossed_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/a2_idle_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/a2_relaxed_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/annoyed/a2_annoyed_angry.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/annoyed/a2_annoyed_annoyed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/annoyed/a2_annoyed_embarrassed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/annoyed/a2_annoyed_gentle_smile.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/annoyed/a2_annoyed_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/annoyed/a2_annoyed_skeptical.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/annoyed/a2_annoyed_smirking.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/arms_crossed/a2_arms_crossed_angry.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/arms_crossed/a2_arms_crossed_annoyed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/arms_crossed/a2_arms_crossed_embarrassed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/arms_crossed/a2_arms_crossed_gentle_smile.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/arms_crossed/a2_arms_crossed_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/arms_crossed/a2_arms_crossed_skeptical.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/arms_crossed/a2_arms_crossed_smirking.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/idle/a2_idle_angry.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/idle/a2_idle_annoyed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/idle/a2_idle_embarrassed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/idle/a2_idle_gentle_smile.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/idle/a2_idle_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/idle/a2_idle_skeptical.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/idle/a2_idle_smirking.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/relaxed/a2_relaxed_angry.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/relaxed/a2_relaxed_annoyed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/relaxed/a2_relaxed_embarrassed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/relaxed/a2_relaxed_gentle_smile.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/relaxed/a2_relaxed_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/relaxed/a2_relaxed_skeptical.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/A2_Complete_Sprites/relaxed/a2_relaxed_smirking.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/commander_white_all_emotions_preview.jpg",
+      "size": [
+        1680,
+        925
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/commander_white_idle_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/commander_white_reserved_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/commander_white_thoughtful_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/idle/commander_white_idle_displeased.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/idle/commander_white_idle_embarrassed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/idle/commander_white_idle_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/idle/commander_white_idle_slight_smile.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/idle/commander_white_idle_strict.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/idle/commander_white_idle_surprised.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/idle/commander_white_idle_thoughtful.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/reserved/commander_white_reserved_displeased.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/reserved/commander_white_reserved_embarrassed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/reserved/commander_white_reserved_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/reserved/commander_white_reserved_slight_smile.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/reserved/commander_white_reserved_strict.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/reserved/commander_white_reserved_surprised.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/reserved/commander_white_reserved_thoughtful.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/thoughtful/commander_white_thoughtful_displeased.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/thoughtful/commander_white_thoughtful_embarrassed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/thoughtful/commander_white_thoughtful_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/thoughtful/commander_white_thoughtful_slight_smile.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/thoughtful/commander_white_thoughtful_strict.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/thoughtful/commander_white_thoughtful_surprised.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Commander_White_Complete_Sprites/thoughtful/commander_white_thoughtful_thoughtful.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/devola_all_emotions_preview.jpg",
+      "size": [
+        1680,
+        925
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/devola_idle_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/devola_laugh_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/devola_teasing_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/idle/devola_idle_cheerful.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/idle/devola_idle_embarrassed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/idle/devola_idle_laughing.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/idle/devola_idle_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/idle/devola_idle_serious.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/idle/devola_idle_sly_smile.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/idle/devola_idle_surprised.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/laugh/devola_laugh_cheerful.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/laugh/devola_laugh_embarrassed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/laugh/devola_laugh_laughing.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/laugh/devola_laugh_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/laugh/devola_laugh_serious.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/laugh/devola_laugh_sly_smile.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/laugh/devola_laugh_surprised.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/teasing/devola_teasing_cheerful.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/teasing/devola_teasing_embarrassed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/teasing/devola_teasing_laughing.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/teasing/devola_teasing_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/teasing/devola_teasing_serious.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/teasing/devola_teasing_sly_smile.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Devola_Complete_Sprites/teasing/devola_teasing_surprised.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/popola_all_emotions_preview.jpg",
+      "size": [
+        1680,
+        925
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/popola_idle_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/popola_reserved_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/popola_thoughtful_preview.png",
+      "size": [
+        2100,
+        960
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/idle/popola_idle_annoyed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/idle/popola_idle_embarrassed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/idle/popola_idle_gentle_smile.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/idle/popola_idle_laughing.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/idle/popola_idle_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/idle/popola_idle_thoughtful.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/idle/popola_idle_worried.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/reserved/popola_reserved_annoyed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/reserved/popola_reserved_embarrassed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/reserved/popola_reserved_gentle_smile.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/reserved/popola_reserved_laughing.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/reserved/popola_reserved_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/reserved/popola_reserved_thoughtful.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/reserved/popola_reserved_worried.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/thoughtful/popola_thoughtful_annoyed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/thoughtful/popola_thoughtful_embarrassed.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/thoughtful/popola_thoughtful_gentle_smile.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/thoughtful/popola_thoughtful_laughing.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/thoughtful/popola_thoughtful_neutral.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/thoughtful/popola_thoughtful_thoughtful.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "sp/Popola_Complete_Sprites/thoughtful/popola_thoughtful_worried.png",
+      "size": [
+        945,
+        1680
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "ui/cursor.png",
+      "size": [
+        64,
+        72
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "ui/cursor_hover.png",
+      "size": [
+        64,
+        72
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "ui/panel.png",
+      "size": [
+        64,
+        64
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "ui/panel_hover.png",
+      "size": [
+        64,
+        64
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "ui/signal_grid.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGBA"
+    }
+  ]
+}

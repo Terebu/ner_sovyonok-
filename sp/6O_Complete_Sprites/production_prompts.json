@@ -1,0 +1,202 @@
+{
+  "generation_method": "Built-in image generation edits; source-preserving masked face compositing and deterministic alpha cleanup; no CLI/API generation",
+  "source_mapping": [
+    {
+      "pose": "idle",
+      "source_file": "Безликая блондинка в форме пионерки-4(1).png",
+      "source_sha256": "ba0ff2eec5a10c4f83eb4842331b75418f36f51bf80eb6e3445ea5db4eaa0df5",
+      "facial_edit_bounds": [
+        391,
+        121,
+        543,
+        252
+      ]
+    },
+    {
+      "pose": "happy",
+      "source_file": "Пионерка Оператор 6О без лица-1(1).png",
+      "source_sha256": "d39050981fb35db04e6e5addbcc67204a2dc28edb4f1c0e039d2af88b657ac6e",
+      "facial_edit_bounds": [
+        398,
+        126,
+        539,
+        255
+      ]
+    },
+    {
+      "pose": "excited",
+      "source_file": "Аниме-пионерка 6О с косами-2(1).png",
+      "source_sha256": "3e216cef152bc242d19dd45377f47bfe45513f0221a0c7afbb348a6fdb59e08e",
+      "facial_edit_bounds": [
+        401,
+        136,
+        536,
+        257
+      ]
+    },
+    {
+      "pose": "shy",
+      "source_file": "Пионерка 6O в школьной форме-3(1).png",
+      "source_sha256": "2f9b1c75725767c8cccc9a51751f3b15b307704eb9ddc252db8e9e3671b2bc34",
+      "facial_edit_bounds": [
+        405,
+        111,
+        539,
+        245
+      ]
+    }
+  ],
+  "base_prompt": "Use case: precise-object-edit. Asset: one complete full-body transparent visual novel sprite, Operator 6O, a youthful ADULT woman, NieR Automata × Everlasting Summer. Edit target: the attached complete faceless blonde pioneer. PRIMARY REQUEST: Draw a complete beautifully integrated anime face only inside the existing blank facial skin area. Neutral expression: calm friendly attentive light-blue eyes, relaxed light blonde eyebrows, delicate lashes, small natural anime nose, a soft naturally CLOSED relaxed mouth; warm approachable adult feminine face. Rounded expressive eyes of moderate size, gentle proportions, fair peach skin matching source, delicate soft cel shading. Do not make her childlike or cold. Both eyes must be correctly positioned beneath the existing bangs, not on the hair. Keep head shape, jaw outline, skin lighting and head orientation exactly. PRESERVE every other pixel and the exact whole-body position/scale: two original golden blonde braids, braid ties, fringe, black headband, hands, lowered arms, legs, short-sleeved white blouse, red scarf and knot, badge, sleeve patch, dark blue skirt, brown belt and gold buckle, white socks, brown loafers. Do not redraw or re-pose the body. Return ONE entire full-body finished sprite with real alpha transparency on the original 941×1672 portrait canvas, full hair and feet present. No text, no sheet, no separate facial parts, no background, no eye visor, no redesign. Only the facial area changes.",
+  "variant_template": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: {DETAIL} Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures.",
+  "emotion_instructions": {
+    "neutral": "Calm friendly attentive light-blue eyes, relaxed blonde eyebrows, naturally CLOSED mouth, soft approachable adult feminine face.",
+    "happy": "Bright warm blue eyes, gently raised eyebrows and cheeks, clearly visible cheerful friendly CLOSED smile. Natural pleased joy. Do not open the mouth; reserve open joyful smile for delighted.",
+    "delighted": "Much stronger enthusiasm than happy: wide sparkling light blue eyes, raised eyebrows, lifted cheeks, clearly OPEN joyful smile with upper teeth visible. Emotionally open delighted excitement, proportionate adult face.",
+    "curious": "Interested attentive focused light blue eyes, slightly raised ASYMMETRIC blonde eyebrows, small gently pursed or slightly parted lips. Curious questioning interest: Really? Tell me more! Not surprise or confusion.",
+    "surprised": "Eyes noticeably WIDENED, raised eyebrows, small clearly OPEN O-shaped mouth. Caught off guard by unexpected discovery. No smile, no laughter, no delighted joy, no screaming.",
+    "embarrassed": "Soft pink blush on BOTH cheeks, subtly nervous averted or lowered blue eyes, uncertain blonde eyebrows, small hesitant CLOSED smile. Sweet adult flustered affection, understated natural blush. No tears.",
+    "upset": "Sad hurt disappointed light blue eyes with slightly lowered gaze, eyebrows raised toward CENTER, small clearly DOWNTURNED closed mouth. Visible vulnerability and sadness, no anger, no smile, no tears flowing."
+  },
+  "per_sprite_prompts": [
+    {
+      "pose": "idle",
+      "emotion": "neutral",
+      "prompt": "Use case: precise-object-edit. Asset: one complete full-body transparent visual novel sprite, Operator 6O, a youthful ADULT woman, NieR Automata × Everlasting Summer. Edit target: the attached complete faceless blonde pioneer. PRIMARY REQUEST: Draw a complete beautifully integrated anime face only inside the existing blank facial skin area. Neutral expression: calm friendly attentive light-blue eyes, relaxed light blonde eyebrows, delicate lashes, small natural anime nose, a soft naturally CLOSED relaxed mouth; warm approachable adult feminine face. Rounded expressive eyes of moderate size, gentle proportions, fair peach skin matching source, delicate soft cel shading. Do not make her childlike or cold. Both eyes must be correctly positioned beneath the existing bangs, not on the hair. Keep head shape, jaw outline, skin lighting and head orientation exactly. PRESERVE every other pixel and the exact whole-body position/scale: two original golden blonde braids, braid ties, fringe, black headband, hands, lowered arms, legs, short-sleeved white blouse, red scarf and knot, badge, sleeve patch, dark blue skirt, brown belt and gold buckle, white socks, brown loafers. Do not redraw or re-pose the body. Return ONE entire full-body finished sprite with real alpha transparency on the original 941×1672 portrait canvas, full hair and feet present. No text, no sheet, no separate facial parts, no background, no eye visor, no redesign. Only the facial area changes."
+    },
+    {
+      "pose": "happy",
+      "emotion": "neutral",
+      "prompt": "Use case: precise-object-edit. Asset: one complete full-body transparent visual novel sprite, Operator 6O, a youthful ADULT woman, NieR Automata × Everlasting Summer. Edit target: the attached complete faceless blonde pioneer. PRIMARY REQUEST: Draw a complete beautifully integrated anime face only inside the existing blank facial skin area. Neutral expression: calm friendly attentive light-blue eyes, relaxed light blonde eyebrows, delicate lashes, small natural anime nose, a soft naturally CLOSED relaxed mouth; warm approachable adult feminine face. Rounded expressive eyes of moderate size, gentle proportions, fair peach skin matching source, delicate soft cel shading. Do not make her childlike or cold. Both eyes must be correctly positioned beneath the existing bangs, not on the hair. Keep head shape, jaw outline, skin lighting and head orientation exactly. PRESERVE every other pixel and the exact whole-body position/scale: two original golden blonde braids, braid ties, fringe, black headband, hands, lowered arms, legs, short-sleeved white blouse, red scarf and knot, badge, sleeve patch, dark blue skirt, brown belt and gold buckle, white socks, brown loafers. Do not redraw or re-pose the body. Return ONE entire full-body finished sprite with real alpha transparency on the original 941×1672 portrait canvas, full hair and feet present. No text, no sheet, no separate facial parts, no background, no eye visor, no redesign. Only the facial area changes.\nINPUT ROLES: Image 1 is the authoritative EDIT TARGET with its own original head orientation and entire body. Image 2 is ONLY the established facial identity reference (light blue eyes, light eyebrows, small nose, mouth). Transfer this SAME ADULT woman's facial design into Image 1's blank face, keeping image 1's orientation and anatomy. Do not copy image 2's body, pose, clothes, braids, or canvas placement. Neutral friendly closed mouth."
+    },
+    {
+      "pose": "excited",
+      "emotion": "neutral",
+      "prompt": "Use case: precise-object-edit. Asset: one complete full-body transparent visual novel sprite, Operator 6O, a youthful ADULT woman, NieR Automata × Everlasting Summer. Edit target: the attached complete faceless blonde pioneer. PRIMARY REQUEST: Draw a complete beautifully integrated anime face only inside the existing blank facial skin area. Neutral expression: calm friendly attentive light-blue eyes, relaxed light blonde eyebrows, delicate lashes, small natural anime nose, a soft naturally CLOSED relaxed mouth; warm approachable adult feminine face. Rounded expressive eyes of moderate size, gentle proportions, fair peach skin matching source, delicate soft cel shading. Do not make her childlike or cold. Both eyes must be correctly positioned beneath the existing bangs, not on the hair. Keep head shape, jaw outline, skin lighting and head orientation exactly. PRESERVE every other pixel and the exact whole-body position/scale: two original golden blonde braids, braid ties, fringe, black headband, hands, lowered arms, legs, short-sleeved white blouse, red scarf and knot, badge, sleeve patch, dark blue skirt, brown belt and gold buckle, white socks, brown loafers. Do not redraw or re-pose the body. Return ONE entire full-body finished sprite with real alpha transparency on the original 941×1672 portrait canvas, full hair and feet present. No text, no sheet, no separate facial parts, no background, no eye visor, no redesign. Only the facial area changes.\nINPUT ROLES: Image 1 is the authoritative EDIT TARGET with its own original head orientation and entire body. Image 2 is ONLY the established facial identity reference (light blue eyes, light eyebrows, small nose, mouth). Transfer this SAME ADULT woman's facial design into Image 1's blank face, keeping image 1's orientation and anatomy. Do not copy image 2's body, pose, clothes, braids, or canvas placement. Neutral friendly closed mouth."
+    },
+    {
+      "pose": "shy",
+      "emotion": "neutral",
+      "prompt": "Use case: precise-object-edit. Asset: one complete full-body transparent visual novel sprite, Operator 6O, a youthful ADULT woman, NieR Automata × Everlasting Summer. Edit target: the attached complete faceless blonde pioneer. PRIMARY REQUEST: Draw a complete beautifully integrated anime face only inside the existing blank facial skin area. Neutral expression: calm friendly attentive light-blue eyes, relaxed light blonde eyebrows, delicate lashes, small natural anime nose, a soft naturally CLOSED relaxed mouth; warm approachable adult feminine face. Rounded expressive eyes of moderate size, gentle proportions, fair peach skin matching source, delicate soft cel shading. Do not make her childlike or cold. Both eyes must be correctly positioned beneath the existing bangs, not on the hair. Keep head shape, jaw outline, skin lighting and head orientation exactly. PRESERVE every other pixel and the exact whole-body position/scale: two original golden blonde braids, braid ties, fringe, black headband, hands, lowered arms, legs, short-sleeved white blouse, red scarf and knot, badge, sleeve patch, dark blue skirt, brown belt and gold buckle, white socks, brown loafers. Do not redraw or re-pose the body. Return ONE entire full-body finished sprite with real alpha transparency on the original 941×1672 portrait canvas, full hair and feet present. No text, no sheet, no separate facial parts, no background, no eye visor, no redesign. Only the facial area changes.\nINPUT ROLES: Image 1 is the authoritative EDIT TARGET with its own original head orientation and entire body. Image 2 is ONLY the established facial identity reference (light blue eyes, light eyebrows, small nose, mouth). Transfer this SAME ADULT woman's facial design into Image 1's blank face, keeping image 1's orientation and anatomy. Do not copy image 2's body, pose, clothes, braids, or canvas placement. Neutral friendly closed mouth."
+    },
+    {
+      "pose": "idle",
+      "emotion": "happy",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Bright warm blue eyes, gently raised eyebrows and cheeks, clearly visible cheerful friendly CLOSED smile. Natural pleased joy. Do not open the mouth; reserve open joyful smile for delighted. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    },
+    {
+      "pose": "idle",
+      "emotion": "curious",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Interested attentive focused light blue eyes, slightly raised ASYMMETRIC blonde eyebrows, small gently pursed or slightly parted lips. Curious questioning interest: Really? Tell me more! Not surprise or confusion. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    },
+    {
+      "pose": "idle",
+      "emotion": "embarrassed",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Soft pink blush on BOTH cheeks, subtly nervous averted or lowered blue eyes, uncertain blonde eyebrows, small hesitant CLOSED smile. Sweet adult flustered affection, understated natural blush. No tears. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    },
+    {
+      "pose": "idle",
+      "emotion": "surprised",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Eyes noticeably WIDENED, raised eyebrows, small clearly OPEN O-shaped mouth. Caught off guard by unexpected discovery. No smile, no laughter, no delighted joy, no screaming. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    },
+    {
+      "pose": "idle",
+      "emotion": "delighted",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Much stronger enthusiasm than happy: wide sparkling light blue eyes, raised eyebrows, lifted cheeks, clearly OPEN joyful smile with upper teeth visible. Emotionally open delighted excitement, proportionate adult face. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    },
+    {
+      "pose": "idle",
+      "emotion": "upset",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Sad hurt disappointed light blue eyes with slightly lowered gaze, eyebrows raised toward CENTER, small clearly DOWNTURNED closed mouth. Visible vulnerability and sadness, no anger, no smile, no tears flowing. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    },
+    {
+      "pose": "happy",
+      "emotion": "curious",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Interested attentive focused light blue eyes, slightly raised ASYMMETRIC blonde eyebrows, small gently pursed or slightly parted lips. Curious questioning interest: Really? Tell me more! Not surprise or confusion. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    },
+    {
+      "pose": "happy",
+      "emotion": "happy",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Bright warm blue eyes, gently raised eyebrows and cheeks, clearly visible cheerful friendly CLOSED smile. Natural pleased joy. Do not open the mouth; reserve open joyful smile for delighted. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    },
+    {
+      "pose": "happy",
+      "emotion": "delighted",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Much stronger enthusiasm than happy: wide sparkling light blue eyes, raised eyebrows, lifted cheeks, clearly OPEN joyful smile with upper teeth visible. Emotionally open delighted excitement, proportionate adult face. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    },
+    {
+      "pose": "happy",
+      "emotion": "surprised",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Eyes noticeably WIDENED, raised eyebrows, small clearly OPEN O-shaped mouth. Caught off guard by unexpected discovery. No smile, no laughter, no delighted joy, no screaming. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    },
+    {
+      "pose": "happy",
+      "emotion": "embarrassed",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Soft pink blush on BOTH cheeks, subtly nervous averted or lowered blue eyes, uncertain blonde eyebrows, small hesitant CLOSED smile. Sweet adult flustered affection, understated natural blush. No tears. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    },
+    {
+      "pose": "excited",
+      "emotion": "happy",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Bright warm blue eyes, gently raised eyebrows and cheeks, clearly visible cheerful friendly CLOSED smile. Natural pleased joy. Do not open the mouth; reserve open joyful smile for delighted. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    },
+    {
+      "pose": "happy",
+      "emotion": "upset",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Sad hurt disappointed light blue eyes with slightly lowered gaze, eyebrows raised toward CENTER, small clearly DOWNTURNED closed mouth. Visible vulnerability and sadness, no anger, no smile, no tears flowing. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    },
+    {
+      "pose": "excited",
+      "emotion": "delighted",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Much stronger enthusiasm than happy: wide sparkling light blue eyes, raised eyebrows, lifted cheeks, clearly OPEN joyful smile with upper teeth visible. Emotionally open delighted excitement, proportionate adult face. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    },
+    {
+      "pose": "excited",
+      "emotion": "curious",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Interested attentive focused light blue eyes, slightly raised ASYMMETRIC blonde eyebrows, small gently pursed or slightly parted lips. Curious questioning interest: Really? Tell me more! Not surprise or confusion. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    },
+    {
+      "pose": "excited",
+      "emotion": "surprised",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Eyes noticeably WIDENED, raised eyebrows, small clearly OPEN O-shaped mouth. Caught off guard by unexpected discovery. No smile, no laughter, no delighted joy, no screaming. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    },
+    {
+      "pose": "excited",
+      "emotion": "embarrassed",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Soft pink blush on BOTH cheeks, subtly nervous averted or lowered blue eyes, uncertain blonde eyebrows, small hesitant CLOSED smile. Sweet adult flustered affection, understated natural blush. No tears. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    },
+    {
+      "pose": "shy",
+      "emotion": "delighted",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Much stronger enthusiasm than happy: wide sparkling light blue eyes, raised eyebrows, lifted cheeks, clearly OPEN joyful smile with upper teeth visible. Emotionally open delighted excitement, proportionate adult face. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    },
+    {
+      "pose": "excited",
+      "emotion": "upset",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Sad hurt disappointed light blue eyes with slightly lowered gaze, eyebrows raised toward CENTER, small clearly DOWNTURNED closed mouth. Visible vulnerability and sadness, no anger, no smile, no tears flowing. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    },
+    {
+      "pose": "shy",
+      "emotion": "curious",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Interested attentive focused light blue eyes, slightly raised ASYMMETRIC blonde eyebrows, small gently pursed or slightly parted lips. Curious questioning interest: Really? Tell me more! Not surprise or confusion. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    },
+    {
+      "pose": "shy",
+      "emotion": "happy",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Bright warm blue eyes, gently raised eyebrows and cheeks, clearly visible cheerful friendly CLOSED smile. Natural pleased joy. Do not open the mouth; reserve open joyful smile for delighted. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    },
+    {
+      "pose": "shy",
+      "emotion": "surprised",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Eyes noticeably WIDENED, raised eyebrows, small clearly OPEN O-shaped mouth. Caught off guard by unexpected discovery. No smile, no laughter, no delighted joy, no screaming. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    },
+    {
+      "pose": "shy",
+      "emotion": "embarrassed",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Soft pink blush on BOTH cheeks, subtly nervous averted or lowered blue eyes, uncertain blonde eyebrows, small hesitant CLOSED smile. Sweet adult flustered affection, understated natural blush. No tears. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    },
+    {
+      "pose": "shy",
+      "emotion": "upset",
+      "prompt": "Use case: precise-object-edit. Edit target: attached COMPLETE full-body Operator 6O sprite. Change ONLY facial EXPRESSION, maintaining exactly the same woman, eye shape, light-blue iris color, blonde eyebrows, small nose and facial proportions. EXPRESSION: Sad hurt disappointed light blue eyes with slightly lowered gaze, eyebrows raised toward CENTER, small clearly DOWNTURNED closed mouth. Visible vulnerability and sadness, no anger, no smile, no tears flowing. Keep the original head outline, orientation and lighting. Preserve absolutely all pixels outside facial skin: golden blonde two braids, bangs, headband, uniform and insignia, body, lowered arms and hands, legs, socks, loafers, pose and composition. Eyes under existing fringe, never on hair. Adult woman, soft feminine 2D anime Everlasting Summer sprite. Return ONE complete full-body transparent RGBA PNG on the original 941×1672 canvas without resizing or moving the character. No backgrounds, text, sheets, separate components, body redraw or new gestures."
+    }
+  ]
+}

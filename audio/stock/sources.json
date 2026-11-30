@@ -1,0 +1,28 @@
+[
+  {
+    "id": "page_turn",
+    "title": "Page turned",
+    "author": "Beussa",
+    "source": "https://freesound.org/people/Beussa/sounds/749880/",
+    "download": "https://cdn.freesound.org/previews/749/749880_6525386-hq.mp3",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "sfx",
+    "file": "audio/stock/page_turn.ogg",
+    "changes": "OGG encoding; effects excerpted, gain reduced, end faded",
+    "sha256": "953e5a36e37d9d287eed7ce26d0e398d3d214c511479f8657a4baf107e0b2fb2"
+  },
+  {
+    "id": "cards",
+    "title": "Shuffling Playing Cards.wav",
+    "author": "pwausc1",
+    "source": "https://freesound.org/people/pwausc1/sounds/118265/",
+    "download": "https://cdn.freesound.org/previews/118/118265_2034059-hq.mp3",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "sfx",
+    "file": "audio/stock/cards.ogg",
+    "changes": "Excerpt 34.1–37.6s; peak adjusted to -12 dBFS; short edge fades; OGG encoding",
+    "sha256": "b436de1290d815b8f12eb4c0088b2cfaac9586535dcb3536434c7511e3c7e576"
+  }
+]

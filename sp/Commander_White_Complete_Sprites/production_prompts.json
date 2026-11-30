@@ -1,0 +1,156 @@
+{
+  "generation_method": "Built-in image generation edits; source-preserving masked face compositing and deterministic alpha cleanup; no CLI/API generation",
+  "source_mapping": [
+    {
+      "pose": "idle",
+      "source_file": "Изображение ChatGPT 4 нояб. 2026 г., 22_20_38-1(1).png",
+      "source_sha256": "753ac901d3ee9fb94ca517423b8e67c49782d7a3727f280595fa88e6a2c4a0da",
+      "facial_edit_bounds": [
+        404,
+        120,
+        533,
+        268
+      ]
+    },
+    {
+      "pose": "thoughtful",
+      "source_file": "Изображение ChatGPT 4 нояб. 2026 г., 22_20_41-3(1).png",
+      "source_sha256": "ab33ee0e63e038c4ace5be90fa5ecfe0b6c3df8ee0c3f926673d06a76333e0cd",
+      "facial_edit_bounds": [
+        409,
+        118,
+        534,
+        261
+      ]
+    },
+    {
+      "pose": "reserved",
+      "source_file": "Изображение ChatGPT 4 нояб. 2026 г., 22_20_39-2(1).png",
+      "source_sha256": "db85bd0039fad993e73e317cec8dbd372d8a5a172ebcd79ef5e24c887b84ebdf",
+      "facial_edit_bounds": [
+        412,
+        112,
+        533,
+        255
+      ]
+    }
+  ],
+  "base_prompt": "Use case: precise-object-edit. Asset type: one COMPLETE full-body transparent Ren'Py sprite. Edit the attached existing Commander White (YoRHa Commander, NieR: Automata × Everlasting Summer) illustration: draw complete facial features ONLY within the existing blank facial skin. This is an adult mature elegant commanding woman, the camp's senior leader. Refined slightly angular mature feminine anime face, moderately sized elegant almond eyes with LIGHT GRAY-BLUE irises (consistent desaturated cool silver blue, neither green nor vivid blue), natural fine eyelashes and platinum-blonde eyebrows, delicate defined nose and small controlled natural mouth without glossy makeup. Fine clean anime lineart, subtle soft cel shading matching original fair skin and lighting. Eye centers near (443,193) and (499,193), brows near y172, nose (472,222), mouth (472,245) in original 941x1672 coordinates. Features must fit under the original center-parted hair; NEVER draw over hair. Keep existing jaw/head orientation and facial boundary. Preserve EVERYTHING outside the face exactly: complete original body pose and all hands/limbs, platinum hair and long strand over chest, two black ornamental hair accessories, white blouse, red scarf and knot, diamond chest badge, sleeve patch, dark blue longer skirt, brown belt and metallic buckle, white knee socks, brown loafers. Do not crop, change scale, hairstyle, accessories, clothing, anatomy or body stance. Output ONE complete head-to-shoes whole character on genuine transparent RGBA background, original 941x1672 portrait framing. No texts, collage, detached components or extras. ",
+  "variant_template": "Edit the attached completed Commander White sprite. Change ONLY the facial expression within its facial skin, keep the exact SAME mature facial identity and refined eye shape, natural fine eyelashes, platinum eyebrows, LIGHT GRAY-BLUE iris color, delicate nose and lip style. Preserve all pixels outside the face: head orientation and jaw, center-parted hair and chest strand, black hair ornaments, complete body pose and hands, uniform, long dark blue skirt, shoes, original transparent canvas and scale. Fine anime VN lineart/soft cel shading. One COMPLETE head-to-shoes RGBA transparent fullbody sprite, not a facial crop or sheet, no text or extras. Expression: ",
+  "emotion_instructions": {
+    "neutral": "NEUTRAL: calm direct observant gray-blue eyes, relaxed slightly lowered brows, naturally CLOSED neutral lips, composed attentive professional quiet authority. Not angry and not smiling.",
+    "strict": "STRICT: calm COMMANDING direct gray-blue gaze, eyes distinctly narrowed in professional assessment, evenly lowered nearly straight brows, firm CLOSED straight mouth. Disciplined authority issuing instructions, controlled symmetric expression, NO personal irritation, NO frown or scowl.",
+    "displeased": "DISPLEASED: clearly dissatisfied and disapproving; gray-blue eyes narrowed, eyebrows visibly drawn together into an inward furrow, mild tension around lids, lips distinctly downturned in a restrained FROWN. Controlled irritation/disappointment. Visibly different from strict's composed straight mouth, never rage.",
+    "thoughtful": "THOUGHTFUL: strategic analytical concentration. Gray-blue eyes gaze distinctly to viewer LEFT and slightly downward, eyebrows subtly drawn together, small softly pursed CLOSED lips. Calm calculating reflection, no worried raised inner brows, no angry frown. Keep face/head angle unchanged.",
+    "surprised": "SURPRISED: restrained unexpected discovery. Both gray-blue eyes visibly WIDENED, brows raised, mouth slightly OPEN in a small natural oval. Mature composed reaction with a clear surprised face, not huge round eyes, screaming or cartoon shock.",
+    "slight_smile": "SLIGHT SMILE: rare moment of genuine warmth, small subtle upward curvature at CLOSED lips, relaxed brows, softened OPEN gray-blue eyes and confident appreciative gaze. No open mouth, broad grin, blush or exaggerated cheek movement.",
+    "embarrassed": "EMBARRASSED: very LIGHT pink blush on BOTH cheeks, OPEN gray-blue eyes slightly averted to viewer RIGHT, brows with restrained uncertainty, small hesitant slightly pressed CLOSED lips. Mature woman trying to maintain authority while flustered by a compliment. Visibly uncomfortable but controlled, no grin, no excessive blush or childish proportions."
+  },
+  "per_sprite_prompts": [
+    {
+      "pose": "idle",
+      "emotion": "neutral",
+      "prompt": "Use case: precise-object-edit. Asset type: one COMPLETE full-body transparent Ren'Py sprite. Edit the attached existing Commander White (YoRHa Commander, NieR: Automata × Everlasting Summer) illustration: draw complete facial features ONLY within the existing blank facial skin. This is an adult mature elegant commanding woman, the camp's senior leader. Refined slightly angular mature feminine anime face, moderately sized elegant almond eyes with LIGHT GRAY-BLUE irises (consistent desaturated cool silver blue, neither green nor vivid blue), natural fine eyelashes and platinum-blonde eyebrows, delicate defined nose and small controlled natural mouth without glossy makeup. Fine clean anime lineart, subtle soft cel shading matching original fair skin and lighting. Eye centers near (443,193) and (499,193), brows near y172, nose (472,222), mouth (472,245) in original 941x1672 coordinates. Features must fit under the original center-parted hair; NEVER draw over hair. Keep existing jaw/head orientation and facial boundary. Preserve EVERYTHING outside the face exactly: complete original body pose and all hands/limbs, platinum hair and long strand over chest, two black ornamental hair accessories, white blouse, red scarf and knot, diamond chest badge, sleeve patch, dark blue longer skirt, brown belt and metallic buckle, white knee socks, brown loafers. Do not crop, change scale, hairstyle, accessories, clothing, anatomy or body stance. Output ONE complete head-to-shoes whole character on genuine transparent RGBA background, original 941x1672 portrait framing. No texts, collage, detached components or extras. NEUTRAL: calm direct observant gray-blue eyes, relaxed slightly lowered brows, naturally CLOSED neutral lips, composed attentive professional quiet authority. Not angry and not smiling."
+    },
+    {
+      "pose": "reserved",
+      "emotion": "neutral",
+      "prompt": "Use case: precise-object-edit. Asset type: one COMPLETE full-body transparent Ren'Py sprite. Edit the attached existing Commander White (YoRHa Commander, NieR: Automata × Everlasting Summer) illustration: draw complete facial features ONLY within the existing blank facial skin. This is an adult mature elegant commanding woman, the camp's senior leader. Refined slightly angular mature feminine anime face, moderately sized elegant almond eyes with LIGHT GRAY-BLUE irises (consistent desaturated cool silver blue, neither green nor vivid blue), natural fine eyelashes and platinum-blonde eyebrows, delicate defined nose and small controlled natural mouth without glossy makeup. Fine clean anime lineart, subtle soft cel shading matching original fair skin and lighting. Eye centers near (443,193) and (499,193), brows near y172, nose (472,222), mouth (472,245) in original 941x1672 coordinates. Features must fit under the original center-parted hair; NEVER draw over hair. Keep existing jaw/head orientation and facial boundary. Preserve EVERYTHING outside the face exactly: complete original body pose and all hands/limbs, platinum hair and long strand over chest, two black ornamental hair accessories, white blouse, red scarf and knot, diamond chest badge, sleeve patch, dark blue longer skirt, brown belt and metallic buckle, white knee socks, brown loafers. Do not crop, change scale, hairstyle, accessories, clothing, anatomy or body stance. Output ONE complete head-to-shoes whole character on genuine transparent RGBA background, original 941x1672 portrait framing. No texts, collage, detached components or extras. Image 1 is the authoritative EDIT TARGET defining pose, head and blank face. Image 2 supplies facial identity ONLY, not its body pose. Fit the same refined mature face to image 1's head. Keep image 1 exact hand/arm/leg positions. NEUTRAL: calm direct observant gray-blue eyes, relaxed slightly lowered brows, naturally CLOSED neutral lips, composed attentive professional quiet authority. Not angry and not smiling."
+    },
+    {
+      "pose": "thoughtful",
+      "emotion": "neutral",
+      "prompt": "Use case: precise-object-edit. Asset type: one COMPLETE full-body transparent Ren'Py sprite. Edit the attached existing Commander White (YoRHa Commander, NieR: Automata × Everlasting Summer) illustration: draw complete facial features ONLY within the existing blank facial skin. This is an adult mature elegant commanding woman, the camp's senior leader. Refined slightly angular mature feminine anime face, moderately sized elegant almond eyes with LIGHT GRAY-BLUE irises (consistent desaturated cool silver blue, neither green nor vivid blue), natural fine eyelashes and platinum-blonde eyebrows, delicate defined nose and small controlled natural mouth without glossy makeup. Fine clean anime lineart, subtle soft cel shading matching original fair skin and lighting. Eye centers near (443,193) and (499,193), brows near y172, nose (472,222), mouth (472,245) in original 941x1672 coordinates. Features must fit under the original center-parted hair; NEVER draw over hair. Keep existing jaw/head orientation and facial boundary. Preserve EVERYTHING outside the face exactly: complete original body pose and all hands/limbs, platinum hair and long strand over chest, two black ornamental hair accessories, white blouse, red scarf and knot, diamond chest badge, sleeve patch, dark blue longer skirt, brown belt and metallic buckle, white knee socks, brown loafers. Do not crop, change scale, hairstyle, accessories, clothing, anatomy or body stance. Output ONE complete head-to-shoes whole character on genuine transparent RGBA background, original 941x1672 portrait framing. No texts, collage, detached components or extras. Image 1 is the authoritative EDIT TARGET defining pose, head and blank face. Image 2 supplies facial identity ONLY, not its body pose. Fit the same refined mature face to image 1's head. Keep image 1 exact hand/arm/leg positions. NEUTRAL: calm direct observant gray-blue eyes, relaxed slightly lowered brows, naturally CLOSED neutral lips, composed attentive professional quiet authority. Not angry and not smiling."
+    },
+    {
+      "pose": "idle",
+      "emotion": "displeased",
+      "prompt": "Edit the attached completed Commander White sprite. Change ONLY the facial expression within its facial skin, keep the exact SAME mature facial identity and refined eye shape, natural fine eyelashes, platinum eyebrows, LIGHT GRAY-BLUE iris color, delicate nose and lip style. Preserve all pixels outside the face: head orientation and jaw, center-parted hair and chest strand, black hair ornaments, complete body pose and hands, uniform, long dark blue skirt, shoes, original transparent canvas and scale. Fine anime VN lineart/soft cel shading. One COMPLETE head-to-shoes RGBA transparent fullbody sprite, not a facial crop or sheet, no text or extras. Expression: DISPLEASED: clearly dissatisfied and disapproving; gray-blue eyes narrowed, eyebrows visibly drawn together into an inward furrow, mild tension around lids, lips distinctly downturned in a restrained FROWN. Controlled irritation/disappointment. Visibly different from strict's composed straight mouth, never rage."
+    },
+    {
+      "pose": "idle",
+      "emotion": "strict",
+      "prompt": "Edit the attached completed Commander White sprite. Change ONLY the facial expression within its facial skin, keep the exact SAME mature facial identity and refined eye shape, natural fine eyelashes, platinum eyebrows, LIGHT GRAY-BLUE iris color, delicate nose and lip style. Preserve all pixels outside the face: head orientation and jaw, center-parted hair and chest strand, black hair ornaments, complete body pose and hands, uniform, long dark blue skirt, shoes, original transparent canvas and scale. Fine anime VN lineart/soft cel shading. One COMPLETE head-to-shoes RGBA transparent fullbody sprite, not a facial crop or sheet, no text or extras. Expression: STRICT: calm COMMANDING direct gray-blue gaze, eyes distinctly narrowed in professional assessment, evenly lowered nearly straight brows, firm CLOSED straight mouth. Disciplined authority issuing instructions, controlled symmetric expression, NO personal irritation, NO frown or scowl."
+    },
+    {
+      "pose": "idle",
+      "emotion": "embarrassed",
+      "prompt": "Edit the attached completed Commander White sprite. Change ONLY the facial expression within its facial skin, keep the exact SAME mature facial identity and refined eye shape, natural fine eyelashes, platinum eyebrows, LIGHT GRAY-BLUE iris color, delicate nose and lip style. Preserve all pixels outside the face: head orientation and jaw, center-parted hair and chest strand, black hair ornaments, complete body pose and hands, uniform, long dark blue skirt, shoes, original transparent canvas and scale. Fine anime VN lineart/soft cel shading. One COMPLETE head-to-shoes RGBA transparent fullbody sprite, not a facial crop or sheet, no text or extras. Expression: EMBARRASSED: very LIGHT pink blush on BOTH cheeks, OPEN gray-blue eyes slightly averted to viewer RIGHT, brows with restrained uncertainty, small hesitant slightly pressed CLOSED lips. Mature woman trying to maintain authority while flustered by a compliment. Visibly uncomfortable but controlled, no grin, no excessive blush or childish proportions."
+    },
+    {
+      "pose": "idle",
+      "emotion": "slight_smile",
+      "prompt": "Edit the attached completed Commander White sprite. Change ONLY the facial expression within its facial skin, keep the exact SAME mature facial identity and refined eye shape, natural fine eyelashes, platinum eyebrows, LIGHT GRAY-BLUE iris color, delicate nose and lip style. Preserve all pixels outside the face: head orientation and jaw, center-parted hair and chest strand, black hair ornaments, complete body pose and hands, uniform, long dark blue skirt, shoes, original transparent canvas and scale. Fine anime VN lineart/soft cel shading. One COMPLETE head-to-shoes RGBA transparent fullbody sprite, not a facial crop or sheet, no text or extras. Expression: SLIGHT SMILE: rare moment of genuine warmth, small subtle upward curvature at CLOSED lips, relaxed brows, softened OPEN gray-blue eyes and confident appreciative gaze. No open mouth, broad grin, blush or exaggerated cheek movement."
+    },
+    {
+      "pose": "idle",
+      "emotion": "surprised",
+      "prompt": "Edit the attached completed Commander White sprite. Change ONLY the facial expression within its facial skin, keep the exact SAME mature facial identity and refined eye shape, natural fine eyelashes, platinum eyebrows, LIGHT GRAY-BLUE iris color, delicate nose and lip style. Preserve all pixels outside the face: head orientation and jaw, center-parted hair and chest strand, black hair ornaments, complete body pose and hands, uniform, long dark blue skirt, shoes, original transparent canvas and scale. Fine anime VN lineart/soft cel shading. One COMPLETE head-to-shoes RGBA transparent fullbody sprite, not a facial crop or sheet, no text or extras. Expression: SURPRISED: restrained unexpected discovery. Both gray-blue eyes visibly WIDENED, brows raised, mouth slightly OPEN in a small natural oval. Mature composed reaction with a clear surprised face, not huge round eyes, screaming or cartoon shock."
+    },
+    {
+      "pose": "idle",
+      "emotion": "thoughtful",
+      "prompt": "Edit the attached completed Commander White sprite. Change ONLY the facial expression within its facial skin, keep the exact SAME mature facial identity and refined eye shape, natural fine eyelashes, platinum eyebrows, LIGHT GRAY-BLUE iris color, delicate nose and lip style. Preserve all pixels outside the face: head orientation and jaw, center-parted hair and chest strand, black hair ornaments, complete body pose and hands, uniform, long dark blue skirt, shoes, original transparent canvas and scale. Fine anime VN lineart/soft cel shading. One COMPLETE head-to-shoes RGBA transparent fullbody sprite, not a facial crop or sheet, no text or extras. Expression: THOUGHTFUL: strategic analytical concentration. Gray-blue eyes gaze distinctly to viewer LEFT and slightly downward, eyebrows subtly drawn together, small softly pursed CLOSED lips. Calm calculating reflection, no worried raised inner brows, no angry frown. Keep face/head angle unchanged."
+    },
+    {
+      "pose": "thoughtful",
+      "emotion": "strict",
+      "prompt": "Edit the attached completed Commander White sprite. Change ONLY the facial expression within its facial skin, keep the exact SAME mature facial identity and refined eye shape, natural fine eyelashes, platinum eyebrows, LIGHT GRAY-BLUE iris color, delicate nose and lip style. Preserve all pixels outside the face: head orientation and jaw, center-parted hair and chest strand, black hair ornaments, complete body pose and hands, uniform, long dark blue skirt, shoes, original transparent canvas and scale. Fine anime VN lineart/soft cel shading. One COMPLETE head-to-shoes RGBA transparent fullbody sprite, not a facial crop or sheet, no text or extras. Expression: STRICT: calm COMMANDING direct gray-blue gaze, eyes distinctly narrowed in professional assessment, evenly lowered nearly straight brows, firm CLOSED straight mouth. Disciplined authority issuing instructions, controlled symmetric expression, NO personal irritation, NO frown or scowl. Keep the chin hand and supporting arm exactly unchanged."
+    },
+    {
+      "pose": "thoughtful",
+      "emotion": "surprised",
+      "prompt": "Edit the attached completed Commander White sprite. Change ONLY the facial expression within its facial skin, keep the exact SAME mature facial identity and refined eye shape, natural fine eyelashes, platinum eyebrows, LIGHT GRAY-BLUE iris color, delicate nose and lip style. Preserve all pixels outside the face: head orientation and jaw, center-parted hair and chest strand, black hair ornaments, complete body pose and hands, uniform, long dark blue skirt, shoes, original transparent canvas and scale. Fine anime VN lineart/soft cel shading. One COMPLETE head-to-shoes RGBA transparent fullbody sprite, not a facial crop or sheet, no text or extras. Expression: SURPRISED: restrained unexpected discovery. Both gray-blue eyes visibly WIDENED, brows raised, mouth slightly OPEN in a small natural oval. Mature composed reaction with a clear surprised face, not huge round eyes, screaming or cartoon shock. Keep the chin hand and supporting arm exactly unchanged."
+    },
+    {
+      "pose": "thoughtful",
+      "emotion": "thoughtful",
+      "prompt": "Edit the attached completed Commander White sprite. Change ONLY the facial expression within its facial skin, keep the exact SAME mature facial identity and refined eye shape, natural fine eyelashes, platinum eyebrows, LIGHT GRAY-BLUE iris color, delicate nose and lip style. Preserve all pixels outside the face: head orientation and jaw, center-parted hair and chest strand, black hair ornaments, complete body pose and hands, uniform, long dark blue skirt, shoes, original transparent canvas and scale. Fine anime VN lineart/soft cel shading. One COMPLETE head-to-shoes RGBA transparent fullbody sprite, not a facial crop or sheet, no text or extras. Expression: THOUGHTFUL: strategic analytical concentration. Gray-blue eyes gaze distinctly to viewer LEFT and slightly downward, eyebrows subtly drawn together, small softly pursed CLOSED lips. Calm calculating reflection, no worried raised inner brows, no angry frown. Keep face/head angle unchanged. Keep the chin hand and supporting arm exactly unchanged."
+    },
+    {
+      "pose": "thoughtful",
+      "emotion": "displeased",
+      "prompt": "Edit the attached completed Commander White sprite. Change ONLY the facial expression within its facial skin, keep the exact SAME mature facial identity and refined eye shape, natural fine eyelashes, platinum eyebrows, LIGHT GRAY-BLUE iris color, delicate nose and lip style. Preserve all pixels outside the face: head orientation and jaw, center-parted hair and chest strand, black hair ornaments, complete body pose and hands, uniform, long dark blue skirt, shoes, original transparent canvas and scale. Fine anime VN lineart/soft cel shading. One COMPLETE head-to-shoes RGBA transparent fullbody sprite, not a facial crop or sheet, no text or extras. Expression: DISPLEASED: clearly dissatisfied and disapproving; gray-blue eyes narrowed, eyebrows visibly drawn together into an inward furrow, mild tension around lids, lips distinctly downturned in a restrained FROWN. Controlled irritation/disappointment. Visibly different from strict's composed straight mouth, never rage. Keep the chin hand and supporting arm exactly unchanged."
+    },
+    {
+      "pose": "thoughtful",
+      "emotion": "slight_smile",
+      "prompt": "Edit the attached completed Commander White sprite. Change ONLY the facial expression within its facial skin, keep the exact SAME mature facial identity and refined eye shape, natural fine eyelashes, platinum eyebrows, LIGHT GRAY-BLUE iris color, delicate nose and lip style. Preserve all pixels outside the face: head orientation and jaw, center-parted hair and chest strand, black hair ornaments, complete body pose and hands, uniform, long dark blue skirt, shoes, original transparent canvas and scale. Fine anime VN lineart/soft cel shading. One COMPLETE head-to-shoes RGBA transparent fullbody sprite, not a facial crop or sheet, no text or extras. Expression: SLIGHT SMILE: rare moment of genuine warmth, small subtle upward curvature at CLOSED lips, relaxed brows, softened OPEN gray-blue eyes and confident appreciative gaze. No open mouth, broad grin, blush or exaggerated cheek movement. Keep the chin hand and supporting arm exactly unchanged."
+    },
+    {
+      "pose": "thoughtful",
+      "emotion": "embarrassed",
+      "prompt": "Edit the attached completed Commander White sprite. Change ONLY the facial expression within its facial skin, keep the exact SAME mature facial identity and refined eye shape, natural fine eyelashes, platinum eyebrows, LIGHT GRAY-BLUE iris color, delicate nose and lip style. Preserve all pixels outside the face: head orientation and jaw, center-parted hair and chest strand, black hair ornaments, complete body pose and hands, uniform, long dark blue skirt, shoes, original transparent canvas and scale. Fine anime VN lineart/soft cel shading. One COMPLETE head-to-shoes RGBA transparent fullbody sprite, not a facial crop or sheet, no text or extras. Expression: EMBARRASSED: very LIGHT pink blush on BOTH cheeks, OPEN gray-blue eyes slightly averted to viewer RIGHT, brows with restrained uncertainty, small hesitant slightly pressed CLOSED lips. Mature woman trying to maintain authority while flustered by a compliment. Visibly uncomfortable but controlled, no grin, no excessive blush or childish proportions. Keep the chin hand and supporting arm exactly unchanged."
+    },
+    {
+      "pose": "reserved",
+      "emotion": "strict",
+      "prompt": "Edit the attached completed Commander White sprite. Change ONLY the facial expression within its facial skin, keep the exact SAME mature facial identity and refined eye shape, natural fine eyelashes, platinum eyebrows, LIGHT GRAY-BLUE iris color, delicate nose and lip style. Preserve all pixels outside the face: head orientation and jaw, center-parted hair and chest strand, black hair ornaments, complete body pose and hands, uniform, long dark blue skirt, shoes, original transparent canvas and scale. Fine anime VN lineart/soft cel shading. One COMPLETE head-to-shoes RGBA transparent fullbody sprite, not a facial crop or sheet, no text or extras. Expression: STRICT: calm COMMANDING direct gray-blue gaze, eyes distinctly narrowed in professional assessment, evenly lowered nearly straight brows, firm CLOSED straight mouth. Disciplined authority issuing instructions, controlled symmetric expression, NO personal irritation, NO frown or scowl. Keep both arms FIRMLY CROSSED exactly as in the source."
+    },
+    {
+      "pose": "reserved",
+      "emotion": "displeased",
+      "prompt": "Edit the attached completed Commander White sprite. Change ONLY the facial expression within its facial skin, keep the exact SAME mature facial identity and refined eye shape, natural fine eyelashes, platinum eyebrows, LIGHT GRAY-BLUE iris color, delicate nose and lip style. Preserve all pixels outside the face: head orientation and jaw, center-parted hair and chest strand, black hair ornaments, complete body pose and hands, uniform, long dark blue skirt, shoes, original transparent canvas and scale. Fine anime VN lineart/soft cel shading. One COMPLETE head-to-shoes RGBA transparent fullbody sprite, not a facial crop or sheet, no text or extras. Expression: DISPLEASED: clearly dissatisfied and disapproving; gray-blue eyes narrowed, eyebrows visibly drawn together into an inward furrow, mild tension around lids, lips distinctly downturned in a restrained FROWN. Controlled irritation/disappointment. Visibly different from strict's composed straight mouth, never rage. Keep both arms FIRMLY CROSSED exactly as in the source."
+    },
+    {
+      "pose": "reserved",
+      "emotion": "surprised",
+      "prompt": "Edit the attached completed Commander White sprite. Change ONLY the facial expression within its facial skin, keep the exact SAME mature facial identity and refined eye shape, natural fine eyelashes, platinum eyebrows, LIGHT GRAY-BLUE iris color, delicate nose and lip style. Preserve all pixels outside the face: head orientation and jaw, center-parted hair and chest strand, black hair ornaments, complete body pose and hands, uniform, long dark blue skirt, shoes, original transparent canvas and scale. Fine anime VN lineart/soft cel shading. One COMPLETE head-to-shoes RGBA transparent fullbody sprite, not a facial crop or sheet, no text or extras. Expression: SURPRISED: restrained unexpected discovery. Both gray-blue eyes visibly WIDENED, brows raised, mouth slightly OPEN in a small natural oval. Mature composed reaction with a clear surprised face, not huge round eyes, screaming or cartoon shock. Keep both arms FIRMLY CROSSED exactly as in the source."
+    },
+    {
+      "pose": "reserved",
+      "emotion": "thoughtful",
+      "prompt": "Edit the attached completed Commander White sprite. Change ONLY the facial expression within its facial skin, keep the exact SAME mature facial identity and refined eye shape, natural fine eyelashes, platinum eyebrows, LIGHT GRAY-BLUE iris color, delicate nose and lip style. Preserve all pixels outside the face: head orientation and jaw, center-parted hair and chest strand, black hair ornaments, complete body pose and hands, uniform, long dark blue skirt, shoes, original transparent canvas and scale. Fine anime VN lineart/soft cel shading. One COMPLETE head-to-shoes RGBA transparent fullbody sprite, not a facial crop or sheet, no text or extras. Expression: THOUGHTFUL: strategic analytical concentration. Gray-blue eyes gaze distinctly to viewer LEFT and slightly downward, eyebrows subtly drawn together, small softly pursed CLOSED lips. Calm calculating reflection, no worried raised inner brows, no angry frown. Keep face/head angle unchanged. Keep both arms FIRMLY CROSSED exactly as in the source."
+    },
+    {
+      "pose": "reserved",
+      "emotion": "slight_smile",
+      "prompt": "Edit the attached completed Commander White sprite. Change ONLY the facial expression within its facial skin, keep the exact SAME mature facial identity and refined eye shape, natural fine eyelashes, platinum eyebrows, LIGHT GRAY-BLUE iris color, delicate nose and lip style. Preserve all pixels outside the face: head orientation and jaw, center-parted hair and chest strand, black hair ornaments, complete body pose and hands, uniform, long dark blue skirt, shoes, original transparent canvas and scale. Fine anime VN lineart/soft cel shading. One COMPLETE head-to-shoes RGBA transparent fullbody sprite, not a facial crop or sheet, no text or extras. Expression: SLIGHT SMILE: rare moment of genuine warmth, small subtle upward curvature at CLOSED lips, relaxed brows, softened OPEN gray-blue eyes and confident appreciative gaze. No open mouth, broad grin, blush or exaggerated cheek movement. Keep both arms FIRMLY CROSSED exactly as in the source."
+    },
+    {
+      "pose": "reserved",
+      "emotion": "embarrassed",
+      "prompt": "Edit the attached completed Commander White sprite. Change ONLY the facial expression within its facial skin, keep the exact SAME mature facial identity and refined eye shape, natural fine eyelashes, platinum eyebrows, LIGHT GRAY-BLUE iris color, delicate nose and lip style. Preserve all pixels outside the face: head orientation and jaw, center-parted hair and chest strand, black hair ornaments, complete body pose and hands, uniform, long dark blue skirt, shoes, original transparent canvas and scale. Fine anime VN lineart/soft cel shading. One COMPLETE head-to-shoes RGBA transparent fullbody sprite, not a facial crop or sheet, no text or extras. Expression: EMBARRASSED: very LIGHT pink blush on BOTH cheeks, OPEN gray-blue eyes slightly averted to viewer RIGHT, brows with restrained uncertainty, small hesitant slightly pressed CLOSED lips. Mature woman trying to maintain authority while flustered by a compliment. Visibly uncomfortable but controlled, no grin, no excessive blush or childish proportions. Keep both arms FIRMLY CROSSED exactly as in the source."
+    }
+  ]
+}

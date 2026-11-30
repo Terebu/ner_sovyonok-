@@ -1,0 +1,338 @@
+[
+  {
+    "file": "idle/2b_idle_neutral.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 6268,
+    "sha256": "4283dd6a1f8569f5c8e1b2bda6bed04b1f59f57ad22dfbd9c6f62aa21de4dbf4"
+  },
+  {
+    "file": "idle/2b_idle_strict.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 6278,
+    "sha256": "2b9d3ce8ff15585a2f39da42aa29945b6c4e5e5ac9db7c3b90a93d3a0ce337ac"
+  },
+  {
+    "file": "idle/2b_idle_annoyed.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 6279,
+    "sha256": "b3be1696d09ab08daf3277eb518347ece4225e6562596b0a2903717f518eb2bf"
+  },
+  {
+    "file": "idle/2b_idle_surprised.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 6278,
+    "sha256": "d09141700d0dd259f3c75339b54174ad47bc2c66cd583b87ba47b01c5dcce499"
+  },
+  {
+    "file": "idle/2b_idle_thoughtful.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 6279,
+    "sha256": "03b19c441bf76cebf4aa5d077bae600af456999657a201cac2b0e5d668f84912"
+  },
+  {
+    "file": "idle/2b_idle_soft_smile.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 6273,
+    "sha256": "d8503aa729a6c81386d81c25fcfe123e4acf5d401f1b3e4890890121182d6a5c"
+  },
+  {
+    "file": "idle/2b_idle_blush.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 6285,
+    "sha256": "c85e7d7ae58581b69a99121d2073e0f53bcb8ffd116960d914d06dc98cc13140"
+  },
+  {
+    "file": "arms_crossed/2b_arms_crossed_neutral.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 6785,
+    "sha256": "1d7e751ca567d8339431608a40e2af751310f063f2395b1f5074c518b0723511"
+  },
+  {
+    "file": "arms_crossed/2b_arms_crossed_strict.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 6791,
+    "sha256": "14dcd97ae9a46e2789ae9e89d516cc9834498016927e8992f6cace16cb472683"
+  },
+  {
+    "file": "arms_crossed/2b_arms_crossed_annoyed.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 6792,
+    "sha256": "bee3f23a86281d0a4d6ad793573564e2d66fe97992e3a2e332a6376a42fead90"
+  },
+  {
+    "file": "arms_crossed/2b_arms_crossed_surprised.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 6787,
+    "sha256": "81667b09e1715bb5333ce817a76dc0e040f8c5047f5eb4851aae3e4786701aff"
+  },
+  {
+    "file": "arms_crossed/2b_arms_crossed_thoughtful.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 6784,
+    "sha256": "8eb818863ee2ea8014ca93862d7a4495ccbc0df2ccca66b0184c8eefb920182b"
+  },
+  {
+    "file": "arms_crossed/2b_arms_crossed_soft_smile.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 6787,
+    "sha256": "3e9a5e9324ce19614ce2f5c33e5c57aeb70f9d299aac989e1ea61f0c6ef1a55a"
+  },
+  {
+    "file": "arms_crossed/2b_arms_crossed_blush.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 6792,
+    "sha256": "97ed01ce1012998b35aa932e830df0cc14f42bb95ce1e33dc5062ef7e9441a29"
+  },
+  {
+    "file": "clipboard/2b_clipboard_neutral.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 6706,
+    "sha256": "12cac87d20b835e0c512098c34bc9acfd2f5003b93df005831ecefad2b693611"
+  },
+  {
+    "file": "clipboard/2b_clipboard_strict.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 6712,
+    "sha256": "d1f06db419dcd529bce4adffec787a37ef65f880694dbbfc93e20c6bc307e085"
+  },
+  {
+    "file": "clipboard/2b_clipboard_annoyed.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 6729,
+    "sha256": "903859890728560e8b1417aa22aa086725f769d32aed2301a88d56871f7138b6"
+  },
+  {
+    "file": "clipboard/2b_clipboard_surprised.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 6694,
+    "sha256": "1571e0d33fad364b27463d54e9d6e7a629f9dc2e072cde5fdf6d08aee33f60f0"
+  },
+  {
+    "file": "clipboard/2b_clipboard_thoughtful.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 6722,
+    "sha256": "b70f43b14bf4801bce4bcd1d391fdb570a0f63e21504a31ee72110009ac51e7c"
+  },
+  {
+    "file": "clipboard/2b_clipboard_soft_smile.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 6721,
+    "sha256": "e7473c6c596eafba914e9c198ec1fc722700b728472b35dfbb86e9f9e14f3352"
+  },
+  {
+    "file": "clipboard/2b_clipboard_blush.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 6732,
+    "sha256": "c2f2ee8762d3feb88dbd0f1460449bf45ac7e4dba61b04badc0193ef013a4f4b"
+  },
+  {
+    "file": "relaxed/2b_relaxed_neutral.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 5941,
+    "sha256": "d393435dd8995eaa415486eff8bff8dd7ed6395314a817cd1ce5688f3c58cc56"
+  },
+  {
+    "file": "relaxed/2b_relaxed_strict.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 5942,
+    "sha256": "4b8e2af2448801b8622c52632ed43fc9afdf264bcd7c7c43c8b02dcb977d8f35"
+  },
+  {
+    "file": "relaxed/2b_relaxed_annoyed.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 5938,
+    "sha256": "28a14cfae7f548e0a6002fffc74083410554409b3075e98023d33069dc8f863d"
+  },
+  {
+    "file": "relaxed/2b_relaxed_surprised.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 5940,
+    "sha256": "9ab9e3d04c4fedf1860abc56d8a2e4c79c862f7aa0d7cf4f5bb12224c85e600f"
+  },
+  {
+    "file": "relaxed/2b_relaxed_thoughtful.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 5937,
+    "sha256": "7438ecf7a3d6ab0209e76f6e494a37051ddb55c85a3bf40809f99d405e103dc1"
+  },
+  {
+    "file": "relaxed/2b_relaxed_soft_smile.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 5934,
+    "sha256": "178a560fdfbdbf30e86e178562ba85c696a36f09dcdfcd617849590fe3b96054"
+  },
+  {
+    "file": "relaxed/2b_relaxed_blush.png",
+    "dimensions": [
+      945,
+      1680
+    ],
+    "rgba": true,
+    "alpha_preserved": true,
+    "unchanged_outside_face": true,
+    "changed_face_pixels": 5942,
+    "sha256": "55f61fac5bbe5a3c91131ad27f0afd3df020cd261f971b20b6ee3801829348fb"
+  }
+]

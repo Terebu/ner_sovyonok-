@@ -1,0 +1,390 @@
+{
+  "sprites": [
+    {
+      "file": "idle/9s_idle_neutral.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10303,
+      "sha256": "7643b436b4377ab806fdc0e0442b2795b260ffc7916ca2c833154b7a33e639fc"
+    },
+    {
+      "file": "idle/9s_idle_happy.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10318,
+      "sha256": "2d3af1e9d9d558b4bab51f064f8d73852f6688d4b648edaca72f1f06ddf8372a"
+    },
+    {
+      "file": "idle/9s_idle_embarrassed.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10328,
+      "sha256": "610f8625dde3b2fbbd0e7127a300afda5b6bd366a232cc9871fc033832aa5770"
+    },
+    {
+      "file": "idle/9s_idle_thoughtful.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10328,
+      "sha256": "c12f8f78f2a4146deee681e403301fb3fbdc4895ff08409f08bf1716d0403d22"
+    },
+    {
+      "file": "idle/9s_idle_surprised.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10314,
+      "sha256": "d5a4e27d762d9e5d3d2c7a1600cd8681a8aab9204ac196c0f10b92b9684f0b63"
+    },
+    {
+      "file": "idle/9s_idle_worried.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10317,
+      "sha256": "2855f02f499c154611c8956d89a72a7746bde52b501ff9e0adbd6da57fa30acf"
+    },
+    {
+      "file": "idle/9s_idle_gentle_smile.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10321,
+      "sha256": "ddf9a6218fd553b766a97f07c5e5a079c88bce15d460203e8a33d5cbe78739fc"
+    },
+    {
+      "file": "thinking/9s_thinking_neutral.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10781,
+      "sha256": "997eb70b5388d7a744020ba9dd0928230f89fa0dd1a8f337a3eff6caefd397a4"
+    },
+    {
+      "file": "thinking/9s_thinking_happy.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10790,
+      "sha256": "979ae7cb8636f086f4713f640a6eb70e7568346d2ee9d811931bf426a1b5773d"
+    },
+    {
+      "file": "thinking/9s_thinking_embarrassed.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10790,
+      "sha256": "14f9615dd931ba6170e4c487743b180b9f2cbdbbc32987ed706172c52778fbac"
+    },
+    {
+      "file": "thinking/9s_thinking_thoughtful.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10784,
+      "sha256": "8e978eca93f774a325e71a5c94e33c56a37ec4e0c3551a17db7557f3e6f21d76"
+    },
+    {
+      "file": "thinking/9s_thinking_surprised.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10798,
+      "sha256": "dfbfb2fb02e59d4e0da9a293162c843ebb502ee71826bd7d8c4434a1f670926c"
+    },
+    {
+      "file": "thinking/9s_thinking_worried.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10785,
+      "sha256": "199433beaecf01e8378383f38db25b298132d7d8901af2840ea538d28d2bbe73"
+    },
+    {
+      "file": "thinking/9s_thinking_gentle_smile.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10785,
+      "sha256": "90311e6498e4ac0db2eeab16406c88195fcfa204891e5d821e4c71c3a7f05103"
+    },
+    {
+      "file": "shy/9s_shy_neutral.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10623,
+      "sha256": "1a7747956bec25dffa5c007ad54d11db34aee9ffa05f4e4e589750d606eb5096"
+    },
+    {
+      "file": "shy/9s_shy_happy.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10627,
+      "sha256": "c75905104e1427193d794378daa20683db7597ab5d06d63f563282930ba9f5eb"
+    },
+    {
+      "file": "shy/9s_shy_embarrassed.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10629,
+      "sha256": "38a6f36a90c417cf20830682f9c5a031a16e1c8a3006ebf3b96477faffdad645"
+    },
+    {
+      "file": "shy/9s_shy_thoughtful.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10625,
+      "sha256": "4ca007a56eb7919f43185b7bf86bc55017bd2ebecbd40c497fd84ffce20228df"
+    },
+    {
+      "file": "shy/9s_shy_surprised.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10623,
+      "sha256": "b160dcaae9ef830a71491cb56a6502a4d107c2f5e289c05ac44cd4fe87bd4608"
+    },
+    {
+      "file": "shy/9s_shy_worried.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10624,
+      "sha256": "64e113e4d5ee805716635d023eb5093df8abdcd2ae2aed96ae497e735af9f594"
+    },
+    {
+      "file": "shy/9s_shy_gentle_smile.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10628,
+      "sha256": "ccb974e2cf28d0353111926e77ca7d824b089cb7a008c62e6eee439a6f64a8ad"
+    },
+    {
+      "file": "reading/9s_reading_neutral.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10593,
+      "sha256": "202de4ad3dd629c3a26a7c994e99257ba76c4bf77b7e3cc6acca1c991a66278a"
+    },
+    {
+      "file": "reading/9s_reading_happy.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10603,
+      "sha256": "8ee08009c255c5c850a17958818c42c3ccdb044dc754c194d169ad1631aafd96"
+    },
+    {
+      "file": "reading/9s_reading_embarrassed.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10607,
+      "sha256": "cf5b1cf0b39263c385145262ada6bf970d5570cba8858b8f59935832f439c137"
+    },
+    {
+      "file": "reading/9s_reading_thoughtful.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10607,
+      "sha256": "654567a6acc95e819e6b715b8b78c221ad076097498b7887821a048558f69e92"
+    },
+    {
+      "file": "reading/9s_reading_surprised.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10607,
+      "sha256": "8544715e9b8fdf6fb0ce29ec7d1efd6c285ae8343c48bd06ce87f1dff62642d8"
+    },
+    {
+      "file": "reading/9s_reading_worried.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10601,
+      "sha256": "edbe578aa78499636b9d04f51d6af31da2a2193cbe8519dff7e2e5b065906ed8"
+    },
+    {
+      "file": "reading/9s_reading_gentle_smile.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 10603,
+      "sha256": "b9ecfded94b1bec3decd13cc9e724d117b2454512e89022ef8e606349310f6a7"
+    }
+  ],
+  "source_cleanup": [
+    {
+      "pose": "idle",
+      "removed_alpha_pixels": 18613,
+      "remaining_opaque_pixels": 379424
+    },
+    {
+      "pose": "thinking",
+      "removed_alpha_pixels": 13426,
+      "remaining_opaque_pixels": 398378
+    },
+    {
+      "pose": "shy",
+      "removed_alpha_pixels": 8535,
+      "remaining_opaque_pixels": 358911
+    },
+    {
+      "pose": "reading",
+      "removed_alpha_pixels": 13222,
+      "remaining_opaque_pixels": 362467
+    }
+  ]
+}

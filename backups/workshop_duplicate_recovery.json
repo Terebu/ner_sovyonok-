@@ -1,0 +1,6 @@
+{
+  "reason": "Duplicate Chuzhaya Smena scripts and asset marker in local mod and Workshop; preserve newer local development copy.",
+  "original_path": "D:\\stean\\steamapps\\workshop\\content\\331470\\3822308228",
+  "backup_path": "D:\\stean\\steamapps\\common\\Everlasting Summer\\disabled_mods\\workshop_3822308228_20261119_150703",
+  "restore": "Move backup_path to original_path after disabling the other installed copy."
+}

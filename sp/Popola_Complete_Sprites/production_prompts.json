@@ -1,0 +1,156 @@
+{
+  "generation_method": "Built-in image generation edits; source-preserving masked face compositing and deterministic alpha cleanup; no CLI/API generation",
+  "source_mapping": [
+    {
+      "pose": "thoughtful",
+      "source_file": "Изображение ChatGPT 4 нояб. 2026 г., 21_47_13-3(1).png",
+      "source_sha256": "3a9d9a673cc0f864309ea2f6ebe8b55199707e25a74cce75163fd4474431e6d7",
+      "facial_edit_bounds": [
+        423,
+        169,
+        528,
+        262
+      ]
+    },
+    {
+      "pose": "reserved",
+      "source_file": "Изображение ChatGPT 4 нояб. 2026 г., 21_47_10-1(1).png",
+      "source_sha256": "28ca5d5ead272d4da2239145e678c828333696bfb1e2665c555a608b589f2bb8",
+      "facial_edit_bounds": [
+        426,
+        177,
+        528,
+        257
+      ]
+    },
+    {
+      "pose": "idle",
+      "source_file": "Изображение ChatGPT 4 нояб. 2026 г., 21_47_11-2(1).png",
+      "source_sha256": "e44c105d28d6296a6609a986eaf1e3bd7adc42ad053a59b6f842a9787cac0c15",
+      "facial_edit_bounds": [
+        417,
+        173,
+        523,
+        254
+      ]
+    }
+  ],
+  "base_prompt": "Use case: precise-object-edit. Asset: ONE complete full-body transparent Ren'Py visual novel sprite. Edit the attached full-body Popola sprite by drawing a complete mature feminine anime face ONLY inside its existing blank facial skin. Preserve every other part exactly: source 941x1672 framing and scale, long straight deep crimson hair, thick horizontal blunt bangs, white flower with yellow center at viewer LEFT temple, original head angle and jaw, white pioneer shirt, red neckerchief, badge, sleeve patch, skirt, belt, white socks, loafers, ALL limbs and hands and their positions. Adult Popola from NieR adapted to Everlasting Summer, calm intelligent caring reserved personality. Refined moderately sized anime eyes with consistently natural emerald GREEN irises, delicate upper eyelashes, small fine nose and natural lips; clean fine line art and soft cel shading matched to the source. Place BOTH eyes wholly inside visible skin BELOW the unchanged bangs, eye centers around source (450,205) and (505,207); nose around (478,232), mouth (478,248). Brows can be naturally partly hidden by bangs. DO NOT shorten or raise bangs, draw on hair, change facial shape, move chin hand, or redesign body. One whole character from head to shoes, fully visible on genuinely transparent RGBA background. No text, sheets, detached face or extras. ",
+  "variant_template": "Edit the attached already-completed Popola sprite. Change ONLY its facial expression inside the existing facial skin. Keep the exact same facial identity, eye geometry, GREEN iris color, eyelashes, nose, jaw, head angle, hair and bangs. Preserve all pixels outside face, complete original body pose, hands, clothing, flower and transparent fullbody canvas. Both eyes fit BELOW unchanged fringe, brows may be partly hidden. Mature restrained gentle Popola, same fine anime lineart and shading. Output ONE complete fullbody RGBA transparent sprite, no text or sheet. Expression: ",
+  "emotion_instructions": {
+    "neutral": "NEUTRAL: calm observant OPEN green eyes, relaxed brows, naturally closed neutral mouth, soft attentive gaze, kind and composed.",
+    "gentle_smile": "GENTLE SMILE: relaxed OPEN green eyes, softened brows, very small closed-mouth warm smile, affectionate sincere gaze. Quiet happiness; no broad grin and no blush.",
+    "worried": "WORRIED: OPEN green eyes showing empathetic concern; inner brows raised toward center, slightly tense lids, mouth subtly downturned or very gently parted. Concern for someone's wellbeing, not anger, crying or confusion.",
+    "embarrassed": "EMBARRASSED: OPEN green eyes glancing slightly aside, uncertain brows, hesitant small closed-mouth smile, distinct but soft pink blush on BOTH cheeks. Reserved adult trying to conceal flustered affection; never childish.",
+    "annoyed": "ANNOYED: OPEN green eyes subtly narrowed in disapproval, brows lowered and angled slightly inward, lips firmly pressed in a thin line. Controlled restrained irritation at irresponsible behavior, never rage or worried arched brows.",
+    "thoughtful": "THOUGHTFUL: OPEN green eyes with a subtly distant analytical gaze to the side, one brow very slightly lower, focused relaxed lids, tiny subtly pursed closed lips. Quiet intelligent concentration, without sad worried upward brows or anger.",
+    "laughing": "LAUGHING: warm gentle reserved laugh, cheeks lifted, green eyes narrowed to smiling half-open crescents with visible GREEN irises, relaxed brows, small naturally OPEN laughing mouth. Clearly open mouth, softer than a broad laughing shout, no tears."
+  },
+  "per_sprite_prompts": [
+    {
+      "pose": "thoughtful",
+      "emotion": "neutral",
+      "prompt": "Use case: precise-object-edit. Asset: ONE complete full-body transparent Ren'Py visual novel sprite. Edit the attached full-body Popola sprite by drawing a complete mature feminine anime face ONLY inside its existing blank facial skin. Preserve every other part exactly: source 941x1672 framing and scale, long straight deep crimson hair, thick horizontal blunt bangs, white flower with yellow center at viewer LEFT temple, original head angle and jaw, white pioneer shirt, red neckerchief, badge, sleeve patch, skirt, belt, white socks, loafers, ALL limbs and hands and their positions. Adult Popola from NieR adapted to Everlasting Summer, calm intelligent caring reserved personality. Refined moderately sized anime eyes with consistently natural emerald GREEN irises, delicate upper eyelashes, small fine nose and natural lips; clean fine line art and soft cel shading matched to the source. Place BOTH eyes wholly inside visible skin BELOW the unchanged bangs, eye centers around source (450,205) and (505,207); nose around (478,232), mouth (478,248). Brows can be naturally partly hidden by bangs. DO NOT shorten or raise bangs, draw on hair, change facial shape, move chin hand, or redesign body. One whole character from head to shoes, fully visible on genuinely transparent RGBA background. No text, sheets, detached face or extras. NEUTRAL: calm observant OPEN green eyes, relaxed brows, naturally closed neutral mouth, soft attentive gaze, kind and composed."
+    },
+    {
+      "pose": "reserved",
+      "emotion": "neutral",
+      "prompt": "Use case: precise-object-edit. Asset: ONE complete full-body transparent Ren'Py visual novel sprite. Edit the attached full-body Popola sprite by drawing a complete mature feminine anime face ONLY inside its existing blank facial skin. Preserve every other part exactly: source 941x1672 framing and scale, long straight deep crimson hair, thick horizontal blunt bangs, white flower with yellow center at viewer LEFT temple, original head angle and jaw, white pioneer shirt, red neckerchief, badge, sleeve patch, skirt, belt, white socks, loafers, ALL limbs and hands and their positions. Adult Popola from NieR adapted to Everlasting Summer, calm intelligent caring reserved personality. Refined moderately sized anime eyes with consistently natural emerald GREEN irises, delicate upper eyelashes, small fine nose and natural lips; clean fine line art and soft cel shading matched to the source. Place BOTH eyes wholly inside visible skin BELOW the unchanged bangs, eye centers around source (450,205) and (505,207); nose around (478,232), mouth (478,248). Brows can be naturally partly hidden by bangs. DO NOT shorten or raise bangs, draw on hair, change facial shape, move chin hand, or redesign body. One whole character from head to shoes, fully visible on genuinely transparent RGBA background. No text, sheets, detached face or extras. Image 1 is the authoritative EDIT TARGET defining pose. Image 2 is facial identity reference ONLY; copy its refined face design, not its thoughtful hand pose. KEEP IMAGE 1 pose. NEUTRAL: calm observant OPEN green eyes, relaxed brows, naturally closed neutral mouth, soft attentive gaze, kind and composed."
+    },
+    {
+      "pose": "thoughtful",
+      "emotion": "worried",
+      "prompt": "Edit the attached already-completed Popola sprite. Change ONLY its facial expression inside the existing facial skin. Keep the exact same facial identity, eye geometry, GREEN iris color, eyelashes, nose, jaw, head angle, hair and bangs. Preserve all pixels outside face, complete original body pose, hands, clothing, flower and transparent fullbody canvas. Both eyes fit BELOW unchanged fringe, brows may be partly hidden. Mature restrained gentle Popola, same fine anime lineart and shading. Output ONE complete fullbody RGBA transparent sprite, no text or sheet. Expression: WORRIED: OPEN green eyes showing empathetic concern; inner brows raised toward center, slightly tense lids, mouth subtly downturned or very gently parted. Concern for someone's wellbeing, not anger, crying or confusion."
+    },
+    {
+      "pose": "idle",
+      "emotion": "neutral",
+      "prompt": "Use case: precise-object-edit. Asset: ONE complete full-body transparent Ren'Py visual novel sprite. Edit the attached full-body Popola sprite by drawing a complete mature feminine anime face ONLY inside its existing blank facial skin. Preserve every other part exactly: source 941x1672 framing and scale, long straight deep crimson hair, thick horizontal blunt bangs, white flower with yellow center at viewer LEFT temple, original head angle and jaw, white pioneer shirt, red neckerchief, badge, sleeve patch, skirt, belt, white socks, loafers, ALL limbs and hands and their positions. Adult Popola from NieR adapted to Everlasting Summer, calm intelligent caring reserved personality. Refined moderately sized anime eyes with consistently natural emerald GREEN irises, delicate upper eyelashes, small fine nose and natural lips; clean fine line art and soft cel shading matched to the source. Place BOTH eyes wholly inside visible skin BELOW the unchanged bangs, eye centers around source (450,205) and (505,207); nose around (478,232), mouth (478,248). Brows can be naturally partly hidden by bangs. DO NOT shorten or raise bangs, draw on hair, change facial shape, move chin hand, or redesign body. One whole character from head to shoes, fully visible on genuinely transparent RGBA background. No text, sheets, detached face or extras. Image 1 is the authoritative EDIT TARGET defining pose. Image 2 is facial identity reference ONLY; copy its refined face design, not its thoughtful hand pose. KEEP IMAGE 1 pose. NEUTRAL: calm observant OPEN green eyes, relaxed brows, naturally closed neutral mouth, soft attentive gaze, kind and composed."
+    },
+    {
+      "pose": "thoughtful",
+      "emotion": "gentle_smile",
+      "prompt": "Edit the attached already-completed Popola sprite. Change ONLY its facial expression inside the existing facial skin. Keep the exact same facial identity, eye geometry, GREEN iris color, eyelashes, nose, jaw, head angle, hair and bangs. Preserve all pixels outside face, complete original body pose, hands, clothing, flower and transparent fullbody canvas. Both eyes fit BELOW unchanged fringe, brows may be partly hidden. Mature restrained gentle Popola, same fine anime lineart and shading. Output ONE complete fullbody RGBA transparent sprite, no text or sheet. Expression: GENTLE SMILE: relaxed OPEN green eyes, softened brows, very small closed-mouth warm smile, affectionate sincere gaze. Quiet happiness; no broad grin and no blush."
+    },
+    {
+      "pose": "thoughtful",
+      "emotion": "annoyed",
+      "prompt": "Edit the attached already-completed Popola sprite. Change ONLY its facial expression inside the existing facial skin. Keep the exact same facial identity, eye geometry, GREEN iris color, eyelashes, nose, jaw, head angle, hair and bangs. Preserve all pixels outside face, complete original body pose, hands, clothing, flower and transparent fullbody canvas. Both eyes fit BELOW unchanged fringe, brows may be partly hidden. Mature restrained gentle Popola, same fine anime lineart and shading. Output ONE complete fullbody RGBA transparent sprite, no text or sheet. Expression: ANNOYED: OPEN green eyes subtly narrowed in disapproval, brows lowered and angled slightly inward, lips firmly pressed in a thin line. Controlled restrained irritation at irresponsible behavior, never rage or worried arched brows."
+    },
+    {
+      "pose": "thoughtful",
+      "emotion": "embarrassed",
+      "prompt": "Edit the attached already-completed Popola sprite. Change ONLY its facial expression inside the existing facial skin. Keep the exact same facial identity, eye geometry, GREEN iris color, eyelashes, nose, jaw, head angle, hair and bangs. Preserve all pixels outside face, complete original body pose, hands, clothing, flower and transparent fullbody canvas. Both eyes fit BELOW unchanged fringe, brows may be partly hidden. Mature restrained gentle Popola, same fine anime lineart and shading. Output ONE complete fullbody RGBA transparent sprite, no text or sheet. Expression: EMBARRASSED: OPEN green eyes glancing slightly aside, uncertain brows, hesitant small closed-mouth smile, distinct but soft pink blush on BOTH cheeks. Reserved adult trying to conceal flustered affection; never childish."
+    },
+    {
+      "pose": "thoughtful",
+      "emotion": "laughing",
+      "prompt": "Edit the attached already-completed Popola sprite. Change ONLY its facial expression inside the existing facial skin. Keep the exact same facial identity, eye geometry, GREEN iris color, eyelashes, nose, jaw, head angle, hair and bangs. Preserve all pixels outside face, complete original body pose, hands, clothing, flower and transparent fullbody canvas. Both eyes fit BELOW unchanged fringe, brows may be partly hidden. Mature restrained gentle Popola, same fine anime lineart and shading. Output ONE complete fullbody RGBA transparent sprite, no text or sheet. Expression: LAUGHING: warm gentle reserved laugh, cheeks lifted, green eyes narrowed to smiling half-open crescents with visible GREEN irises, relaxed brows, small naturally OPEN laughing mouth. Clearly open mouth, softer than a broad laughing shout, no tears."
+    },
+    {
+      "pose": "reserved",
+      "emotion": "embarrassed",
+      "prompt": "Edit the attached already-completed Popola sprite. Change ONLY its facial expression inside the existing facial skin. Keep the exact same facial identity, eye geometry, GREEN iris color, eyelashes, nose, jaw, head angle, hair and bangs. Preserve all pixels outside face, complete original body pose, hands, clothing, flower and transparent fullbody canvas. Both eyes fit BELOW unchanged fringe, brows may be partly hidden. Mature restrained gentle Popola, same fine anime lineart and shading. Output ONE complete fullbody RGBA transparent sprite, no text or sheet. Expression: EMBARRASSED: OPEN green eyes glancing slightly aside, uncertain brows, hesitant small closed-mouth smile, distinct but soft pink blush on BOTH cheeks. Reserved adult trying to conceal flustered affection; never childish. Keep all visible eyebrow marks below the fringe; no strokes on the red hair."
+    },
+    {
+      "pose": "reserved",
+      "emotion": "gentle_smile",
+      "prompt": "Edit the attached already-completed Popola sprite. Change ONLY its facial expression inside the existing facial skin. Keep the exact same facial identity, eye geometry, GREEN iris color, eyelashes, nose, jaw, head angle, hair and bangs. Preserve all pixels outside face, complete original body pose, hands, clothing, flower and transparent fullbody canvas. Both eyes fit BELOW unchanged fringe, brows may be partly hidden. Mature restrained gentle Popola, same fine anime lineart and shading. Output ONE complete fullbody RGBA transparent sprite, no text or sheet. Expression: GENTLE SMILE: relaxed OPEN green eyes, softened brows, very small closed-mouth warm smile, affectionate sincere gaze. Quiet happiness; no broad grin and no blush. Keep all visible eyebrow marks below the fringe; no strokes on the red hair."
+    },
+    {
+      "pose": "reserved",
+      "emotion": "worried",
+      "prompt": "Edit the attached already-completed Popola sprite. Change ONLY its facial expression inside the existing facial skin. Keep the exact same facial identity, eye geometry, GREEN iris color, eyelashes, nose, jaw, head angle, hair and bangs. Preserve all pixels outside face, complete original body pose, hands, clothing, flower and transparent fullbody canvas. Both eyes fit BELOW unchanged fringe, brows may be partly hidden. Mature restrained gentle Popola, same fine anime lineart and shading. Output ONE complete fullbody RGBA transparent sprite, no text or sheet. Expression: WORRIED: OPEN green eyes showing empathetic concern; inner brows raised toward center, slightly tense lids, mouth subtly downturned or very gently parted. Concern for someone's wellbeing, not anger, crying or confusion. Keep all visible eyebrow marks below the fringe; no strokes on the red hair."
+    },
+    {
+      "pose": "reserved",
+      "emotion": "annoyed",
+      "prompt": "Edit the attached already-completed Popola sprite. Change ONLY its facial expression inside the existing facial skin. Keep the exact same facial identity, eye geometry, GREEN iris color, eyelashes, nose, jaw, head angle, hair and bangs. Preserve all pixels outside face, complete original body pose, hands, clothing, flower and transparent fullbody canvas. Both eyes fit BELOW unchanged fringe, brows may be partly hidden. Mature restrained gentle Popola, same fine anime lineart and shading. Output ONE complete fullbody RGBA transparent sprite, no text or sheet. Expression: ANNOYED: OPEN green eyes subtly narrowed in disapproval, brows lowered and angled slightly inward, lips firmly pressed in a thin line. Controlled restrained irritation at irresponsible behavior, never rage or worried arched brows. Keep all visible eyebrow marks below the fringe; no strokes on the red hair."
+    },
+    {
+      "pose": "reserved",
+      "emotion": "thoughtful",
+      "prompt": "Edit the attached already-completed Popola sprite. Change ONLY its facial expression inside the existing facial skin. Keep the exact same facial identity, eye geometry, GREEN iris color, eyelashes, nose, jaw, head angle, hair and bangs. Preserve all pixels outside face, complete original body pose, hands, clothing, flower and transparent fullbody canvas. Both eyes fit BELOW unchanged fringe, brows may be partly hidden. Mature restrained gentle Popola, same fine anime lineart and shading. Output ONE complete fullbody RGBA transparent sprite, no text or sheet. Expression: THOUGHTFUL: OPEN green eyes with a subtly distant analytical gaze to the side, one brow very slightly lower, focused relaxed lids, tiny subtly pursed closed lips. Quiet intelligent concentration, without sad worried upward brows or anger. Gaze distinctly to viewer LEFT with pupils shifted slightly sideways, lips subtly pursed; face angle and body unchanged."
+    },
+    {
+      "pose": "idle",
+      "emotion": "gentle_smile",
+      "prompt": "Edit the attached already-completed Popola sprite. Change ONLY its facial expression inside the existing facial skin. Keep the exact same facial identity, eye geometry, GREEN iris color, eyelashes, nose, jaw, head angle, hair and bangs. Preserve all pixels outside face, complete original body pose, hands, clothing, flower and transparent fullbody canvas. Both eyes fit BELOW unchanged fringe, brows may be partly hidden. Mature restrained gentle Popola, same fine anime lineart and shading. Output ONE complete fullbody RGBA transparent sprite, no text or sheet. Expression: GENTLE SMILE: relaxed OPEN green eyes, softened brows, very small closed-mouth warm smile, affectionate sincere gaze. Quiet happiness; no broad grin and no blush."
+    },
+    {
+      "pose": "idle",
+      "emotion": "worried",
+      "prompt": "Edit the attached already-completed Popola sprite. Change ONLY its facial expression inside the existing facial skin. Keep the exact same facial identity, eye geometry, GREEN iris color, eyelashes, nose, jaw, head angle, hair and bangs. Preserve all pixels outside face, complete original body pose, hands, clothing, flower and transparent fullbody canvas. Both eyes fit BELOW unchanged fringe, brows may be partly hidden. Mature restrained gentle Popola, same fine anime lineart and shading. Output ONE complete fullbody RGBA transparent sprite, no text or sheet. Expression: WORRIED: OPEN green eyes showing empathetic concern; inner brows raised toward center, slightly tense lids, mouth subtly downturned or very gently parted. Concern for someone's wellbeing, not anger, crying or confusion."
+    },
+    {
+      "pose": "reserved",
+      "emotion": "laughing",
+      "prompt": "Edit the attached already-completed Popola sprite. Change ONLY its facial expression inside the existing facial skin. Keep the exact same facial identity, eye geometry, GREEN iris color, eyelashes, nose, jaw, head angle, hair and bangs. Preserve all pixels outside face, complete original body pose, hands, clothing, flower and transparent fullbody canvas. Both eyes fit BELOW unchanged fringe, brows may be partly hidden. Mature restrained gentle Popola, same fine anime lineart and shading. Output ONE complete fullbody RGBA transparent sprite, no text or sheet. Expression: LAUGHING: warm gentle reserved laugh, cheeks lifted, green eyes narrowed to smiling half-open crescents with visible GREEN irises, relaxed brows, small naturally OPEN laughing mouth. Clearly open mouth, softer than a broad laughing shout, no tears."
+    },
+    {
+      "pose": "idle",
+      "emotion": "embarrassed",
+      "prompt": "Edit the attached already-completed Popola sprite. Change ONLY its facial expression inside the existing facial skin. Keep the exact same facial identity, eye geometry, GREEN iris color, eyelashes, nose, jaw, head angle, hair and bangs. Preserve all pixels outside face, complete original body pose, hands, clothing, flower and transparent fullbody canvas. Both eyes fit BELOW unchanged fringe, brows may be partly hidden. Mature restrained gentle Popola, same fine anime lineart and shading. Output ONE complete fullbody RGBA transparent sprite, no text or sheet. Expression: EMBARRASSED: OPEN green eyes glancing slightly aside, uncertain brows, hesitant small closed-mouth smile, distinct but soft pink blush on BOTH cheeks. Reserved adult trying to conceal flustered affection; never childish."
+    },
+    {
+      "pose": "idle",
+      "emotion": "annoyed",
+      "prompt": "Edit the attached already-completed Popola sprite. Change ONLY its facial expression inside the existing facial skin. Keep the exact same facial identity, eye geometry, GREEN iris color, eyelashes, nose, jaw, head angle, hair and bangs. Preserve all pixels outside face, complete original body pose, hands, clothing, flower and transparent fullbody canvas. Both eyes fit BELOW unchanged fringe, brows may be partly hidden. Mature restrained gentle Popola, same fine anime lineart and shading. Output ONE complete fullbody RGBA transparent sprite, no text or sheet. Expression: ANNOYED: OPEN green eyes subtly narrowed in disapproval, brows lowered and angled slightly inward, lips firmly pressed in a thin line. Controlled restrained irritation at irresponsible behavior, never rage or worried arched brows."
+    },
+    {
+      "pose": "idle",
+      "emotion": "laughing",
+      "prompt": "Edit the attached already-completed Popola sprite. Change ONLY its facial expression inside the existing facial skin. Keep the exact same facial identity, eye geometry, GREEN iris color, eyelashes, nose, jaw, head angle, hair and bangs. Preserve all pixels outside face, complete original body pose, hands, clothing, flower and transparent fullbody canvas. Both eyes fit BELOW unchanged fringe, brows may be partly hidden. Mature restrained gentle Popola, same fine anime lineart and shading. Output ONE complete fullbody RGBA transparent sprite, no text or sheet. Expression: LAUGHING: warm gentle reserved laugh, cheeks lifted, green eyes narrowed to smiling half-open crescents with visible GREEN irises, relaxed brows, small naturally OPEN laughing mouth. Clearly open mouth, softer than a broad laughing shout, no tears."
+    },
+    {
+      "pose": "idle",
+      "emotion": "thoughtful",
+      "prompt": "Edit the attached already-completed Popola sprite. Change ONLY its facial expression inside the existing facial skin. Keep the exact same facial identity, eye geometry, GREEN iris color, eyelashes, nose, jaw, head angle, hair and bangs. Preserve all pixels outside face, complete original body pose, hands, clothing, flower and transparent fullbody canvas. Both eyes fit BELOW unchanged fringe, brows may be partly hidden. Mature restrained gentle Popola, same fine anime lineart and shading. Output ONE complete fullbody RGBA transparent sprite, no text or sheet. Expression: THOUGHTFUL: OPEN green eyes with a subtly distant analytical gaze to the side, one brow very slightly lower, focused relaxed lids, tiny subtly pursed closed lips. Quiet intelligent concentration, without sad worried upward brows or anger. Gaze distinctly to viewer LEFT with pupils shifted slightly sideways, lips subtly pursed; face angle and body unchanged."
+    },
+    {
+      "pose": "thoughtful",
+      "emotion": "thoughtful",
+      "prompt": "Edit the attached already-completed Popola sprite. Change ONLY its facial expression inside the existing facial skin. Keep the exact same facial identity, eye geometry, GREEN iris color, eyelashes, nose, jaw, head angle, hair and bangs. Preserve all pixels outside face, complete original body pose, hands, clothing, flower and transparent fullbody canvas. Both eyes fit BELOW unchanged fringe, brows may be partly hidden. Mature restrained gentle Popola, same fine anime lineart and shading. Output ONE complete fullbody RGBA transparent sprite, no text or sheet. Expression: THOUGHTFUL: OPEN green eyes with a subtly distant analytical gaze to the side, one brow very slightly lower, focused relaxed lids, tiny subtly pursed closed lips. Quiet intelligent concentration, without sad worried upward brows or anger. Make the thoughtful expression clearly different from neutral: both pupils gaze distinctly toward viewer LEFT, mouth has tiny softly pursed lips, calm analytical concentration. Preserve original chin hand, face orientation, eye size, hair, body, and original blank-skin boundaries. Avoid anxious brows or angry glare."
+    }
+  ]
+}

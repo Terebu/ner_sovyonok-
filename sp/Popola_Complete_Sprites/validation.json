@@ -1,0 +1,543 @@
+{
+  "sprites": [
+    {
+      "file": "thoughtful/popola_thoughtful_neutral.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 6119,
+      "face_alignment": {
+        "already_aligned": true
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 260,
+      "sha256": "6258820e69c4befc4c1f926a7eb56389cd1348c0c7b1c6caaaf36d9715d29aee"
+    },
+    {
+      "file": "thoughtful/popola_thoughtful_gentle_smile.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 6340,
+      "face_alignment": {
+        "hair_registration": [
+          1.0043467242794322,
+          0,
+          -2.1657444404247252,
+          0,
+          1.0001995742718588,
+          -0.21994928988050783
+        ],
+        "match_error": 0.0007814843627001405
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 257,
+      "sha256": "f40dfa358dad5a014a2821dbdd6279e014cc504750a35aedc0387ae70e7a8742"
+    },
+    {
+      "file": "thoughtful/popola_thoughtful_worried.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 6345,
+      "face_alignment": {
+        "hair_registration": [
+          1.0016112403872492,
+          0,
+          -0.6767095063682006,
+          0,
+          1.0037416726836477,
+          -0.4024875309460481
+        ],
+        "match_error": 0.0013704276013524995
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 235,
+      "sha256": "90cd2977b04f1914aee59b6388289f1f68019e114c4247be3d6674ecbecf1383"
+    },
+    {
+      "file": "thoughtful/popola_thoughtful_embarrassed.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 6315,
+      "face_alignment": {
+        "hair_registration": [
+          1.003417668036013,
+          0,
+          -1.648172812810831,
+          0,
+          1.0003569650275579,
+          -0.09638068429765453
+        ],
+        "match_error": 0.0009217300123738216
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 241,
+      "sha256": "10c64f2a98f2cc54367fd9061d46440c32d6f8d6b595b13cfd49d0776b3389c5"
+    },
+    {
+      "file": "thoughtful/popola_thoughtful_annoyed.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 6334,
+      "face_alignment": {
+        "hair_registration": [
+          1.0029469564207287,
+          0,
+          -1.4085797315861017,
+          0,
+          1.0007754450636261,
+          -0.20937050084409992
+        ],
+        "match_error": 0.0008027786222010873
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 227,
+      "sha256": "359d96600e42ce90c90e2d49c1f1367393e46043fecb874504ba0530457a6d58"
+    },
+    {
+      "file": "thoughtful/popola_thoughtful_thoughtful.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 6344,
+      "face_alignment": {
+        "hair_registration": [
+          1.0043461708743673,
+          0,
+          -2.217970695488354,
+          0,
+          1.000815075289053,
+          -0.22251541262242971
+        ],
+        "match_error": 0.0007076229898842611
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 217,
+      "sha256": "b62d731825ff1af9366a51849a551b0582e1d99a064cbb285e6796b2a628b8d4"
+    },
+    {
+      "file": "thoughtful/popola_thoughtful_laughing.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 6351,
+      "face_alignment": {
+        "hair_registration": [
+          1.00257272606003,
+          0,
+          -1.2436764810983367,
+          0,
+          0.9997961878810039,
+          -0.21475726553355157
+        ],
+        "match_error": 0.001017191308723224
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 130,
+      "sha256": "718c4ac489b449c34dceb0694a0b9de26606ec5bea7d9f2aa1e979e54373cbc7"
+    },
+    {
+      "file": "reserved/popola_reserved_neutral.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 5802,
+      "face_alignment": {
+        "already_aligned": true
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 263,
+      "sha256": "4d68b6e0775f7a96c302706838a6d511d1e442f8638dba5b7faa56b23f5b5a4b"
+    },
+    {
+      "file": "reserved/popola_reserved_gentle_smile.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 5889,
+      "face_alignment": {
+        "hair_registration": [
+          1.0021027193842604,
+          0,
+          -0.9502418553640843,
+          0,
+          0.9995196522449905,
+          -0.97693870214474
+        ],
+        "match_error": 0.0008687042024262392
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 241,
+      "sha256": "ab52f47ab1413093ac23a48b83a6cfb97dd462028bcb43d1d14ca10a8aaf4677"
+    },
+    {
+      "file": "reserved/popola_reserved_worried.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 5889,
+      "face_alignment": {
+        "hair_registration": [
+          1.0029627531429663,
+          0,
+          -1.3065729007254563,
+          0,
+          0.9982309420052246,
+          -0.3814176322282611
+        ],
+        "match_error": 0.0013847738805814313
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 255,
+      "sha256": "2f95f2c06f2602261ae2456777c200b814d7da2281f27daf6025aef2abcce054"
+    },
+    {
+      "file": "reserved/popola_reserved_embarrassed.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 5886,
+      "face_alignment": {
+        "hair_registration": [
+          1.0026878879365166,
+          0,
+          -1.032147701478734,
+          0,
+          0.9969701916663501,
+          -0.4974926883872467
+        ],
+        "match_error": 0.0010946003234203442
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 170,
+      "sha256": "f1fb9dc57af0763470dafeaf4fa4fd14aea3c25ab21fcc30927243b3333dcd7c"
+    },
+    {
+      "file": "reserved/popola_reserved_annoyed.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 5891,
+      "face_alignment": {
+        "hair_registration": [
+          1.0037712835912793,
+          0,
+          -1.4934276894710456,
+          0,
+          0.9997522007832655,
+          -0.11784741049288547
+        ],
+        "match_error": 0.0006583127439896562
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 203,
+      "sha256": "b2539e49b77f035fae4a68f64fdc7145c43fa27c56d073943d2b092ecb9808c3"
+    },
+    {
+      "file": "reserved/popola_reserved_thoughtful.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 5891,
+      "face_alignment": {
+        "hair_registration": [
+          1.0040928340611994,
+          0,
+          -1.9704788474553587,
+          0,
+          1.003624338270099,
+          -0.6533502993358914
+        ],
+        "match_error": 0.0007495740929064797
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 174,
+      "sha256": "b1b07e87ab01f25b8470e112bb1a1d4c5aca9e2220610832ff7286954bc78bfe"
+    },
+    {
+      "file": "reserved/popola_reserved_laughing.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 5890,
+      "face_alignment": {
+        "hair_registration": [
+          1.0043743226261372,
+          0,
+          -2.0528074503339244,
+          0,
+          1.0009917149064633,
+          -0.6769599863936765
+        ],
+        "match_error": 0.0008154763116798537
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 131,
+      "sha256": "d22996609077f872b4bb6eff4d9f9e3bb8317911592219ff1178250db82b604c"
+    },
+    {
+      "file": "idle/popola_idle_neutral.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 6223,
+      "face_alignment": {
+        "already_aligned": true
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 270,
+      "sha256": "0a3ac89b6904cf297a63d615df364ac17cf57372945b1e93b5c34224329bf5ef"
+    },
+    {
+      "file": "idle/popola_idle_gentle_smile.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 6305,
+      "face_alignment": {
+        "hair_registration": [
+          1.0004336214680245,
+          0,
+          -0.2710261487445422,
+          0,
+          1.002351507696384,
+          -0.4850051955132456
+        ],
+        "match_error": 0.0008210054027031476
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 230,
+      "sha256": "64b53b4be5de93cfec3e829e828ba5d08cf47c90a88b5162bb82ed588dceeb84"
+    },
+    {
+      "file": "idle/popola_idle_worried.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 6306,
+      "face_alignment": {
+        "hair_registration": [
+          1.0011183875543714,
+          0,
+          -0.4361699027608844,
+          0,
+          0.9997156684121108,
+          -0.28537424359384944
+        ],
+        "match_error": 0.0023437896604855597
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 270,
+      "sha256": "497f36676c4cbf8d24ced3374a1a18ebc8c704aab59f45d3b118342af528b29d"
+    },
+    {
+      "file": "idle/popola_idle_embarrassed.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 6304,
+      "face_alignment": {
+        "hair_registration": [
+          1.0034513573194381,
+          0,
+          -1.5051901135126298,
+          0,
+          1.00047872772519,
+          -0.34734372550313547
+        ],
+        "match_error": 0.0013417956709836669
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 166,
+      "sha256": "48f2c3e3564744f68f489e1817cfdce3d095cde5b1232da3c5bd4aa27206d97c"
+    },
+    {
+      "file": "idle/popola_idle_annoyed.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 6307,
+      "face_alignment": {
+        "hair_registration": [
+          1.0023529113347933,
+          0,
+          -1.0024951512768492,
+          0,
+          1.0039652734368014,
+          -0.2730260721875721
+        ],
+        "match_error": 0.0007512942880480917
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 193,
+      "sha256": "58378bc8c1f8cfb6c3e3118d5480174d008c62cdf932a806fe8fc8457ef4b703"
+    },
+    {
+      "file": "idle/popola_idle_thoughtful.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 6305,
+      "face_alignment": {
+        "hair_registration": [
+          1.0021375454821406,
+          0,
+          -0.878529346711432,
+          0,
+          1.0013466115797325,
+          -0.16189241379578737
+        ],
+        "match_error": 0.0007790818411597539
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 173,
+      "sha256": "f6077039dede1b91b4bbc79e7317e3d247e47ad6647ef49fe83da5d41e7822a5"
+    },
+    {
+      "file": "idle/popola_idle_laughing.png",
+      "dimensions": [
+        945,
+        1680
+      ],
+      "mode": "RGBA",
+      "background_transparent": true,
+      "unchanged_outside_face_vs_cleaned_original": true,
+      "same_alpha_for_all_emotions_of_pose": true,
+      "facial_changed_pixels": 6297,
+      "face_alignment": {
+        "hair_registration": [
+          1.0034826474133456,
+          0,
+          -1.4565745791177538,
+          0,
+          1.0016275498200278,
+          -0.14526764692439773
+        ],
+        "match_error": 0.0008592003156847852
+      },
+      "iris_color": "green",
+      "green_iris_pixels": 95,
+      "sha256": "bcfa27b3172e75835a56fdee405e1ede0e6a678b475691aa876d1089833142a7"
+    }
+  ],
+  "source_cleanup": [
+    {
+      "pose": "thoughtful",
+      "removed_alpha_pixels": 7358,
+      "remaining_opaque_pixels": 386487
+    },
+    {
+      "pose": "reserved",
+      "removed_alpha_pixels": 12733,
+      "remaining_opaque_pixels": 375051
+    },
+    {
+      "pose": "idle",
+      "removed_alpha_pixels": 8811,
+      "remaining_opaque_pixels": 415253
+    }
+  ]
+}

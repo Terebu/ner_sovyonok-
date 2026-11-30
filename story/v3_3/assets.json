@@ -1,0 +1,480 @@
+{
+  "backgrounds_original": {
+    "ext_aidpost_day": {
+      "file": "assets/backgrounds_original/ext_aidpost_day.jpg",
+      "sha256": "a812983249e760b7308b7d2aab611985470a8b9b40eb277d210621047a8232da",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    },
+    "ext_aidpost_night": {
+      "file": "assets/backgrounds_original/ext_aidpost_night.jpg",
+      "sha256": "c8b04674d2b26a73bac314af998c72ec38c69a7a9cab58b2bcf88ade650b0a58",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    },
+    "ext_beach_sunset": {
+      "file": "assets/backgrounds_original/ext_beach_sunset.jpg",
+      "sha256": "57704bbe711a3a2ebfc864e51f9d6475580c942259954a8e61d4ae4447e095b5",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    },
+    "ext_boathouse_day": {
+      "file": "assets/backgrounds_original/ext_boathouse_day.jpg",
+      "sha256": "e8ed8459b4554261a98a9872f27b2c4046793746c092a6890af49a3fb64a3594",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    },
+    "ext_camp_entrance_day": {
+      "file": "assets/backgrounds_original/ext_camp_entrance_day.jpg",
+      "sha256": "aadb22a582a367bf698b4e7f8781ac24b6dd2487a8d35eabc111d96939a2733c",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    },
+    "ext_clubs_day": {
+      "file": "assets/backgrounds_original/ext_clubs_day.jpg",
+      "sha256": "7f737a30efcb092a6820b8839d78a8ac1f245dbfc166ab2d2caf34a2ea98cf04",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    },
+    "ext_dining_hall_near_day": {
+      "file": "assets/backgrounds_original/ext_dining_hall_near_day.jpg",
+      "sha256": "a67c2633eb9f3b970084e68b82c0eca1cb0686a70d08f470b11eb80e307197b9",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    },
+    "ext_houses_day": {
+      "file": "assets/backgrounds_original/ext_houses_day.jpg",
+      "sha256": "0d51ee8a2642c9a19ec5691e87e61a30c2f20099c0076c99da3fbd892b838d97",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    },
+    "ext_path2_day": {
+      "file": "assets/backgrounds_original/ext_path2_day.jpg",
+      "sha256": "6ae4e988fc0a63ceb788e7ddf5015138c3bf415172c6d5e6508fa4adfab2906f",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    },
+    "ext_path_day": {
+      "file": "assets/backgrounds_original/ext_path_day.jpg",
+      "sha256": "3d58e92220843c60e1649f093663c03146be68c05c5439cff178d3d40f5bd38c",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    },
+    "ext_path_sunset": {
+      "file": "assets/backgrounds_original/ext_path_sunset.jpg",
+      "sha256": "23707b4edea24df20759eb26d013d1cd6fab568d82125c4431119044d40e1ce7",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    },
+    "ext_playground_day": {
+      "file": "assets/backgrounds_original/ext_playground_day.jpg",
+      "sha256": "c2a86ceaff733dc209b074395bfd1d7890e9e584f97881fc8da57b392350470d",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    },
+    "ext_square_day": {
+      "file": "assets/backgrounds_original/ext_square_day.jpg",
+      "sha256": "d64b998a8697318b4631b0e01d52e306ef735674c22e98dc086278d762a9c17d",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    },
+    "ext_square_sunset": {
+      "file": "assets/backgrounds_original/ext_square_sunset.jpg",
+      "sha256": "f9bab912b47b8623f633cc2b20d6950a649677bc91926e7d9d52b8fb96e7160d",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    },
+    "ext_stage_normal_day": {
+      "file": "assets/backgrounds_original/ext_stage_normal_day.jpg",
+      "sha256": "10c53ec189fd98eb996194909fa51e08c12bd28c331c4a10ab9f3c525c78be68",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    },
+    "ext_stage_normal_night": {
+      "file": "assets/backgrounds_original/ext_stage_normal_night.jpg",
+      "sha256": "ec09b81e1a533259e11a455f7f61a6754d9d8d4efd329f8f5b317853db12393f",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    },
+    "int_aidpost_day": {
+      "file": "assets/backgrounds_original/int_aidpost_day.jpg",
+      "sha256": "0bca8033b71bd20ae1a17c13e3d8cb9edd4bd6152ebf985b618af5bbfa87c857",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    },
+    "int_bus": {
+      "file": "assets/backgrounds_original/int_bus.jpg",
+      "sha256": "d24c03553eb850e31de2048d021388bba3ebcdb013d1e216b6c88da4c2e8e2e1",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    },
+    "int_dining_hall_people_day": {
+      "file": "assets/backgrounds_original/int_dining_hall_people_day.jpg",
+      "sha256": "864e6e00692cc606ceb00cbd4b98f742771bb21d1b427bea61406d4b020761b5",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    },
+    "int_house_of_mt_day": {
+      "file": "assets/backgrounds_original/int_house_of_mt_day.jpg",
+      "sha256": "46a8f72f285338bd6ebebac74d5147f7796ca3e05cdcee5d05ab5e36e8bb640c",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    },
+    "int_house_of_mt_sunset": {
+      "file": "assets/backgrounds_original/int_house_of_mt_sunset.jpg",
+      "sha256": "02f4526c3b1af9909860960a28027129b8c25d926540a1dfa7d691041f5e3818",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    },
+    "int_house_of_un_day": {
+      "file": "assets/backgrounds_original/int_house_of_un_day.jpg",
+      "sha256": "ab9ad13ac9cf6736771bc02134ca42d82eea92eeefd250f814bb3fa7b84071b4",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    },
+    "int_house_of_un_night": {
+      "file": "assets/backgrounds_original/int_house_of_un_night.jpg",
+      "sha256": "e2afef9c5152b8def9df40a291b3293df2ab37b9447f6ad291acadd556803f77",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    },
+    "int_library_day": {
+      "file": "assets/backgrounds_original/int_library_day.jpg",
+      "sha256": "4eb9e7ad4de1fe8f32445e77941307d0cea9dcf3af64d1a33c24dcdc515558b5",
+      "modified": false,
+      "source": "Сохранённый набор фонов оригинального Бесконечного лета; атрибуция The Spriters Resource / asset 75505"
+    }
+  },
+  "sprites": {
+    "a2 idle_neutral": {
+      "file": "assets/sprites/a2_idle_neutral.png",
+      "archive_entry": "A2_Complete_Sprites/idle/a2_idle_neutral.png",
+      "sha256": "758fcc5944a895450fd9e20fc021b6eedc0d475686790598c9f4b6e2630f3381",
+      "modified": false
+    },
+    "a2 idle_skeptical": {
+      "file": "assets/sprites/a2_idle_skeptical.png",
+      "archive_entry": "A2_Complete_Sprites/idle/a2_idle_skeptical.png",
+      "sha256": "4ff0ecd015f414a90056e63f74d9397f337f1a3de944bc80890fc9ab229cef39",
+      "modified": false
+    },
+    "a2 neutral": {
+      "file": "assets/sprites/a2_idle_neutral.png",
+      "archive_entry": "A2_Complete_Sprites/idle/a2_idle_neutral.png",
+      "sha256": "758fcc5944a895450fd9e20fc021b6eedc0d475686790598c9f4b6e2630f3381",
+      "modified": false
+    },
+    "b2 arms_crossed_annoyed": {
+      "file": "assets/sprites/2b_arms_crossed_annoyed.png",
+      "archive_entry": "2B_Emotion_Sprites/arms_crossed/2b_arms_crossed_annoyed.png",
+      "sha256": "bee3f23a86281d0a4d6ad793573564e2d66fe97992e3a2e332a6376a42fead90",
+      "modified": false
+    },
+    "b2 arms_crossed_neutral": {
+      "file": "assets/sprites/2b_arms_crossed_neutral.png",
+      "archive_entry": "2B_Emotion_Sprites/arms_crossed/2b_arms_crossed_neutral.png",
+      "sha256": "1d7e751ca567d8339431608a40e2af751310f063f2395b1f5074c518b0723511",
+      "modified": false
+    },
+    "b2 arms_crossed_thoughtful": {
+      "file": "assets/sprites/2b_arms_crossed_thoughtful.png",
+      "archive_entry": "2B_Emotion_Sprites/arms_crossed/2b_arms_crossed_thoughtful.png",
+      "sha256": "8eb818863ee2ea8014ca93862d7a4495ccbc0df2ccca66b0184c8eefb920182b",
+      "modified": false
+    },
+    "b2 neutral": {
+      "file": "assets/sprites/2b_arms_crossed_neutral.png",
+      "archive_entry": "2B_Emotion_Sprites/arms_crossed/2b_arms_crossed_neutral.png",
+      "sha256": "1d7e751ca567d8339431608a40e2af751310f063f2395b1f5074c518b0723511",
+      "modified": false
+    },
+    "b2 soft_smile": {
+      "file": "assets/sprites/2b_arms_crossed_soft_smile.png",
+      "archive_entry": "2B_Emotion_Sprites/arms_crossed/2b_arms_crossed_soft_smile.png",
+      "sha256": "3e9a5e9324ce19614ce2f5c33e5c57aeb70f9d299aac989e1ea61f0c6ef1a55a",
+      "modified": false
+    },
+    "b2 thoughtful": {
+      "file": "assets/sprites/2b_arms_crossed_thoughtful.png",
+      "archive_entry": "2B_Emotion_Sprites/arms_crossed/2b_arms_crossed_thoughtful.png",
+      "sha256": "8eb818863ee2ea8014ca93862d7a4495ccbc0df2ccca66b0184c8eefb920182b",
+      "modified": false
+    },
+    "dev cheerful": {
+      "file": "assets/sprites/devola_idle_cheerful.png",
+      "archive_entry": "Devola_Complete_Sprites/idle/devola_idle_cheerful.png",
+      "sha256": "cc63f35508de4825ecfda23dacb90d7c8a9990b9d7c04ff17c1eb8a099a99f55",
+      "modified": false
+    },
+    "dev embarrassed": {
+      "file": "assets/sprites/devola_idle_embarrassed.png",
+      "archive_entry": "Devola_Complete_Sprites/idle/devola_idle_embarrassed.png",
+      "sha256": "c263250f31342d20be840029a988fc1b7e0d024b85739833784c67202328764b",
+      "modified": false
+    },
+    "dev idle_cheerful": {
+      "file": "assets/sprites/devola_idle_cheerful.png",
+      "archive_entry": "Devola_Complete_Sprites/idle/devola_idle_cheerful.png",
+      "sha256": "cc63f35508de4825ecfda23dacb90d7c8a9990b9d7c04ff17c1eb8a099a99f55",
+      "modified": false
+    },
+    "dev idle_neutral": {
+      "file": "assets/sprites/devola_idle_neutral.png",
+      "archive_entry": "Devola_Complete_Sprites/idle/devola_idle_neutral.png",
+      "sha256": "45d082b42d929c4e3ffa0fe7de4ab724b703527625fbe0467d11c92694a07ab6",
+      "modified": false
+    },
+    "dev idle_serious": {
+      "file": "assets/sprites/devola_idle_serious.png",
+      "archive_entry": "Devola_Complete_Sprites/idle/devola_idle_serious.png",
+      "sha256": "5779da12dec138b6374a66451fe22da76cc37221fd93142f087e456b31f1955a",
+      "modified": false
+    },
+    "dev idle_sly_smile": {
+      "file": "assets/sprites/devola_idle_sly_smile.png",
+      "archive_entry": "Devola_Complete_Sprites/idle/devola_idle_sly_smile.png",
+      "sha256": "2be5e614c7dddac3b445ed44ff9fa876715419514cb9bc4bf2d5d425b3f46c13",
+      "modified": false
+    },
+    "dev neutral": {
+      "file": "assets/sprites/devola_idle_neutral.png",
+      "archive_entry": "Devola_Complete_Sprites/idle/devola_idle_neutral.png",
+      "sha256": "45d082b42d929c4e3ffa0fe7de4ab724b703527625fbe0467d11c92694a07ab6",
+      "modified": false
+    },
+    "dev serious": {
+      "file": "assets/sprites/devola_idle_serious.png",
+      "archive_entry": "Devola_Complete_Sprites/idle/devola_idle_serious.png",
+      "sha256": "5779da12dec138b6374a66451fe22da76cc37221fd93142f087e456b31f1955a",
+      "modified": false
+    },
+    "n9 embarrassed": {
+      "file": "assets/sprites/9s_idle_embarrassed.png",
+      "archive_entry": "9S_Sprites/idle/9s_idle_embarrassed.png",
+      "sha256": "610f8625dde3b2fbbd0e7127a300afda5b6bd366a232cc9871fc033832aa5770",
+      "modified": false
+    },
+    "n9 happy": {
+      "file": "assets/sprites/9s_idle_happy.png",
+      "archive_entry": "9S_Sprites/idle/9s_idle_happy.png",
+      "sha256": "2d3af1e9d9d558b4bab51f064f8d73852f6688d4b648edaca72f1f06ddf8372a",
+      "modified": false
+    },
+    "n9 idle_embarrassed": {
+      "file": "assets/sprites/9s_idle_embarrassed.png",
+      "archive_entry": "9S_Sprites/idle/9s_idle_embarrassed.png",
+      "sha256": "610f8625dde3b2fbbd0e7127a300afda5b6bd366a232cc9871fc033832aa5770",
+      "modified": false
+    },
+    "n9 idle_gentle_smile": {
+      "file": "assets/sprites/9s_idle_gentle_smile.png",
+      "archive_entry": "9S_Sprites/idle/9s_idle_gentle_smile.png",
+      "sha256": "ddf9a6218fd553b766a97f07c5e5a079c88bce15d460203e8a33d5cbe78739fc",
+      "modified": false
+    },
+    "n9 idle_happy": {
+      "file": "assets/sprites/9s_idle_happy.png",
+      "archive_entry": "9S_Sprites/idle/9s_idle_happy.png",
+      "sha256": "2d3af1e9d9d558b4bab51f064f8d73852f6688d4b648edaca72f1f06ddf8372a",
+      "modified": false
+    },
+    "n9 idle_neutral": {
+      "file": "assets/sprites/9s_idle_neutral.png",
+      "archive_entry": "9S_Sprites/idle/9s_idle_neutral.png",
+      "sha256": "7643b436b4377ab806fdc0e0442b2795b260ffc7916ca2c833154b7a33e639fc",
+      "modified": false
+    },
+    "n9 neutral": {
+      "file": "assets/sprites/9s_idle_neutral.png",
+      "archive_entry": "9S_Sprites/idle/9s_idle_neutral.png",
+      "sha256": "7643b436b4377ab806fdc0e0442b2795b260ffc7916ca2c833154b7a33e639fc",
+      "modified": false
+    },
+    "n9 thoughtful": {
+      "file": "assets/sprites/9s_idle_thoughtful.png",
+      "archive_entry": "9S_Sprites/idle/9s_idle_thoughtful.png",
+      "sha256": "c12f8f78f2a4146deee681e403301fb3fbdc4895ff08409f08bf1716d0403d22",
+      "modified": false
+    },
+    "n9 worried": {
+      "file": "assets/sprites/9s_idle_worried.png",
+      "archive_entry": "9S_Sprites/idle/9s_idle_worried.png",
+      "sha256": "2855f02f499c154611c8956d89a72a7746bde52b501ff9e0adbd6da57fa30acf",
+      "modified": false
+    },
+    "o21 idle_neutral": {
+      "file": "assets/sprites/21o_idle_neutral.png",
+      "archive_entry": "21O_Complete_Sprites/idle/21o_idle_neutral.png",
+      "sha256": "ea706737239d2735c15fc6d5baac2027813a40e594b37aec4f489f88957ae239",
+      "modified": false
+    },
+    "o21 idle_strict": {
+      "file": "assets/sprites/21o_idle_strict.png",
+      "archive_entry": "21O_Complete_Sprites/idle/21o_idle_strict.png",
+      "sha256": "46fd6bfcc0e3ef82acdbf5651a0cc5a653d87713a710568c0fce05255857f92f",
+      "modified": false
+    },
+    "o21 idle_subtle_smile": {
+      "file": "assets/sprites/21o_idle_subtle_smile.png",
+      "archive_entry": "21O_Complete_Sprites/idle/21o_idle_subtle_smile.png",
+      "sha256": "36abc82b740723f50b58ded2f495aedc6e7b64b4474c5ef54697c98d60461e21",
+      "modified": false
+    },
+    "o21 neutral": {
+      "file": "assets/sprites/21o_idle_neutral.png",
+      "archive_entry": "21O_Complete_Sprites/idle/21o_idle_neutral.png",
+      "sha256": "ea706737239d2735c15fc6d5baac2027813a40e594b37aec4f489f88957ae239",
+      "modified": false
+    },
+    "o6 curious": {
+      "file": "assets/sprites/6o_idle_curious.png",
+      "archive_entry": "6O_Complete_Sprites/idle/6o_idle_curious.png",
+      "sha256": "35a3e3ec25615af0d6885f457e1be40ac63345cc0a32cd05f44c919935840fe9",
+      "modified": false
+    },
+    "o6 idle_curious": {
+      "file": "assets/sprites/6o_idle_curious.png",
+      "archive_entry": "6O_Complete_Sprites/idle/6o_idle_curious.png",
+      "sha256": "35a3e3ec25615af0d6885f457e1be40ac63345cc0a32cd05f44c919935840fe9",
+      "modified": false
+    },
+    "o6 idle_happy": {
+      "file": "assets/sprites/6o_idle_happy.png",
+      "archive_entry": "6O_Complete_Sprites/idle/6o_idle_happy.png",
+      "sha256": "3fffcd0b8b40c287dd4f08290e5004f4ade6a2b67ab33807dd5e457890b8fa3d",
+      "modified": false
+    },
+    "pop idle_gentle_smile": {
+      "file": "assets/sprites/popola_idle_gentle_smile.png",
+      "archive_entry": "Popola_Complete_Sprites/idle/popola_idle_gentle_smile.png",
+      "sha256": "64b53b4be5de93cfec3e829e828ba5d08cf47c90a88b5162bb82ed588dceeb84",
+      "modified": false
+    },
+    "pop idle_neutral": {
+      "file": "assets/sprites/popola_idle_neutral.png",
+      "archive_entry": "Popola_Complete_Sprites/idle/popola_idle_neutral.png",
+      "sha256": "0a3ac89b6904cf297a63d615df364ac17cf57372945b1e93b5c34224329bf5ef",
+      "modified": false
+    },
+    "pop neutral": {
+      "file": "assets/sprites/popola_idle_neutral.png",
+      "archive_entry": "Popola_Complete_Sprites/idle/popola_idle_neutral.png",
+      "sha256": "0a3ac89b6904cf297a63d615df364ac17cf57372945b1e93b5c34224329bf5ef",
+      "modified": false
+    },
+    "pop smile": {
+      "file": "assets/sprites/popola_idle_gentle_smile.png",
+      "archive_entry": "Popola_Complete_Sprites/idle/popola_idle_gentle_smile.png",
+      "sha256": "64b53b4be5de93cfec3e829e828ba5d08cf47c90a88b5162bb82ed588dceeb84",
+      "modified": false
+    },
+    "white idle_neutral": {
+      "file": "assets/sprites/commander_white_idle_neutral.png",
+      "archive_entry": "Commander_White_Complete_Sprites/idle/commander_white_idle_neutral.png",
+      "sha256": "4eca5959ae5c4ea9e8af499487aa9a445245c5bcf4a1299c3a177f12fae641f7",
+      "modified": false
+    },
+    "white idle_strict": {
+      "file": "assets/sprites/commander_white_idle_strict.png",
+      "archive_entry": "Commander_White_Complete_Sprites/idle/commander_white_idle_strict.png",
+      "sha256": "e7c0726c520cc8fee2a7c805437c7113837121d9076ef8c2810c0305869b05c7",
+      "modified": false
+    },
+    "white neutral": {
+      "file": "assets/sprites/commander_white_idle_neutral.png",
+      "archive_entry": "Commander_White_Complete_Sprites/idle/commander_white_idle_neutral.png",
+      "sha256": "4eca5959ae5c4ea9e8af499487aa9a445245c5bcf4a1299c3a177f12fae641f7",
+      "modified": false
+    }
+  },
+  "cg": {
+    "cg_2b_cards": {
+      "file": "assets/cg/cg_2b_cards.png",
+      "scene": "V2B301",
+      "title": "Бубновая десятка",
+      "condition": "Общий момент партии и смех 2B",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "e4175df19f714999b4a3d1b3f8b9aa9f5d6c7f32a098512ef68f28f2c2e2d769",
+      "generated_master": "exec-2f4904b5-e5df-4a18-a262-a83b6f790731.png",
+      "export": "Lanczos resize to requested FullHD; no creative image edits during export"
+    },
+    "cg_9s_river": {
+      "file": "assets/cg/cg_9s_river.png",
+      "scene": "V2N302R",
+      "title": "Не отпускай руку",
+      "condition": "Только романтический исход у воды",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "b050ede08b0e050b823d0fc25a16be33e2ab70ea6cae4c4c9266f53c2d416f61",
+      "generated_master": "exec-45410058-40f4-4bea-899d-c03b445484cf.png",
+      "export": "Lanczos resize to requested FullHD; no creative image edits during export"
+    },
+    "cg_a2_apples": {
+      "file": "assets/cg/cg_a2_apples.png",
+      "scene": "V3A3",
+      "title": "Кислое яблоко",
+      "condition": "До решения уважить отказ A2 или настаивать",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "6728cbdeacf85214c9649264e73efa9823454f64075b30fd24935f60c5547b50",
+      "generated_master": "exec-94c3b4f0-7b50-4f17-861c-4a7d258c4ff5.png",
+      "export": "Lanczos resize to requested FullHD; no creative image edits during export"
+    },
+    "cg_6o_cards": {
+      "file": "assets/cg/cg_6o_cards.png",
+      "scene": "V3O3",
+      "title": "Круглая площадь",
+      "condition": "Общий тихий момент после игры",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "b34ddd2b4c6ab937d8f8fe6df9f2df68c53944d22e12cfb41ee9a1431fcaa40d",
+      "generated_master": "exec-63b48b1c-f0d6-43ac-8840-4cfd33b41676.png",
+      "export": "Lanczos resize to requested FullHD; no creative image edits during export"
+    },
+    "cg_21o_book_repair": {
+      "file": "assets/cg/cg_21o_book_repair.png",
+      "scene": "V3L2",
+      "title": "Сначала на обрезке",
+      "condition": "Совместная реставрация после извинений",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "4c91abdcb9b2bec02fdf70f5e5c4c1ce2c9dced1a823228dfd527e0389482a1e",
+      "generated_master": "exec-a8db9bad-cf2c-4e9c-ac25-60fd9bb2b207.png",
+      "export": "Lanczos resize to requested FullHD; no creative image edits during export"
+    },
+    "cg_white_tea": {
+      "file": "assets/cg/cg_white_tea.png",
+      "scene": "V3W3",
+      "title": "Летний чай",
+      "condition": "Общий разговор Белой и Семёна, без поцелуя",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "962016fd3e7780f04fea2d9514bc117485bfce099735ff168677865c7bd9bbea",
+      "generated_master": "exec-8b56d69a-b263-4f06-b59e-d3a60c5bb346.png",
+      "export": "Lanczos resize to requested FullHD; no creative image edits during export"
+    },
+    "cg_devola_solo": {
+      "file": "assets/cg/cg_devola_solo.png",
+      "scene": "V22D302 / V3CONCERT",
+      "title": "У реки",
+      "condition": "Один и тот же сольный номер во всех направлениях",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "57e8364fc27a851a377316e685230052da16ae9e7c88cc64d1d0d988128f9006",
+      "generated_master": "exec-976ee726-4c16-4d65-ac23-0efa07ac7b7f.png",
+      "export": "Lanczos resize to requested FullHD; no creative image edits during export"
+    },
+    "cg_popola_water": {
+      "file": "assets/cg/cg_popola_water.png",
+      "scene": "V3P3",
+      "title": "После матча",
+      "condition": "Вода после игры, до обработки колена",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "4dca38bc41e8c283ae5e6ac6f36941b08854610b156ace18aaf9116e1f6b0c11",
+      "generated_master": "exec-5c1bdbc2-02a2-473f-b96d-dcd3803e6a60.png",
+      "export": "Lanczos resize to requested FullHD; no creative image edits during export"
+    }
+  }
+}
