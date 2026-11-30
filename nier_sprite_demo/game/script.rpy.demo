@@ -1,0 +1,72 @@
+init -5 python:
+    config.screen_width = 1440
+    config.screen_height = 900
+    config.name = "NieR: Совёнок — тест спрайтов"
+    if hasattr(config, "check_conflicting_properties"):
+        config.check_conflicting_properties = True
+    config.save_directory = "nier-sovyonok-sprite-demo"
+
+default ns_demo_character = 0
+default ns_demo_pose = 0
+default ns_demo_emotion = 0
+default ns_demo_calm = False
+default ns_demo_close = True
+
+screen ns_demo_stage():
+    tag menu
+    $ characters = ("6o", "9s", "21o", "a2", "commander_white", "devola", "popola", "2b")
+    $ names = ("6O", "9S", "21O", "A2", "Белая", "Девола", "Попола", "2B")
+    $ who = characters[ns_demo_character]
+    $ poses = ns_sprite_catalog[who]
+    $ pose, emotions = poses[ns_demo_pose]
+    $ emotion = emotions[ns_demo_emotion]
+    $ sprite = "ns_" + who + " " + pose + " " + emotion + (" calm" if ns_demo_calm else "")
+    add Solid("#ddd6c7")
+    if ns_demo_close:
+        add sprite:
+            zoom 1.17
+            xcenter 920
+            ypos 30
+    else:
+        add sprite:
+            zoom 0.515
+            xcenter 920
+            yalign 0.99
+
+    frame:
+        xpos 22
+        ypos 22
+        xminimum 356
+        xmaximum 356
+        xpadding 20
+        ypadding 18
+        vbox:
+            spacing 9
+            text "Спрайты" size 34
+            text "Персонаж" size 20
+            hbox:
+                spacing 10
+                textbutton "‹" action [SetVariable("ns_demo_character", (ns_demo_character - 1) % len(characters)), SetVariable("ns_demo_pose", 0), SetVariable("ns_demo_emotion", 0)]
+                text names[ns_demo_character] size 23 xminimum 175 yalign .5
+                textbutton "›" action [SetVariable("ns_demo_character", (ns_demo_character + 1) % len(characters)), SetVariable("ns_demo_pose", 0), SetVariable("ns_demo_emotion", 0)]
+            text "Поза" size 20
+            hbox:
+                spacing 10
+                textbutton "‹" action [SetVariable("ns_demo_pose", (ns_demo_pose - 1) % len(poses)), SetVariable("ns_demo_emotion", 0)]
+                text pose size 23 xminimum 175 yalign .5
+                textbutton "›" action [SetVariable("ns_demo_pose", (ns_demo_pose + 1) % len(poses)), SetVariable("ns_demo_emotion", 0)]
+            text "Эмоция" size 20
+            hbox:
+                spacing 10
+                textbutton "‹" action SetVariable("ns_demo_emotion", (ns_demo_emotion - 1) % len(emotions))
+                text emotion size 23 xminimum 175 yalign .5
+                textbutton "›" action SetVariable("ns_demo_emotion", (ns_demo_emotion + 1) % len(emotions))
+            null height 12
+            textbutton ("Ветер: выкл." if ns_demo_calm else "Ветер: вкл.") action ToggleVariable("ns_demo_calm")
+            textbutton ("Анимация: выкл." if persistent.ns_sprite_reduce_fx else "Анимация: вкл.") action ToggleField(persistent, "ns_sprite_reduce_fx", true_value=True, false_value=False)
+            textbutton ("Полный рост" if ns_demo_close else "Крупный план") action ToggleVariable("ns_demo_close")
+            textbutton "Выход" action Quit(confirm=False)
+
+label start:
+    call screen ns_demo_stage
+    return

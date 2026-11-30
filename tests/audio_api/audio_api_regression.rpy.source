@@ -1,0 +1,62 @@
+# -*- coding: utf-8 -*-
+init 100000 python:
+    import json as ns_api_misc_json
+    import os as ns_api_misc_os
+    class NsApiMiscQA(object):
+        checked = 0
+        callback = staticmethod(config.label_callback) if config.label_callback else None
+        end_check = staticmethod(ns_rc4_end_check)
+
+    def ns_api_misc_require(condition, detail):
+        if not condition:
+            raise RuntimeError("Audio API regression failed: " + repr(detail))
+
+    def ns_api_misc_label(name, abnormal):
+        if NsApiMiscQA.callback:
+            NsApiMiscQA.callback(name, abnormal)
+        if name == "ns_rc4_qa_route_end":
+            plan = store.ns_rc4_plans[store.ns_rc4_run]
+            ns_api_misc_require(store.ns_rc4_choice == len(plan["choices"]), (store.ns_rc4_run,"choices"))
+            for key, value in plan["state"].items():
+                ns_api_misc_require(getattr(store,key) == value, (store.ns_rc4_run,key,value))
+            NsApiMiscQA.checked += 1
+
+    def ns_api_misc_end():
+        if renpy.get_screen("ns_rc4_continued_card") and not store.ns_rc4_card_seen:
+            for channel in ("music","ambience","sound","nier_crowd"):
+                ns_api_misc_require(not renpy.music.is_playing(channel=channel), ("continued silence",channel))
+        elif store.ns_rc4_card_seen and renpy.get_screen("nier_sovyonok_main_menu"):
+            ns_api_misc_require(NsApiMiscQA.checked == 40, ("routes",NsApiMiscQA.checked))
+            ns_api_misc_require(renpy.music.get_playing(channel="music") == nier_menu_music, "menu theme")
+            ns_api_misc_require(renpy.audio.audio.get_channel("music").context.secondary_volume == 1.0, "menu scene multiplier")
+            with open(ns_launch_dir + "/audio_api_regression.json", "w") as report:
+                ns_api_misc_json.dump(dict(ok=True,validated_route_states=NsApiMiscQA.checked,
+                    independent_crowd_volume=True,independent_stop_restore=True,
+                    group_stop=True,menu_theme_and_multiplier=True,continued_silence=True),report)
+        NsApiMiscQA.end_check()
+
+    if ns_api_misc_os.environ.get("NS_AUDIO_MISC_QA"):
+        config.label_overrides["splashscreen"] = "ns_api_misc_start"
+        config.label_callback = ns_api_misc_label
+        ns_rc4_end_check = ns_api_misc_end
+
+label ns_api_misc_start:
+    $ main_menu = False
+    $ nier_enter_interface()
+    $ ns_reset_day1()
+    $ ns_v33_reset()
+    $ ns_v33_background = "ext_bus_sunset"
+    $ ns_v611_amb("ns_amb_departure", volume=.6, crowd_volume=.25, fadein=0)
+    $ renpy.pause(.3, hard=True)
+    $ ns_api_misc_require(renpy.audio.audio.get_channel("ambience").context.secondary_volume == .6, "nature volume")
+    $ ns_api_misc_require(renpy.audio.audio.get_channel("nier_crowd").context.secondary_volume == .25, "crowd volume")
+    $ ns_audio_stop("ambience", 0)
+    $ ns_audio_restore()
+    $ renpy.pause(.3, hard=True)
+    $ ns_api_misc_require(not renpy.music.is_playing(channel="ambience"), "nature stays stopped")
+    $ ns_api_misc_require(renpy.music.get_pos(channel="nier_crowd") is not None, "crowd continues independently")
+    $ ns_v611_amb("STOP", fadeout=0)
+    $ renpy.pause(.2, hard=True)
+    $ ns_api_misc_require(not renpy.music.is_playing(channel="nier_crowd"), "group stop")
+    $ ns_day_silence()
+    jump ns_rc4_qa

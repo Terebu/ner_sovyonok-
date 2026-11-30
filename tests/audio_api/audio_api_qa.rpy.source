@@ -1,0 +1,227 @@
+# -*- coding: utf-8 -*-
+init 100000 python:
+    import os as ns_arch_os
+    import json as ns_arch_json
+    import time as ns_arch_time
+    import traceback as ns_api_traceback
+    if ns_arch_os.environ.get("NS_AUDIO_API_QA"):
+        config.label_overrides["splashscreen"] = "ns_arch_audio_check"
+
+    class NsApiTrace(object):
+        play = staticmethod(renpy.music.play)
+        stop = staticmethod(renpy.music.stop)
+
+    def ns_api_log_call(kind, args, kwargs):
+        if ns_arch_os.path.exists(ns_launch_dir + "/load_attempted"):
+            with open(ns_launch_dir + "/audio_calls.log", "a") as trace:
+                trace.write(kind + repr((args,kwargs)) + "\n" + "".join(ns_api_traceback.format_stack(limit=6)))
+
+    def ns_api_trace_play(*args, **kwargs):
+        ns_api_log_call("play ",args,kwargs)
+        return NsApiTrace.play(*args, **kwargs)
+
+    def ns_api_trace_stop(*args, **kwargs):
+        ns_api_log_call("stop ",args,kwargs)
+        return NsApiTrace.stop(*args, **kwargs)
+
+    def ns_api_require(condition, detail):
+        if not condition:
+            raise RuntimeError("Audio QA failed: " + repr(detail))
+
+    def ns_arch_record(name, seconds=4):
+        result_path = ns_launch_dir + "/" + name + ".json"
+        with open(ns_launch_dir + "/record_request.json", "w") as request:
+            ns_arch_json.dump({"name":name,"seconds":seconds}, request)
+        limit = ns_arch_time.time() + 15
+        while not ns_arch_os.path.exists(result_path):
+            ns_api_require(ns_arch_time.time() < limit, 'WASAPI recording timed out')
+            renpy.pause(.1, hard=True)
+        with open(result_path) as recorded:
+            result = ns_arch_json.load(recorded)
+        ns_api_require(result['ok'], result)
+        result["engine"] = dict(main_menu=store.main_menu, ui=store.nier_ui_active,
+            channels=dict((c,dict(playing=renpy.music.get_playing(channel=c),
+                pos=renpy.music.get_pos(channel=c),loop=renpy.music.get_loop(channel=c),
+                secondary=renpy.audio.audio.get_channel(c).get_context().secondary_volume,
+                mixer=renpy.audio.audio.get_channel(c).mixer,
+                force_stop=renpy.audio.audio.get_channel(c).context.force_stop,
+                pause=renpy.audio.audio.get_channel(c).context.pause,
+                actual_volume=renpy.audio.audio.get_channel(c).actual_volume,
+                paused=renpy.audio.audio.get_channel(c).paused,
+                queue=[q.filename for q in renpy.audio.audio.get_channel(c).queue],
+                muted=_preferences.mute.get(renpy.audio.audio.get_channel(c).mixer),
+                global_pause=renpy.audio.audio.global_pause)) for c in ("music","ambience","nier_crowd")))
+        with open(ns_launch_dir + "/" + name + "_state.json", "w") as status:
+            ns_arch_json.dump(result,status)
+        store.ns_arch_recordings.append(result)
+        return result
+
+    def ns_api_check_invalid():
+        before = dict(ns_audio_channels)
+        gains = dict(ns_v611_amb_gains)
+        for operation in (lambda: ns_v611_amb("ns_amb_bus", volume=-1),
+                          lambda: ns_v611_amb("ns_amb_bus", volume=1.1),
+                          lambda: ns_v611_amb("ns_amb_bus", volume=float("nan")),
+                          lambda: ns_v611_amb("nonexistent.ogg"),
+                          lambda: ns_audio_volume("not_a_channel", .4),
+                          lambda: ns_v611_music("STOP", "nonsense")):
+            try:
+                operation()
+            except ValueError:
+                pass
+            else:
+                raise AssertionError("Invalid argument accepted")
+        del operation
+        ns_api_require(before == ns_audio_channels, 'line 50: assert before == ns_audio_channels')
+        ns_api_require(gains == ns_v611_amb_gains, 'line 51: assert gains == ns_v611_amb_gains')
+
+label ns_arch_audio_check:
+    $ renpy.music.play = ns_api_trace_play
+    $ renpy.music.stop = ns_api_trace_stop
+    $ main_menu = False
+    $ ns_arch_recordings = []
+    $ ns_arch_original_mixers = dict((c, renpy.audio.audio.get_channel(c).mixer) for c in NierAudioScope.bindings)
+    $ ns_arch_preferences = dict(_preferences.volumes)
+    $ ns_arch_mutes = dict(_preferences.mute)
+    $ renpy.music.set_volume(.37, channel="ambience")
+    $ renpy.music.set_volume(.42, channel="nier_crowd")
+    $ renpy.music.set_volume(.31, channel="music")
+    $ renpy.music.set_volume(.49, channel="sound")
+    $ nier_enter_interface()
+    $ ns_reset_day1()
+    $ ns_v33_reset()
+    $ ns_v611_first_bg = False
+    window hide
+    $ ns_day_silence()
+    $ renpy.pause(.8, hard=True)
+    $ ns_arch_silence = ns_arch_record("baseline_silence", 2)
+    $ ns_v611_bg("ext_bus_sunset", "dissolve")
+    $ ns_v611_amb("ns_amb_bus", fadein=0)
+    $ renpy.pause(.5, hard=True)
+    $ ns_api_full = ns_arch_record("volume_full")
+    $ ns_api_pos = renpy.music.get_pos(channel="ambience")
+    $ ns_v611_amb("ns_amb_bus", volume=.25, fadein=.2)
+    $ renpy.pause(.5, hard=True)
+    $ ns_api_require(renpy.music.get_pos(channel='ambience') > ns_api_pos, 'line 78: assert renpy.music.get_pos(channel="ambience") > ns_api_pos')
+    $ ns_api_quiet = ns_arch_record("volume_quarter")
+    $ ns_api_require(8 < ns_api_full['rms_db'] - ns_api_quiet['rms_db'] < 16, 'line 80: assert 8 < ns_api_full["rms_db"] - ns_api_quiet["rms_db"] < 16')
+    $ ns_api_check_invalid()
+    $ ns_v611_sfx("sfx_knock_door7_polite", volume=.25)
+    $ ns_api_require(ns_audio_channels['sound']['volume'] == 0.25, 'line 83: assert ns_audio_channels["sound"]["volume"] == .25')
+    $ ns_api_require(renpy.audio.audio.get_channel('sound').get_context().secondary_volume == 1.0, 'line 84: assert renpy.audio.audio.get_channel("sound").get_context().secondary_volume == 1.0')
+    $ ns_v611_sfx("sfx_knock_door7_polite")
+    $ ns_api_require(ns_audio_channels['sound']['volume'] == 1.0, 'line 86: assert ns_audio_channels["sound"]["volume"] == 1.0')
+    $ ns_audio_stop("sound", 0)
+    $ ns_v611_music(ns_music_memories, "fadein 0.1", volume=.4, loop=True)
+    $ renpy.pause(.5, hard=True)
+    $ ns_api_require(renpy.music.get_loop(channel='music') == [ns_music_memories], 'line 90: assert renpy.music.get_loop(channel="music") == [ns_music_memories]')
+    $ ns_api_music_pos = renpy.music.get_pos(channel="music")
+    $ ns_v611_music(ns_music_memories, volume=.2, loop=True, fadein=.1)
+    $ renpy.pause(.4, hard=True)
+    $ ns_api_require(renpy.music.get_pos(channel='music') > ns_api_music_pos, 'line 94: assert renpy.music.get_pos(channel="music") > ns_api_music_pos')
+    $ ns_audio_pause("music")
+    $ ns_api_require(renpy.audio.audio.get_channel('music').get_context().pause, 'line 96: assert renpy.audio.audio.get_channel("music").get_context().pause')
+    $ ns_audio_pause("music", False)
+    $ ns_api_require(not renpy.audio.audio.get_channel('music').get_context().pause, 'line 98: assert not renpy.audio.audio.get_channel("music").get_context().pause')
+    $ ns_audio_stop("music", 0)
+    $ ns_v611_bg("ext_bus_sunset", "dissolve")
+    $ ns_v611_amb("ns_amb_departure")
+    $ renpy.pause(1.2, hard=True)
+    $ ns_api_require(renpy.music.get_playing(channel='ambience') == ns_bus_nature, 'line 103: assert renpy.music.get_playing(channel="ambience") == ns_bus_nature')
+    $ ns_api_require(renpy.music.get_playing(channel='nier_crowd') == ns_pioneer_chatter, 'line 104: assert renpy.music.get_playing(channel="nier_crowd") == ns_pioneer_chatter')
+    $ ns_arch_outside = ns_arch_record("outside_nature_and_crowd")
+    stop sound
+    $ ns_arch_after_stop_sound = ns_arch_record("outside_after_stop_sound")
+    $ ns_api_require(renpy.music.get_playing(channel='ambience') == ns_bus_nature, 'line 108: assert renpy.music.get_playing(channel="ambience") == ns_bus_nature')
+    $ ns_v611_bg("int_bus_people_sunset", "dissolve")
+    $ ns_v611_amb("ns_amb_bus")
+    $ renpy.pause(1.1, hard=True)
+    $ ns_arch_inside = ns_arch_record("inside_occupied_bus")
+    $ ns_api_require(ns_arch_inside['rms_db'] > ns_arch_silence['rms_db'] + 6, 'line 113: assert ns_arch_inside["rms_db"] > ns_arch_silence["rms_db"] + 6')
+    $ ns_api_require(ns_arch_inside['rms_db'] > -90, 'line 114: assert ns_arch_inside["rms_db"] > -90')
+    $ ns_api_require(ns_arch_outside['rms_db'] > ns_arch_inside['rms_db'] + 6, 'line 115: assert ns_arch_outside["rms_db"] > ns_arch_inside["rms_db"] + 6')
+    $ ns_v611_bg("int_bus_window_sunset", "dissolve")
+    $ ns_v611_amb("ns_amb_bus")
+    $ renpy.pause(.8, hard=True)
+    $ ns_api_require(renpy.music.get_playing(channel='nier_crowd') == ns_pioneer_chatter, 'line 119: assert renpy.music.get_playing(channel="nier_crowd") == ns_pioneer_chatter')
+    $ ns_audio_volume("ambience", .75, delay=0)
+    $ renpy.pause(.2, hard=True)
+    if not ns_arch_os.path.exists(ns_launch_dir + "/load_attempted"):
+        $ ns_api_require(not renpy.can_load("__ns_audio_api_qa_20261130_run06"), "QA slot must be unused")
+        $ renpy.save("__ns_audio_api_qa_20261130_run06")
+        $ open(ns_launch_dir + "/load_attempted", "w").write("1")
+        $ renpy.music.stop(channel="ambience")
+        $ renpy.music.set_volume(1.0, channel="ambience")
+        $ renpy.load("__ns_audio_api_qa_20261130_run06")
+    $ renpy.ui.timer(1.2, action=Return())
+    $ renpy.pause()
+    $ ns_api_require(ns_audio_channels['ambience']['volume'] == 0.75, 'line 129: assert ns_audio_channels["ambience"]["volume"] == .75')
+    $ ns_api_require(renpy.music.get_playing(channel='ambience') == ns_bus_nature, 'line 130: assert renpy.music.get_playing(channel="ambience") == ns_bus_nature')
+    $ ns_api_require(renpy.audio.audio.get_channel('ambience').get_context().secondary_volume == 0.08 * 0.75, 'line 131: assert renpy.audio.audio.get_channel("ambience").get_context().secondary_volume == .08 * .75')
+    $ ns_api_require(renpy.music.get_playing(channel='nier_crowd') == ns_pioneer_chatter, 'line 132: assert renpy.music.get_playing(channel="nier_crowd") == ns_pioneer_chatter')
+    $ ns_arch_loaded = ns_arch_record("occupied_bus_after_load")
+    $ ns_api_require(ns_arch_loaded['rms_db'] > -75, 'line 134: assert ns_arch_loaded["rms_db"] > -75')
+    $ ns_api_require(renpy.music.get_pos(channel='ambience') is not None, 'line 135: assert renpy.music.get_pos(channel="ambience") is not None')
+    $ ns_api_require(renpy.music.get_loop(channel='ambience') == [ns_bus_nature], 'line 136: assert renpy.music.get_loop(channel="ambience") == [ns_bus_nature]')
+    $ renpy.unlink_save("__ns_audio_api_qa_20261130_run06")
+    $ renpy.unlink_save("__ns_audio_api_qa_20261130")
+    $ ns_v611_bg("int_bus", "dissolve")
+    $ ns_v611_amb("ns_amb_bus")
+    $ renpy.pause(1.1, hard=True)
+    $ ns_api_require(not renpy.music.is_playing(channel='nier_crowd'), 'line 141: assert not renpy.music.is_playing(channel="nier_crowd")')
+    $ ns_arch_empty = ns_arch_record("empty_bus_nature")
+    $ ns_api_require(ns_arch_empty['rms_db'] > -75, 'line 143: assert ns_arch_empty["rms_db"] > -75')
+    $ ns_api_require(renpy.music.get_pos(channel='ambience') is not None, 'line 144: assert renpy.music.get_pos(channel="ambience") is not None')
+    $ ns_api_require(renpy.music.get_loop(channel='ambience') == [ns_bus_nature], 'line 145: assert renpy.music.get_loop(channel="ambience") == [ns_bus_nature]')
+    $ ns_audio_channels = {}
+    $ ns_active_ambience_cue = None
+    $ ns_restore_audio_after_load()
+    $ renpy.pause(.8, hard=True)
+    $ ns_api_require(ns_active_ambience_cue == 'ns_amb_bus', 'line 150: assert ns_active_ambience_cue == "ns_amb_bus"')
+    $ ns_api_require(renpy.music.get_loop(channel='ambience') == [ns_bus_nature], 'line 151: assert renpy.music.get_loop(channel="ambience") == [ns_bus_nature]')
+    $ ns_v611_amb("STOP")
+    $ renpy.pause(.8, hard=True)
+    $ ns_arch_stopped = ns_arch_record("ambience_stopped", 2)
+    $ ns_api_require(ns_arch_stopped['rms_db'] < ns_arch_empty['rms_db'] - 6, 'line 155: assert ns_arch_stopped["rms_db"] < ns_arch_empty["rms_db"] - 6')
+    $ ns_day_silence()
+    $ nier_leave_interface()
+    $ renpy.pause(.5, hard=True)
+    python:
+        ns_api_require(renpy.audio.audio.get_channel('music').get_context().secondary_volume == 0.31, 'line 160: assert renpy.audio.audio.get_channel("music").get_context().secondary_volume == .31')
+        ns_api_require(renpy.audio.audio.get_channel('sound').get_context().secondary_volume == 0.49, 'line 161: assert renpy.audio.audio.get_channel("sound").get_context().secondary_volume == .49')
+        ns_api_require(renpy.audio.audio.get_channel('ambience').get_context().secondary_volume == 0.37, 'line 162: assert renpy.audio.audio.get_channel("ambience").get_context().secondary_volume == .37')
+        ns_api_require(renpy.audio.audio.get_channel('nier_crowd').get_context().secondary_volume == 0.42, 'line 163: assert renpy.audio.audio.get_channel("nier_crowd").get_context().secondary_volume == .42')
+        for channel,mixer in ns_arch_original_mixers.items():
+            ns_api_require(renpy.audio.audio.get_channel(channel).mixer == mixer, channel)
+        ns_api_require(dict(_preferences.volumes) == ns_arch_preferences, 'line 166: assert dict(_preferences.volumes) == ns_arch_preferences')
+        ns_api_require(dict(_preferences.mute) == ns_arch_mutes, 'line 167: assert dict(_preferences.mute) == ns_arch_mutes')
+        with open(ns_launch_dir + "/architecture_audio_result.json", "w") as report:
+            ns_arch_json.dump({"ok":True,"save_load_checked":True,"scene_volume_and_no_restart":True,"invalid_arguments_rejected":True,"legacy_music_and_raw_paths":True,"pause_resume":True,"old_save_fallback":True,
+                              "base_mixers_and_volumes_restored":True,
+                              "user_preferences_preserved":True,
+                              "loopback_recordings":ns_arch_recordings}, report)
+    $ config.label_overrides["ns_rc4_qa_route_end"] = "ns_api_rc4_route_end"
+    jump ns_rc4_qa
+
+
+label ns_api_rc4_route_end:
+    python:
+        plan = ns_rc4_plans[ns_rc4_run]
+        ns_api_require(ns_rc4_choice == len(plan["choices"]), (ns_rc4_run, "choice count"))
+        for key,value in plan["state"].items():
+            ns_api_require(getattr(store,key) == value, (ns_rc4_run,key,getattr(store,key),value))
+        ns_rc4_run += 1
+        ns_rc4_choice = 0
+    if ns_rc4_run < len(ns_rc4_plans):
+        jump ns_v611_start
+    python:
+        renpy.exports.say = NsLaunchStoryHooks.say
+        renpy.exports.menu = NsLaunchStoryHooks.menu
+        renpy.exports.with_statement = NsLaunchStoryHooks.transition
+        renpy.with_statement = NsLaunchStoryHooks.transition
+        config.label_overrides.pop("ns_day_intro", None)
+        config.label_overrides.pop("ns_rc4_continued", None)
+        config.label_overrides.pop("ns_rc4_qa_route_end", None)
+        config.skipping = None
+    show screen ns_rc4_end_driver
+    jump ns_rc4_continued

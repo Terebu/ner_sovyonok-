@@ -17,3 +17,6 @@ __pycache__/
 *.pdf
 *.psd
 *.bak
+*.log
+audit/refactor_rc4/inventory.json
+audit/refactor_rc4/all_source.txt
