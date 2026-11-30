@@ -50,15 +50,11 @@ def main():
         if result.returncode:raise RuntimeError('RenPy failed: '+str(output))
         data=json.loads((output/(report+'.json')).read_text(encoding='utf-8'))
         if data.get('ok') is not True:raise RuntimeError('QA reported failure: '+str(output))
-        if args.case=='cg':
-            from PIL import Image,ImageChops
-            diff=ImageChops.difference(Image.open(output/'original_high.png'),Image.open(output/'refactored_high.png'))
-            if diff.getbbox():raise RuntimeError('High differs from the original renderer')
-        if args.case=='staging':
-            from PIL import Image,ImageStat
-            frames=list(output.glob('fade_*.bmp'))
-            if not frames or min(sum(ImageStat.Stat(Image.open(p).convert('RGB')).mean)/3 for p in frames)>1:raise RuntimeError('No black fade frame captured')
-        print(json.dumps(dict(ok=True,case=args.case,output=str(output),report=data),ensure_ascii=False))
+        if args.case in ('cg','staging'):
+            from verify_refactor_artifacts import verify_cg,verify_staging
+            (verify_cg if args.case=='cg' else verify_staging)(output)
+        checks={k:v for k,v in data.items() if not isinstance(v,(dict,list))}
+        print(json.dumps(dict(ok=True,case=args.case,output=str(output),report=report+'.json',checks=checks),ensure_ascii=False))
     finally:
         if recorder:
             (output/'recorder_stop').write_text('1')

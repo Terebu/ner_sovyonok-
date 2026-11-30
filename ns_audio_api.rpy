@@ -133,8 +133,8 @@ init 40 python:
         if crowd_volume is not None:
             crowd_volume = _ns_audio_number(crowd_volume, "crowd_volume", 1.0)
         if cue == "STOP":
-            ns_audio_stop("ambience", fadeout)
-            ns_audio_stop("nier_crowd", fadeout)
+            ns_stop_audio("ambience", fadeout)
+            ns_stop_audio("nier_crowd", fadeout)
             return
         nature_cue = "ns_amb_bus" if cue == "ns_amb_departure" else cue
         path, gain = _ns_audio_resolve(nature_cue, ns_v611_ambience_files, ns_v611_amb_gains)
@@ -143,7 +143,7 @@ init 40 python:
             _ns_play_track(ns_pioneer_chatter, "nier_crowd", ns_v611_amb_gains[cue],
                            crowd, fadein, fadeout, loop, restart)
         elif cue != "ns_amb_bus" or store.ns_v33_background not in ("int_bus_people_day", "int_bus_people_sunset", "int_bus_window_sunset"):
-            ns_audio_stop("nier_crowd", fadeout)
+            ns_stop_audio("nier_crowd", fadeout)
         elif crowd_volume is not None:
             _ns_play_track(ns_pioneer_chatter, "nier_crowd", ns_v611_amb_gains["ns_amb_departure"], crowd_volume, fadein, fadeout, loop, False)
         _ns_play_track(path, "ambience", gain, volume, fadein, fadeout, loop, restart)
@@ -168,7 +168,7 @@ init 40 python:
             fadeout = legacy_time if legacy_kind == "fadeout" else (.6 if cue == "STOP" else .45 if cue.startswith("dev_") else 1.5)
         volume, fadein, fadeout = _ns_audio_options(volume, fadein, fadeout, loop, restart)
         if cue == "STOP":
-            ns_audio_stop("music", fadeout)
+            ns_stop_audio("music", fadeout)
             return
         track = ns611_ost_scenes.get(store.ns_v611_scene, {}).get(cue, ns611_ost_defaults.get(cue))
         if track is None:
@@ -188,7 +188,7 @@ init 40 python:
         """Play a calibrated effect using the native sound channel. Returns None."""
         volume, fadein, fadeout = _ns_audio_options(volume, fadein, fadeout, loop, restart)
         if cue == "STOP":
-            ns_audio_stop("sound", fadeout)
+            ns_stop_audio("sound", fadeout)
             return
         path, gain = _ns_audio_resolve(cue, ns_v611_sfx_files, ns_v611_sfx_gains)
         _ns_play_track(path, "sound", gain, volume, fadein, fadeout, loop, restart)

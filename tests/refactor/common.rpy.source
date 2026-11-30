@@ -31,7 +31,7 @@ init 9998 python:
             if current is target:
                 rf_check(button is not None, ("not a button",widget))
                 return button
-            pending.extend((child,button) for child in current.visit())
+            pending.extend((child,button) for child in (current.visit() or []) if child is not None)
         raise RuntimeError("Widget not found in screen: " + widget)
 
     def rf_press(screen_name, widget):

@@ -1,0 +1,544 @@
+{
+  "user_preferences_preserved": true,
+  "ok": true,
+  "pause_resume": true,
+  "base_mixers_and_volumes_restored": true,
+  "save_load_checked": true,
+  "legacy_music_and_raw_paths": true,
+  "loopback_recordings": [
+    {
+      "engine": {
+        "channels": {
+          "ambience": {
+            "queue": [],
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": null,
+            "mixer": "nier_ambience",
+            "paused": false,
+            "force_stop": false,
+            "actual_volume": 0.5866425992779783,
+            "playing": null,
+            "loop": null,
+            "secondary": 1.0
+          },
+          "music": {
+            "queue": [],
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": null,
+            "mixer": "nier_music",
+            "paused": false,
+            "force_stop": false,
+            "actual_volume": 1.0,
+            "playing": null,
+            "loop": null,
+            "secondary": 1.0
+          },
+          "nier_crowd": {
+            "queue": [],
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": null,
+            "mixer": "nier_ambience",
+            "paused": false,
+            "force_stop": false,
+            "actual_volume": 0.5866425992779783,
+            "playing": null,
+            "loop": null,
+            "secondary": 1.0
+          }
+        },
+        "main_menu": false,
+        "ui": true
+      },
+      "rms_db": -240.0,
+      "ok": true,
+      "name": "baseline_silence",
+      "peak_db": -240.0
+    },
+    {
+      "engine": {
+        "channels": {
+          "ambience": {
+            "queue": [
+              "mods/Nier sovyonok/audio/ambience/nature_through_bus.ogg"
+            ],
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": 4.65,
+            "mixer": "nier_ambience",
+            "paused": false,
+            "force_stop": false,
+            "actual_volume": 0.5866425992779783,
+            "playing": "mods/Nier sovyonok/audio/ambience/nature_through_bus.ogg",
+            "loop": [
+              "mods/Nier sovyonok/audio/ambience/nature_through_bus.ogg"
+            ],
+            "secondary": 1.0
+          },
+          "music": {
+            "queue": [],
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": null,
+            "mixer": "nier_music",
+            "paused": false,
+            "force_stop": false,
+            "actual_volume": 1.0,
+            "playing": null,
+            "loop": null,
+            "secondary": 1.0
+          },
+          "nier_crowd": {
+            "queue": [],
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": null,
+            "mixer": "nier_ambience",
+            "paused": false,
+            "force_stop": false,
+            "actual_volume": 0.5866425992779783,
+            "playing": null,
+            "loop": null,
+            "secondary": 1.0
+          }
+        },
+        "main_menu": false,
+        "ui": true
+      },
+      "rms_db": -44.210607563068024,
+      "ok": true,
+      "name": "volume_full",
+      "peak_db": -28.37519169212278
+    },
+    {
+      "engine": {
+        "channels": {
+          "ambience": {
+            "queue": [
+              "mods/Nier sovyonok/audio/ambience/nature_through_bus.ogg"
+            ],
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": 9.301,
+            "mixer": "nier_ambience",
+            "paused": false,
+            "force_stop": false,
+            "actual_volume": 0.5866425992779783,
+            "playing": "mods/Nier sovyonok/audio/ambience/nature_through_bus.ogg",
+            "loop": [
+              "mods/Nier sovyonok/audio/ambience/nature_through_bus.ogg"
+            ],
+            "secondary": 1.0
+          },
+          "music": {
+            "queue": [],
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": null,
+            "mixer": "nier_music",
+            "paused": false,
+            "force_stop": false,
+            "actual_volume": 1.0,
+            "playing": null,
+            "loop": null,
+            "secondary": 1.0
+          },
+          "nier_crowd": {
+            "queue": [],
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": null,
+            "mixer": "nier_ambience",
+            "paused": false,
+            "force_stop": false,
+            "actual_volume": 0.5866425992779783,
+            "playing": null,
+            "loop": null,
+            "secondary": 1.0
+          }
+        },
+        "main_menu": false,
+        "ui": true
+      },
+      "rms_db": -55.94180579853975,
+      "ok": true,
+      "name": "volume_quarter",
+      "peak_db": -31.258106952391564
+    },
+    {
+      "engine": {
+        "channels": {
+          "ambience": {
+            "queue": [
+              "mods/Nier sovyonok/audio/ambience/nature_through_bus.ogg"
+            ],
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": 16.597,
+            "mixer": "nier_ambience",
+            "paused": false,
+            "force_stop": false,
+            "actual_volume": 0.5866425992779783,
+            "playing": "mods/Nier sovyonok/audio/ambience/nature_through_bus.ogg",
+            "loop": [
+              "mods/Nier sovyonok/audio/ambience/nature_through_bus.ogg"
+            ],
+            "secondary": 1.0
+          },
+          "music": {
+            "queue": [],
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": null,
+            "mixer": "nier_music",
+            "paused": false,
+            "force_stop": false,
+            "actual_volume": 1.0,
+            "playing": null,
+            "loop": null,
+            "secondary": 1.0
+          },
+          "nier_crowd": {
+            "queue": [
+              "mods/Nier sovyonok/audio/ambience/pioneer_chatter.ogg"
+            ],
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": 5.248,
+            "mixer": "nier_ambience",
+            "paused": false,
+            "force_stop": false,
+            "actual_volume": 0.5866425992779783,
+            "playing": "mods/Nier sovyonok/audio/ambience/pioneer_chatter.ogg",
+            "loop": [
+              "mods/Nier sovyonok/audio/ambience/pioneer_chatter.ogg"
+            ],
+            "secondary": 1.0
+          }
+        },
+        "main_menu": false,
+        "ui": true
+      },
+      "rms_db": -43.62751052344863,
+      "ok": true,
+      "name": "outside_nature_and_crowd",
+      "peak_db": -30.988483808561785
+    },
+    {
+      "engine": {
+        "channels": {
+          "ambience": {
+            "queue": [
+              "mods/Nier sovyonok/audio/ambience/nature_through_bus.ogg"
+            ],
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": 20.736,
+            "mixer": "nier_ambience",
+            "paused": false,
+            "force_stop": false,
+            "actual_volume": 0.5866425992779783,
+            "playing": "mods/Nier sovyonok/audio/ambience/nature_through_bus.ogg",
+            "loop": [
+              "mods/Nier sovyonok/audio/ambience/nature_through_bus.ogg"
+            ],
+            "secondary": 1.0
+          },
+          "music": {
+            "queue": [],
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": null,
+            "mixer": "nier_music",
+            "paused": false,
+            "force_stop": false,
+            "actual_volume": 1.0,
+            "playing": null,
+            "loop": null,
+            "secondary": 1.0
+          },
+          "nier_crowd": {
+            "queue": [
+              "mods/Nier sovyonok/audio/ambience/pioneer_chatter.ogg"
+            ],
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": 9.386,
+            "mixer": "nier_ambience",
+            "paused": false,
+            "force_stop": false,
+            "actual_volume": 0.5866425992779783,
+            "playing": "mods/Nier sovyonok/audio/ambience/pioneer_chatter.ogg",
+            "loop": [
+              "mods/Nier sovyonok/audio/ambience/pioneer_chatter.ogg"
+            ],
+            "secondary": 1.0
+          }
+        },
+        "main_menu": false,
+        "ui": true
+      },
+      "rms_db": -43.90083035367311,
+      "ok": true,
+      "name": "outside_after_stop_sound",
+      "peak_db": -30.281630732584652
+    },
+    {
+      "engine": {
+        "channels": {
+          "ambience": {
+            "queue": [
+              "mods/Nier sovyonok/audio/ambience/nature_through_bus.ogg"
+            ],
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": 26.837,
+            "mixer": "nier_ambience",
+            "paused": false,
+            "force_stop": false,
+            "actual_volume": 0.5866425992779783,
+            "playing": "mods/Nier sovyonok/audio/ambience/nature_through_bus.ogg",
+            "loop": [
+              "mods/Nier sovyonok/audio/ambience/nature_through_bus.ogg"
+            ],
+            "secondary": 0.08
+          },
+          "music": {
+            "queue": [],
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": null,
+            "mixer": "nier_music",
+            "paused": false,
+            "force_stop": false,
+            "actual_volume": 1.0,
+            "playing": null,
+            "loop": null,
+            "secondary": 1.0
+          },
+          "nier_crowd": {
+            "queue": [
+              "mods/Nier sovyonok/audio/ambience/pioneer_chatter.ogg"
+            ],
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": 15.488,
+            "mixer": "nier_ambience",
+            "paused": false,
+            "force_stop": false,
+            "actual_volume": 0.5866425992779783,
+            "playing": "mods/Nier sovyonok/audio/ambience/pioneer_chatter.ogg",
+            "loop": [
+              "mods/Nier sovyonok/audio/ambience/pioneer_chatter.ogg"
+            ],
+            "secondary": 0.08
+          }
+        },
+        "main_menu": false,
+        "ui": true
+      },
+      "rms_db": -66.1311638206202,
+      "ok": true,
+      "name": "inside_occupied_bus",
+      "peak_db": -52.43970049979407
+    },
+    {
+      "engine": {
+        "channels": {
+          "ambience": {
+            "paused": false,
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": 5.248,
+            "mixer": "nier_ambience",
+            "queue": [
+              "mods/Nier sovyonok/audio/ambience/nature_through_bus.ogg"
+            ],
+            "loop": [
+              "mods/Nier sovyonok/audio/ambience/nature_through_bus.ogg"
+            ],
+            "actual_volume": 0.5866425992779783,
+            "playing": "mods/Nier sovyonok/audio/ambience/nature_through_bus.ogg",
+            "force_stop": false,
+            "secondary": 0.06
+          },
+          "music": {
+            "paused": false,
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": null,
+            "mixer": "nier_music",
+            "queue": [],
+            "loop": null,
+            "actual_volume": 1.0,
+            "playing": null,
+            "force_stop": false,
+            "secondary": 1.0
+          },
+          "nier_crowd": {
+            "paused": false,
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": 5.248,
+            "mixer": "nier_ambience",
+            "queue": [
+              "mods/Nier sovyonok/audio/ambience/pioneer_chatter.ogg"
+            ],
+            "loop": [
+              "mods/Nier sovyonok/audio/ambience/pioneer_chatter.ogg"
+            ],
+            "actual_volume": 0.5866425992779783,
+            "playing": "mods/Nier sovyonok/audio/ambience/pioneer_chatter.ogg",
+            "force_stop": false,
+            "secondary": 0.08
+          }
+        },
+        "main_menu": false,
+        "ui": true
+      },
+      "rms_db": -67.95316212618253,
+      "ok": true,
+      "name": "occupied_bus_after_load",
+      "peak_db": -53.38246357041385
+    },
+    {
+      "engine": {
+        "channels": {
+          "ambience": {
+            "paused": false,
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": 11.306,
+            "mixer": "nier_ambience",
+            "queue": [
+              "mods/Nier sovyonok/audio/ambience/nature_through_bus.ogg"
+            ],
+            "loop": [
+              "mods/Nier sovyonok/audio/ambience/nature_through_bus.ogg"
+            ],
+            "actual_volume": 0.5866425992779783,
+            "playing": "mods/Nier sovyonok/audio/ambience/nature_through_bus.ogg",
+            "force_stop": false,
+            "secondary": 0.06
+          },
+          "music": {
+            "paused": false,
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": null,
+            "mixer": "nier_music",
+            "queue": [],
+            "loop": null,
+            "actual_volume": 1.0,
+            "playing": null,
+            "force_stop": false,
+            "secondary": 1.0
+          },
+          "nier_crowd": {
+            "paused": false,
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": null,
+            "mixer": "nier_ambience",
+            "queue": [],
+            "loop": null,
+            "actual_volume": 0.5866425992779783,
+            "playing": null,
+            "force_stop": false,
+            "secondary": 1.0
+          }
+        },
+        "main_menu": false,
+        "ui": true
+      },
+      "rms_db": -69.56046893466184,
+      "ok": true,
+      "name": "empty_bus_nature",
+      "peak_db": -55.195850790485615
+    },
+    {
+      "engine": {
+        "channels": {
+          "ambience": {
+            "paused": false,
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": null,
+            "mixer": "nier_ambience",
+            "queue": [],
+            "loop": null,
+            "actual_volume": 0.5866425992779783,
+            "playing": null,
+            "force_stop": false,
+            "secondary": 0.75
+          },
+          "music": {
+            "paused": false,
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": null,
+            "mixer": "nier_music",
+            "queue": [],
+            "loop": null,
+            "actual_volume": 1.0,
+            "playing": null,
+            "force_stop": false,
+            "secondary": 1.0
+          },
+          "nier_crowd": {
+            "paused": false,
+            "global_pause": false,
+            "pause": false,
+            "muted": false,
+            "pos": null,
+            "mixer": "nier_ambience",
+            "queue": [],
+            "loop": null,
+            "actual_volume": 0.5866425992779783,
+            "playing": null,
+            "force_stop": false,
+            "secondary": 1.0
+          }
+        },
+        "main_menu": false,
+        "ui": true
+      },
+      "rms_db": -240.0,
+      "ok": true,
+      "name": "ambience_stopped",
+      "peak_db": -240.0
+    }
+  ],
+  "invalid_arguments_rejected": true,
+  "scene_volume_and_no_restart": true,
+  "native_stop_authoritative": true,
+  "report_schema_note": "Renamed legacy report key old_save_fallback; old-schema migration is checked separately in audio_state_final.json."
+}

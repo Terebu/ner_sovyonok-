@@ -7,7 +7,7 @@ init python:
         for channel in ("music", "ambience", "sound", "audio", "voice",
                         "nier_crowd", "nier_intro", "nier_menu_video"):
             if renpy.music.channel_defined(channel):
-                ns_audio_stop(channel, fadeout=.55)
+                ns_stop_audio(channel, fadeout=.55)
         store.ns_v611_last_underscore = None
 
     def ns_day_title(day):

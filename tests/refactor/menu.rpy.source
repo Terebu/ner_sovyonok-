@@ -1,0 +1,97 @@
+# -*- coding: utf-8 -*-
+init 100040 python:
+    import time as rf_menu_time
+    class RfMenu(object):
+        step=0
+        next_time=0
+        studio=False
+        started=0
+        preferences=None
+
+    def rf_menu_tick():
+        if not RfMenu.started or rf_menu_time.time()<RfMenu.next_time:
+            return
+        RfMenu.next_time=rf_menu_time.time()+.8
+        if rf_menu_time.time()-RfMenu.started>100:
+            raise RuntimeError("menu smoke timed out at step %d" % RfMenu.step)
+        if renpy.get_screen("ns_studio_card"):
+            if not RfMenu.studio:rf_capture("studio_intro")
+            RfMenu.studio=True
+        step=RfMenu.step
+        if step==0 and renpy.get_screen("nier_sovyonok_main_menu"):
+            rf_check(RfMenu.studio,"studio intro shown")
+            rf_check(renpy.music.get_playing(channel="music")==nier_menu_music,"menu theme")
+            rf_capture("main_menu")
+            rf_press("nier_sovyonok_main_menu","nier_gallery_button")
+            RfMenu.step=1
+        elif step==1 and renpy.get_screen("ns_background_gallery"):
+            rf_capture("gallery_backgrounds")
+            rf_press("ns_background_gallery","gallery_next_page")
+            RfMenu.step=2
+        elif step==2:
+            rf_press("ns_background_gallery","gallery_scenes")
+            RfMenu.step=3
+        elif step==3:
+            rf_capture("gallery_scenes")
+            rf_press("ns_background_gallery","gallery_fullscreen")
+            RfMenu.step=4
+        elif step==4:
+            rf_capture("cg_fullscreen")
+            rf_press("ns_background_gallery","gallery_restore")
+            RfMenu.step=5
+        elif step==5:
+            rf_press("ns_background_gallery","gallery_sprites")
+            RfMenu.step=6
+        elif step==6:
+            rf_capture("gallery_sprites")
+            rf_press("ns_background_gallery","gallery_music")
+            RfMenu.step=7
+        elif step==7:
+            track=ns611_ost_credits[0][5]
+            rf_press("ns_background_gallery","gallery_track_"+track)
+            RfMenu.track=track
+            RfMenu.step=8
+        elif step==8:
+            rf_check(renpy.music.get_playing(channel="music")==ns611_ost_path+RfMenu.track+".ogg","OST preview")
+            rf_capture("gallery_ost")
+            rf_press("ns_background_gallery","gallery_close")
+            RfMenu.step=9
+        elif step==9:
+            rf_check(renpy.music.get_playing(channel="music")==nier_menu_music,"theme restored after OST")
+            rf_press("nier_sovyonok_main_menu","nier_credits_button")
+            RfMenu.step=10
+        elif step==10:
+            rf_capture("credits")
+            rf_press("ns_v33_credits_screen","credits_ost")
+            RfMenu.step=11
+        elif step==11:
+            rf_capture("credits_ost")
+            for title,artist,link,license_name,terms,track in ns611_ost_credits:
+                rf_check(bool(artist and link.startswith("https://") and license_name and terms),("OST attribution",track))
+            rf_press("ns611_ost_credits_screen","ost_credits_close")
+            RfMenu.step=12
+        elif step==12:
+            rf_press("ns_v33_credits_screen","credits_close")
+            RfMenu.step=13
+        elif step==13:
+            rf_press("nier_sovyonok_main_menu","nier_start_button")
+            RfMenu.step=14
+        elif step==14 and renpy.get_screen("say"):
+            rf_capture("prologue_live_dialogue")
+            RfMenu.step=15
+            MainMenu(confirm=False)()
+        elif step==15 and main_menu and not nier_ui_active:
+            rf_check("nier_sovyonok" not in config.variants,"base variant restored")
+            for key,value in RfMenu.preferences.items():
+                rf_check(_preferences.volumes.get(key)==value,("preference changed",key))
+            rf_capture("original_main_menu")
+            rf_report("menu",dict(ok=True,studio=True,gallery_tabs=4,fullscreen_cg=True,ost_preview=True,credits=True,live_prologue=True,original_menu=True,preferences_restored=True,menu_theme=True))
+            renpy.quit()
+    config.periodic_callbacks.append(rf_menu_tick)
+
+label ns_refactor_menu:
+    $ main_menu=False
+    $ RfMenu.preferences=dict(_preferences.volumes)
+    $ RfMenu.started=rf_menu_time.time()
+    call nier_sovyonok_menu
+    $ rf_check(False,"unexpected return from menu test")

@@ -1,313 +1,229 @@
-# Справочник API: текущая RC4.2
+# API мода NieR: Совёнок — RC4.3
 
-Статус: справочник фактически установленных сигнатур до согласования рефакторинга. Проектируемая схема находится в REFACTOR_REPORT.md. Наличие примера не означает, что известные дефекты mode, int_-акустики или состава 4+ уже исправлены.
+Ren’Py 7.4.11.2266, Python 2.7. Справочник актуальной реализации, 30.11.2026. Художественные материалы и реплики сохранены. Начинайте со стандартных команд; функции ниже нужны для калибровки записей, составного окружения, автоматической расстановки и анимации многослойных CG. Отдельного универсального диспетчера нет.
 
-Каталог ресурсов остаётся в существующих assets/OST модулях. Идентификаторы `b2/n9` у ns_v33_show отличаются от `twob/nines` у batch stage. Не угадывать новый идентификатор по имени персонажа.
-
-## Сценарные входы
-
-### ns_cg_cutaway
-
-```python
-def ns_cg_cutaway(number=None):
-```
-
-Показ/скрытие CG над сценой; сохранить тег, художественный результат и единый профиль.
-
-`number` — Номер CG из ns_cg_layer_data; None у cutaway скрывает CG.
+## Обычная сцена средствами Ren’Py
 
 ```renpy
-$ ns_cg_cutaway(6)
-$ ns_cg_cutaway()
+label example_scene:
+    scene black with Dissolve(2.5)
+    scene ns_d1_bg v611_ext_camp_entrance_day with Dissolve(.75)
+    show ns_d1_twob v33_idle_neutral at ns_middle(.5) with Dissolve(.55)
+    ns_semyon "Пример реплики."
+    hide ns_d1_twob with Dissolve(.55)
+    play sound ns_ui_click
+    stop sound fadeout .3
+    menu:
+        "Пойти дальше":
+            jump example_next
+        "Подождать":
+            return
 ```
 
-[Зависимости и побочные эффекты F031](FUNCTION_AUDIT.md#f031--ns_cg_cutaway--simplify).
+Это пример, не новая сцена мода. Имена Character выбираются из `ns_day1_assets.rpy`/`ns_v33_runtime.rpy`; сюжет лежит в `days`. `scene`, `show`, `hide`, `with`, ATL, `menu`, `jump`, `call`, `return`, FileSave/FileLoad и rollback остаются штатными. Native-команды звука не обходят вторую копию playback-состояния — такой копии больше нет.
 
-### ns_audio_volume
+При обычном статическом показе native-команд достаточно. Если нужны автоматическое удаление прежнего состава, акустика помещения, массовая расстановка или возврат от старого полноэкранного CG, используйте соответствующие функции ниже. Native `scene` сам по себе не сообщает акустической политике имя новой комнаты.
+
+## Где находятся ресурсы
+
+| Данные | Файл |
+|---|---|
+| Фоны и соответствия ключей | `ns_v611_assets.rpy`, `ns_evening_backgrounds.rpy` |
+| Ключи окружения, эффектов и их калибровка | `ns_v611_assets.rpy` |
+| OST, распределение по сценам, авторы и лицензии | `ns_v611_ost.rpy` |
+| Статические позы и Character | `ns_day1_assets.rpy`, `ns_v33_runtime.rpy` |
+| Анимированные позы | `nier_sprite_demo/game/ns_sprite_anim/images.rpy` |
+| Привязка поз к сюжетным image-tag | `ns_sprite_integration.rpy` |
+| CG и их слои | `ns_animated_cg.rpy` |
+
+Для формируемых путей используется `ns_asset_root` из `ns_platform.rpy`. Статические пути и оригинальные `images/bg/...` разрешает loader Ren’Py; дополнительного сканера при показе нет. Используйте `/`, точный регистр и относительный к `game` путь. Не помещайте в runtime пути Downloads/Temp/Windows-диски.
+
+## Звук
+
+Все перечисленные функции возвращают `None`. Громкости — конечные числа от 0 до 1; времена — конечные неотрицательные секунды. Булевы значения не являются громкостями. Неверные параметры/несуществующие записи дают понятный `ValueError`. Диапазон 0…1 соответствует native каналам и калибровке; для усиления исходного файла нужен отдельный пересмотр калибровки, а не скрытый лимитер.
+
+### ns_play_ambience
 
 ```python
-def ns_audio_volume(channel, volume, delay=.4):
+ns_play_ambience(cue, volume=1.0, fadein=.9, fadeout=None,
+                 loop=True, restart=False, crowd_volume=None)
 ```
 
-Плавный логический уровень канала; сохранять базовый коэффициент отдельно от акустики, не настройки микшера.
+`cue`: ключ каталога, путь относительно game или `"STOP"`. `volume`: уровень этой записи поверх библиотечной калибровки. `fadein`: нарастание; `fadeout=None` означает .85 с при замене и .45 с для STOP. `loop`: повтор; `restart=False` сохраняет позицию уже текущей записи. `crowd_volume`: отдельный уровень голосов при составном автобусном окружении; None следует уровню записи при запуске стоянки, а в уже звучащем салоне сохраняет голоса.
 
-`channel` — Имя существующего звукового канала.; `volume` — Сценический множитель 0…1; для ns_audio_volume — логический уровень канала.; `delay` — Время изменения громкости.
+Побочные эффекты: меняет native каналы `ambience` и при необходимости `nier_crowd`. Стоянка `ns_amb_departure` запускает природу и пионеров; `ns_amb_bus` сохраняет тихие голоса только для салона с пионерами. В пустом салоне и других местах голоса останавливаются. STOP останавливает оба слоя. Внешние источники в `int_` получают коэффициент .08; локальный фон столовой/библиотеки/медпункта дополнительно не приглушается.
 
 ```renpy
-$ ns_audio_volume("ambience", .15, delay=2.0)
+$ ns_play_ambience("ns_amb_departure", volume=.60, crowd_volume=.25)
+$ ns_background("int_bus_people_sunset")
+$ ns_play_ambience("ns_amb_bus", volume=.30)
+$ ns_play_ambience("STOP", fadeout=1.0)
 ```
 
-[Зависимости и побочные эффекты F039](FUNCTION_AUDIT.md#f039--ns_audio_volume--simplify).
-
-### ns_audio_stop
+### ns_play_music
 
 ```python
-def ns_audio_stop(channel, fadeout=.5):
+ns_play_music(cue, direction=None, volume=1.0, fadein=None,
+              fadeout=None, loop=False, restart=False)
 ```
 
-Остановка должна опираться на native stop без собственного active. Оставить совместимый тонкий вход; простые сценарные stop сделать native.
+`cue`: музыкальное намерение из OST-каталога, путь или STOP. Каталог выбирает утверждённый Purrple Cat для текущей сцены. `volume` — уровень записи; `loop=False` оставляет паузы после композиции. `restart=True` явно повторяет запись. `direction` сохранён для прежних строк `"fadein 2"`/`"fadeout 2"`; новым сценам предпочтительны именованные параметры. Явный fadein/fadeout имеет приоритет над direction. По умолчанию fadein .6 с; fadeout 1.5 с при обычной смене, .45 с для dev_ и .6 с для STOP.
 
-`channel` — Имя существующего звукового канала.; `fadeout` — Время затухания в секундах.
+Побочные эффекты: канал music и маркер музыкального намерения. Завершившийся однократный underscore не начинает заново тот же трек без нового намерения/`restart=True`. Маркер не является копией проигрывателя. Cold_Porcelain в меню остаётся отдельной native-командой и не заменяется сценическим OST.
 
 ```renpy
-$ ns_audio_stop("ambience", fadeout=1.0)
+$ ns_play_music("my_daily_life", volume=.7, fadein=2.0)
+$ ns_play_music("STOP", fadeout=1.5)
+$ ns_play_music("my_daily_life", restart=True)
 ```
 
-[Зависимости и побочные эффекты F040](FUNCTION_AUDIT.md#f040--ns_audio_stop--native).
-
-### ns_audio_pause
+### ns_play_sound
 
 ```python
-def ns_audio_pause(channel, paused=True):
+ns_play_sound(cue, volume=1.0, fadein=0, fadeout=0,
+              loop=False, restart=True)
 ```
 
-Пауза принадлежит native MusicContext; оставить совместимый вход, убрать дублирующий paused из своего словаря.
-
-`channel` — Имя существующего звукового канала.; `paused` — Приостановить или продолжить.
+Ключ эффекта, относительный путь или STOP. Остальные параметры имеют тот же смысл; по умолчанию эффект запускается заново и не зацикливается. Побочный эффект — native канал sound. Для одного обычного эффекта достаточно native-команды; словари сохраняют калибровку:
 
 ```renpy
-$ ns_audio_pause("music", True)
-$ ns_audio_pause("music", False)
+$ ns_play_sound("sfx_knock_door7_polite", volume=.25)
+play sound ns_sound_files['sfx_knock_door7_polite'] noloop volume (ns_sound_gains['sfx_knock_door7_polite'] * .25)
 ```
 
-[Зависимости и побочные эффекты F041](FUNCTION_AUDIT.md#f041--ns_audio_pause--native).
+### Уровень канала, остановка, пауза
 
-### ns_reset_day1
+| Функция | Параметры и действие |
+|---|---|
+| `ns_set_volume(channel, volume, delay=.4)` | Логический фейдер канала music/ambience/sound/nier_crowd. Сохраняется при смене записи, save/load и rollback. Не меняет библиотечную калибровку и пользовательский микшер. |
+| `ns_stop_audio(channel, fadeout=.5)` | Любой зарегистрированный канал. Native stop; для music также очищает музыкальное намерение. |
+| `ns_pause_audio(channel, paused=True)` | Четыре управляемых канала; native pause/resume без потери позиции. |
+| `ns_restore_audio()` | Служебный after-load: однократно переносит фейдеры RC4.2, восстанавливает только сохранённые native loop-контексты и паузу. В сценарии не вызывать после каждой реплики. |
+| `ns_day_silence()` | Перед заставками останавливает существующие music/ambience/sound/audio/voice/nier_crowd/nier_intro/nier_menu_video с fadeout .55 с и очищает музыкальное намерение. |
+
+Итоговый уровень: исходная запись × калибровка × volume записи × фейдер канала × акустика источника × микшер игрока. Автоматического нормализатора, меняющего громкость на каждой реплике, нет.
+
+```renpy
+$ ns_set_volume("ambience", .5, delay=2.0)
+$ ns_pause_audio("music")
+$ ns_pause_audio("music", paused=False)
+stop ambience fadeout 1.0
+play sound ns_ui_click
+queue sound ns_ui_confirm
+```
+
+Прямой native stop остаётся остановкой после загрузки; старый словарь его не отменяет. Native `renpy.music.set_volume` меняет технический уровень secondary_volume. В управляемом канале автоматическая акустика может затем применить логический фейдер; для устойчивого сценарного изменения используйте `ns_set_volume`, для отдельной native записи — `play ... volume`.
+
+Для плавного ухода в ноль используйте ns_set_volume(channel, 0, delay=...). Изменение volume текущей записи на ноль применяется сразу.
+
+Особенность 7.4.11: изменение относительного уровня уже текущей записи без её перезапуска изолировано внутри `_ns_play_track` через native MusicContext/queue. Это единственный version-specific bridge; собственной очереди нет. При восстановлении loop начинается с начала записи; произвольная native очередь подчиняется ограничениям самого Ren’Py 7.4.11.
+
+## Фоны и переходы
 
 ```python
-def ns_reset_day1():
+ns_background(key, transition=Dissolve(.75), keep_cast=False)
+ns_reveal_opening()
 ```
 
-Сброс текущей истории; объединить таблицу исходных значений с фактическим RC4 start, сохранив значения.
+`key`: существующий ключ фона. `transition`: настоящий объект Ren’Py или None для мгновенного показа. `keep_cast=False`: убрать прежних персонажей; True сохраняет реальные ATL и zorder. Неизвестный фон — ValueError. Возвращает None. Меняет native сцену, текущую локацию акустики и намерение автоматической постановки. Legacy полноэкранный CG при смене фона прекращается.
 
-
+Первое открытие пролога специально разделено на установку картинки и `ns_reveal_opening()` с Dissolve(.76), как в утверждённой постановке. В обычных сценах действуют переданные переходы. Строки `cut/fade/dissolve` принимаются только для совместимости; новые сцены используют объекты.
 
 ```renpy
-$ ns_reset_day1()  # только начало новой истории; сбрасывает её флаги
+$ ns_background("ext_camp_entrance_day", transition=Dissolve(1.0))
+$ ns_background("ext_clubs_day", transition=Fade(.5, .2, .5))
+$ ns_background("int_clubs_male_day", transition=None)
+scene black with Dissolve(2.5)
 ```
 
-[Зависимости и побочные эффекты F046](FUNCTION_AUDIT.md#f046--ns_reset_day1--merge).
+`ns_room_ambience(location)` — служебное применение акустики к текущему внешнему источнику, None в результате. Обычно вызывается из ns_background; не запускает новую запись. Обычная сценарная смена локации должна также обновить текущую локацию, а не только показать картинку поверх прежней сцены.
 
-### ns_day_silence
+## Персонажи и ATL
 
 ```python
-def ns_day_silence():
+ns_show(person, emotion="neutral", position=.5, at=None, zorder=None,
+         transition=Dissolve(.55), auto_layout=True)
+ns_hide(person, transition=Dissolve(.55))
+ns_stage(operations, transition=Dissolve(.55), auto_layout=True)
 ```
 
-Остановка задействованных каналов перед заставкой; сохранить одну универсальную операцию и штатные stop.
+Возвращают None. `person`: twob/nines/a2/white/sixo/twentyone/devola/popola; ns_show/ns_hide также понимают 2b/9s/6o/21o и прежние b2/n9/o6/o21. `emotion`: существующий атрибут, например `idle_neutral`; префикс v33_ при необходимости добавляется. Неподдержанная эмоция/персонаж — ValueError.
 
-
+`position`: доля ширины или left/center/right. При auto_layout=True задаёт порядок; конечные слоты распределяются для всего состава. Для точной авторской позиции передайте `at` или auto_layout=False. `at`: native ATL/Transform либо их список. `zorder`: native порядок; None не навязывает новый. Ручной ATL фиксируется и сохраняется при смене эмоции и keep_cast. Функции сверяются с фактическими native тегами: native hide не воскрешает актёра при следующем показе другого.
 
 ```renpy
-$ ns_day_silence()  # перед заставкой
+$ ns_show("2b", "idle_neutral")
+$ ns_show("9s", "idle_neutral", at=ns_middle(.72), zorder=4)
+$ ns_show("2b", "idle_neutral", at=Transform(xpos=.25, xanchor=.5, ypos=ns_scale(75), zoom=ns_scale(.92)))
+$ ns_hide("9s", transition=Dissolve(.8))
 ```
 
-[Зависимости и побочные эффекты F052](FUNCTION_AUDIT.md#f052--ns_day_silence--simplify).
+`ns_far(pos=.5)`, `ns_middle(pos=.5)`, `ns_close(pos=.5)` — native ATL-пресеты, не диспетчеры. По умолчанию используется middle: ноги могут выходить за экран. Для 4+ автоматический состав получает безопасный уменьшенный масштаб; для 1–3 сохранены исходные слоты и крупность. Авторский ATL имеет приоритет.
 
-### ns_day_title
+`ns_stage` нужен только для единого перехода нескольких изменений. Operations — список кортежей, канонические имена и точные атрибуты:
+
+```renpy
+$ ns_stage([("show", "twob", "v33_idle_neutral", .2), ("show", "nines", "v33_idle_neutral", .8)], transition=Dissolve(.8))
+$ ns_stage([("hide", "twob"), ("hide", "nines")], transition=Dissolve(.8))
+```
+
+Операция `("bg", image_attributes, keep_cast)` предназначена для внутренней пакетной расстановки и не обновляет всю политику локации; сценаристу для фона удобнее ns_background. Массив состава хранит намерение расстановки и отложенный возврат старых CG; он не заменяет native scene list.
+
+## CG
 
 ```python
-def ns_day_title(day):
+ns_cg(number=None, transition=Dissolve(.65), quality=None)
+NsAnimatedCg(number, quality=None)
 ```
 
-Название дня с fallback; короткая общая таблица полезнее повторяющихся строк в сценарии.
+`number`: один из 1…10, 45, 48, 53, 57, 59, 61, 67; None у ns_cg скрывает cutaway. `quality`: high/low/static либо None для общей настройки `persistent.ns_cg_quality`. Неизвестный ID/профиль — ValueError. ns_cg возвращает None и показывает слой над native сценой; NsAnimatedCg возвращает Displayable для native show/Transform.
 
-`day` — Номер дня.
+High сохраняет исходные слои, формулы и 30 fps. Low — 15 fps, дыхание, глаза и первый световой эффект. Static — основа без постоянного redraw. Выбор доступен в настройках; по умолчанию High. Масштабирование native contain сохраняет пропорции полного кадра, глобальное разрешение игры не меняется. Галерея удерживает только текущий экземпляр CG в scope экрана.
 
 ```renpy
-$ title = ns_day_title(1)
+$ ns_cg(6)
+$ ns_cg(6, quality="low", transition=Dissolve(1.0))
+$ ns_cg(transition=Dissolve(.8))
 ```
 
-[Зависимости и побочные эффекты F053](FUNCTION_AUDIT.md#f053--ns_day_title--keep).
+Диалоговый экран и способ чтения остаются прежними. Для чистого кадра используйте native `window hide`, затем `window show`, когда текст должен вернуться. Не создавайте отдельную функцию на каждый CG.
 
-### ns_name
+## Имена, новый проход и заставки
 
-```python
-def ns_name(person):
-```
-
-Скрытое/известное имя по сохранённым знакомствам; самостоятельное правило истории.
-
-`person` — Ключ персонажа; ns_v33 использует b2/n9/o6 и т.п., stage — twob/nines/sixo и т.п.
+| Вход | Назначение и результат |
+|---|---|
+| `ns_name(person)` | Каноническое имя персонажа; возвращает строку с именем после знакомства или строку-маску. Не меняет состояние. |
+| `ns_reveal_name(*people)` | Добавляет канонические twob/nines/... в сохраняемую историю знакомства; возвращает None. Имя не раскрывается до сюжетного вызова. |
+| `ns_reset_story()` | Новый проход: копирует утверждённые начальные значения 76 полей, очищает логические фейдеры/ручную постановку, останавливает crowd. Не сбрасывает persistent, пользовательскую громкость и межпроходную историю. None. |
+| `call ns_day_intro(day_number, subtitle="")` | Native call/return: номер дня, затемнение, тишина прежних каналов, утверждённая заставка и её глитч. Не заменять отдельным Python-диспетчером. |
+| `jump ns_rc4_continued` | Постоянный глитч TO BE CONTINUED и штатный возврат в меню текущей RC4. |
 
 ```renpy
-$ display_name = ns_name("twob")
+$ ns_reveal_name("twob")
+call ns_day_intro(1, "Слава человечеству и котлетам")
 ```
 
-[Зависимости и побочные эффекты F055](FUNCTION_AUDIT.md#f055--ns_name--keep).
+`nier_enter_interface()` / `nier_leave_interface()` — None, служебные парные вход/выход: вариант screen, cursor, контекст меню и привязки микшеров. Текущая точка входа уже вызывает их; внутри каждой сцены повторять не нужно. Исходные настройки основной игры восстанавливаются при выходе. Native after-load callback восстанавливает интерфейс и звук без замены формата сохранений.
 
-### ns_reveal_name
+## Координаты и мобильная подготовка
 
-```python
-def ns_reveal_name(*people):
-```
+`ns_scale(value, viewport=None)` возвращает int для целого входного значения и float для дробного: число в системе 1920×1080 умножается на меньший коэффициент сторон. viewport — необязательная пара виртуальных размеров; по умолчанию config.screen_width/height. Побочных эффектов нет. Целые пиксели сохраняют целый тип: Ren’Py воспринимает float-позицию как долю экрана, даже если это 75.0. Для zoom передавайте дробное значение. Пример: ns_scale(75, viewport=(1280,720)) == 50. Физический экран масштабирует Ren’Py; сценарий не должен ветвиться по Android/PC. Общие данные — ns_platform.rpy. Поддержка touch использует тот же дизайн, более крупные hit targets и ползунки; настройки слотов остаются FileSave/FileLoad.
 
-Rollback-aware запись знакомства копированием списка; сохранить сюжетный контракт.
+## Совместимость
 
-`people` — Состав персонажей; у reveal — variadic ключи знакомств.
+Старые глобальные имена сохранены в ns_compatibility.rpy:
 
-```renpy
-$ ns_reveal_name("twob", "nines")
-```
+| Прежний вход | Актуальный вход |
+|---|---|
+| ns_v611_amb/music/sfx | ns_play_ambience/music/sound |
+| ns_audio_volume/stop/pause/restore | ns_set_volume/ns_stop_audio/ns_pause_audio/ns_restore_audio |
+| ns_v33_show(person,mood,position), ns_v33_hide | ns_show/ns_hide |
+| ns_revision_stage | ns_stage |
+| ns_v611_bg(key,mode,keep_cast=False) | ns_background, native transition |
+| ns_cg_cutaway | ns_cg |
+| ns_reset_day1, ns_v33_reset | ns_reset_story |
+| ns_v611_reveal_opening | ns_reveal_opening |
 
-[Зависимости и побочные эффекты F056](FUNCTION_AUDIT.md#f056--ns_reveal_name--keep).
+ns_v611_cg(cue,mode) остаётся старым **полноэкранным сценическим** входом с ON/OFF и отложенным составом; он не идентичен cutaway ns_cg. ns_gallery_play_track/resume_menu сохранены для сериализованных старых Function actions; новая галерея использует native действия. Прежние ns_v33_* музыкальные функции и 106 меток оставлены для старых сохранений, а не рекомендованы для новых сцен. Их точные прежние контракты зафиксированы исходным коммитом и FUNCTION_AUDIT.md.
 
-### ns_revision_stage
-
-```python
-def ns_revision_stage(operations, transition=Dissolve(0.55)):
-```
-
-Пакетная постановка и необязательная авторасстановка; убрать ограничение 3, уважать manual ATL/zorder и native scene list.
-
-`operations` — Список пакетных операций bg/show/hide/emotion.; `transition` — Объект перехода или флаг перехода старого set_cast; смотреть сигнатуру и реализацию.
-
-```renpy
-$ ns_revision_stage([("show", "twob", "v33_idle_neutral", .5)], Dissolve(.55))
-```
-
-[Зависимости и побочные эффекты F059](FUNCTION_AUDIT.md#f059--ns_revision_stage--simplify).
-
-### ns_sprite_tag
-
-```python
-def ns_sprite_tag(who, pose, emotion, calm=False):
-```
-
-Единый формат атрибутов спрайта/calm; используется интеграцией и превью.
-
-`who` — Ключ персонажа/отображаемое имя по контексту.; `pose` — Ключ позы из каталога.; `emotion` — Эмоция из каталога анимации.; `calm` — Безветренный вариант.
-
-```renpy
-$ image_tag = ns_sprite_tag("2b", "idle", "neutral", calm=True)
-```
-
-[Зависимости и побочные эффекты F060](FUNCTION_AUDIT.md#f060--ns_sprite_tag--keep).
-
-### ns_v33_show
-
-```python
-def ns_v33_show(person, mood, position):
-```
-
-Текущий RC4 использует этот вход для спрайтов; имя v33 не делает его устаревшим. Сохранить совместимость, добавить ручные native параметры.
-
-`person` — Ключ персонажа; ns_v33 использует b2/n9/o6 и т.п., stage — twob/nines/sixo и т.п.; `mood` — Эмоция/атрибут изображения.; `position` — left/right/center у ns_v33_show.
-
-```renpy
-$ ns_v33_show("b2", "idle_neutral", "center")
-```
-
-[Зависимости и побочные эффекты F067](FUNCTION_AUDIT.md#f067--ns_v33_show--simplify).
-
-### ns_v33_hide
-
-```python
-def ns_v33_hide(person):
-```
-
-Текущий RC4 скрывает через него персонажей; совместить корректный CG-состав с native hide.
-
-`person` — Ключ персонажа; ns_v33 использует b2/n9/o6 и т.п., stage — twob/nines/sixo и т.п.
-
-```renpy
-$ ns_v33_hide("b2")
-```
-
-[Зависимости и побочные эффекты F068](FUNCTION_AUDIT.md#f068--ns_v33_hide--simplify).
-
-### ns_v611_bg
-
-```python
-def ns_v611_bg(key, mode, keep_cast=False):
-```
-
-Актуальная смена локации; выбирать реальный native transition, сохранять keep_cast и синхронизировать акустику источников.
-
-`key` — Ключ ресурса/поля в соответствующем каталоге.; `mode` — Строка перехода текущего API; сейчас игнорируется — подтверждённый дефект.; `keep_cast` — Сохранить персонажей при смене фона.
-
-```renpy
-$ ns_v611_bg("ext_camp_entrance_day", "dissolve", keep_cast=False)
-```
-
-[Зависимости и побочные эффекты F072](FUNCTION_AUDIT.md#f072--ns_v611_bg--simplify).
-
-### ns_v611_amb
-
-```python
-def ns_v611_amb(cue, volume=1.0, fadein=.9, fadeout=None, loop=True, restart=False, crowd_volume=None):
-```
-
-Составное окружение, библиотечная калибровка и акустика; универсальные параметры полезны, state mirrors не нужны.
-
-`cue` — Ключ каталога, прямой путь или STOP, если этот вход его поддерживает.; `volume` — Сценический множитель 0…1; для ns_audio_volume — логический уровень канала.; `fadein` — Время нарастания в секундах.; `fadeout` — Время затухания в секундах.; `loop` — Повторять запись.; `restart` — Принудительно начать заново.; `crowd_volume` — Независимый множитель пионеров.
-
-```renpy
-$ ns_v611_amb("ns_amb_bus", volume=.30, fadein=1.0)
-```
-
-[Зависимости и побочные эффекты F074](FUNCTION_AUDIT.md#f074--ns_v611_amb--simplify).
-
-### ns_v611_music
-
-```python
-def ns_v611_music(cue, direction=None, volume=1.0, fadein=None, fadeout=None, loop=False, restart=False):
-```
-
-Подбор OST по сцене и однократное музыкальное намерение; отделить это от native состояния и сохранить музыкальные паузы.
-
-`cue` — Ключ каталога, прямой путь или STOP, если этот вход его поддерживает.; `direction` — Старый музыкальный аргумент вида fadein 2 или fadeout 2.; `volume` — Сценический множитель 0…1; для ns_audio_volume — логический уровень канала.; `fadein` — Время нарастания в секундах.; `fadeout` — Время затухания в секундах.; `loop` — Повторять запись.; `restart` — Принудительно начать заново.
-
-```renpy
-$ ns_v611_music("my_daily_life", volume=.50, loop=False)
-```
-
-[Зависимости и побочные эффекты F075](FUNCTION_AUDIT.md#f075--ns_v611_music--simplify).
-
-### ns_v611_sfx
-
-```python
-def ns_v611_sfx(cue, volume=1.0, fadein=0, fadeout=0, loop=False, restart=True):
-```
-
-Обычные эффекты мигрировать на native play sound с теми же калибровкой и fades; старый параметризованный вход временно сохранить.
-
-`cue` — Ключ каталога, прямой путь или STOP, если этот вход его поддерживает.; `volume` — Сценический множитель 0…1; для ns_audio_volume — логический уровень канала.; `fadein` — Время нарастания в секундах.; `fadeout` — Время затухания в секундах.; `loop` — Повторять запись.; `restart` — Принудительно начать заново.
-
-```renpy
-$ ns_v611_sfx("sfx_knock_door7_polite", volume=.25)
-```
-
-[Зависимости и побочные эффекты F076](FUNCTION_AUDIT.md#f076--ns_v611_sfx--native).
-
-### ns_v611_cg
-
-```python
-def ns_v611_cg(cue, mode):
-```
-
-Сейчас нет активных вызовов, но ТЗ требует исправить контракт mode. Сохранить совместимый вход и общую логику переходов, не создавать второй renderer.
-
-`cue` — Ключ каталога, прямой путь или STOP, если этот вход его поддерживает.; `mode` — Строка перехода текущего API; сейчас игнорируется — подтверждённый дефект.
-
-```renpy
-$ ns_v611_cg("cg_v6_dev_campfire_story", "dissolve")
-$ ns_v611_cg("OFF", "dissolve")
-```
-
-[Зависимости и побочные эффекты F077](FUNCTION_AUDIT.md#f077--ns_v611_cg--legacy).
-
-## Внутренние и совместимые входы
-
-Остальные 85 определений перечислены в FUNCTION_AUDIT.md с полной сигнатурой, параметрами и примером существующего контекста. Это методы renderer, lifecycle callbacks, legacy-входы и тесты. Вызывать их в сценарии вместо входов выше без конкретной причины не следует. Правило выбора:
-
-- Обычный показ/скрытие — native `scene/show/hide/with` там, где не нужна пакетная расстановка.
-- Простые эффекты и очереди — штатные `play/stop/queue` после устранения конфликта сохраняемого API; до реализации действует текущий AUDIO_API.md.
-- Акустика состава и музыкальное намерение имеют реальную политику и могут оставаться адаптерами.
-- `render/visit/per_interact`, ATL clocks и Character callbacks вызывает Ren’Py. Повторно регистрировать callbacks из документации нельзя.
-
-## После согласования
-
-При реализации справочник обновляется вместе с кодом: стандартные объекты переходов/None, ручные Transform/ATL/zorder, качество CG и источник акустики. Несуществующие новые функции в этом справочнике не объявляются реализованными.
-
-Подробности звука и действующие ограничения — AUDIO_API.md. Ошибки и этапы миграции — REFACTOR_REPORT.md.
+Проверки: `python tests/run_refactor.py --case routes` (и audio, audio-state, staging, cg, platform, menu, cleanup). Подробности, зависимости и ограничения — tests/README_REFACTOR.md. Не вызывать служебные `_ns_*` напрямую из сценария.

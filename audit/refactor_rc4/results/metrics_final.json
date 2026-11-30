@@ -1,0 +1,290 @@
+{
+  "baseline": {
+    "active_rpy": 72,
+    "physical_lines": 16267,
+    "sloc": 15648,
+    "functions": 103,
+    "production_functions": 77,
+    "thin_wrappers": 7,
+    "wrappers": [
+      "ns_animated_cg.rpy:ns_cg_gallery_image",
+      "ns_background_gallery.rpy:ns_gallery_play_track",
+      "ns_background_gallery.rpy:ns_gallery_resume_menu",
+      "ns_identity.rpy:ns_unknown_name_displayable",
+      "ns_v33_runtime.rpy:ns_v33_effect",
+      "ns_v611_runtime.rpy:ns_v611_cg_transition",
+      "tests/ns_launch_smoke.rpy:ns_launch_capture"
+    ],
+    "duplicate_defaults": {
+      "v3_a2_walk": [
+        "days/rc4_state.rpy",
+        "ns_v33_story.rpy"
+      ],
+      "v3_d1": [
+        "days/rc4_state.rpy",
+        "ns_v33_story.rpy"
+      ],
+      "v3_sisters_help": [
+        "days/rc4_state.rpy",
+        "ns_v33_story.rpy"
+      ]
+    },
+    "duplicate_function_bodies": [],
+    "unused_parameters": [
+      {
+        "file": "days/continued.rpy",
+        "line": 3,
+        "name": "ns_continued_glitch_clock",
+        "thin_wrapper": false,
+        "unused_parameters": [
+          "at"
+        ]
+      },
+      {
+        "file": "nier_signal.rpy",
+        "line": 52,
+        "name": "nier_signal_clock",
+        "thin_wrapper": false,
+        "unused_parameters": [
+          "at"
+        ]
+      },
+      {
+        "file": "nier_sprite_demo/game/ns_sprite_anim/animation.rpy",
+        "line": 42,
+        "name": "render",
+        "thin_wrapper": false,
+        "unused_parameters": [
+          "width",
+          "height"
+        ]
+      },
+      {
+        "file": "nier_text_reveal.rpy",
+        "line": 50,
+        "name": "nier_speech_reveal_clock",
+        "thin_wrapper": false,
+        "unused_parameters": [
+          "st",
+          "at"
+        ]
+      },
+      {
+        "file": "nier_text_reveal.rpy",
+        "line": 59,
+        "name": "nier_credit_reveal_clock",
+        "thin_wrapper": false,
+        "unused_parameters": [
+          "st",
+          "at"
+        ]
+      },
+      {
+        "file": "ns_animated_cg.rpy",
+        "line": 286,
+        "name": "render",
+        "thin_wrapper": false,
+        "unused_parameters": [
+          "width",
+          "height"
+        ]
+      },
+      {
+        "file": "ns_day_intro.rpy",
+        "line": 22,
+        "name": "ns_day_glitch_clock",
+        "thin_wrapper": false,
+        "unused_parameters": [
+          "at"
+        ]
+      },
+      {
+        "file": "ns_identity.rpy",
+        "line": 20,
+        "name": "ns_unknown_name_frame",
+        "thin_wrapper": false,
+        "unused_parameters": [
+          "at"
+        ]
+      },
+      {
+        "file": "ns_v611_runtime.rpy",
+        "line": 12,
+        "name": "ns_v611_bg",
+        "thin_wrapper": false,
+        "unused_parameters": [
+          "mode"
+        ]
+      },
+      {
+        "file": "ns_v611_runtime.rpy",
+        "line": 97,
+        "name": "ns_v611_cg",
+        "thin_wrapper": false,
+        "unused_parameters": [
+          "mode"
+        ]
+      },
+      {
+        "file": "tests/ns_launch_smoke.rpy",
+        "line": 10,
+        "name": "ns_launch_error",
+        "thin_wrapper": false,
+        "unused_parameters": [
+          "short",
+          "traceback_fn"
+        ]
+      },
+      {
+        "file": "tests/ns_launch_smoke.rpy",
+        "line": 452,
+        "name": "ns_gate_capture_say",
+        "thin_wrapper": false,
+        "unused_parameters": [
+          "who"
+        ]
+      },
+      {
+        "file": "tests/ns_launch_smoke.rpy",
+        "line": 493,
+        "name": "ns_route_say",
+        "thin_wrapper": false,
+        "unused_parameters": [
+          "who"
+        ]
+      },
+      {
+        "file": "tests/ns_launch_smoke.rpy",
+        "line": 547,
+        "name": "ns_evening_say",
+        "thin_wrapper": false,
+        "unused_parameters": [
+          "who"
+        ]
+      },
+      {
+        "file": "tests/ns_selftest.rpy",
+        "line": 20,
+        "name": "ns_test_crash",
+        "thin_wrapper": false,
+        "unused_parameters": [
+          "short",
+          "traceback_fn"
+        ]
+      }
+    ]
+  },
+  "current": {
+    "active_rpy": 73,
+    "physical_lines": 15492,
+    "sloc": 14931,
+    "functions": 73,
+    "production_functions": 73,
+    "thin_wrappers": 5,
+    "wrappers": [
+      "ns_compatibility.rpy:ns_v33_show",
+      "ns_compatibility.rpy:ns_v611_bg",
+      "ns_compatibility.rpy:ns_gallery_play_track",
+      "ns_compatibility.rpy:ns_gallery_resume_menu",
+      "ns_v33_runtime.rpy:ns_v33_effect"
+    ],
+    "duplicate_defaults": {},
+    "duplicate_function_bodies": [
+      [
+        "ns_animated_cg.rpy:per_interact",
+        "nier_sprite_demo/game/ns_sprite_anim/animation.rpy:per_interact"
+      ]
+    ],
+    "unused_parameters": [
+      {
+        "file": "nier_signal.rpy",
+        "line": 52,
+        "name": "nier_signal_clock",
+        "thin_wrapper": false,
+        "unused_parameters": [
+          "at"
+        ]
+      },
+      {
+        "file": "nier_text_reveal.rpy",
+        "line": 50,
+        "name": "nier_speech_reveal_clock",
+        "thin_wrapper": false,
+        "unused_parameters": [
+          "st",
+          "at"
+        ]
+      },
+      {
+        "file": "nier_text_reveal.rpy",
+        "line": 59,
+        "name": "nier_credit_reveal_clock",
+        "thin_wrapper": false,
+        "unused_parameters": [
+          "st",
+          "at"
+        ]
+      },
+      {
+        "file": "ns_animated_cg.rpy",
+        "line": 308,
+        "name": "render",
+        "thin_wrapper": false,
+        "unused_parameters": [
+          "width",
+          "height"
+        ]
+      },
+      {
+        "file": "ns_day_intro.rpy",
+        "line": 21,
+        "name": "ns_day_glitch_clock",
+        "thin_wrapper": false,
+        "unused_parameters": [
+          "at"
+        ]
+      },
+      {
+        "file": "ns_identity.rpy",
+        "line": 20,
+        "name": "ns_unknown_name_frame",
+        "thin_wrapper": false,
+        "unused_parameters": [
+          "at"
+        ]
+      },
+      {
+        "file": "days/continued.rpy",
+        "line": 3,
+        "name": "ns_continued_glitch_clock",
+        "thin_wrapper": false,
+        "unused_parameters": [
+          "at"
+        ]
+      },
+      {
+        "file": "nier_sprite_demo/game/ns_sprite_anim/animation.rpy",
+        "line": 42,
+        "name": "render",
+        "thin_wrapper": false,
+        "unused_parameters": [
+          "width",
+          "height"
+        ]
+      }
+    ]
+  },
+  "media": {
+    "baseline_files": 1429,
+    "current_files": 1429,
+    "baseline_bytes": 403113199,
+    "current_bytes": 403113199,
+    "changed": []
+  },
+  "story": {
+    "equal": true,
+    "baseline_lines": 8137,
+    "current_lines": 8137,
+    "sha256": "177d46002bae2026d57fa12975700f6e5344d47821a70195ab265bf2121e46fe"
+  }
+}

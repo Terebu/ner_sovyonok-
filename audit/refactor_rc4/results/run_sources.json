@@ -1,0 +1,35 @@
+{
+  "metrics_final.json": {
+    "source": "C:\\Users\\Admin\\.codex\\visualizations\\2026\\11\\03\\01a1a0ee-ee5f-7060-b480-6d3f46cc1362\\metrics_final_02.json"
+  },
+  "lint_final.txt": {
+    "source": "C:\\Users\\Admin\\.codex\\visualizations\\2026\\11\\03\\01a1a0ee-ee5f-7060-b480-6d3f46cc1362\\refactor_final_lint_02.txt"
+  },
+  "menu_final.json": {
+    "source": "C:\\Users\\Admin\\.codex\\visualizations\\2026\\11\\03\\01a1a0ee-ee5f-7060-b480-6d3f46cc1362\\refactor_menu_02\\menu.json"
+  },
+  "audio_output_final.json": {
+    "source": "C:\\Users\\Admin\\.codex\\visualizations\\2026\\11\\03\\01a1a0ee-ee5f-7060-b480-6d3f46cc1362\\regression_audio_01\\architecture_audio_result.json"
+  },
+  "routes_final.json": {
+    "source": "C:\\Users\\Admin\\.codex\\visualizations\\2026\\11\\03\\01a1a0ee-ee5f-7060-b480-6d3f46cc1362\\regression_audio_01\\rc4_result.json"
+  },
+  "audio_state_final.json": {
+    "source": "C:\\Users\\Admin\\.codex\\visualizations\\2026\\11\\03\\01a1a0ee-ee5f-7060-b480-6d3f46cc1362\\regression_audio-state_01\\audio_state.json"
+  },
+  "staging_final.json": {
+    "source": "C:\\Users\\Admin\\.codex\\visualizations\\2026\\11\\03\\01a1a0ee-ee5f-7060-b480-6d3f46cc1362\\regression_staging_02\\staging.json"
+  },
+  "staging_pixels_final.json": {
+    "source": "C:\\Users\\Admin\\.codex\\visualizations\\2026\\11\\03\\01a1a0ee-ee5f-7060-b480-6d3f46cc1362\\regression_staging_02\\staging_pixels.json"
+  },
+  "platform_final.json": {
+    "source": "C:\\Users\\Admin\\.codex\\visualizations\\2026\\11\\03\\01a1a0ee-ee5f-7060-b480-6d3f46cc1362\\regression_platform_02\\platform.json"
+  },
+  "cg_final.json": {
+    "source": "C:\\Users\\Admin\\.codex\\visualizations\\2026\\11\\03\\01a1a0ee-ee5f-7060-b480-6d3f46cc1362\\regression_cg_01\\cg.json"
+  },
+  "cg_pixels_final.json": {
+    "source": "C:\\Users\\Admin\\.codex\\visualizations\\2026\\11\\03\\01a1a0ee-ee5f-7060-b480-6d3f46cc1362\\regression_cg_01\\cg_pixels.json"
+  }
+}

@@ -207,7 +207,7 @@ label ns_arch_audio_check:
         ns_api_require(dict(_preferences.volumes) == ns_arch_preferences, 'line 166: assert dict(_preferences.volumes) == ns_arch_preferences')
         ns_api_require(dict(_preferences.mute) == ns_arch_mutes, 'line 167: assert dict(_preferences.mute) == ns_arch_mutes')
         with open(ns_launch_dir + "/architecture_audio_result.json", "w") as report:
-            ns_arch_json.dump({"ok":True,"save_load_checked":True,"scene_volume_and_no_restart":True,"invalid_arguments_rejected":True,"legacy_music_and_raw_paths":True,"pause_resume":True,"old_save_fallback":True,
+            ns_arch_json.dump({"ok":True,"save_load_checked":True,"scene_volume_and_no_restart":True,"invalid_arguments_rejected":True,"legacy_music_and_raw_paths":True,"pause_resume":True,"native_stop_authoritative":True,
                               "base_mixers_and_volumes_restored":True,
                               "user_preferences_preserved":True,
                               "loopback_recordings":ns_arch_recordings}, report)
