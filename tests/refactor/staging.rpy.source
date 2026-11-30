@@ -13,6 +13,16 @@ init 100020 python:
 
     config.periodic_callbacks.append(rf_transition_frame)
 
+    def rf_visible_cast():
+        bounds={}
+        for person in store.ns_d1_cast:
+            box=renpy.get_image_bounds("ns_d1_"+person)
+            rf_check(box is not None,("missing sprite bounds",person))
+            x,y,w,h=box
+            rf_check(0<=y<config.screen_height*.2 and x<config.screen_width and x+w>0 and h>0,("offscreen sprite",person,box))
+            bounds[person]=box
+        return bounds
+
 screen rf_transition_driver():
     zorder 3000
     timer .12 repeat True action Function(rf_transition_frame)
@@ -49,16 +59,27 @@ label ns_refactor_staging:
     $ ns_v611_bg("ext_square_day", "cut")
     $ rf_cut = rf_time.time() - rf_started
     $ rf_check(rf_cut < .3, ("legacy cut",rf_cut))
+    python:
+        rf_check(type(ns_scale(75)) is int,"pixel scale must remain integer")
+        for preset,top in ((ns_far,170),(ns_middle,75),(ns_close,20)):
+            ns_show("2b","idle_neutral",at=preset(.5),transition=None)
+            renpy.pause(.2,hard=True)
+            bounds=rf_visible_cast()["twob"]
+            rf_check(abs(bounds[1]-top)<1,("authored camera top",top,bounds))
+            rf_capture("camera_%d" % top)
+        ns_background("ext_square_day",transition=None)
     $ ns_show("2b", "idle_neutral", position="left", transition=None)
     $ ns_show("9s", "idle_neutral", position="center", transition=None)
     $ ns_show("a2", "idle_neutral", position="right", transition=None)
     $ ns_show("white", "idle_neutral", transition=None)
     $ renpy.pause(.4, hard=True)
     $ rf_check(len(ns_d1_cast) == 4, "four character cast")
+    $ rf_bounds_four = rf_visible_cast()
     $ rf_capture("four_characters")
     $ ns_show("6o", "idle_neutral", transition=Dissolve(.3))
     $ rf_check(len(ns_d1_cast) == 5, "five character cast")
     $ renpy.pause(.2, hard=True)
+    $ rf_bounds_five = rf_visible_cast()
     $ rf_capture("five_characters")
     $ rf_manual = Transform(xpos=.17, xanchor=.5, ypos=.05, yanchor=0.0, zoom=.7)
     $ ns_show("2b", "idle_neutral", at=rf_manual, zorder=35, transition=None)
@@ -98,6 +119,6 @@ label ns_refactor_staging:
     $ ns_background("ext_boathouse_sunset", transition=None)
     $ renpy.pause(.2, hard=True)
     $ rf_capture("pier_evening")
-    $ rf_report("staging", dict(ok=True,dissolve_seconds=rf_dissolve,fade_seconds=rf_fade,cut_seconds=rf_cut,four_and_five=True,manual_atl=True,native_hide=True,cg_restore=True,pier_tags=True))
+    $ rf_report("staging", dict(ok=True,dissolve_seconds=rf_dissolve,fade_seconds=rf_fade,cut_seconds=rf_cut,four_and_five=True,manual_atl=True,native_hide=True,cg_restore=True,pier_tags=True,visible_bounds_four=rf_bounds_four,visible_bounds_five=rf_bounds_five))
     $ nier_leave_interface()
     $ renpy.quit()

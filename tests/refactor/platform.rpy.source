@@ -10,6 +10,7 @@ label ns_refactor_platform:
     $ rf_check(abs(ns_scale(.92)-.92)<.00001,"desktop scale unchanged")
     $ rf_check(abs(ns_scale(75,viewport=(1280,720))-50)<.00001,"720p scaling")
     $ rf_check(abs(ns_scale(75,viewport=(2560,1080))-75)<.00001,"ultrawide preserves height")
+    $ rf_check(type(ns_scale(75)) is int and isinstance(ns_scale(.92),float),"native position types")
     $ rf_dimensions = (config.screen_width,config.screen_height)
     $ rf_check(renpy.variant("touch"),"native touch variant")
     $ ns_v611_first_bg = False
@@ -17,6 +18,8 @@ label ns_refactor_platform:
     $ ns_show("2b","idle_neutral",transition=None)
     show screen nier_quick_menu
     $ renpy.pause(.4,hard=True)
+    $ rf_box = renpy.get_image_bounds("ns_d1_twob")
+    $ rf_check(rf_box is not None and 0<=rf_box[1]<200,("visible sprite",rf_box))
     $ rf_capture("touch_quick_menu")
     hide screen nier_quick_menu
     $ RfPlatform.original_name = store.FileSaveName
@@ -43,6 +46,6 @@ label ns_refactor_platform:
             if filename.startswith(ns_asset_root):
                 rf_check(filename in rf_available,("exact resource case",filename))
         rf_check(rf_dimensions==(config.screen_width,config.screen_height),"global resolution unchanged")
-        rf_report("platform",dict(ok=True,touch=True,title_size=rf_size,resource_paths=len(rf_paths),virtual_resolution=rf_dimensions,scale_720p=ns_scale(75,viewport=(1280,720)),scale_ultrawide=ns_scale(75,viewport=(2560,1080)),apk_tested=False))
+        rf_report("platform",dict(ok=True,touch=True,title_size=rf_size,resource_paths=len(rf_paths),virtual_resolution=rf_dimensions,scale_720p=ns_scale(75,viewport=(1280,720)),scale_ultrawide=ns_scale(75,viewport=(2560,1080)),apk_tested=False,sprite_bounds=rf_box,pixel_type_preserved=True))
     $ nier_leave_interface()
     $ renpy.quit()
