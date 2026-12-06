@@ -1,0 +1,154 @@
+[
+  {
+    "track": "The_Unremembered_Hours",
+    "original_source": "C:\\Users\\Admin\\Downloads\\The_Unremembered_Hours.mp3",
+    "source_sha256": "5525896cafbec14e24e50e960b2f3eb13b7ddf104730a2aa16ab996d65dac8b6",
+    "before": {
+      "lufs": -13.02,
+      "true_peak_dbtp": -0.17,
+      "lra": 8.5
+    },
+    "filtered": {
+      "lufs": -13.59,
+      "true_peak_dbtp": -3.0,
+      "lra": 7.7
+    },
+    "output": {
+      "lufs": -20.28,
+      "true_peak_dbtp": -9.36,
+      "lra": 7.7
+    },
+    "filter": "adeclip=window=30:overlap=75:arorder=4:threshold=12,highpass=f=28:poles=2,aresample=176400,alimiter=limit=0.707945784:attack=5:release=100:level=false:latency=true,aresample=44100",
+    "output_gain_db": -6.710000000000001,
+    "candidate": "The_Unremembered_Hours_peak_safe.ogg",
+    "comparison": "The_Unremembered_Hours_AB.wav",
+    "comparison_source_start": 138,
+    "comparison_order": "14 s original, 1 s silence, 14 s candidate; excerpt integrated loudness matched",
+    "detector_messages": [
+      "Detected clips in 0 of 15883776 samples (0%)."
+    ],
+    "perceptual_improvement_not_verified": true,
+    "ab_validation": {
+      "seconds": 29,
+      "original_lufs": -20.1,
+      "candidate_lufs": -20.1,
+      "original_rms_dbfs": -21.056764712381096,
+      "candidate_rms_dbfs": -21.26024312913713,
+      "separator_rms": 0.0
+    }
+  },
+  {
+    "track": "Late_August_Peace",
+    "original_source": "C:\\Users\\Admin\\Downloads\\Late_August_Peace.mp3",
+    "source_sha256": "90890c3c11c79addad9f4cd9037ab51a4964e5299efb2bbe1c4be67de2f20f8b",
+    "before": {
+      "lufs": -10.99,
+      "true_peak_dbtp": -0.01,
+      "lra": 13.5
+    },
+    "filtered": {
+      "lufs": -12.25,
+      "true_peak_dbtp": -2.99,
+      "lra": 11.6
+    },
+    "output": {
+      "lufs": -20.26,
+      "true_peak_dbtp": -10.76,
+      "lra": 11.6
+    },
+    "filter": "adeclip=window=30:overlap=75:arorder=4:threshold=12,highpass=f=28:poles=2,aresample=176400,alimiter=limit=0.707945784:attack=5:release=100:level=false:latency=true,aresample=44100",
+    "output_gain_db": -8.05,
+    "candidate": "Late_August_Peace_peak_safe.ogg",
+    "comparison": "Late_August_Peace_AB.wav",
+    "comparison_source_start": 123,
+    "comparison_order": "14 s original, 1 s silence, 14 s candidate; excerpt integrated loudness matched",
+    "detector_messages": [
+      "Detected clips in 0 of 15250176 samples (0%)."
+    ],
+    "perceptual_improvement_not_verified": true,
+    "ab_validation": {
+      "seconds": 29,
+      "original_lufs": -17.37,
+      "candidate_lufs": -17.36,
+      "original_rms_dbfs": -20.305315295510923,
+      "candidate_rms_dbfs": -20.333073815307657,
+      "separator_rms": 0.0
+    }
+  },
+  {
+    "track": "The_Porch_at_Twilight",
+    "original_source": "C:\\Users\\Admin\\Downloads\\The_Porch_at_Twilight.mp3",
+    "source_sha256": "29d49b29fa0bbc93a495412ad4e253e92fd483f3bd550d42187bd4448ff14adb",
+    "before": {
+      "lufs": -11.44,
+      "true_peak_dbtp": -0.04,
+      "lra": 10.0
+    },
+    "filtered": {
+      "lufs": -12.15,
+      "true_peak_dbtp": -3.0,
+      "lra": 8.4
+    },
+    "output": {
+      "lufs": -20.27,
+      "true_peak_dbtp": -10.82,
+      "lra": 8.4
+    },
+    "filter": "adeclip=window=30:overlap=75:arorder=4:threshold=12,highpass=f=28:poles=2,aresample=176400,alimiter=limit=0.707945784:attack=5:release=100:level=false:latency=true,aresample=44100",
+    "output_gain_db": -8.15,
+    "candidate": "The_Porch_at_Twilight_peak_safe.ogg",
+    "comparison": "The_Porch_at_Twilight_AB.wav",
+    "comparison_source_start": 115,
+    "comparison_order": "14 s original, 1 s silence, 14 s candidate; excerpt integrated loudness matched",
+    "detector_messages": [
+      "Detected clips in 0 of 14717952 samples (0%)."
+    ],
+    "perceptual_improvement_not_verified": true,
+    "ab_validation": {
+      "seconds": 29,
+      "original_lufs": -17.9,
+      "candidate_lufs": -17.9,
+      "original_rms_dbfs": -20.612158637568584,
+      "candidate_rms_dbfs": -20.55822178029386,
+      "separator_rms": 0.0
+    }
+  },
+  {
+    "track": "The_Porch_Duet",
+    "original_source": "C:\\Users\\Admin\\Downloads\\The_Porch_Duet.mp3",
+    "source_sha256": "cc46851162e5f93d7426253004093009afa26d5bc7baf3be9cb6eb54b3c939fa",
+    "before": {
+      "lufs": -11.63,
+      "true_peak_dbtp": 0.21,
+      "lra": 7.7
+    },
+    "filtered": {
+      "lufs": -12.46,
+      "true_peak_dbtp": -2.98,
+      "lra": 6.0
+    },
+    "output": {
+      "lufs": -20.28,
+      "true_peak_dbtp": -10.39,
+      "lra": 6.0
+    },
+    "filter": "adeclip=window=30:overlap=75:arorder=4:threshold=12,highpass=f=28:poles=2,aresample=176400,alimiter=limit=0.707945784:attack=5:release=100:level=false:latency=true,aresample=44100",
+    "output_gain_db": -7.84,
+    "candidate": "The_Porch_Duet_peak_safe.ogg",
+    "comparison": "The_Porch_Duet_AB.wav",
+    "comparison_source_start": 59,
+    "comparison_order": "14 s original, 1 s silence, 14 s candidate; excerpt integrated loudness matched",
+    "detector_messages": [
+      "Detected clips in 0 of 13736448 samples (0%)."
+    ],
+    "perceptual_improvement_not_verified": true,
+    "ab_validation": {
+      "seconds": 29,
+      "original_lufs": -18.99,
+      "candidate_lufs": -18.99,
+      "original_rms_dbfs": -21.516679714080148,
+      "candidate_rms_dbfs": -21.48809063720593,
+      "separator_rms": 0.0
+    }
+  }
+]

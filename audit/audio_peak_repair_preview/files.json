@@ -1,0 +1,52 @@
+[
+  {
+    "file": "Late_August_Peace_AB.wav",
+    "bytes": 5115678,
+    "sha256": "f722961555df00df2b6c96cd4c8d08d4e46e25c25f09a898fb90c7cc6805da01"
+  },
+  {
+    "file": "Late_August_Peace_peak_safe.ogg",
+    "bytes": 3463226,
+    "sha256": "55779a5167b908f7d2dda16cea2a60339e1cc42d1321cc02c23210d5b3505076"
+  },
+  {
+    "file": "README.md",
+    "bytes": 2674,
+    "sha256": "e9de2f842499902772f6542c05312fdf64873a312345ed2a520b447e6290b029"
+  },
+  {
+    "file": "report.json",
+    "bytes": 5512,
+    "sha256": "2904f5eb137b956b66b43b2ca1768f1ae57dad732adbc88965e5be5ddc43f7a3"
+  },
+  {
+    "file": "The_Porch_at_Twilight_AB.wav",
+    "bytes": 5115678,
+    "sha256": "3f1213739dcca53588c8e0d0e8ebd4020c7e289f8e079cffdf951617ab916e07"
+  },
+  {
+    "file": "The_Porch_at_Twilight_peak_safe.ogg",
+    "bytes": 3311463,
+    "sha256": "a5430df8cd0638bfec9a972bad1aca1965087517f13c79536700833e822fc056"
+  },
+  {
+    "file": "The_Porch_Duet_AB.wav",
+    "bytes": 5115678,
+    "sha256": "c9e773bcab260d0aca88f97dcb0900673af11a03b2e438556e03c0bf6970622a"
+  },
+  {
+    "file": "The_Porch_Duet_peak_safe.ogg",
+    "bytes": 3512308,
+    "sha256": "deb28a73569ace496cd6ca2d673457c18ef04d0cddb210fcf0311e991dc6915b"
+  },
+  {
+    "file": "The_Unremembered_Hours_AB.wav",
+    "bytes": 5115678,
+    "sha256": "750fd28f33ba104227052f349f7ed0f469299aa3305e83bfc75683f222487f28"
+  },
+  {
+    "file": "The_Unremembered_Hours_peak_safe.ogg",
+    "bytes": 3612604,
+    "sha256": "e7a88b8d0f2cc32e74e84b7aed4fdea5771828d27052af9ce9258546cd0541a9"
+  }
+]
