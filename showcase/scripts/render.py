@@ -4,7 +4,7 @@ v2 changes vs. the first cut (kept as render_v1_fast_cuts.py):
   * long scenes with continuous camera motion instead of 1-second slides;
   * full-bleed portrait framing, typed / glitch-resolved typography;
   * cross-dissolve transitions with a short editorial glitch (no swipes);
-  * the main-menu theme (mm_filess/Cold_Porcelain.mp3) is the music bed, with
+  * the main-menu theme (mm_filess/Cold_Porcelain.ogg) is the music bed, with
     its energy drop aligned to the relationship-system scene.
 
 Nothing in the game project is modified. Game pixels come only from captures/*.mp4.
@@ -24,7 +24,7 @@ MOD = ROOT.parent
 W, H, FPS, DURATION = 1080, 1920, 60, 40.0
 BEIGE, PAPER, INK = (216, 210, 191), (238, 231, 211), (36, 40, 32)
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
-MUSIC = MOD / 'mm_filess' / 'Cold_Porcelain.mp3'
+MUSIC = MOD / 'mm_filess' / 'Cold_Porcelain.ogg'
 MUSIC_START = 22.3          # track second 48.4 (energy drop) lands at trailer 26.1 s
 XF = 0.5                    # cross-dissolve length, seconds
 
@@ -318,9 +318,8 @@ def sound_design():
         mix[o:o + c] += s[:c] * g
     pk = float(np.abs(mix).max())
     if pk > 0.89: mix *= 0.89 / pk
-    out = ROOT / 'output' / 'sound_design.wav'
-    with wave.open(str(out), 'wb') as w:
-        w.setnchannels(2); w.setsampwidth(2); w.setframerate(sr); w.writeframes((mix * 32767).astype('<i2').tobytes())
+    out = ROOT / 'output' / 'sound_design.ogg'
+    subprocess.run([FFMPEG, '-y', '-v', 'error', '-f', 'f32le', '-ar', str(sr), '-ac', '2', '-i', 'pipe:0', '-c:a', 'libvorbis', '-q:a', '7', str(out)], input=mix.astype('<f4').tobytes(), check=True)
     return out
 
 def main():

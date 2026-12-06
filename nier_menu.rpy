@@ -6,7 +6,7 @@ init 10 python:
         stop_on_mute=False, movie=True)
 
 # Авторская тема главного меню. Сохранять при обновлениях OST.
-define nier_menu_music = "mods/Nier sovyonok/mm_filess/The_Unremembered_Hours.mp3"
+define nier_menu_music = "mods/Nier sovyonok/mm_filess/The_Unremembered_Hours.ogg"
 define nier_menu_movie = "mods/Nier sovyonok/mm_filess/menu_background.webm"
 
 # Separate movie channel: muting the video never mutes the menu music.

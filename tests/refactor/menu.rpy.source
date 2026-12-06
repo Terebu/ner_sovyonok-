@@ -2,6 +2,7 @@
 init 100040 python:
     import time as rf_menu_time
     class RfMenu(object):
+        preview_index=0
         step=0
         next_time=0
         studio=False
@@ -48,15 +49,20 @@ init 100040 python:
             rf_press("ns_background_gallery","gallery_music")
             RfMenu.step=7
         elif step==7:
-            track=ns611_ost_credits[0][5]
+            track="asnam_late_august_peace"
             rf_press("ns_background_gallery","gallery_track_"+track)
             RfMenu.track=track
             RfMenu.step=8
         elif step==8:
             rf_check(renpy.music.get_playing(channel="music")==ns611_ost_path+RfMenu.track+".ogg","OST preview")
             rf_capture("gallery_ost")
-            rf_press("ns_background_gallery","gallery_close")
-            RfMenu.step=9
+            if RfMenu.preview_index < 2:
+                RfMenu.preview_index+=1
+                RfMenu.track=("asnam_late_august_peace","asnam_the_porch_at_twilight","asnam_the_porch_duet")[RfMenu.preview_index]
+                rf_press("ns_background_gallery","gallery_track_"+RfMenu.track)
+            else:
+                rf_press("ns_background_gallery","gallery_close")
+                RfMenu.step=9
         elif step==9:
             rf_check(renpy.music.get_playing(channel="music")==nier_menu_music,"theme restored after OST")
             rf_press("nier_sovyonok_main_menu","nier_credits_button")
@@ -87,7 +93,7 @@ init 100040 python:
             for key,value in RfMenu.preferences.items():
                 rf_check(_preferences.volumes.get(key)==value,("preference changed",key))
             rf_capture("original_main_menu")
-            rf_report("menu",dict(ok=True,studio=True,gallery_tabs=4,fullscreen_cg=True,ost_preview=True,credits=True,live_prologue=True,original_menu=True,preferences_restored=True,menu_theme=True))
+            rf_report("menu",dict(ok=True,studio=True,gallery_tabs=4,fullscreen_cg=True,ost_preview=True,credits=True,live_prologue=True,original_menu=True,preferences_restored=True,menu_theme=True,asnam_ogg_tracks=3))
             renpy.quit()
     config.periodic_callbacks.append(rf_menu_tick)
 

@@ -8209,20 +8209,23 @@
   },
   {
     "file": "audio/ost/asnam_late_august_peace.ogg",
-    "bytes": 2635898,
-    "sha256": "8ba95387edd87c086e92ed3754d8c3a8a3b658b0d5a282f0cd9992c7aa8d89f8",
-    "source_package": "MP3 предоставлены автором; исполнитель ASNAM; линейное понижение уровня и OGG"
+    "bytes": 3479127,
+    "sha256": "9ea9784fddc82114a647e1e62d5051a1c782c314858a94a0aa1d0de0ac56bd55",
+    "source_package": "Late_August_Peace_16bit.flac",
+    "source_sha256": "f90f36642f19b3c7e85051064187b8a89f2c545bf4bfa4bc26106cfdbe79fd6d"
   },
   {
     "file": "audio/ost/asnam_the_porch_at_twilight.ogg",
-    "bytes": 2559689,
-    "sha256": "6318f27601517567c3c6b0e954654ec9e408e30a6daeb8f90404bbce7c3c5262",
-    "source_package": "MP3 предоставлены автором; исполнитель ASNAM; линейное понижение уровня и OGG"
+    "bytes": 3362687,
+    "sha256": "2f9f921294fea4aaf66beb22ae8d0285b5d94d989853746b13d74c63c8829b8f",
+    "source_package": "The_Porch_at_Twilight_16bit.flac",
+    "source_sha256": "5ed99b113c4021025ec562df6ac29af4a1f1b8174ee1adb8675e73c3da1a27a0"
   },
   {
     "file": "audio/ost/asnam_the_porch_duet.ogg",
-    "bytes": 2590637,
-    "sha256": "8337e99b808f823d0dd745f5d719a4303dd0417327d2f21fa7459af74dbc943e",
-    "source_package": "MP3 предоставлены автором; исполнитель ASNAM; линейное понижение уровня и OGG"
+    "bytes": 3575849,
+    "sha256": "f42a8a20251d95ce29cdebd696a3696bc3512887571d360de1d77ec9b83b6b4e",
+    "source_package": "The_Porch_Duet_16bit.flac",
+    "source_sha256": "f0cf02c92f36f50a8b802ebc5d4f22903672edc2fe7944720578f5dba2e10b60"
   }
 ]

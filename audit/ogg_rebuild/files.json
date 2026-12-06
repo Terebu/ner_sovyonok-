@@ -1,0 +1,74 @@
+[
+  {
+    "source": "The_Unremembered_Hours.flac",
+    "source_sha256": "ef86eebf882e7f44bd6fd26273e28df467d926e7ab255d9ad1b14904638cf56d",
+    "file": "mm_filess/The_Unremembered_Hours.ogg",
+    "sha256": "e8af2e32e284531d9e7908d269c960046c82f0cba14ed133ddf24b1880d5ed8b",
+    "before": {
+      "lufs": -24.04,
+      "peak": -12.21
+    },
+    "gain_db": 3.7399999999999984,
+    "after": {
+      "lufs": -20.29,
+      "peak": -8.49
+    },
+    "codec": "vorbis",
+    "quality": 7,
+    "artist": "ASNAM"
+  },
+  {
+    "source": "Late_August_Peace_16bit.flac",
+    "source_sha256": "f90f36642f19b3c7e85051064187b8a89f2c545bf4bfa4bc26106cfdbe79fd6d",
+    "file": "audio/ost/asnam_late_august_peace.ogg",
+    "sha256": "9ea9784fddc82114a647e1e62d5051a1c782c314858a94a0aa1d0de0ac56bd55",
+    "before": {
+      "lufs": -14.62,
+      "peak": -1.0
+    },
+    "gain_db": -5.6800000000000015,
+    "after": {
+      "lufs": -20.25,
+      "peak": -6.52
+    },
+    "codec": "vorbis",
+    "quality": 7,
+    "artist": "ASNAM"
+  },
+  {
+    "source": "The_Porch_at_Twilight_16bit.flac",
+    "source_sha256": "5ed99b113c4021025ec562df6ac29af4a1f1b8174ee1adb8675e73c3da1a27a0",
+    "file": "audio/ost/asnam_the_porch_at_twilight.ogg",
+    "sha256": "2f9f921294fea4aaf66beb22ae8d0285b5d94d989853746b13d74c63c8829b8f",
+    "before": {
+      "lufs": -14.28,
+      "peak": -0.97
+    },
+    "gain_db": -6.020000000000001,
+    "after": {
+      "lufs": -20.27,
+      "peak": -6.88
+    },
+    "codec": "vorbis",
+    "quality": 7,
+    "artist": "ASNAM"
+  },
+  {
+    "source": "The_Porch_Duet_16bit.flac",
+    "source_sha256": "f0cf02c92f36f50a8b802ebc5d4f22903672edc2fe7944720578f5dba2e10b60",
+    "file": "audio/ost/asnam_the_porch_duet.ogg",
+    "sha256": "f42a8a20251d95ce29cdebd696a3696bc3512887571d360de1d77ec9b83b6b4e",
+    "before": {
+      "lufs": -14.22,
+      "peak": -0.96
+    },
+    "gain_db": -6.08,
+    "after": {
+      "lufs": -20.27,
+      "peak": -7.04
+    },
+    "codec": "vorbis",
+    "quality": 7,
+    "artist": "ASNAM"
+  }
+]

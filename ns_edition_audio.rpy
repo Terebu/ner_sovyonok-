@@ -53,7 +53,7 @@ init 54 python:
     ns611_ost_credits.append(('The Porch Duet', 'ASNAM', None, 'Материал автора мода', 'Предоставлен автором проекта', 'asnam_the_porch_duet'))
     ns_v33_credits.append(("Авторские песни", "ASNAM", "Предоставлено автором проекта", None, "Музыка"))
 
-    ns_edition_menu_gain = 0.28248800
+    ns_edition_menu_gain = .65
     ns611_ost_defaults['asnam_late_august_peace'] = 'asnam_late_august_peace'
     ns_v611_music_gains['asnam_late_august_peace'] = .65
     ns611_ost_defaults['asnam_the_porch_at_twilight'] = 'asnam_the_porch_at_twilight'

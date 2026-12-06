@@ -3,7 +3,7 @@
 Pixels: real Ren'Py captures (captures_teaser/*.mp4, 1920x1080) of the project's own
 backgrounds and sprites. Dialogue lines are verbatim from story/day1_source.txt.
 Editorial layer: full-bleed portrait crops with camera moves, large subtitles, beat-synced cuts.
-Music: the project's menu theme mm_filess/Cold_Porcelain.mp3, cuts on its 125.5 BPM grid.
+Music: the project's menu theme mm_filess/Cold_Porcelain.ogg, cuts on its 125.5 BPM grid.
 """
 from pathlib import Path
 import json, math, subprocess, wave, sys
@@ -17,7 +17,7 @@ CAP = ROOT / 'captures_teaser'
 W, H, FPS = 1080, 1920, 60
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 B = 60 / 125.5                       # one beat, seconds
-MUSIC = MOD / 'mm_filess' / 'Cold_Porcelain.mp3'
+MUSIC = MOD / 'mm_filess' / 'Cold_Porcelain.ogg'
 MUSIC_START = 20.383 + 33 * B        # drop of the track (50.0 s) lands on beat 29 of the trailer
 OFF = 0.3                            # skip the engine's own 0.25 s sprite dissolve at capture start
 BEIGE, INK, PAPER = (216, 210, 191), (30, 34, 28), (238, 231, 211)
@@ -216,9 +216,8 @@ def sfx():
         s = np.frombuffer(raw, '<f4').reshape(-1, 2); o = int(t * sr); mix[o:o + len(s)] += s[:len(mix) - o] * g
     pk = float(np.abs(mix).max())
     if pk > .85: mix *= .85 / pk
-    out = ROOT / 'output' / 'teaser_sfx.wav'
-    with wave.open(str(out), 'wb') as w:
-        w.setnchannels(2); w.setsampwidth(2); w.setframerate(sr); w.writeframes((mix * 32767).astype('<i2').tobytes())
+    out = ROOT / 'output' / 'teaser_sfx.ogg'
+    subprocess.run([FFMPEG, '-y', '-v', 'error', '-f', 'f32le', '-ar', str(sr), '-ac', '2', '-i', 'pipe:0', '-c:a', 'libvorbis', '-q:a', '7', str(out)], input=mix.astype('<f4').tobytes(), check=True)
     return out, ev
 
 def main():
