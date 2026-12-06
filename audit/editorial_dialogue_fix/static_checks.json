@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "dialogue_before": 14764,
+  "dialogue_after": 14725,
+  "editorial_lines_commented": 39,
+  "story_dialogue_unchanged": true,
+  "other_scene_commands_unchanged": true,
+  "changed_background_commands": [
+    {
+      "file": "days/prologue/edition_00179.rpy",
+      "before": "$ ns_background('int_bus_people_day', transition=Dissolve(.75))",
+      "after": "$ ns_background('int_bus_people_sunset', transition=Dissolve(.75))"
+    }
+  ],
+  "line_numbers_and_labels_preserved": true
+}

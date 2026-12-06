@@ -14,9 +14,9 @@ label ns_ed_1_00515:
     hide ns_d1_devola
     hide ns_d1_popola
     $ renpy.with_statement(Dissolve(.45), always=True)
-    "Первый день."
-    "Утро."
-    "Домик командующей."
+    # Ремарка сценария: Первый день.
+    # Ремарка сценария: Утро.
+    # Ремарка сценария: Домик командующей.
     hide ns_ed_frame
     $ ns_background('int_house_of_mt_day', transition=Dissolve(.75))
     window auto

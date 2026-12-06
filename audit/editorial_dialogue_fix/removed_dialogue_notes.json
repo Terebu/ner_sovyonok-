@@ -1,0 +1,221 @@
+{
+  "scene_files_checked": 144,
+  "lines": 39,
+  "changed_files": [
+    "days/day_01/edition_00283.rpy",
+    "days/day_01/edition_00452.rpy",
+    "days/day_01/edition_00515.rpy",
+    "days/day_01/edition_00609.rpy",
+    "days/day_01/edition_00694.rpy",
+    "days/day_01/edition_00814.rpy",
+    "days/day_01/edition_00871.rpy",
+    "days/day_01/edition_01126.rpy",
+    "days/day_01/edition_01202.rpy",
+    "days/day_01/edition_01352.rpy",
+    "days/day_01/edition_01619.rpy",
+    "days/day_01/edition_02096.rpy",
+    "days/day_01/edition_02492.rpy",
+    "days/day_01/edition_03033.rpy",
+    "days/day_01/edition_03045.rpy",
+    "days/prologue/edition_00018.rpy",
+    "days/prologue/edition_00145.rpy",
+    "days/prologue/edition_00179.rpy"
+  ],
+  "notes": [
+    {
+      "file": "days/day_01/edition_00283.rpy",
+      "line": 17,
+      "text": "Утро."
+    },
+    {
+      "file": "days/day_01/edition_00283.rpy",
+      "line": 18,
+      "text": "Автобус."
+    },
+    {
+      "file": "days/day_01/edition_00452.rpy",
+      "line": 17,
+      "text": "Объединение веток."
+    },
+    {
+      "file": "days/day_01/edition_00515.rpy",
+      "line": 17,
+      "text": "Первый день."
+    },
+    {
+      "file": "days/day_01/edition_00515.rpy",
+      "line": 18,
+      "text": "Утро."
+    },
+    {
+      "file": "days/day_01/edition_00515.rpy",
+      "line": 19,
+      "text": "Домик командующей."
+    },
+    {
+      "file": "days/day_01/edition_00609.rpy",
+      "line": 17,
+      "text": "Объединение веток."
+    },
+    {
+      "file": "days/day_01/edition_00694.rpy",
+      "line": 17,
+      "text": "Первый день."
+    },
+    {
+      "file": "days/day_01/edition_00694.rpy",
+      "line": 18,
+      "text": "Утро."
+    },
+    {
+      "file": "days/day_01/edition_00694.rpy",
+      "line": 19,
+      "text": "Общая ветка."
+    },
+    {
+      "file": "days/day_01/edition_00814.rpy",
+      "line": 17,
+      "text": "Объединение веток."
+    },
+    {
+      "file": "days/day_01/edition_00871.rpy",
+      "line": 17,
+      "text": "Первый день."
+    },
+    {
+      "file": "days/day_01/edition_00871.rpy",
+      "line": 18,
+      "text": "Утро."
+    },
+    {
+      "file": "days/day_01/edition_00871.rpy",
+      "line": 19,
+      "text": "Общая ветка."
+    },
+    {
+      "file": "days/day_01/edition_01126.rpy",
+      "line": 17,
+      "text": "Объединение веток."
+    },
+    {
+      "file": "days/day_01/edition_01202.rpy",
+      "line": 17,
+      "text": "Первый день."
+    },
+    {
+      "file": "days/day_01/edition_01202.rpy",
+      "line": 18,
+      "text": "Общая ветка."
+    },
+    {
+      "file": "days/day_01/edition_01352.rpy",
+      "line": 17,
+      "text": "Объединение веток."
+    },
+    {
+      "file": "days/day_01/edition_01619.rpy",
+      "line": 18,
+      "text": "Первый день."
+    },
+    {
+      "file": "days/day_01/edition_01619.rpy",
+      "line": 19,
+      "text": "Позднее утро."
+    },
+    {
+      "file": "days/day_01/edition_01619.rpy",
+      "line": 20,
+      "text": "Общая ветка."
+    },
+    {
+      "file": "days/day_01/edition_02096.rpy",
+      "line": 18,
+      "text": "Первый день."
+    },
+    {
+      "file": "days/day_01/edition_02096.rpy",
+      "line": 19,
+      "text": "Обед."
+    },
+    {
+      "file": "days/day_01/edition_02096.rpy",
+      "line": 20,
+      "text": "Общая ветка."
+    },
+    {
+      "file": "days/day_01/edition_02492.rpy",
+      "line": 17,
+      "text": "Первый день."
+    },
+    {
+      "file": "days/day_01/edition_02492.rpy",
+      "line": 18,
+      "text": "Послеобеденное время."
+    },
+    {
+      "file": "days/day_01/edition_02492.rpy",
+      "line": 19,
+      "text": "Общая ветка."
+    },
+    {
+      "file": "days/day_01/edition_03033.rpy",
+      "line": 17,
+      "text": "Объединение веток."
+    },
+    {
+      "file": "days/day_01/edition_03045.rpy",
+      "line": 17,
+      "text": "Первый день."
+    },
+    {
+      "file": "days/day_01/edition_03045.rpy",
+      "line": 18,
+      "text": "Вечер."
+    },
+    {
+      "file": "days/day_01/edition_03045.rpy",
+      "line": 19,
+      "text": "Общая ветка."
+    },
+    {
+      "file": "days/prologue/edition_00018.rpy",
+      "line": 25,
+      "text": "Пионерлагерь «Совёнок»."
+    },
+    {
+      "file": "days/prologue/edition_00018.rpy",
+      "line": 26,
+      "text": "Центральная площадь."
+    },
+    {
+      "file": "days/prologue/edition_00018.rpy",
+      "line": 27,
+      "text": "Вечер."
+    },
+    {
+      "file": "days/prologue/edition_00145.rpy",
+      "line": 28,
+      "text": "Площадка перед воротами лагеря."
+    },
+    {
+      "file": "days/prologue/edition_00179.rpy",
+      "line": 28,
+      "text": "Общая ветка."
+    },
+    {
+      "file": "days/prologue/edition_00179.rpy",
+      "line": 29,
+      "text": "Седьмой день."
+    },
+    {
+      "file": "days/prologue/edition_00179.rpy",
+      "line": 30,
+      "text": "Вечер."
+    },
+    {
+      "file": "days/prologue/edition_00179.rpy",
+      "line": 35,
+      "text": "Звуки разговоров пионеров, работающего двигателя."
+    }
+  ]
+}

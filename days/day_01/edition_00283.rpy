@@ -14,8 +14,8 @@ label ns_ed_1_00283:
     hide ns_d1_devola
     hide ns_d1_popola
     $ renpy.with_statement(Dissolve(.45), always=True)
-    "Утро."
-    "Автобус."
+    # Ремарка сценария: Утро.
+    # Ремарка сценария: Автобус.
     window hide
     hide ns_ed_frame
     scene black

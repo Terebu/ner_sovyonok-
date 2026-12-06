@@ -14,7 +14,7 @@ label ns_ed_1_00609:
     hide ns_d1_devola
     hide ns_d1_popola
     $ renpy.with_statement(Dissolve(.45), always=True)
-    "Объединение веток."
+    # Ремарка сценария: Объединение веток.
     "Белая выдвинула ящик письменного стола и достала оттуда ключ с небольшой биркой."
     "Положив его перед собой, она посмотрела на меня."
     show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5)

@@ -14,7 +14,7 @@ label ns_ed_1_01126:
     hide ns_d1_devola
     hide ns_d1_popola
     $ renpy.with_statement(Dissolve(.45), always=True)
-    "Объединение веток."
+    # Ремарка сценария: Объединение веток.
     "Я допивал чай, когда Попола взглянула на часы."
     show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)

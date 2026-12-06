@@ -14,7 +14,7 @@ label ns_ed_1_00452:
     hide ns_d1_devola
     hide ns_d1_popola
     $ renpy.with_statement(Dissolve(.45), always=True)
-    "Объединение веток."
+    # Ремарка сценария: Объединение веток.
     hide ns_ed_frame
     $ ns_background('ext_clubs_day', transition=Dissolve(.75))
     window auto

@@ -25,14 +25,14 @@ label ns_ed_1_00179:
     $ ns_background('int_bus_people_sunset')
     $ ns_play_ambience('ns_amb_bus')
     window auto
-    "Общая ветка."
-    "Седьмой день."
-    "Вечер."
+    # Ремарка сценария: Общая ветка.
+    # Ремарка сценария: Седьмой день.
+    # Ремарка сценария: Вечер.
     hide ns_ed_frame
-    $ ns_background('int_bus_people_day', transition=Dissolve(.75))
+    $ ns_background('int_bus_people_sunset', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ns_amb_bus')
-    "Звуки разговоров пионеров, работающего двигателя."
+    # Ремарка сценария: Звуки разговоров пионеров, работающего двигателя.
     "Поднявшись по ступенькам, я осмотрел салон в поисках свободного места."
     "Большинство пионеров уже расселись."
     "Кто-то разговаривал через проход, кто-то делился припасами на дорогу."

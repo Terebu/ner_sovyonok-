@@ -1,0 +1,55 @@
+# -*- coding: utf-8 -*-
+init 100030 python:
+    class EditorialQa(object):
+        original_say=None
+        original_menu=None
+        choices=0
+        dialogue=0
+        entry=False
+        bus_continuity=False
+        morning=False
+    editorial_forbidden=(u'Автобус.', u'Вечер.', u'Домик командующей.', u'Звуки разговоров пионеров, работающего двигателя.', u'Обед.', u'Общая ветка.', u'Объединение веток.', u'Первый день.', u'Пионерлагерь «Совёнок».', u'Площадка перед воротами лагеря.', u'Позднее утро.', u'Послеобеденное время.', u'Седьмой день.', u'Утро.', u'Центральная площадь.',)
+    def editorial_menu(items,*args,**kwargs):
+        options=[(caption,value) for caption,condition,value in items if value is not None and renpy.python.py_eval(condition)]
+        EditorialQa.choices+=1
+        return options[0][1]
+    def editorial_say(who,what,*args,**kwargs):
+        rf_check(what not in editorial_forbidden,('editorial note reached dialogue',what))
+        EditorialQa.dialogue+=1
+        open(ns_launch_dir+"/progress.txt","w").write((u"%d: " % EditorialQa.dialogue+what).encode("utf-8"))
+        if what==u"Поднявшись по ступенькам, я осмотрел салон в поисках свободного места.":
+            rf_check(renpy.get_attributes('ns_d1_bg')==('v611_int_bus_people_sunset',),'evening bus on entry')
+            EditorialQa.entry=True
+            rf_capture('bus_evening')
+        if what==u"Большинство пионеров уже расселись.":
+            rf_check(renpy.get_attributes('ns_d1_bg')==('v611_int_bus_people_sunset',),'evening bus retained')
+            EditorialQa.bus_continuity=True
+        if what==u"Я выпрямился и осмотрел салон.":
+            rf_check(renpy.get_attributes('ns_d1_bg')==('v611_int_bus',),'daylight only after waking')
+            EditorialQa.morning=True
+            rf_capture('bus_morning')
+        if what in (u"Поднявшись по ступенькам, я осмотрел салон в поисках свободного места.",u"Я выпрямился и осмотрел салон."):
+            kwargs['interact']=False
+            result=EditorialQa.original_say(who,what,*args,**kwargs)
+            renpy.pause(.3,hard=True)
+            return result
+        return None
+
+label ns_editorial_qa:
+    $ main_menu=False
+    $ EditorialQa.original_say=staticmethod(renpy.exports.say)
+    $ EditorialQa.original_menu=staticmethod(renpy.exports.menu)
+    $ renpy.exports.menu=editorial_menu
+    $ renpy.exports.say=editorial_say
+    $ config.label_overrides['ns_ed_1_00340']='ns_editorial_qa_end'
+    jump ns_v611_start
+
+label ns_editorial_qa_end:
+    $ rf_check(EditorialQa.entry and EditorialQa.bus_continuity and EditorialQa.morning,'prologue and awakening checked')
+    $ renpy.exports.say=EditorialQa.original_say
+    $ renpy.exports.menu=EditorialQa.original_menu
+    $ config.label_overrides.pop('ns_ed_1_00340',None)
+    $ rf_report('editorial',dict(ok=True,dialogue_windows=EditorialQa.dialogue,choices=EditorialQa.choices,evening_bus=True,morning_bus=True,metadata_hidden=True,real_transitions=True))
+    $ ns_day_silence()
+    $ nier_leave_interface()
+    $ renpy.quit()

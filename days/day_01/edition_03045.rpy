@@ -14,7 +14,7 @@ label ns_ed_1_03045:
     hide ns_d1_devola
     hide ns_d1_popola
     $ renpy.with_statement(Dissolve(.45), always=True)
-    "Первый день."
-    "Вечер."
-    "Общая ветка."
+    # Ремарка сценария: Первый день.
+    # Ремарка сценария: Вечер.
+    # Ремарка сценария: Общая ветка.
     jump ns_ed_1_03047

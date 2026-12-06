@@ -15,7 +15,7 @@ label ns_ed_1_02096:
     hide ns_d1_popola
     $ renpy.with_statement(Dissolve(.45), always=True)
     $ ns_play_music('reflection_on_water', fadein=1.5)
-    "Первый день."
-    "Обед."
-    "Общая ветка."
+    # Ремарка сценария: Первый день.
+    # Ремарка сценария: Обед.
+    # Ремарка сценария: Общая ветка.
     jump ns_ed_1_02098

@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "editorial_lines_commented": 39,
+  "scene_files_changed": 18,
+  "scene_files_scanned": 144,
+  "dialogue_after": 14725,
+  "story_text_unchanged": true,
+  "audio_and_staging_commands_unchanged": true,
+  "prologue_bg": "int_bus_people_sunset",
+  "morning_bg": "int_bus",
+  "native_prologue_and_awakening": true,
+  "transitions_enabled": true,
+  "routes": 24,
+  "lint_mod_diagnostics": 0,
+  "lint_base_game_diagnostics": 66
+}
