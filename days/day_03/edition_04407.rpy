@@ -13,10 +13,12 @@ label ns_ed_3_04407:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
-    scene black with Dissolve(.4)
-    scene black with Dissolve(.75)
+    scene black
+    $ renpy.with_statement(Dissolve(.4), always=True)
+    scene black
+    $ renpy.with_statement(Dissolve(.75), always=True)
     stop ambience fadeout 1.0
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
@@ -41,7 +43,8 @@ label ns_ed_3_04421:
         jump ns_ed_3_04432
     "Из бокового прохода донёсся торопливый топот."
     "2B повернулась на звук."
-    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "2B!"
     ns_nines "Это я!"
@@ -52,8 +55,10 @@ label ns_ed_3_04421:
     ns_nines "Нашли всё-таки!"
     ns_semyon "Девятка?!"
     "Я уже собирался подойти к нему, когда 2B указала на улицу."
-    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.28) with Dissolve(.55)
-    show expression 'ns_ed_twob automata_idle_neutral' as ns_d1_twob at ns_middle(0.72) with Dissolve(.55)
+    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.28)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_twob automata_idle_neutral' as ns_d1_twob at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Тише."
     ns_twob "Они ещё здесь."
@@ -140,7 +145,8 @@ label ns_ed_3_04457:
     ns_nines "Подожди секунду."
     "Он осторожно приоткрыл дверцу шире."
     "Внутри обнаружилось несколько тёмных панелей, соединённых с уходившими в стену деталями."
-    show ns_ed_cg ed3_d3cg_12_cabinet_name as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed3_d3cg_12_cabinet_name as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Возле одной из них находилась тонкая металлическая пластинка со светлой полоской по краю."
     "Я невольно подался вперёд."
     ns_semyon "Слушай, а это не похоже на то, что мы вчера нашли?"
@@ -149,7 +155,8 @@ label ns_ed_3_04457:
     ns_nines "Похоже."
     ns_nines "Но это другая."
     ns_semyon "Наша ведь у Белой осталась?"
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Да."
     ns_nines "Здесь она часть самого шкафа."
@@ -160,7 +167,8 @@ label ns_ed_3_04457:
     ns_edition_voice_1 "Человек…"
     "Голос донёсся с улицы."
     "Я повернулся к выходу."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Одна из машин подняла голову."
     "Остальные остались неподвижными."
     ns_semyon "Девятка, подожди."
@@ -266,9 +274,12 @@ label ns_ed_3_04570:
     if not (ns_edition_route == 2):
         jump ns_ed_3_04574
     "A2 вернулась к краю стены, откуда был виден проход с оградой."
-    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.16) with Dissolve(.55)
-    show expression 'ns_ed_twob automata_idle_neutral' as ns_d1_twob at ns_middle(0.5) with Dissolve(.55)
-    show expression 'ns_ed_a2 automata_idle_neutral' as ns_d1_a2 at ns_middle(0.84) with Dissolve(.55)
+    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.16)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_twob automata_idle_neutral' as ns_d1_twob at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_a2 automata_idle_neutral' as ns_d1_a2 at ns_middle(0.84)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('a2')
     ns_a2 "С той стороны я посмотрю."
     ns_a2 "Если пролезет — скажу."
@@ -279,10 +290,14 @@ label ns_ed_3_04574:
     if not (ns_edition_route == 3):
         jump ns_ed_3_04578
     "6O подошла к дальнему выступу и носком обуви отвела к стене мелкий обломок."
-    hide ns_d1_nines with Dissolve(.55)
-    hide ns_d1_twob with Dissolve(.55)
-    hide ns_d1_a2 with Dissolve(.55)
-    show expression 'ns_ed_sixo automata_idle_neutral' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.55)
+    hide ns_d1_nines
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    hide ns_d1_twob
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    hide ns_d1_a2
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_sixo automata_idle_neutral' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Здесь ещё под ногами мешает."
     ns_sixo "Семён, давай уберём, пока Девятка занят."
@@ -293,8 +308,10 @@ label ns_ed_3_04578:
     if not (ns_edition_route == 4):
         jump ns_ed_3_04582
     "21O остановилась у края намеченного прохода, не выходя из укрытия."
-    show expression 'ns_ed_sixo automata_idle_neutral' as ns_d1_sixo at ns_middle(0.28) with Dissolve(.55)
-    show expression 'ns_ed_twentyone automata_idle_neutral' as ns_d1_twentyone at ns_middle(0.72) with Dissolve(.55)
+    show expression 'ns_ed_sixo automata_idle_neutral' as ns_d1_sixo at ns_middle(0.28)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_twentyone automata_idle_neutral' as ns_d1_twentyone at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twentyone')
     ns_twentyone "Если свет появится снова, отсюда будет видно."
     ns_twentyone "Я останусь здесь и скажу вам."
@@ -304,17 +321,24 @@ label ns_ed_3_04582:
     pass
     if not (ns_edition_route == 5):
         jump ns_ed_3_04586
-    show expression 'ns_ed_sixo automata_idle_neutral' as ns_d1_sixo at ns_middle(0.16) with Dissolve(.55)
-    show expression 'ns_ed_twentyone automata_idle_neutral' as ns_d1_twentyone at ns_middle(0.5) with Dissolve(.55)
-    show expression 'ns_ed_white automata_idle_neutral' as ns_d1_white at ns_middle(0.84) with Dissolve(.55)
+    show expression 'ns_ed_sixo automata_idle_neutral' as ns_d1_sixo at ns_middle(0.16)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_twentyone automata_idle_neutral' as ns_d1_twentyone at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_white automata_idle_neutral' as ns_d1_white at ns_middle(0.84)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('white')
     ns_white "2B, следи за улицей."
     ns_white "Девятка, сначала проход."
     ns_white "Сам шкаф пока больше не разбираем."
-    hide ns_d1_sixo with Dissolve(.55)
-    hide ns_d1_twentyone with Dissolve(.55)
-    hide ns_d1_white with Dissolve(.55)
-    show expression 'ns_ed_twob automata_idle_neutral' as ns_d1_twob at ns_middle(0.5) with Dissolve(.55)
+    hide ns_d1_sixo
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    hide ns_d1_twentyone
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    hide ns_d1_white
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_twob automata_idle_neutral' as ns_d1_twob at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Вас поняла."
     "Белая отошла от входа и встала так, чтобы видеть нас с 9S."
@@ -324,8 +348,10 @@ label ns_ed_3_04586:
     if not (ns_edition_route == 6):
         jump ns_ed_3_04590
     "Девола наклонилась, освободила краешек дороги от мелких обломков и выпрямилась возле стены."
-    show expression 'ns_ed_twob automata_idle_neutral' as ns_d1_twob at ns_middle(0.28) with Dissolve(.55)
-    show expression 'ns_ed_devola automata_idle_neutral' as ns_d1_devola at ns_middle(0.72) with Dissolve(.55)
+    show expression 'ns_ed_twob automata_idle_neutral' as ns_d1_twob at ns_middle(0.28)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_devola automata_idle_neutral' as ns_d1_devola at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('devola')
     ns_devola "Всё-таки опять проход расчищаем."
     ns_devola "Ладно, зато теперь хотя бы знаем, зачем."
@@ -341,9 +367,12 @@ label ns_ed_3_04590:
     "9S попытался открыть внутреннюю створку шкафа."
     "Стоило ему убрать руку, как та сразу начала возвращаться в прежнее положение."
     "Он успел придержать её локтем."
-    show expression 'ns_ed_twob automata_idle_neutral' as ns_d1_twob at ns_middle(0.16) with Dissolve(.55)
-    show expression 'ns_ed_devola automata_idle_neutral' as ns_d1_devola at ns_middle(0.5) with Dissolve(.55)
-    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.84) with Dissolve(.55)
+    show expression 'ns_ed_twob automata_idle_neutral' as ns_d1_twob at ns_middle(0.16)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_devola automata_idle_neutral' as ns_d1_devola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.84)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Неудобно…"
     ns_semyon "Помочь?"
@@ -357,10 +386,14 @@ label ns_ed_3_04604:
     if not (ns_edition_route == 7):
         jump ns_ed_3_04608
     "Попола придержала моё предплечье и поправила платок."
-    hide ns_d1_twob with Dissolve(.55)
-    hide ns_d1_devola with Dissolve(.55)
-    hide ns_d1_nines with Dissolve(.55)
-    show expression 'ns_ed_popola automata_idle_neutral' as ns_d1_popola at ns_middle(0.5) with Dissolve(.55)
+    hide ns_d1_twob
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    hide ns_d1_devola
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    hide ns_d1_nines
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_popola automata_idle_neutral' as ns_d1_popola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('popola')
     ns_popola "Я концы свяжу, чтобы не сползал."
     ns_popola "Так левую руку освободишь."
@@ -369,8 +402,10 @@ label ns_ed_3_04604:
 label ns_ed_3_04608:
     pass
     "9S показал на широкий край внутренней створки."
-    show expression 'ns_ed_popola automata_idle_neutral' as ns_d1_popola at ns_middle(0.28) with Dissolve(.55)
-    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.72) with Dissolve(.55)
+    show expression 'ns_ed_popola automata_idle_neutral' as ns_d1_popola at ns_middle(0.28)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Вот здесь."
     ns_nines "Только пальцы внутрь не просовывай."
@@ -388,9 +423,12 @@ label ns_ed_3_04608:
     ns_nines "Этого должно хватить."
     "Он наклонился к открывшейся части шкафа."
     "Я продолжал удерживать створку, стараясь не помогать себе повреждённой рукой."
-    show expression 'ns_ed_popola automata_idle_neutral' as ns_d1_popola at ns_middle(0.16) with Dissolve(.55)
-    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
-    show expression 'ns_ed_twob automata_idle_neutral' as ns_d1_twob at ns_middle(0.84) with Dissolve(.55)
+    show expression 'ns_ed_popola automata_idle_neutral' as ns_d1_popola at ns_middle(0.16)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_twob automata_idle_neutral' as ns_d1_twob at ns_middle(0.84)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Семён, когда 9S скажет отпустить, сразу отходи к проходу."
     ns_semyon "Понял."
@@ -454,10 +492,14 @@ label ns_ed_3_04662:
     pass
     if not (ns_edition_route == 5):
         jump ns_ed_3_04665
-    hide ns_d1_popola with Dissolve(.55)
-    hide ns_d1_nines with Dissolve(.55)
-    hide ns_d1_twob with Dissolve(.55)
-    show expression 'ns_ed_white automata_idle_neutral' as ns_d1_white at ns_middle(0.5) with Dissolve(.55)
+    hide ns_d1_popola
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    hide ns_d1_nines
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    hide ns_d1_twob
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_white automata_idle_neutral' as ns_d1_white at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('white')
     ns_white "Согласна."
     ns_white "Если не получится сразу, уходим."
@@ -466,8 +508,10 @@ label ns_ed_3_04662:
 label ns_ed_3_04665:
     pass
     "Девятка повернулся ко мне."
-    show expression 'ns_ed_white automata_idle_neutral' as ns_d1_white at ns_middle(0.28) with Dissolve(.55)
-    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.72) with Dissolve(.55)
+    show expression 'ns_ed_white automata_idle_neutral' as ns_d1_white at ns_middle(0.28)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Семён, решай."
     ns_nines "Можем попробовать сохранить запись, а можем отключить всё сейчас."

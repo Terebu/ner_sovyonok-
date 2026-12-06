@@ -13,7 +13,7 @@ label ns_ed_1_00515:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     "Первый день."
     "Утро."
     "Домик командующей."
@@ -28,7 +28,8 @@ label ns_ed_1_00515:
     "Длинные светлые волосы, аккуратная одежда и довольно серьёзное выражение лица."
     "Она отложила ручку, подняла голову и посмотрела на нас."
     "2B остановилась рядом со мной."
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Командующая, прибывший пионер доставлен."
     "Женщина перевела взгляд на меня."
@@ -40,13 +41,15 @@ label ns_ed_1_00515:
     ns_twob "Дальше командующая объяснит тебе порядок действий."
     ns_semyon "Спасибо, что проводила."
     "Девушка коротко кивнула, вышла из домика и прикрыла за собой дверь."
-    hide ns_d1_twob with Dissolve(.55)
+    hide ns_d1_twob
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Я снова посмотрел на женщину за столом."
     "Она указала на стоящий напротив неё стул."
     ns_edition_voice_0 "Присаживайся."
     "Я подошёл к столу и сел."
     "Женщина придвинула к себе раскрытую тетрадь."
-    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('white')
     ns_white "Для начала представлюсь."
     ns_white "Я Белая."

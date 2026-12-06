@@ -13,7 +13,7 @@ label ns_ed_2_02430:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     $ ns_edition_flags['day2_day2_meeting'] = 6
     $ ns_edition_route = 6
     hide ns_ed_frame
@@ -29,7 +29,8 @@ label ns_ed_2_02430:
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Пройдя мимо нескольких жилых домиков, я заметил знакомую рыжую макушку."
-    show ns_ed_cg ed2_d2_07_devola_path as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed2_d2_07_devola_path as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Девола как раз выходила на крыльцо с гитарным чехлом за плечом и небольшой сумкой в руках."
     "Придержав дверь ногой, она попыталась достать из кармана ключ, однако ремень гитарного чехла в этот момент начал сползать с плеча."
     "Девушка перехватила его локтем, но тогда сумка оказалась практически зажата между ней и дверью."
@@ -37,8 +38,10 @@ label ns_ed_2_02430:
     ns_semyon "Добрый день."
     ns_semyon "Помочь с транспортировкой музыкального имущества?"
     "Девола подняла голову."
-    hide ns_ed_frame with Dissolve(.65)
-    show expression 'ns_ed_devola pioneer_idle_neutral' as ns_d1_devola at ns_middle(0.5) with Dissolve(.55)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
+    show expression 'ns_ed_devola pioneer_idle_neutral' as ns_d1_devola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('devola')
     ns_devola "О!"
     ns_devola "Как удачно ты появился!"
@@ -58,7 +61,8 @@ label ns_ed_2_02430:
     $ ns_reveal_name('devola')
     ns_devola "Очень обнадёживает."
     "Я рассмеялся и перекинул ремень через плечо."
-    show expression 'ns_ed_devola pioneer_idle_cheerful' as ns_d1_devola at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_devola pioneer_idle_cheerful' as ns_d1_devola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "Освободив руки, Девола наконец достала ключ и заперла дверь."
     "Затем поправила сумку, спустилась с крыльца и посмотрела на то, как я держу гитару."
     $ ns_reveal_name('devola')
@@ -79,7 +83,8 @@ label ns_ed_2_02430:
     ns_semyon "Ладно."
     ns_semyon "Будем считать, что получил аванс."
     "Девола улыбнулась, и мы направились по дорожке в сторону эстрады."
-    show expression 'ns_ed_devola pioneer_idle_cheerful' as ns_d1_devola at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_devola pioneer_idle_cheerful' as ns_d1_devola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
@@ -88,7 +93,8 @@ label ns_ed_2_02430:
     "Девола же шла рядом, время от времени поглядывая на свою сумку."
     ns_semyon "А там у тебя что?"
     "Она приподняла сумку."
-    show expression 'ns_ed_devola pioneer_idle_neutral' as ns_d1_devola at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_devola pioneer_idle_neutral' as ns_d1_devola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('devola')
     ns_devola "Тетрадь с песнями, запасные струны и ещё кое-какие мелочи."
     ns_devola "Хочу сегодня немного перебрать репертуар."
@@ -103,7 +109,8 @@ label ns_ed_2_02430:
     ns_devola "Некоторые песни давно хочу попробовать сыграть, но всё руки не доходят."
     ns_semyon "Судя по толщине тетради, не доходят уже довольно давно."
     "Девола негромко рассмеялась."
-    show expression 'ns_ed_devola pioneer_idle_cheerful' as ns_d1_devola at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_devola pioneer_idle_cheerful' as ns_d1_devola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('devola')
     ns_devola "Ну, некоторые я уже выучила!"
     "Она застегнула сумку."
@@ -116,7 +123,8 @@ label ns_ed_2_02430:
     ns_semyon "Нет."
     ns_semyon "Просто умею начинать несколько дел одновременно и не заканчивать ни одного."
     "Девола усмехнулась."
-    show expression 'ns_ed_devola pioneer_idle_cheerful' as ns_d1_devola at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_devola pioneer_idle_cheerful' as ns_d1_devola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('devola')
     ns_devola "Тогда нам с тобой противопоказано заниматься чем-нибудь вместе."
     "Я немного приподнял гитарный чехол."
@@ -136,7 +144,8 @@ label ns_ed_2_02430:
     "Я посмотрел на собственные пальцы."
     ns_semyon "Пальцы болели, получалось отвратительно, а слушать собственное творчество было ещё тяжелее, чем играть."
     "Девола рассмеялась."
-    show expression 'ns_ed_devola pioneer_idle_cheerful' as ns_d1_devola at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_devola pioneer_idle_cheerful' as ns_d1_devola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('devola')
     ns_devola "У меня тоже первое время пальцы болели."
     "Она протянула левую руку и показала кончики пальцев."
@@ -161,7 +170,8 @@ label ns_ed_2_02430:
     $ ns_reveal_name('devola')
     ns_devola "Вот теперь другое дело."
     "Она довольно улыбнулась."
-    show expression 'ns_ed_devola pioneer_idle_cheerful' as ns_d1_devola at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_devola pioneer_idle_cheerful' as ns_d1_devola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "В какой-то момент ремень снова немного съехал с моего плеча."
     "Я остановился, поправил его и перехватил чехол поудобнее."
     "Девола, заметив, что я отстал, тоже остановилась."
@@ -226,7 +236,8 @@ label ns_ed_2_02430:
     $ ns_play_ambience('ambience_camp_center_day')
     "Когда мы добрались до эстрады, на сцене ещё продолжались занятия."
     "Девола остановилась возле крайнего ряда скамеек и посмотрела на часы."
-    show expression 'ns_ed_devola pioneer_idle_neutral' as ns_d1_devola at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_devola pioneer_idle_neutral' as ns_d1_devola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('devola')
     ns_devola "Рановато пришли."
     ns_semyon "Попола ещё играет?"
@@ -289,7 +300,8 @@ label ns_ed_2_02430:
     ns_semyon "Давай."
     ns_semyon "Интересно будет послушать."
     "Девола довольно улыбнулась."
-    show expression 'ns_ed_devola pioneer_idle_cheerful' as ns_d1_devola at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_devola pioneer_idle_cheerful' as ns_d1_devola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('devola')
     ns_devola "Только учти, она пока не готова."
     ns_semyon "Ничего страшного."

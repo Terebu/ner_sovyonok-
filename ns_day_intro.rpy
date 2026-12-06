@@ -94,7 +94,8 @@ label ns_day_intro(day_number, subtitle=""):
     hide screen ns_v33_clock
     hide screen ns_day1_clock
     $ ns_day_silence()
-    scene black with Dissolve(1.0)
+    scene black
+    $ renpy.with_statement(Dissolve(1.0), always=True)
     $ renpy.pause(.25, hard=True)
     play nier_intro ns_ui_start volume 0.5
     call screen ns_day_splash(day_number, subtitle)

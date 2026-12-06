@@ -13,7 +13,7 @@ label ns_ed_1_03033:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     "Объединение веток."
     hide ns_ed_frame
     $ ns_background('ext_dining_hall_near_day', transition=Dissolve(.75))

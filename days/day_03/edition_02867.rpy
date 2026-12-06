@@ -13,7 +13,7 @@ label ns_ed_3_02867:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     "Третья партия оказалась самой продолжительной."
     "К этому времени даже я начал следить за счётом, хотя в начале игры совершенно не собирался воспринимать происходящее всерьёз."
     "В какой-то момент мяч после неудачной передачи полетел к боковой линии на половине Пополы."
@@ -22,14 +22,17 @@ label ns_ed_3_02867:
     "Попола опустилась на колено, проехав по земле ещё несколько сантиметров."
     "Её товарищ попытался перебросить спасённый мяч через сетку, но тот упал рядом с ним."
     "6O уже собиралась объявить очередное очко, когда заметила Пополу."
-    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Подождите!"
     ns_sixo "Попола, ты как?"
     "Девушка поднялась и посмотрела на своё колено."
     "На коже осталась небольшая ссадина, к которой прилипли песчинки."
-    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.28) with Dissolve(.55)
-    show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.72) with Dissolve(.55)
+    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.28)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('popola')
     ns_popola "Нормально."
     ns_popola "Сейчас."
@@ -75,7 +78,8 @@ label ns_ed_3_02867:
     ns_sixo "Две партии из трёх!"
     "Со стороны победителей раздались радостные возгласы."
     "Попола улыбнулась и хлопнула по ладони стоявшей рядом девушки."
-    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.72) with Dissolve(.35)
+    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.35), always=True)
 label ns_ed_3_02908:
     pass
     if not (ns_edition_flags.get('day3_popola_team', -1) == 0):
@@ -114,7 +118,8 @@ label ns_ed_3_02918:
     ns_semyon "Отлично."
     ns_semyon "Значит, историческая справедливость обеспечена."
     "Попола рассмеялась."
-    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.72) with Dissolve(.35)
+    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('popola')
     ns_popola "В следующий раз сможете взять реванш."
     ns_semyon "Обязательно."
@@ -155,7 +160,8 @@ label ns_ed_3_02932:
     "По дороге Попола несколько раз поглядывала на колено."
     "Однако шла обычным шагом и замедляться не просила."
     ns_semyon "Не жалеешь, что за тем мячом побежала?"
-    show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('popola')
     ns_popola "Нет."
     ns_popola "Только остановиться нужно было аккуратнее."
@@ -164,7 +170,8 @@ label ns_ed_3_02932:
     ns_popola "Вот именно."
     ns_popola "Ещё бы передача после этого получилась."
     "Она усмехнулась."
-    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     ns_semyon "Тебе действительно нравится волейбол."
     $ ns_reveal_name('popola')
     ns_popola "Ага."
@@ -178,7 +185,8 @@ label ns_ed_3_02932:
     ns_popola "Собиралась попробовать."
     ns_popola "Мы потом ещё вместе к эстраде пойдём."
     "Попола улыбнулась."
-    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('popola')
     ns_popola "Мне самой интересно, что у неё получится."
     hide ns_ed_frame
@@ -186,7 +194,8 @@ label ns_ed_3_02932:
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Добравшись до медпункта, Попола поднялась на крыльцо и открыла дверь."
-    show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('popola')
     ns_popola "Подождёшь?"
     ns_popola "Я быстро."
@@ -214,7 +223,8 @@ label ns_ed_3_02932:
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
-    show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('popola')
     ns_popola "Кстати, спасибо, что сегодня пришёл."
     ns_semyon "Да мне и самому понравилось."
@@ -228,7 +238,8 @@ label ns_ed_3_02988:
     ns_semyon "Хорошо."
     ns_semyon "Только про разведывательную подачу никому не рассказывай."
     "Попола рассмеялась."
-    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('popola')
     ns_popola "Поздно."
     ns_popola "Её уже вся площадка видела."
@@ -240,7 +251,8 @@ label ns_ed_3_02992:
     ns_semyon "Хорошо."
     ns_semyon "Только счёт сегодняшних партий желательно к тому времени забыть."
     "Попола улыбнулась."
-    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('popola')
     ns_popola "Не получится."
     ns_popola "Две из трёх!"

@@ -13,16 +13,19 @@ label ns_ed_3_04032:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
-    scene black with Dissolve(.4)
-    scene black with Dissolve(.75)
+    scene black
+    $ renpy.with_statement(Dissolve(.4), always=True)
+    scene black
+    $ renpy.with_statement(Dissolve(.75), always=True)
     stop ambience fadeout 1.0
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Машина продолжала приближаться."
     "Я приготовился отступить за бетонную плиту, когда из прохода между соседними зданиями донёсся женский голос."
-    show expression 'ns_ed_twentyone automata_idle_neutral' as ns_d1_twentyone at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_twentyone automata_idle_neutral' as ns_d1_twentyone at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twentyone')
     ns_twentyone "Семён!"
     ns_twentyone "Отойди от дороги!"
@@ -42,7 +45,8 @@ label ns_ed_3_04032:
     ns_edition_voice_1 "Человек…"
     ns_edition_voice_1 "Подожди."
     "Услышав голос машины, я невольно ускорил шаг."
-    show ns_ed_cg ed3_d3cg_19_21o_rescue as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed3_d3cg_19_21o_rescue as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "До 21O оставалось несколько метров, когда она резко выставила перед собой ладонь."
     $ ns_reveal_name('twentyone')
     ns_twentyone "Стой!"
@@ -51,7 +55,8 @@ label ns_ed_3_04032:
     "Передо мной находилась широкая металлическая решётка, покрытая пылью и мелкими камнями."
     "На первый взгляд она ничем не отличалась от обычной решётки водостока."
     ns_semyon "Что с ней?"
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     $ ns_reveal_name('twentyone')
     ns_twentyone "Посмотри под неё."
     ns_twentyone "С правой стороны."
@@ -108,8 +113,10 @@ label ns_ed_3_04032:
     ns_twentyone "Дорога до неё свободна."
     "Я направился к арке, а 21O пошла следом."
     hide ns_ed_frame
-    scene black with Dissolve(.4)
-    scene black with Dissolve(.75)
+    scene black
+    $ renpy.with_statement(Dissolve(.4), always=True)
+    scene black
+    $ renpy.with_statement(Dissolve(.75), always=True)
     stop ambience fadeout 1.0
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
@@ -117,7 +124,8 @@ label ns_ed_3_04032:
     "21O вошла следом за мной."
     "Я прислонился левым плечом к бетону и попытался отдышаться."
     "Девушка заметила, что я придерживаю правую руку."
-    show expression 'ns_ed_twentyone automata_idle_neutral' as ns_d1_twentyone at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_twentyone automata_idle_neutral' as ns_d1_twentyone at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twentyone')
     ns_twentyone "Запястье повреждено?"
     "Я разжал пальцы и показал ей царапину."
@@ -137,7 +145,8 @@ label ns_ed_3_04032:
     $ ns_reveal_name('twentyone')
     ns_twentyone "Но хорошо, что перед следующим шагом всё-таки проверил опору самостоятельно."
     "Я невольно улыбнулся."
-    show expression 'ns_ed_twentyone automata_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_twentyone automata_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     ns_semyon "Ты даже здесь умудряешься говорить так, будто мы в библиотеке."
     "21O посмотрела на меня."
     $ ns_reveal_name('twentyone')

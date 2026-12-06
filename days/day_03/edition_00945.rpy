@@ -13,12 +13,14 @@ label ns_ed_3_00945:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     $ ns_edition_flags['day3_two_b_walk'] = 0
     ns_semyon "Слушай, а ты сейчас куда-нибудь собираешься?"
-    show ns_ed_cg ed3_d3cg_02_2b_cards as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed3_d3cg_02_2b_cards as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "2B перестала перебирать карты."
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Пока нет."
     ns_twob "А что?"
@@ -29,7 +31,8 @@ label ns_ed_3_00945:
     "2B посмотрела в ту же сторону."
     $ ns_reveal_name('twob')
     ns_twob "Просто прогуляться?"
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     ns_semyon "Представляешь, оказывается, в лагере и такое возможно."
     "Она убрала колоду в карман юбки и на несколько секунд задумалась."
     $ ns_reveal_name('twob')
@@ -46,7 +49,8 @@ label ns_ed_3_00945:
     "Мы направились по основной аллее."
     "Поначалу я ожидал, что 2B выберет какую-нибудь конкретную дорогу и поведёт меня к определённому месту."
     "Однако возле первой развилки она остановилась."
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Куда хочешь?"
     "Я посмотрел на обе дорожки."
@@ -71,7 +75,8 @@ label ns_ed_3_00945:
     $ ns_reveal_name('twob')
     ns_twob "Особенно если проигрывает."
     "Я рассмеялся."
-    show expression 'ns_ed_twob pioneer_idle_soft_smile' as ns_d1_twob at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_twob pioneer_idle_soft_smile' as ns_d1_twob at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     ns_semyon "Хочу это увидеть."
     ns_semyon "Позовёте в следующий раз?"
     $ ns_reveal_name('twob')
@@ -93,7 +98,8 @@ label ns_ed_3_00945:
     $ ns_play_ambience('ambience_camp_center_day')
     "Обойдя жилые домики, мы вернулись на площадь."
     "2B достала из кармана колоду и посмотрела на часы."
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Нужно найти A2."
     ns_twob "Потом я пойду к эстраде."

@@ -13,10 +13,12 @@ label ns_ed_3_04678:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
-    scene black with Dissolve(.4)
-    scene black with Dissolve(.75)
+    scene black
+    $ renpy.with_statement(Dissolve(.4), always=True)
+    scene black
+    $ renpy.with_statement(Dissolve(.75), always=True)
     stop ambience fadeout 1.0
     window auto
     $ ns_play_ambience('ambience_camp_center_day')

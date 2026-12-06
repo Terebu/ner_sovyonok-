@@ -13,21 +13,24 @@ label ns_ed_3_01075:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
     $ ns_background('ext_stage_normal_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
-    show ns_ed_cg ed3_d3cg_03_9s_reading as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed3_d3cg_03_9s_reading as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Я обошёл зрительские ряды и направился к боковой части сцены."
     "Два стула, которые мы оставили утром, по-прежнему стояли возле стены."
     "А вот провод теперь был аккуратно уложен вдоль края эстрады."
     "Самого 9S поблизости не оказалось."
     "Я уже собирался сходить за ним в мастерскую, когда услышал его голос со стороны ступенек."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Семён!"
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Он спускался со сцены, держа под мышкой какую-то книгу."
     "Подойдя ближе, сосед указал на стулья."
     $ ns_reveal_name('nines')
@@ -68,13 +71,16 @@ label ns_ed_3_01075:
     "Я вспомнил смотрителя станции, который совершенно спокойно отнёсся к появлению слона на платформе."
     ns_semyon "Только ты мне, помнится, обещал не читать дальше без меня."
     "9S улыбнулся."
-    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Поэтому я и выбрал тот же рассказ."
     ns_nines "Будет возможность вместе узнать, что дальше произошло."
     "Со стороны сцены нас окликнула 21O."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.28) with Dissolve(.55)
-    show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.72) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.28)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twentyone')
     ns_twentyone "9S, через несколько минут можешь начинать."
     ns_twentyone "Первый участник уже заканчивает."

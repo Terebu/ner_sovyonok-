@@ -13,7 +13,7 @@ label ns_ed_3_01959:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
     $ ns_background('ext_library_day', transition=Dissolve(.75))
     window auto
@@ -33,7 +33,8 @@ label ns_ed_3_01959:
     "Сама 21O стояла возле шкафа, сверяя номера на книжных корешках с записями в журнале."
     ns_semyon "Добрый день."
     "Девушка повернулась на мой голос."
-    show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twentyone')
     ns_twentyone "Здравствуй, Семён."
     ns_twentyone "За новой книгой пришёл?"
@@ -49,8 +50,10 @@ label ns_ed_3_01959:
     ns_twentyone "Нет, конечно."
     ns_twentyone "Из некоторых выберем отдельные произведения, остальные оставим для тех, кто захочет почитать самостоятельно."
     "Я уже собирался посмотреть, какие книги лежат сверху, когда за моей спиной открылась дверь."
-    show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.28) with Dissolve(.55)
-    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.72) with Dissolve(.55)
+    show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.28)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "21O!"
     ns_sixo "Я справочник принесла!"
@@ -102,7 +105,8 @@ label ns_ed_3_01959:
     ns_twentyone "Одно другому не мешает."
     ns_twentyone "Пока ты не засыпаешь над раскрытой книгой."
     "Я усмехнулся."
-    show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.28) with Dissolve(.35)
+    show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.28)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "Впрочем, возможность поспать в прохладной библиотеке звучала весьма заманчиво."
     "Среди книг, приготовленных для вечерних чтений, я заметил знакомый потёртый угол обложки."
     "Подойдя ближе, наклонился над столом."
@@ -173,7 +177,8 @@ label ns_ed_3_01959:
     "Потом ещё одну."
     ns_semyon "Здесь он вообще когда-нибудь с ним заговорит?"
     "21O усмехнулась."
-    show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.28) with Dissolve(.35)
+    show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.28)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('twentyone')
     ns_twentyone "Заговорит."
     ns_semyon "А скоро?"
@@ -184,7 +189,8 @@ label ns_ed_3_01959:
     ns_semyon "М-да."
     ns_semyon "Если начнём читать вечером, к отбою они, возможно, даже познакомятся."
     "21O негромко рассмеялась."
-    show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.28) with Dissolve(.35)
+    show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.28)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('twentyone')
     ns_twentyone "Не настолько всё плохо."
     "Она нашла начало следующего произведения, позволяя мне оценить объём предыдущего."

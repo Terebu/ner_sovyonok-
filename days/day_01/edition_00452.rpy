@@ -13,7 +13,7 @@ label ns_ed_1_00452:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     "Объединение веток."
     hide ns_ed_frame
     $ ns_background('ext_clubs_day', transition=Dissolve(.75))
@@ -25,7 +25,8 @@ label ns_ed_1_00452:
     "В другой смене здесь наверняка уже сидели бы Шурик с Электроником, обсуждая очередное гениальное изобретение."
     ns_semyon "А клубы у вас работают?"
     "2B посмотрела на здание, возле которого мы проходили."
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Да."
     ns_twob "Если хочешь записаться в один из них, сделаешь это после распределения."
@@ -43,7 +44,8 @@ label ns_ed_1_00452:
     "Ещё вчера вечером я сидел перед этим памятником и надеялся, что больше его не увижу."
     ns_semyon "Ну, здравствуй опять."
     "2B остановилась и посмотрела туда же."
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Ты с кем разговариваешь?"
     ns_semyon "Да так."
@@ -63,7 +65,8 @@ label ns_ed_1_00452:
     "И, в отличие от Слави, совершенно не пыталась поддерживать разговор."
     "Мне же молчание начало немного надоедать."
     ns_semyon "2B, а ты здесь давно?"
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "С начала смены."
     ns_semyon "И какая у тебя должность?"
@@ -82,7 +85,8 @@ label ns_ed_1_00452:
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Возле крыльца девушка остановилась."
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Пришли."
     "Я посмотрел на домик."
@@ -103,5 +107,6 @@ label ns_ed_1_00452:
     "Посмотрим, кто у нас теперь вместо Ольги Дмитриевны."
     window hide
     hide ns_ed_frame
-    scene black with Dissolve(2.5)
+    scene black
+    $ renpy.with_statement(Dissolve(2.5), always=True)
     jump ns_ed_1_00514

@@ -29,7 +29,21 @@ def verify_staging(folder):
  if not any(.1<f['alpha']<.9 and f['mean_error']<3 for f in blends):raise RuntimeError('No blended dissolve frame')
  brightness=[sum(ImageStat.Stat(Image.open(p).convert('RGB')).mean)/3 for p in folder.glob('fade_*.bmp')]
  if not brightness or min(brightness)>1:raise RuntimeError('No black fade frame')
- result=dict(ok=True,dissolve=blends,fade_min_brightness=min(brightness))
+ native={}
+ for prefix in ('appear','emotion','disappear','blackout'):
+  a=[v for pixel in pixels(folder/(prefix+'_before.png')) for v in pixel]
+  b=[v for pixel in pixels(folder/(prefix+'_after.png')) for v in pixel]
+  delta=[y-x for x,y in zip(a,b)];den=sum(v*v for v in delta)
+  if not den:raise RuntimeError('No visual change: '+prefix)
+  frames=[]
+  for path in sorted(folder.glob(prefix+'_*.bmp')):
+   c=[v for pixel in pixels(path) for v in pixel]
+   alpha=sum((z-x)*d for x,z,d in zip(a,c,delta))/den
+   error=sum(abs(z-(x+alpha*d)) for x,z,d in zip(a,c,delta))/len(delta)
+   frames.append(dict(file=path.name,alpha=alpha,mean_error=error))
+  if not any(.1<f['alpha']<.9 and f['mean_error']<3 for f in frames):raise RuntimeError('No blended frame: '+prefix)
+  native[prefix]=frames
+ result=dict(ok=True,dissolve=blends,fade_min_brightness=min(brightness),native_sprite_and_blackout=native)
  (folder/'staging_pixels.json').write_text(json.dumps(result),encoding='utf-8')
  return result
 

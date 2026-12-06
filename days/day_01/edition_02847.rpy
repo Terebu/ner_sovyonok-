@@ -13,7 +13,7 @@ label ns_ed_1_02847:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     $ ns_edition_flags['day1_evening_activity'] = 0
     hide ns_ed_frame
     $ ns_background('ext_playground_day', transition=Dissolve(.75))
@@ -29,7 +29,8 @@ label ns_ed_1_02847:
     "Я подошёл ближе и остановился рядом."
     ns_semyon "Привет ещё раз."
     "A2 закончила завязывать шнурок и выпрямилась."
-    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('a2')
     ns_a2 "А, Семён."
 label ns_ed_1_02861:
@@ -45,7 +46,8 @@ label ns_ed_1_02861:
     ns_a2 "Одно попадание из нескольких попыток — отличная статистика."
     ns_semyon "Вот поэтому её и не нужно пересчитывать."
     "A2 усмехнулась."
-    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     jump ns_ed_1_02874
 label ns_ed_1_02867:
     pass
@@ -141,7 +143,8 @@ label ns_ed_1_02874:
     $ ns_reveal_name('a2')
     ns_a2 "И никто под ногами не мешается."
     "Я усмехнулся."
-    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     ns_semyon "Последнее, как я понимаю, особенно важно."
     $ ns_reveal_name('a2')
     ns_a2 "Очень."
@@ -173,7 +176,8 @@ label ns_ed_1_02874:
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Возле развилки A2 свернула в сторону умывальников."
-    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('a2')
     ns_a2 "Увидимся."
     ns_semyon "До встречи."

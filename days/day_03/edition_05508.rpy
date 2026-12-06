@@ -13,13 +13,14 @@ label ns_ed_3_05508:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
     $ ns_background('ext_house_of_mt_night', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_night')
     "Я убрал левую руку с перил и уже собирался спуститься с крыльца, когда за спиной послышался голос Белой."
-    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('white')
     ns_white "Семён, подожди."
     "Я обернулся."
@@ -57,7 +58,8 @@ label ns_ed_3_05528:
     ns_semyon "Не хочу пока ничего отменять."
     ns_semyon "Давайте завтра решим."
     "Белая чуть улыбнулась."
-    show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('white')
     ns_white "Хорошо."
     ns_white "Тогда чай остаётся в силе."
@@ -94,8 +96,10 @@ label ns_ed_3_05548:
     "Я спустился по ступенькам и поравнялся с Девяткой."
     ns_semyon "Пойдём."
     ns_semyon "И помнишь насчёт света?"
-    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.28) with Dissolve(.55)
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72) with Dissolve(.55)
+    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.28)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Помню."
     ns_nines "Не будем выключать."

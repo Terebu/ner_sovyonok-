@@ -13,20 +13,22 @@ label ns_ed_1_03416:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     "Когда очередная композиция закончилась, я посмотрел на часы."
     "Пожалуй, стоило уже готовиться ко сну."
     "Я поднялся с кровати, снял высохшее полотенце и достал из тумбочки умывальные принадлежности."
     ns_semyon "Я к умывальникам."
     ns_semyon "Ты уже ходил?"
     "9S посмотрел на полотенце у меня в руках."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Ага, пока тебя не было."
     ns_semyon "Тогда скоро вернусь."
     "Он кивнул и снова придвинул к себе стул."
     # Missing supplied background: умывальники, ночь
-    scene black with Dissolve(.75)
+    scene black
+    $ renpy.with_statement(Dissolve(.75), always=True)
     stop ambience fadeout 1.0
     "Вода оказалась настолько холодной, что после первого же умывания желание спать на некоторое время исчезло."
     ns_semyon "Ух ты…"
@@ -38,23 +40,27 @@ label ns_ed_1_03416:
     $ ns_background('int_house_of_un_night', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_int_cabin_night')
-    show ns_ed_cg ed1_8 as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed1_8 as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Когда я вернулся, радиоприёмник всё ещё тихонько играл."
     "9S уже сидел на своей кровати, переодевшись ко сну."
     "Я повесил полотенце сушиться, убрал принадлежности в тумбочку и закрыл дверь на ключ."
     "Затем снял пионерскую форму, аккуратно сложил её на стуле и переоделся."
     "9S посмотрел на радиоприёмник."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Ну что, выключаем?"
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Я прислушался к музыке."
     "Мелодия как раз подходила к концу."
     ns_semyon "Давай дослушаем."
     "Он кивнул."
     "Я забрался под одеяло и устроился поудобнее."
     "Через некоторое время музыка затихла, а из динамика послышался голос диктора."
-    show ns_ed_cg ed1_4 as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed1_4 as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "9S поднялся, выключил приёмник и потянулся к настольной лампе."
     $ ns_reveal_name('nines')
     ns_nines "Свет тоже?"
@@ -65,10 +71,12 @@ label ns_ed_1_03416:
     window auto
     $ ns_play_ambience('ambience_int_cabin_day')
     "В комнате стало темно."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Через окно проникало немного света от ближайшего лагерного фонаря, благодаря чему можно было различить очертания мебели."
     "9S вернулся к своей кровати и забрался под одеяло."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Спокойной ночи, Семён."
     "Я повернулся в его сторону."
@@ -95,9 +103,11 @@ label ns_ed_1_03416:
     "Постепенно мысли начали путаться, а стрекот сверчков становился всё менее различимым."
     window hide
     hide ns_ed_frame
-    scene black with Dissolve(2.5)
+    scene black
+    $ renpy.with_statement(Dissolve(2.5), always=True)
     "Я уснул."
     window hide
     $ ns_day_silence()
-    scene black with Dissolve(2.5)
+    scene black
+    $ renpy.with_statement(Dissolve(2.5), always=True)
     jump ns_ed_2_00033

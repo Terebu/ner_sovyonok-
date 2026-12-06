@@ -13,7 +13,7 @@ label ns_ed_3_03461:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
     $ ns_background('ext_path_night', transition=Dissolve(.75))
     window auto
@@ -66,19 +66,23 @@ label ns_ed_3_03461:
     "Я невольно зажмурился."
     "Тёплый жёлтый свет лагерного фонаря исчез."
     "Вместо него в глаза ударил яркий рассеянный свет."
-    show ns_ed_cg ed3_d3cg_11_city_machine as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed3_d3cg_11_city_machine as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Я прикрыл лицо ладонью и отвернулся."
     ns_semyon "Какого чёрта?!"
     "Потребовалось несколько секунд, прежде чем я смог нормально открыть глаза."
     hide ns_ed_frame
-    scene black with Dissolve(.4)
-    scene black with Dissolve(.75)
+    scene black
+    $ renpy.with_statement(Dissolve(.4), always=True)
+    scene black
+    $ renpy.with_statement(Dissolve(.75), always=True)
     stop ambience fadeout 1.0
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Первым, что я увидел, оказался асфальт."
     "Только теперь вместо аккуратной лагерной дорожки под ногами находилась широкая дорога, покрытая трещинами."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Местами сквозь неё пробивалась трава."
     "В нескольких шагах от меня лежали осколки стекла, куски бетона и какой-то ржавый металлический каркас."
     "Я медленно поднял голову."
@@ -110,7 +114,8 @@ label ns_ed_3_03461:
     ns_semyon "Эй!"
     ns_semyon "Здесь кто-нибудь есть?!"
     "Снова тишина."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Я попытался вспомнить последние несколько минут."
     "Вот эстрада."
     "Вот пионеры впереди."
@@ -167,7 +172,8 @@ label ns_ed_3_03461:
     "Шаги?"
     "Я убрал левую руку с плиты и приготовился отойти за неё."
     "Однако прежде, чем успел это сделать, на перекрёстке появилось движение."
-    show ns_ed_cg ed3_d3cg_11_city_machine as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed3_d3cg_11_city_machine as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Из-за угла ближайшего здания показалась странная металлическая конструкция."
     "Сначала я увидел её ногу."
     "Толстую, состоящую из нескольких подвижных металлических частей."
@@ -206,7 +212,8 @@ label ns_ed_3_03461:
     ns_edition_voice_1 "Подожди."
     "Её металлическая ступня приподнялась над асфальтом."
     "И опустилась на дорогу на шаг ближе ко мне."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     if ns_edition_route == 0:
         jump ns_ed_3_03649
     elif ns_edition_route == 1:

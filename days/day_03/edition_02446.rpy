@@ -13,14 +13,16 @@ label ns_ed_3_02446:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     $ ns_edition_flags['day3_white_tea'] = 1
     "Я допил остатки чая и посмотрел на часы."
     ns_semyon "Ладно, не буду вас больше отвлекать."
     ns_semyon "Спасибо за чай."
-    show ns_ed_cg ed3_d3cg_07_white_mug_plan as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed3_d3cg_07_white_mug_plan as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Белая поставила свою кружку."
-    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('white')
     ns_white "Не за что."
     ns_white "Мне тоже было приятно отдохнуть."
@@ -29,7 +31,8 @@ label ns_ed_3_02446:
     "Она усмехнулась."
     $ ns_reveal_name('white')
     ns_white "Посмотрим."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Поднявшись со стула, я взял пустую кружку."
     ns_semyon "Возле чайника оставить?"
     $ ns_reveal_name('white')
@@ -48,7 +51,8 @@ label ns_ed_3_02446:
     $ ns_reveal_name('white')
     ns_white "Именно."
     "Я улыбнулся."
-    show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     ns_semyon "Тогда увидимся вечером."
     $ ns_reveal_name('white')
     ns_white "До встречи, Семён."

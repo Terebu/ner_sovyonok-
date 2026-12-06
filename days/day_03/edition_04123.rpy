@@ -13,16 +13,19 @@ label ns_ed_3_04123:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
-    scene black with Dissolve(.4)
-    scene black with Dissolve(.75)
+    scene black
+    $ renpy.with_statement(Dissolve(.4), always=True)
+    scene black
+    $ renpy.with_statement(Dissolve(.75), always=True)
     stop ambience fadeout 1.0
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Машина продолжала приближаться."
     "Я приготовился отступить за бетонную плиту, когда со стороны соседнего здания раздался знакомый голос."
-    show expression 'ns_ed_white automata_idle_neutral' as ns_d1_white at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_white automata_idle_neutral' as ns_d1_white at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('white')
     ns_white "Семён!"
     ns_white "Не отходи дальше!"
@@ -57,7 +60,8 @@ label ns_ed_3_04123:
     "Я посмотрел в указанную сторону."
     "Между стеной и обломками действительно сохранилась узкая полоса асфальта."
     "Пришлось развернуться боком, чтобы протиснуться между выступавшим куском бетона и стеной."
-    show ns_ed_cg ed3_d3cg_20_white_rescue as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed3_d3cg_20_white_rescue as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Я опёрся о неё левой ладонью и осторожно начал продвигаться вперёд, стараясь не задеть повреждённое запястье."
     "Белая подошла к противоположному концу прохода."
     $ ns_reveal_name('white')
@@ -66,7 +70,8 @@ label ns_ed_3_04123:
     "Под моей левой ногой захрустела бетонная крошка."
     "Подошва соскользнула с края асфальта, и я невольно качнулся вперёд."
     "Белая успела придержать меня за левое плечо."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     $ ns_reveal_name('white')
     ns_white "Осторожно."
     "Я восстановил равновесие и переступил через последний обломок."
@@ -84,15 +89,18 @@ label ns_ed_3_04123:
     "Она указала на арку между зданиями и направилась к ней."
     "Я поспешил следом."
     hide ns_ed_frame
-    scene black with Dissolve(.4)
-    scene black with Dissolve(.75)
+    scene black
+    $ renpy.with_statement(Dissolve(.4), always=True)
+    scene black
+    $ renpy.with_statement(Dissolve(.75), always=True)
     stop ambience fadeout 1.0
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Мы вошли под арку и отошли за выступ внутренней стены."
     "Белая остановилась там, откуда ещё можно было видеть часть улицы."
     "Я прислонился левым плечом к бетону и попытался отдышаться."
-    show expression 'ns_ed_white automata_idle_neutral' as ns_d1_white at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_white automata_idle_neutral' as ns_d1_white at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('white')
     ns_white "Ты ранен?"
     "Заметив её взгляд, я показал правое запястье."

@@ -13,12 +13,13 @@ label ns_ed_1_00283:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     "Утро."
     "Автобус."
     window hide
     hide ns_ed_frame
-    scene black with Dissolve(2.5)
+    scene black
+    $ renpy.with_statement(Dissolve(2.5), always=True)
     pause 1.0
     hide ns_ed_frame
     $ ns_background('int_bus', transition=Dissolve(.75))

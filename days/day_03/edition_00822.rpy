@@ -13,23 +13,26 @@ label ns_ed_3_00822:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
     $ ns_background('ext_square_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "На площади я обнаружил 2B в весьма непривычной обстановке."
-    show ns_ed_cg ed3_d3cg_02_2b_cards as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed3_d3cg_02_2b_cards as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Она сидела на скамейке в тени деревьев и раскладывала рядом с собой игральные карты."
     "Я даже остановился, чтобы убедиться, что мне не показалось."
     "Подойдя ближе, посмотрел на разложенные карты."
     ns_semyon "Неужели у тебя появился обеденный перерыв?"
     "2B подняла голову."
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Свободное время."
     ns_twob "До вечера срочных поручений нет."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     ns_semyon "И ты решила провести его за картами?"
     $ ns_reveal_name('twob')
     ns_twob "А что тебя удивляет?"
@@ -153,7 +156,8 @@ label ns_ed_3_00822:
     "Я вспомнил, сколько раз её совершенно спокойное выражение лица заставляло меня сомневаться в собственных предположениях."
     ns_semyon "Практически ничего не понял."
     "2B рассмеялась."
-    show expression 'ns_ed_twob pioneer_idle_soft_smile' as ns_d1_twob at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_twob pioneer_idle_soft_smile' as ns_d1_twob at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Тогда зачем продолжал?"
     ns_semyon "Надеялся, что к концу игры появится хоть какой-нибудь результат."
@@ -165,7 +169,8 @@ label ns_ed_3_00822:
     $ ns_reveal_name('twob')
     ns_twob "Сомневаюсь."
     "Я рассмеялся."
-    show expression 'ns_ed_twob pioneer_idle_soft_smile' as ns_d1_twob at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_twob pioneer_idle_soft_smile' as ns_d1_twob at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "2B посмотрела на часы, но сразу подниматься не стала."
     "Судя по всему, свободное время у неё ещё оставалось."
     "Мне же неожиданно захотелось провести с ней ещё какое-то время."

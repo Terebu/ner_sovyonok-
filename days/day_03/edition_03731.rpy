@@ -13,16 +13,19 @@ label ns_ed_3_03731:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
-    scene black with Dissolve(.4)
-    scene black with Dissolve(.75)
+    scene black
+    $ renpy.with_statement(Dissolve(.4), always=True)
+    scene black
+    $ renpy.with_statement(Dissolve(.75), always=True)
     stop ambience fadeout 1.0
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Машина продолжала приближаться."
     "Я уже собирался скрыться за бетонной плитой, когда справа, со стороны ближайшего здания, раздался голос."
-    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Семён!"
     ns_nines "Сюда!"
@@ -81,14 +84,16 @@ label ns_ed_3_03731:
     $ ns_reveal_name('nines')
     ns_nines "Тогда давай другую."
     ns_nines "Я помогу."
-    show ns_ed_cg ed3_d3cg_16_9s_rescue as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed3_d3cg_16_9s_rescue as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Я посмотрел на его ладонь."
     "Та самая рука, которой он вчера перебирал детали в мастерской, держал книгу и поправлял закладку."
     "Вот только теперь на ней была чёрная перчатка."
     play sound "sound/sfx/far_steps.ogg" noloop volume 0.250000
     "Я невольно оглянулся."
     "Машина продолжала двигаться вдоль улицы."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Семён, смотри на меня."
     ns_nines "Здесь осталось совсем немного."
@@ -120,8 +125,10 @@ label ns_ed_3_03731:
     ns_semyon "Хорошо."
     "Сейчас я был совершенно не против отложить этот разговор."
     hide ns_ed_frame
-    scene black with Dissolve(.4)
-    scene black with Dissolve(.75)
+    scene black
+    $ renpy.with_statement(Dissolve(.4), always=True)
+    scene black
+    $ renpy.with_statement(Dissolve(.75), always=True)
     stop ambience fadeout 1.0
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
@@ -130,7 +137,8 @@ label ns_ed_3_03731:
     "9S прошёл вместе со мной ещё несколько шагов и остановился."
     "Я прислонился левым плечом к стене, стараясь не задевать бетоном повреждённое запястье."
     "Только теперь заметил, насколько сильно у меня дрожат пальцы."
-    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Семён, ты как?"
     "Я попытался отдышаться."

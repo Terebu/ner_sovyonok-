@@ -13,7 +13,7 @@ label ns_ed_2_03866:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
     $ ns_background('ext_path_night', transition=Dissolve(.75))
     window auto
@@ -24,7 +24,8 @@ label ns_ed_2_03866:
     "В окне горел свет."
     ns_semyon "Повезло."
     ns_semyon "Ещё не спит."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Надеюсь, не собиралась."
     "Мы поднялись на крыльцо."
@@ -36,7 +37,8 @@ label ns_ed_2_03866:
     "Изнутри послышался звук отодвигаемого стула, а спустя несколько секунд дверь открылась."
     "На пороге стояла Белая."
     "Увидев меня, она уже собиралась что-то сказать, однако затем заметила стоявшего рядом 9S."
-    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('white')
     ns_white "Семён?"
     ns_white "Вы вдвоём?"
@@ -59,7 +61,8 @@ label ns_ed_2_03866:
     "Судя по всему, на сегодня она действительно закончила с документами."
     "Белая положила закладку между страницами и закрыла книгу."
     "Затем переставила кружку на подоконник, освободив центральную часть стола."
-    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('white')
     ns_white "Сюда можете положить."
     "Я подошёл ближе и осторожно опустил свёрток на стол."
@@ -71,8 +74,10 @@ label ns_ed_2_03866:
     "Она перевела взгляд на 9S."
     $ ns_reveal_name('white')
     ns_white "А ты уже посмотрел?"
-    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.28) with Dissolve(.55)
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72) with Dissolve(.55)
+    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.28)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Да."
     ns_nines "Поэтому и решили прийти вместе."
@@ -230,10 +235,12 @@ label ns_ed_2_03866:
     ns_white "А сейчас идите отдыхать."
     ns_white "День у вас и так довольно длинный получился."
     "Я невольно улыбнулся."
-    show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.28) with Dissolve(.35)
+    show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.28)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     ns_semyon "Это ещё мягко сказано."
     "Белая улыбнулась в ответ."
-    show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.28) with Dissolve(.35)
+    show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.28)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Тогда до завтра."
     $ ns_reveal_name('white')
@@ -250,12 +257,14 @@ label ns_ed_2_03866:
     "Я спустился к нему."
     ns_semyon "Ну что, завтра продолжим расследование?"
     "Он посмотрел на меня и наконец улыбнулся."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Если выяснится, что это деталь от какого-нибудь старого прибора, будет довольно забавно."
     ns_semyon "Зато будем знать, от какого."
     "9S негромко рассмеялся."
-    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "Мы направились к аллее."
     "Я машинально сунул руки в карманы шорт."
     "Впервые за весь день в боковом кармане ничего не мешало."

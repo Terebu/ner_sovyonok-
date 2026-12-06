@@ -13,14 +13,15 @@ label ns_ed_3_05186:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
     $ ns_background('ext_house_of_mt_night', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_night')
     "Я убрал левую руку с перил и повернулся к двери."
     "9S уже стоял на крыльце."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Ну что, домой?"
     ns_semyon "Да."
@@ -37,7 +38,8 @@ label ns_ed_3_05186:
     "Ещё несколько минут назад я видел её в совершенно другой одежде."
     "Теперь же она выглядела так, будто мы просто встретились после вечернего мероприятия."
     "Заметив нас, девушка направилась навстречу."
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Семён, как рука?"
     "Я приподнял перевязанное запястье."
@@ -48,8 +50,10 @@ label ns_ed_3_05186:
     "Она посмотрела на Девятку."
     $ ns_reveal_name('twob')
     ns_twob "Вы домой?"
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.28) with Dissolve(.55)
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72) with Dissolve(.55)
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.28)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Ага."
     "Девушка отступила в сторону, освобождая нам дорогу."

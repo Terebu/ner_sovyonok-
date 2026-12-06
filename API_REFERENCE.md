@@ -263,3 +263,16 @@ hide ns_ed_frame with Dissolve(.65)
 Во вкладке «Спрайты» для восьми героев NieR выбирать «Костюм»: пионерская форма, оригинальный костюм Automata, прежний набор. Поза/эмоция доступны отдельно. Данные первого/второго набора берутся непосредственно из ns_edition_costumes, третий сохраняет старую анимацию ветра. В конце списка персонажей — восемь героев БЛ с оригинальными изображениями игры. ns_sprite_preview(character_index, pose_index, emotion_index, calm, close, outfit_index=0) остаётся вспомогательным screen галереи; в сценарии вызывать его не требуется.
 
 Оригинальный персонаж в сцене: `show el normal pioneer as ns_original_el at Transform(xalign=.28, yalign=1.0) with Dissolve(.55)`, затем `hide ns_original_el with Dissolve(.55)`. Алиса использует pioneer2 в утверждённой постановке. Показы/уходы задаёт сценарист явно, не Character callback. Оригинальные файлы БЛ не копируются и не меняются.
+
+## Обязательная плавность видимых изменений — 06.12.2026
+
+Используйте стандартные команды и явный общий переход после группы:
+```renpy
+show expression "ns_ed_twob pioneer_idle_neutral" as ns_d1_twob at ns_middle(.5)
+$ renpy.with_statement(Dissolve(.55), always=True)
+show expression "ns_ed_twob pioneer_idle_soft_smile" as ns_d1_twob at ns_middle(.5)
+$ renpy.with_statement(Dissolve(.55), always=True)
+hide ns_d1_twob
+$ renpy.with_statement(Dissolve(.55), always=True)
+```
+Сохраняйте один и тот же as-tag при смене эмоции. Пакет нескольких hide/show завершайте одним общим переходом. Между пакетом и переходом не ставьте with None/взаимодействие. renpy.with_statement — публичный native API, возвращает признак прерывания, меняет только визуальный переход; always=True не изменяет предпочтение игрока и обходит его отключённые transitions для этой операции. Быстрый пропуск остаётся штатным поведением Ren’Py. ns_background/ns_show/ns_hide/ns_stage уже используют native always=True при положительном transition. None оставлен для невидимой подготовки и пакетного последующего перехода, не для видимого переключения. Для сна сохраняйте Dissolve(2.5).

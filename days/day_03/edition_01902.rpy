@@ -13,11 +13,12 @@ label ns_ed_3_01902:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     $ ns_edition_flags['day3_sixo_rest'] = 1
     ns_semyon "Давайте вместе сходим."
     ns_semyon "Быстрее закончим."
-    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Давайте!"
     "Она поднялась со скамейки и раскрыла тетрадь."
@@ -37,7 +38,8 @@ label ns_ed_3_01902:
     "С одной стороны стрелка указывала направо, с другой — налево."
     ns_semyon "Универсальная карточка."
     ns_semyon "Пригодится на любой случай жизни."
-    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Только правильной стороной вешать!"
     "Подошедшая пионерка задержала взгляд на обеих стрелках."
@@ -97,16 +99,19 @@ label ns_ed_3_01902:
     $ ns_reveal_name('sixo')
     ns_sixo "Хм."
     ns_sixo "Тогда придётся кому-нибудь другому игру устроить."
-    show ns_ed_cg ed3_d3cg_05_6o_left_arrow as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed3_d3cg_05_6o_left_arrow as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Я улыбнулся."
-    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     ns_semyon "Вот и отдохнёшь."
     $ ns_reveal_name('sixo')
     ns_sixo "Тоже верно!"
     "Мы дошли до развилки."
     "6O направилась к своему домику, пообещав прийти на вечерние чтения, а я свернул в сторону эстрады."
     "Солнце уже перестало так сильно припекать, и на дорожках постепенно появлялись длинные тени от деревьев."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "До вечерней программы оставалось совсем немного времени."
     jump ns_ed_3_03008
     jump ns_ed_3_01959

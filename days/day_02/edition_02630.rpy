@@ -13,7 +13,7 @@ label ns_ed_2_02630:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     $ ns_edition_flags['day2_day2_meeting'] = 7
     $ ns_edition_route = 7
     hide ns_ed_frame
@@ -24,7 +24,8 @@ label ns_ed_2_02630:
     "Попола говорила, что собирается играть в волейбол после обеда."
     "Правда, вчера вечером, когда мы сидели возле эстрады, я бы вряд ли догадался, что она ещё и спортом увлекается."
     "Стало даже немного интересно посмотреть, как она играет."
-    show ns_ed_cg ed2_d2_08_popola_volleyball as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed2_d2_08_popola_volleyball as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "По мере приближения к площадке удары мяча становились всё отчётливее."
     "В какой-то момент раздался особенно громкий хлопок, за которым последовали возмущённые голоса и смех."
     hide ns_ed_frame
@@ -34,7 +35,8 @@ label ns_ed_2_02630:
     "Возле волейбольной сетки собралось несколько пионеров."
     "Часть из них сидела на скамейке, ожидая своей очереди, а двое ребят на противоположной стороне площадки отрабатывали передачи."
     "Попола обнаружилась возле дальней линии."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Она держала мяч перед собой, время от времени перебрасывая его из одной руки в другую."
     "Затем немного отступила назад, подбросила мяч и ударила по нему ладонью."
     "Мяч перелетел через сетку и опустился практически посередине противоположной половины площадки."
@@ -45,7 +47,8 @@ label ns_ed_2_02630:
     ns_semyon "Добрый день!"
     ns_semyon "Как успехи?"
     "Попола, уже собиравшаяся подбросить мяч, опустила руки и повернулась ко мне."
-    show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('popola')
     ns_popola "Семён?"
     ns_popola "Привет!"
@@ -92,7 +95,8 @@ label ns_ed_2_02630:
     "Затем на мяч, который держал в руках."
     ns_semyon "А…"
     "Попола рассмеялась."
-    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('popola')
     ns_popola "Вот именно."
     ns_popola "Мне нужно посмотреть, куда он долетит."
@@ -152,7 +156,8 @@ label ns_ed_2_02630:
     "Я забрал мяч возле ограды и направился обратно."
     ns_semyon "Зато если бы играли на площадке немного побольше, было бы идеально."
     "Попола рассмеялась."
-    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('popola')
     ns_popola "Предлагаешь передвинуть линию?"
     ns_semyon "Как вариант."
@@ -222,7 +227,8 @@ label ns_ed_2_02630:
     "Мяч коснулся земли внутри площадки."
     "Несколько человек из команды Пополы радостно закричали."
     "Девушка улыбнулась, после чего посмотрела в мою сторону."
-    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "Я поднял большой палец."
     "Она ответила таким же жестом и вернулась на своё место."
     "А ведь приятно, когда видишь результат того, в чём сам немного поучаствовал."
@@ -236,7 +242,8 @@ label ns_ed_2_02630:
     "Она села рядом, взяла полотенце и вытерла лицо."
     ns_semyon "Ну что, подача пригодилась?"
     "Попола посмотрела на площадку и улыбнулась."
-    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('popola')
     ns_popola "Да!"
     ns_popola "Правда, второй раз я немного перестаралась."
@@ -310,7 +317,8 @@ label ns_ed_2_02630:
     ns_semyon "Конечно."
     ns_semyon "Теперь я даже знаю, что мяч ловить не нужно."
     "Попола рассмеялась."
-    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('popola')
     ns_popola "Это значительно упрощает задачу."
     "Мы направились к выходу со спортивной площадки."
@@ -326,7 +334,8 @@ label ns_ed_2_02630:
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Возле развилки Попола остановилась."
-    show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('popola')
     ns_popola "Я сначала к умывальникам, а потом в домик."
     ns_popola "Ты куда?"
@@ -343,7 +352,8 @@ label ns_ed_2_02630:
     ns_popola "Спасибо!"
     ns_popola "И тебе удачи с подготовкой."
     "Она улыбнулась, помахала мне рукой и свернула на дорожку, ведущую к умывальникам."
-    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "Я проводил её взглядом."
     "Надо же."
     "Вчера слушал, как она поёт, сегодня помогал ей с волейболом."

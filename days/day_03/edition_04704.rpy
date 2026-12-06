@@ -13,14 +13,15 @@ label ns_ed_3_04704:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     $ ns_edition_flags['day3_save_record'] = 1
     "Я посмотрел на своё имя, которое по-прежнему оставалось на панели."
     "Как бы сильно мне ни хотелось узнать, почему оно здесь появилось, оставаться в этом месте ещё дольше я не собирался."
     ns_semyon "Нет, Девятка."
     ns_semyon "Давай возвращаться."
     "9S убрал руку от панели."
-    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Хорошо."
     ns_semyon "У тебя хоть что-нибудь осталось из того, что ты здесь смотрел?"

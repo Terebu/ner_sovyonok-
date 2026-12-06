@@ -13,7 +13,7 @@ label ns_ed_1_01619:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     $ ns_play_music('so_good_to_be_careless', fadein=1.5)
     "Первый день."
     "Позднее утро."

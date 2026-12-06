@@ -13,16 +13,19 @@ label ns_ed_3_04312:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
-    scene black with Dissolve(.4)
-    scene black with Dissolve(.75)
+    scene black
+    $ renpy.with_statement(Dissolve(.4), always=True)
+    scene black
+    $ renpy.with_statement(Dissolve(.75), always=True)
     stop ambience fadeout 1.0
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Машина продолжала приближаться."
     "Я приготовился отступить за бетонную плиту, когда из прохода между зданиями раздался знакомый голос."
-    show expression 'ns_ed_popola automata_idle_neutral' as ns_d1_popola at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_popola automata_idle_neutral' as ns_d1_popola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('popola')
     ns_popola "Семён!"
     ns_popola "Я здесь!"
@@ -47,7 +50,8 @@ label ns_ed_3_04312:
     ns_popola "Осторожно!"
     ns_popola "Перед тобой ступенька!"
     "Я посмотрел под ноги."
-    show ns_ed_cg ed3_d3cg_22_popola_rescue as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed3_d3cg_22_popola_rescue as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Часть тротуара просела, образовав неровный перепад высотой почти до колена."
     "Попытаться перепрыгнуть его с разбега было бы не самой удачной идеей."
     $ ns_reveal_name('popola')
@@ -56,7 +60,8 @@ label ns_ed_3_04312:
     "Я заметил указанный обломок."
     "Один его край лежал на нижнем участке тротуара, а другой упирался в верхний."
     "Получилось что-то вроде наклонной ступеньки."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Я поставил на неё правую ногу и осторожно перенёс вес."
     "Плита выдержала."
     "Поднявшись выше, я попытался переставить вторую ногу, однако подошва скользнула по покрывавшей бетон пыли."
@@ -88,8 +93,10 @@ label ns_ed_3_04312:
     "Добравшись до арки, я первым переступил порог."
     "Попола вошла следом."
     hide ns_ed_frame
-    scene black with Dissolve(.4)
-    scene black with Dissolve(.75)
+    scene black
+    $ renpy.with_statement(Dissolve(.4), always=True)
+    scene black
+    $ renpy.with_statement(Dissolve(.75), always=True)
     stop ambience fadeout 1.0
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
@@ -97,7 +104,8 @@ label ns_ed_3_04312:
     "Я прислонился к бетону левым плечом и попытался отдышаться."
     "Попола остановилась рядом."
     "Её взгляд задержался на моём правом запястье."
-    show expression 'ns_ed_popola automata_idle_neutral' as ns_d1_popola at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_popola automata_idle_neutral' as ns_d1_popola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('popola')
     ns_popola "Семён, можно посмотреть твою руку?"
     "Я опустил взгляд."
@@ -141,7 +149,8 @@ label ns_ed_3_04312:
     $ ns_reveal_name('popola')
     ns_popola "Для этого я и была рядом."
     "Она тепло улыбнулась."
-    show expression 'ns_ed_popola automata_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_popola automata_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     play sound "sound/sfx/fall_metal_door.ogg" noloop volume 0.172385
     "Мы оба повернулись в сторону входа."
     "Попола перестала улыбаться и прислушалась."

@@ -13,7 +13,7 @@ label ns_ed_1_00340:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     $ ns_play_music('a_promise_from_distant_days', fadein=2.0)
     $ ns_background("ext_camp_entrance_day")
     $ ns_cg(6)
@@ -24,7 +24,8 @@ label ns_ed_1_00340:
     "Девушка остановилась неподалёку и внимательно осмотрела меня."
     "Затем перевела взгляд на автобус."
     $ ns_cg()
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(.5) with Dissolve(.55)
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     ns_edition_voice_0 "Ты только что прибыл?"
     "Я оглянулся на автобус, хотя прекрасно понимал, о чём она спрашивает."
     ns_semyon "Ну…"
@@ -64,7 +65,8 @@ label ns_ed_1_00340:
     ns_semyon "Извини, а как тебя зовут?"
     $ ns_reveal_name('twob')
     ns_twob "2B."
-    show ns_ed_cg ed1_5 as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed1_5 as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Я подождал несколько секунд."
     ns_semyon "Что?"
     $ ns_reveal_name('twob')
@@ -72,7 +74,8 @@ label ns_ed_1_00340:
     "Девушка повторила своё имя чуть медленнее."
     "Я машинально почесал затылок."
     ns_semyon "Это имя?"
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Да."
     ns_semyon "Два-Бэ?"
@@ -174,7 +177,8 @@ label ns_ed_1_00429:
     "Она немного помолчала."
     $ ns_reveal_name('twob')
     ns_twob "Тебе необходимо, чтобы я улыбнулась?"
-    show expression 'ns_ed_twob pioneer_idle_soft_smile' as ns_d1_twob at ns_middle(.5) with Dissolve(.35)
+    show expression 'ns_ed_twob pioneer_idle_soft_smile' as ns_d1_twob at ns_middle(.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "Я растерялся."
     ns_semyon "Да нет, необязательно."
     $ ns_reveal_name('twob')

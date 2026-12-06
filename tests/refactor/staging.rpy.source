@@ -55,6 +55,44 @@ label ns_refactor_staging:
     $ rf_fade = rf_time.time() - rf_started
     $ rf_collect = False
     $ rf_check(rf_fade > .55 and rf_frame >= 2, ("fade",rf_fade,rf_frame))
+    # Native script equivalents, including disabled preference: always=True must blend.
+    $ rf_saved_transitions = _preferences.transitions
+    $ _preferences.transitions = 0
+    $ rf_saved_reduce_fx = persistent.ns_sprite_reduce_fx
+    $ persistent.ns_sprite_reduce_fx = True
+    $ ns_background("ext_square_day", transition=None)
+    $ renpy.pause(.2,hard=True)
+    $ rf_capture("appear_before")
+    $ rf_prefix, rf_frame, rf_collect = "appear", 0, True
+    show expression "ns_ed_twob pioneer_idle_neutral" as ns_d1_twob at ns_middle(.5)
+    $ renpy.with_statement(Dissolve(.8), always=True)
+    $ rf_collect = False
+    $ renpy.pause(.2,hard=True)
+    $ rf_capture("appear_after")
+    $ rf_capture("emotion_before")
+    $ rf_smile = next(image for (who,outfit,pose,emotion),image in ns_edition_costumes.items() if who=="twob" and outfit=="pioneer" and pose=="idle" and "smile" in emotion)
+    $ rf_prefix, rf_frame, rf_collect = "emotion", 0, True
+    show expression rf_smile as ns_d1_twob at ns_middle(.5)
+    $ renpy.with_statement(Dissolve(.8), always=True)
+    $ rf_collect = False
+    $ renpy.pause(.2,hard=True)
+    $ rf_capture("emotion_after")
+    $ rf_capture("disappear_before")
+    $ rf_prefix, rf_frame, rf_collect = "disappear", 0, True
+    hide ns_d1_twob
+    $ renpy.with_statement(Dissolve(.8), always=True)
+    $ rf_collect = False
+    $ renpy.pause(.2,hard=True)
+    $ rf_capture("disappear_after")
+    $ rf_capture("blackout_before")
+    $ rf_prefix, rf_frame, rf_collect = "blackout", 0, True
+    scene black
+    $ renpy.with_statement(Dissolve(2.5), always=True)
+    $ rf_collect = False
+    $ renpy.pause(.2,hard=True)
+    $ rf_capture("blackout_after")
+    $ persistent.ns_sprite_reduce_fx = rf_saved_reduce_fx
+    $ _preferences.transitions = rf_saved_transitions
     $ rf_started = rf_time.time()
     $ ns_v611_bg("ext_square_day", "cut")
     $ rf_cut = rf_time.time() - rf_started
@@ -119,6 +157,6 @@ label ns_refactor_staging:
     $ ns_background("ext_boathouse_sunset", transition=None)
     $ renpy.pause(.2, hard=True)
     $ rf_capture("pier_evening")
-    $ rf_report("staging", dict(ok=True,dissolve_seconds=rf_dissolve,fade_seconds=rf_fade,cut_seconds=rf_cut,four_and_five=True,manual_atl=True,native_hide=True,cg_restore=True,pier_tags=True,visible_bounds_four=rf_bounds_four,visible_bounds_five=rf_bounds_five))
+    $ rf_report("staging", dict(ok=True,dissolve_seconds=rf_dissolve,fade_seconds=rf_fade,cut_seconds=rf_cut,four_and_five=True,manual_atl=True,native_hide=True,cg_restore=True,pier_tags=True,sprite_blends=True,emotion_blend=True,blackout=True,disabled_preference_tested=True,visible_bounds_four=rf_bounds_four,visible_bounds_five=rf_bounds_five))
     $ nier_leave_interface()
     $ renpy.quit()

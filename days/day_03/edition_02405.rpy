@@ -13,23 +13,27 @@ label ns_ed_3_02405:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     $ ns_edition_flags['day3_white_tea'] = 0
-    show ns_ed_cg ed3_d3cg_07_white_mug_plan as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed3_d3cg_07_white_mug_plan as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Я допил чай и поставил кружку на стол."
     ns_semyon "Слушайте, а завтра у вас примерно в это же время найдётся свободная минутка?"
     "Белая повернулась ко мне."
-    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('white')
     ns_white "Возможно."
     ns_white "А что?"
     ns_semyon "Да вот подумал, что неплохо было бы ещё раз так посидеть."
     $ ns_reveal_name('white')
     ns_white "Опять будем обсуждать расположение лагерной мебели?"
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     ns_semyon "Предлагаю завтра обойтись исключительно чаем."
     "Белая улыбнулась."
-    show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "Затем придвинула лежавшую возле папки записную книжку и открыла её."
     "Я дождался, пока она просмотрит записи."
     $ ns_reveal_name('white')
@@ -44,7 +48,8 @@ label ns_ed_3_02405:
     $ ns_reveal_name('white')
     ns_white "Только не нужно специально искать какой-нибудь повод."
     "Я рассмеялся."
-    show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     ns_semyon "А я уже собирался придумать ещё одну проблему с расстановкой столов."
     $ ns_reveal_name('white')
     ns_white "Оставь их в покое хотя бы до завтра."

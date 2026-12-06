@@ -13,7 +13,7 @@ label ns_ed_2_01574:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     $ ns_edition_flags['day2_day2_meeting'] = 2
     $ ns_edition_route = 2
     hide ns_ed_frame
@@ -30,18 +30,21 @@ label ns_ed_2_01574:
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "На волейбольной площадке постепенно собирались пионеры."
-    show ns_ed_cg ed2_d2_03_a2_crate as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed2_d2_03_a2_crate as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Кто-то натягивал сетку, двое ребят перебрасывали друг другу мяч, а возле скамейки несколько девушек переобувались."
     "Я прошёл вдоль ограды и свернул за угол, туда, где утром мы с A2 обнаружили тележку."
     "На этот раз она стояла немного дальше от столба."
     "Рядом с ней находилась сама A2."
     "Девушка пыталась сдвинуть деревянный ящик, стоявший возле ограды, поближе к тележке."
     "Приподняв один край, она немного развернула его и опустила обратно на землю."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "После чего взялась за противоположный край."
     ns_semyon "Ты решила ещё и тяжёлой атлетикой заняться?"
     "A2 выпрямилась и посмотрела на меня."
-    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('a2')
     ns_a2 "Очень смешно."
     "Она указала на ящик."
@@ -159,7 +162,8 @@ label ns_ed_2_01574:
     ns_semyon "Нет уж."
     ns_semyon "Давай оставим как есть."
     "A2 усмехнулась и убрала остаток верёвки под натянутую петлю, чтобы свободный конец не волочился по земле."
-    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "Я же взялся за ручку тележки и немного прокатил её вперёд."
     "Колёса прошли по неровной земле, несколько раз подпрыгнув на небольших камнях."
     "Подкладки остались на своих местах."
@@ -231,7 +235,8 @@ label ns_ed_2_01574:
     "Игравшие принялись спорить, кто должен за ним идти."
     ns_semyon "Зато противник точно не отобьёт."
     "A2 коротко рассмеялась и направилась к свободной скамейке возле ограды."
-    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "Я пошёл следом."
     $ ns_reveal_name('a2')
     ns_a2 "Посидим пока?"
@@ -252,7 +257,8 @@ label ns_ed_2_01574:
     ns_a2 "Ты теперь всё списками объяснять будешь?"
     ns_semyon "До ужина, видимо."
     "A2 усмехнулась и снова посмотрела на площадку."
-    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "Я же откинулся на спинку скамейки."
     "Пожалуй, мне начинало нравиться общаться с ней."
     "Мы перетащили ящик, пошутили, а потом разговор как-то сам собой стих."
@@ -281,7 +287,8 @@ label ns_ed_2_01574:
     ns_a2 "Одну перенесём."
     ns_a2 "Дальше, если захочешь чем-нибудь другим заняться, занимайся."
     "Я улыбнулся."
-    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     ns_semyon "Хорошо."
     ns_semyon "Но если останусь ещё на одну, возражать не будешь?"
     "A2 повернулась ко мне."
@@ -325,7 +332,8 @@ label ns_ed_2_01574:
     $ ns_play_ambience('ambience_camp_center_day')
     "Тележка негромко гремела колёсами по дорожке, однако закреплённые деревяшки никуда не девались."
     "A2 некоторое время наблюдала за ними, а затем посмотрела на меня."
-    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('a2')
     ns_a2 "Видишь?"
     ns_a2 "Не зря возились."
@@ -335,7 +343,8 @@ label ns_ed_2_01574:
     ns_a2 "Скамейки-то будут."
     ns_a2 "Ты за своим краем следи."
     "Я рассмеялся."
-    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "До трёх оставалось всего несколько минут."
     "Впереди шли двое пионеров с тележкой, а мы с A2 неспешно шагали следом, направляясь к эстраде."
     jump ns_ed_2_02859

@@ -13,7 +13,7 @@ label ns_ed_1_02096:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     $ ns_play_music('reflection_on_water', fadein=1.5)
     "Первый день."
     "Обед."

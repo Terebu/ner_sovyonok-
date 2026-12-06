@@ -13,14 +13,15 @@ label ns_ed_1_00873:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
     $ ns_background('ext_houses_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Мы с 9S неспешно шли между домиками."
     "Сосед рассказывал мне о техническом клубе, который, судя по всему, занимал значительную часть его свободного времени."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Вообще у нас оборудования достаточно."
     ns_nines "Только далеко не всё в рабочем состоянии."
@@ -32,7 +33,8 @@ label ns_ed_1_00873:
     $ ns_reveal_name('nines')
     ns_nines "Особенно если оно окончательно сломалось."
     "Он посмотрел на меня и улыбнулся."
-    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Иначе какой смысл?"
     "Определённо поладил бы с Шуриком."
@@ -44,7 +46,8 @@ label ns_ed_1_00873:
     "Возле одной из клумб я заметил девушку, склонившуюся над цветами."
     "Рядом с ней на дорожке стояла металлическая лейка."
     "9S тоже обратил на неё внимание и помахал рукой."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Доброе утро, 6O!"
     "Девушка подняла голову."
@@ -60,8 +63,10 @@ label ns_ed_1_00873:
     "Девушка с любопытством посмотрела на меня."
     "Длинные светлые волосы, собранные в косы, голубые глаза и широкая улыбка."
     "Пожалуй, из всех встреченных сегодня людей именно она больше всего напоминала мне Славю."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.28) with Dissolve(.55)
-    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.72) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.28)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Приятно познакомиться!"
     ns_sixo "Я 6O!"
@@ -122,7 +127,8 @@ label ns_ed_1_00921:
     $ ns_reveal_name('sixo')
     ns_sixo "Ну, сразу самые любимые я тебе, пожалуй, не доверю."
     "Она улыбнулась."
-    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.72) with Dissolve(.35)
+    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Но научиться же никогда не поздно!"
     "Кажется, я только что записался на курсы реабилитации цветоводов."

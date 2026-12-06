@@ -13,12 +13,13 @@ label ns_ed_3_02152:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     $ ns_edition_flags['day3_twentyone_excerpt'] = 1
     ns_semyon "Давай сначала с этим закончим."
     ns_semyon "А то до вечера ещё всё перенести нужно."
     "21O закрыла второй том."
-    show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twentyone')
     ns_twentyone "Согласна."
     "Она достала из стопки ещё один сборник рассказов и положила передо мной."
@@ -79,7 +80,8 @@ label ns_ed_3_02152:
     "Я посмотрел на первый том, который мы вчера подклеивали."
     ns_semyon "Если понадобится ещё одна пара рук, можешь позвать."
     "21O улыбнулась."
-    show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('twentyone')
     ns_twentyone "Хорошо."
     ns_twentyone "Ты уже знаешь, как держать обложку."

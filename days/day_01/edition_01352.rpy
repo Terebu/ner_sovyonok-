@@ -13,7 +13,7 @@ label ns_ed_1_01352:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     "Объединение веток."
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
@@ -58,7 +58,8 @@ label ns_ed_1_01352:
     "Она положила карточку в небольшую коробку к остальным."
     ns_semyon "А тебя как зовут?"
     "Девушка отложила ручку."
-    show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twentyone')
     ns_twentyone "21O."
     ns_semyon "Приятно познакомиться."
@@ -172,7 +173,8 @@ label ns_ed_1_01441:
     $ ns_reveal_name('twentyone')
     ns_twentyone "Зависит от того, что автор собирается с ней делать."
     "Я усмехнулся."
-    show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     ns_semyon "Надо будет вас с 9S как-нибудь посадить обсуждать фантастику."
     "21O посмотрела на книгу в моих руках."
     $ ns_reveal_name('twentyone')
@@ -216,7 +218,8 @@ label ns_ed_1_01470:
     "Она подняла голову."
     $ ns_reveal_name('twentyone')
     ns_twentyone "До встречи, Семён."
-    hide ns_d1_twentyone with Dissolve(.55)
+    hide ns_d1_twentyone
+    $ renpy.with_statement(Dissolve(.55), always=True)
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto

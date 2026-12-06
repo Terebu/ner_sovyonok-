@@ -13,12 +13,13 @@ label ns_ed_3_02199:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     "21O разделила выбранные книги на несколько небольших стопок."
     "Первый том она положила поверх остальных произведений для чтения вслух."
     "Второй разместила среди книг, предназначенных для свободного просмотра."
     ns_semyon "Это всё под навес мастерской понесём?"
-    show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twentyone')
     ns_twentyone "Да."
     ns_twentyone "9S утром освободил там стол."
@@ -40,7 +41,8 @@ label ns_ed_3_02199:
     "Я придержал лист ладонью."
     ns_semyon "Доставим в лучшем виде."
     "21O улыбнулась и открыла передо мной дверь."
-    show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('twentyone')
     ns_twentyone "Спасибо, Семён."
     ns_semyon "Не за что."
@@ -60,7 +62,8 @@ label ns_ed_3_02199:
     "На противоположной стороне лежали инструменты и несколько деревянных деталей, однако поверхность возле стены была чистой."
     "Из открытой двери мастерской показался 9S."
     "Заметив меня с книгами, он подошёл ближе."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "О, это для вечерних чтений?"
     ns_semyon "Ага."

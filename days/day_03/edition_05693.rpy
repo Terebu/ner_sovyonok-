@@ -13,15 +13,16 @@ label ns_ed_3_05693:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
-    $ ns_background('ext_house_of_un_night', transition=Dissolve(.75))
+    $ ns_background('ext_house_of_un_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_night')
     "Добравшись до нашего домика, я остановился возле крыльца."
     "В окне было темно."
     "9S поднялся по ступенькам, достал из кармана свой ключ и отпер дверь."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Заходи."
     "Он придержал дверь, пропуская меня внутрь."
@@ -31,21 +32,24 @@ label ns_ed_3_05693:
     $ ns_play_ambience('ambience_int_cabin_night')
     "Девятка включил свет."
     "Я осмотрел комнату."
-    show ns_ed_cg ed3_d3cg_14_leave_the_lamp as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed3_d3cg_14_leave_the_lamp as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Две кровати, письменный стол, шкаф, радиоприёмник возле окна."
     "На моей тумбочке лежала книга, которую я взял ещё в первый день, а рядом с ней — вчерашний черновик списка и карандаш."
     "Всё осталось на своих местах."
     "Я подошёл к кровати и сел."
     "9S закрыл дверь, запер её своим ключом и направился к шкафу."
     "Открыв дверцу, он достал одежду для сна."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Прибор, которым Девятка пользовался в городе, он убрал во внутреннее отделение шкафа."
     "Доставать его снова или проверять содержимое не стал."
     "Я снял галстук и положил его на стул."
     "С рубашкой пришлось немного повозиться."
     "Расстёгивать пуговицы, стараясь лишний раз не сгибать правое запястье, оказалось неудобно."
     "Девятка заметил это."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Помочь?"
     ns_semyon "Нет, спасибо."
@@ -122,7 +126,8 @@ label ns_ed_3_05733:
     $ ns_background('int_house_of_un_night', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_int_cabin_night')
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Так лучше?"
     ns_semyon "Да."
@@ -151,9 +156,11 @@ label ns_ed_3_05733:
     "И уснул."
     window hide
     hide ns_ed_frame
-    scene black with Dissolve(2.5)
+    scene black
+    $ renpy.with_statement(Dissolve(2.5), always=True)
     stop ambience fadeout 2
     window hide
     $ ns_day_silence()
-    scene black with Dissolve(2.5)
+    scene black
+    $ renpy.with_statement(Dissolve(2.5), always=True)
     jump ns_rc4_continued

@@ -13,7 +13,7 @@ label ns_ed_3_01548:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     $ ns_edition_flags['day3_a2_response'] = 2
     ns_semyon "Хорошо, не буду."
     "Я посмотрел на остаток яблока."
@@ -21,7 +21,8 @@ label ns_ed_3_01548:
     ns_semyon "Хочу знать, какого места следует избегать."
     "A2 покосилась на меня."
     "Затем посмотрела на своё яблоко."
-    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('a2')
     ns_a2 "На кухне взяла."
     ns_semyon "Значит, это была диверсия со стороны столовой."
@@ -38,8 +39,10 @@ label ns_ed_3_01548:
     $ ns_reveal_name('a2')
     ns_a2 "Размечтался."
     "Я рассмеялся."
-    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.35)
-    show ns_ed_cg ed3_d3cg_04_a2_sour_apple as ns_ed_frame zorder 100 with Dissolve(.65)
+    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
+    show ns_ed_cg ed3_d3cg_04_a2_sour_apple as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "По дорожке мимо мастерской прошли несколько пионеров с книгами."
     "Один из них остановился возле навеса и заглянул внутрь."
     ns_edition_voice_2 "Слушайте, а книги куда ставить?"
@@ -48,7 +51,8 @@ label ns_ed_3_01548:
     ns_a2 "Вон туда."
     ns_a2 "Только не возле инструментов."
     "Парень поблагодарил её и вместе с остальными направился к столу."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Я посмотрел на принесённые книги."
     ns_semyon "Интересно, сколько человек сегодня читать будет?"
     $ ns_reveal_name('a2')
@@ -72,7 +76,8 @@ label ns_ed_3_01548:
     "По дороге A2 рассказала, что сегодня собиралась ещё ненадолго заглянуть на спортивную площадку."
     "Я же задумался, чем заняться в оставшееся до вечерней программы время."
     ns_semyon "Если завтра опять понадобится что-нибудь перенести, зови."
-    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('a2')
     ns_a2 "Сам предложил."
     ns_a2 "Потом не жалуйся."

@@ -13,14 +13,15 @@ label ns_ed_1_02629:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
     $ ns_background('ext_dining_hall_near_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Оставив инструменты и вымыв руки у ближайших умывальников, мы добрались до столовой."
     "Большинство пионеров уже находились внутри."
-    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Надеюсь, сегодня булочки!"
     ns_semyon "А вчера что было?"
@@ -34,7 +35,8 @@ label ns_ed_1_02629:
     $ ns_play_ambience('ambience_dining_hall_full')
     "На раздаче действительно выдавали булочки и молоко."
     "Увидев это, 6O довольно повернулась ко мне."
-    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Повезло!"
     ns_semyon "Поздравляю."
@@ -64,7 +66,8 @@ label ns_ed_1_02629:
     ns_semyon "Яичницу, макароны."
     ns_semyon "Иногда даже получается что-нибудь съедобное."
     "6O улыбнулась."
-    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "А выпечку пробовал делать?"
     ns_semyon "Нет."

@@ -13,7 +13,7 @@ label ns_ed_2_03689:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
     $ ns_background('int_house_of_un_night', transition=Dissolve(.75))
     window auto
@@ -21,11 +21,13 @@ label ns_ed_2_03689:
     "Я взял с тумбочки свёрток и немного повертел его в руках."
     "Бумага за день успела изрядно помяться, а один из загнутых уголков начал расправляться."
     "Поправив его, я посмотрел на соседа."
-    show ns_ed_cg ed2_d2_10a_9s_inspection as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed2_d2_10a_9s_inspection as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "9S сидел за письменным столом, склонившись над своим блокнотом, и что-то записывал."
     ns_semyon "Девятка, ты сильно занят?"
     "Он дописал несколько слов и повернулся ко мне."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Да нет, уже заканчиваю."
     ns_nines "А что?"
@@ -34,7 +36,8 @@ label ns_ed_2_03701:
     pass
     if not (ns_edition_route == 1):
         jump ns_ed_2_03708
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     ns_semyon "Помнишь, я тебе про пластинку рассказывал?"
     "9S сразу отложил карандаш."
     $ ns_reveal_name('nines')
@@ -274,7 +277,8 @@ label ns_ed_2_03719:
     "Из одного доносился чей-то смех, а где-то неподалёку хлопнула дверь."
     "Вполне обычный лагерный вечер."
     "9S проверил ручку двери, убрал ключ и спустился ко мне."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Готов?"
     "Я перехватил бумажный свёрток поудобнее."

@@ -13,13 +13,14 @@ label ns_ed_3_01329:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Я решил заглянуть к мастерской."
-    show ns_ed_cg ed3_d3cg_04_a2_sour_apple as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed3_d3cg_04_a2_sour_apple as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "По дороге к эстраде мне показалось, что возле неё мелькнули знакомые белые волосы."
     "Впрочем, в этом лагере по одному цвету волос определить человека было довольно затруднительно."
     "Только подойдя ближе, я узнал A2."
@@ -30,10 +31,12 @@ label ns_ed_3_01329:
     "Девушка стояла под навесом мастерской, придерживая широкий деревянный щит."
     "Один его край опирался на землю, а возле другого проходил провод, который тянулся из открытой двери."
     "A2 наклонилась, пытаясь посмотреть, не зацепился ли провод за нижнюю часть щита."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     ns_semyon "Опять что-то тяжёлое переносишь?"
     "Она подняла голову."
-    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('a2')
     ns_a2 "А, Семён."
     ns_a2 "Подойди сюда."
@@ -87,7 +90,8 @@ label ns_ed_3_01329:
     $ ns_reveal_name('a2')
     ns_a2 "Третье будет, если ты продолжишь задавать глупые вопросы."
     "Я рассмеялся."
-    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     ns_semyon "Всё, молчу."
     "A2 села на скамейку возле мастерской и подтянула к себе оставленную там сумку."
     "Открыв её, девушка достала два яблока."
@@ -102,7 +106,8 @@ label ns_ed_3_01329:
     "Я принял яблоко и сел рядом с ней."
     "A2 убрала сумку на свободный край скамейки и откусила от своего яблока довольно большой кусок."
     "Я последовал её примеру."
-    show ns_ed_cg ed3_d3cg_04_a2_sour_apple as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed3_d3cg_04_a2_sour_apple as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Первое, что почувствовал мой язык, — кислоту."
     "Причём такую, что я невольно зажмурился."
     ns_semyon "Охренеть…"
@@ -133,7 +138,8 @@ label ns_ed_3_01329:
     ns_semyon "Нет уж."
     ns_semyon "Теперь дело принципа."
     "A2 довольно улыбнулась."
-    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "Некоторое время мы сидели молча, наслаждаясь весьма сомнительным угощением."
     "Из открытой двери мастерской доносились голоса, а по дорожке время от времени проходили пионеры."
     "Наконец я повернулся к девушке."
@@ -150,7 +156,8 @@ label ns_ed_3_01329:
     $ ns_reveal_name('a2')
     ns_a2 "Значит, не там смотришь."
     "Я усмехнулся."
-    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     ns_semyon "Может, ты специально занимаешь себя всякими делами, чтобы никто не приставал?"
     "A2 перестала жевать."
     "Она повернула голову и посмотрела прямо на меня."
@@ -159,7 +166,8 @@ label ns_ed_3_01329:
     "Последние слова прозвучали без прежней шутливой интонации."
     "Я опустил яблоко на колено."
     "Кажется, разговор свернул совершенно не туда, куда я собирался его направить."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
 label ns_ed_3_01428:
     pass
     menu:

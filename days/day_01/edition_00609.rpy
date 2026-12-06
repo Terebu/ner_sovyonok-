@@ -13,11 +13,12 @@ label ns_ed_1_00609:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     "Объединение веток."
     "Белая выдвинула ящик письменного стола и достала оттуда ключ с небольшой биркой."
     "Положив его перед собой, она посмотрела на меня."
-    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('white')
     ns_white "Теперь несколько организационных вопросов."
     "Я приготовился слушать."
@@ -79,7 +80,8 @@ label ns_ed_1_00609:
     $ ns_reveal_name('white')
     ns_white "До завтрака — да."
     "Я невольно улыбнулся."
-    show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     ns_semyon "Замечательно."
     "Белая слегка приподняла бровь."
     $ ns_reveal_name('white')
@@ -102,6 +104,7 @@ label ns_ed_1_00609:
     ns_semyon "До свидания."
     $ ns_reveal_name('white')
     ns_white "До встречи, Семён."
-    hide ns_d1_white with Dissolve(.55)
+    hide ns_d1_white
+    $ renpy.with_statement(Dissolve(.55), always=True)
     play sound "sound/sfx/open_door_1.ogg" noloop volume 0.250000
     jump ns_ed_1_00666

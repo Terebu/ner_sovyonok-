@@ -13,11 +13,12 @@ label ns_ed_3_01834:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     $ ns_edition_flags['day3_sixo_rest'] = 0
     ns_semyon "Может, посидишь пока?"
     ns_semyon "Ты сегодня и так достаточно находилась."
-    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "А карточки?"
     "Я повернулся к стоявшей рядом пионерке."
@@ -51,7 +52,8 @@ label ns_ed_3_01834:
     ns_semyon "По-моему, вполне."
     ns_semyon "Один из них даже подсолнух завтра изучать собирается."
     "6O рассмеялась."
-    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Надеюсь, действительно посмотрит!"
     "Она повернулась ко мне."
@@ -63,7 +65,8 @@ label ns_ed_3_01834:
     $ ns_reveal_name('sixo')
     ns_sixo "Не знаю."
     ns_semyon "Свободную минуту."
-    show ns_ed_cg ed3_d3cg_05_6o_left_arrow as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed3_d3cg_05_6o_left_arrow as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Она рассмеялась и прикрыла лицо ладонями."
     $ ns_reveal_name('sixo')
     ns_sixo "Семён!"
@@ -74,7 +77,8 @@ label ns_ed_3_01834:
     ns_sixo "Тогда давай ещё посидим."
     ns_sixo "Пока она снова не потерялась."
     ns_semyon "С удовольствием."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Она устроилась поудобнее."
     "Ветер шевелил кончики её волос, а от расположенных неподалёку клумб тянуло запахом цветов."
     "6O посмотрела на деревья над нами."
@@ -83,12 +87,14 @@ label ns_ed_3_01834:
     $ ns_reveal_name('sixo')
     ns_sixo "Но иногда вот так посидеть тоже очень приятно."
     "Я улыбнулся."
-    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     ns_semyon "Особенно когда рядом никто не требует немедленно придумать следующую загадку."
     $ ns_reveal_name('sixo')
     ns_sixo "Точно!"
     "Она рассмеялась и снова откинулась на спинку скамейки."
-    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "Через некоторое время вернулись пионеры."
     "Девушка протянула 6O собранные карточки, а её товарищ передал свёрнутую бечёвку."
     ns_edition_voice_3 "Всё нашли!"

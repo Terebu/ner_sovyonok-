@@ -13,11 +13,12 @@ label ns_ed_1_02178:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     "Продолжая обедать, я поглядывал на соседние столики."
     "Неподалёку сидели Девола с Пополой, а чуть дальше я заметил 6O, которая что-то оживлённо рассказывала 21O."
     "2B обратила внимание на то, что я рассматриваю зал."
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Ищешь кого-то?"
     "Я повернулся к ней."
@@ -62,8 +63,10 @@ label ns_ed_1_02198:
     "Тот пытался выловить ложкой кусочек яблока из стакана."
     ns_semyon "Ну, пока жаловаться не на что."
     "Заметив мой взгляд, 9S поднял голову."
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.28) with Dissolve(.55)
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72) with Dissolve(.55)
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.28)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Что?"
     ns_semyon "Ничего."
@@ -105,7 +108,8 @@ label ns_ed_1_02216:
     ns_semyon "Вот видишь."
     ns_semyon "Ещё есть над чем работать."
     "9S рассмеялся."
-    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.72) with Dissolve(.35)
+    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "2B покачала головой и продолжила есть."
     "Пожалуй, с ними обоими довольно интересно разговаривать."
     "Особенно когда один дополняет другого."
@@ -127,7 +131,9 @@ label ns_ed_1_02238:
     ns_semyon "Да."
     "Мы поднялись из-за стола и забрали посуду."
     "2B, заметив, что мы собираемся уходить, допила свой компот и тоже встала."
-    hide ns_d1_twob with Dissolve(.55)
-    hide ns_d1_nines with Dissolve(.55)
+    hide ns_d1_twob
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    hide ns_d1_nines
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Отнеся подносы, мы втроём направились к выходу."
     jump ns_ed_1_02252

@@ -13,7 +13,7 @@ label ns_ed_2_00686:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
     $ ns_background('ext_playground_day', transition=Dissolve(.75))
     window auto
@@ -26,7 +26,8 @@ label ns_ed_2_00686:
     "Подняв голову, я увидел A2."
     "Девушка пробежала мимо меня, постепенно сбавляя темп, и остановилась возле скамейки."
     "Заметив, что я стою у ограды и что-то высматриваю, она обратилась ко мне."
-    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('a2')
     ns_a2 "Потерял что-нибудь?"
     ns_semyon "Пока только надежду найти тележку."

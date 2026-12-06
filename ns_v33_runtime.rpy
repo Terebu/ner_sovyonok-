@@ -133,7 +133,8 @@ label ns_v33_complete:
     stop ambience fadeout 1.5
     stop sound fadeout 0.5
     stop nier_crowd fadeout 0.5
-    scene black with Dissolve(0.8)
+    scene black
+    $ renpy.with_statement(Dissolve(0.8), always=True)
     call screen ns_v33_finished_screen
     jump nier_sovyonok_menu
 

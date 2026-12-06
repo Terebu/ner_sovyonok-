@@ -13,23 +13,26 @@ label ns_ed_1_02302:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
     $ ns_background('ext_boathouse_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
-    show ns_ed_cg ed1_7 as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed1_7 as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Возле лодочной станции никого не оказалось."
     "Привязанные лодки слегка покачивались на воде, а с противоположного берега доносилось пение птиц."
     "Я подошёл ближе к воде."
     "2B остановилась рядом."
     "Какое-то время мы просто стояли, глядя на реку."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Здесь действительно было гораздо приятнее, чем на открытой площади."
     "Я глубоко вдохнул и потянулся."
     ns_semyon "Вот здесь уже другое дело."
     "2B кивнула."
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Согласна."
     "Я посмотрел под ноги и заметил несколько небольших камней."
@@ -137,7 +140,8 @@ label ns_ed_1_02349:
     ns_twob "Сдаёшься?"
     ns_semyon "Стратегически отступаю."
     "2B тихо рассмеялась."
-    show expression 'ns_ed_twob pioneer_idle_soft_smile' as ns_d1_twob at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_twob pioneer_idle_soft_smile' as ns_d1_twob at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "Я даже повернул голову, чтобы убедиться, что мне не послышалось."
     "Ничего себе."
     "А ведь утром я уже начал сомневаться в наличии у неё чувства юмора."
@@ -187,7 +191,8 @@ label ns_ed_1_02394:
     ns_twob "Мы неплохо провели время."
     ns_twob "Этого достаточно."
     "Я улыбнулся."
-    show expression 'ns_ed_twob pioneer_idle_soft_smile' as ns_d1_twob at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_twob pioneer_idle_soft_smile' as ns_d1_twob at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     ns_semyon "Вот и я так думаю."
     jump ns_ed_1_02430
 label ns_ed_1_02430:

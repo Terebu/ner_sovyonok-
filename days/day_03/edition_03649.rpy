@@ -13,17 +13,21 @@ label ns_ed_3_03649:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
-    scene black with Dissolve(.4)
-    scene black with Dissolve(.75)
+    scene black
+    $ renpy.with_statement(Dissolve(.4), always=True)
+    scene black
+    $ renpy.with_statement(Dissolve(.75), always=True)
     stop ambience fadeout 1.0
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Машина продолжала приближаться."
-    show ns_ed_cg ed3_d3cg_15_2b_rescue as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed3_d3cg_15_2b_rescue as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Я крепче упёрся левой ладонью в бетонную плиту, собираясь отступить за неё."
-    show expression 'ns_ed_twob automata_idle_neutral' as ns_d1_twob at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_twob automata_idle_neutral' as ns_d1_twob at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Семён!"
     "Голос донёсся справа."
@@ -32,7 +36,8 @@ label ns_ed_3_03649:
     $ ns_reveal_name('twob')
     ns_twob "Сюда!"
     ns_twob "Быстро!"
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Этот голос я узнал сразу."
     ns_semyon "2B?!"
     "Девушка вышла из тени стены."
@@ -103,8 +108,10 @@ label ns_ed_3_03649:
     "Сегодня утром, когда мы проверяли проход возле эстрады, её указания казались мне излишне строгими."
     "Сейчас же я был готов выполнять их без единого замечания."
     hide ns_ed_frame
-    scene black with Dissolve(.4)
-    scene black with Dissolve(.75)
+    scene black
+    $ renpy.with_statement(Dissolve(.4), always=True)
+    scene black
+    $ renpy.with_statement(Dissolve(.75), always=True)
     stop ambience fadeout 1.0
     window auto
     $ ns_play_ambience('ambience_camp_center_day')

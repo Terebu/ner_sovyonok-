@@ -13,16 +13,19 @@ label ns_ed_3_03925:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
-    scene black with Dissolve(.4)
-    scene black with Dissolve(.75)
+    scene black
+    $ renpy.with_statement(Dissolve(.4), always=True)
+    scene black
+    $ renpy.with_statement(Dissolve(.75), always=True)
     stop ambience fadeout 1.0
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Машина продолжала приближаться."
     "Я уже собирался отступить за бетонную плиту, когда справа от меня раздался чей-то голос."
-    show expression 'ns_ed_sixo automata_idle_neutral' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_sixo automata_idle_neutral' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Семён!"
     "Я повернул голову."
@@ -124,21 +127,26 @@ label ns_ed_3_03925:
     "Оказавшись под аркой, протянул ей левую руку."
     ns_semyon "Давай."
     ns_semyon "Теперь твоя очередь."
-    show ns_ed_cg ed3_d3cg_18_6o_rescue as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed3_d3cg_18_6o_rescue as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "6O взялась за мою ладонь и осторожно перешагнула через плиту."
     "Мы вместе отошли от входа."
     hide ns_ed_frame
-    scene black with Dissolve(.4)
-    scene black with Dissolve(.75)
+    scene black
+    $ renpy.with_statement(Dissolve(.4), always=True)
+    scene black
+    $ renpy.with_statement(Dissolve(.75), always=True)
     stop ambience fadeout 1.0
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Внутри оказалось заметно тише."
     "Я отпустил руку девушки и прислонился левым плечом к стене."
     "6O остановилась рядом."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Несколько секунд она пыталась отдышаться, прижимая ладони к груди."
-    show expression 'ns_ed_sixo automata_idle_neutral' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_sixo automata_idle_neutral' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Ох…"
     ns_sixo "Как же я испугалась…"

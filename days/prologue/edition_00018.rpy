@@ -21,7 +21,7 @@ label ns_ed_1_00018:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     "Пионерлагерь «Совёнок»."
     "Центральная площадь."
     "Вечер."
@@ -38,8 +38,10 @@ label ns_ed_1_00018:
     "Каждый раз что-нибудь происходило иначе, но результат оставался прежним."
     "Я возвращался сюда."
     "Со стороны жилых домиков послышались знакомые голоса."
-    show el normal pioneer as ns_original_el at Transform(xalign=0.28, yalign=1.0) with Dissolve(.55)
-    show sh normal pioneer as ns_original_sh at Transform(xalign=0.72, yalign=1.0) with Dissolve(.55)
+    show el normal pioneer as ns_original_el at Transform(xalign=0.28, yalign=1.0)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show sh normal pioneer as ns_original_sh at Transform(xalign=0.72, yalign=1.0)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     ns_edition_el "Шурик, давай быстрее!"
     ns_edition_el "Ольга Дмитриевна сказала, что автобус ждать не будет!"
     ns_edition_sh "Да подожди ты!"
@@ -56,15 +58,19 @@ label ns_ed_1_00018:
     ns_edition_el "А, точно."
     ns_edition_el "Семён, увидимся в автобусе!"
     "Они перехватили коробку поудобнее и направились к воротам."
-    hide ns_original_el with Dissolve(.55)
-    hide ns_original_sh with Dissolve(.55)
+    hide ns_original_el
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    hide ns_original_sh
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Я проводил их взглядом."
     "Интересно, хоть в одной смене они закончат своего робота?"
     "Подхватив сумку, я поднялся со скамейки и направился к выходу с площади."
     "Однако возле поворота мне пришлось остановиться."
     "Из-за деревьев выбежала Ульяна с пакетом в руках, а следом за ней появилась Алиса."
-    show us normal pioneer as ns_original_us at Transform(xalign=0.72, yalign=1.0) with Dissolve(.55)
-    show dv normal pioneer2 as ns_original_dv at Transform(xalign=0.28, yalign=1.0) with Dissolve(.55)
+    show us normal pioneer as ns_original_us at Transform(xalign=0.72, yalign=1.0)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show dv normal pioneer2 as ns_original_dv at Transform(xalign=0.28, yalign=1.0)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     ns_edition_al "Рыжая, стой!"
     ns_edition_al "Половина моя!"
     ns_edition_ul "А ты догони!"
@@ -95,10 +101,13 @@ label ns_ed_1_00018:
     ns_edition_al "Да не беги ты!"
     ns_edition_al "Опять растеряешь всё!"
     "Алиса отправилась следом."
-    hide ns_original_us with Dissolve(.55)
-    hide ns_original_dv with Dissolve(.55)
+    hide ns_original_us
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    hide ns_original_dv
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Ольга Дмитриевна пропустила обеих девочек мимо себя и подошла ко мне."
-    show mt normal pioneer as ns_original_mt at Transform(xalign=0.5, yalign=1.0) with Dissolve(.55)
+    show mt normal pioneer as ns_original_mt at Transform(xalign=0.5, yalign=1.0)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "В руках у неё был список отряда."
     "Она нашла в нём нужную строчку и подняла на меня глаза."
     ns_edition_ol "Семён, вещи собрал?"
@@ -135,7 +144,8 @@ label ns_ed_1_00081:
     ns_edition_ol "А то ты у нас всю смену работал не покладая рук!"
     ns_semyon "Морально я очень уставал."
     "Она рассмеялась и свернула список."
-    show mt smile pioneer as ns_original_mt at Transform(xalign=0.5, yalign=1.0) with Dissolve(.55)
+    show mt smile pioneer as ns_original_mt at Transform(xalign=0.5, yalign=1.0)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     ns_edition_ol "Ох, Семён."
     ns_edition_ol "Вот приедешь домой, родители тебе быстро найдут занятие."
     "Родители…"
@@ -156,7 +166,8 @@ label ns_ed_1_00081:
     "Я невольно улыбнулся."
     ns_semyon "Я бы и сам этого хотел."
     "Удовлетворившись моим ответом, вожатая направилась в сторону жилых домиков."
-    hide ns_original_mt with Dissolve(.55)
+    hide ns_original_mt
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Я проводил её взглядом, поправил ремень сумки и пошёл к воротам."
     "Без приключений."
     "Вот было бы здорово."
@@ -215,7 +226,8 @@ label ns_ed_1_00105:
     ns_edition_ol "Если почувствуешь себя плохо, сразу скажи мне."
     ns_semyon "Хорошо."
     "Она дождалась, пока я подниму немного сползшую с плеча сумку, и направилась к жилым домикам."
-    hide ns_original_mt with Dissolve(.55)
+    hide ns_original_mt
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Я же повернулся в сторону ворот."
     "Водитель на месте."
     "Автобус исправен."

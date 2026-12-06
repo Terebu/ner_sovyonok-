@@ -13,14 +13,15 @@ label ns_ed_3_05564:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
     $ ns_background('ext_house_of_mt_night', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_night')
     "Я убрал левую руку с перил и спустился с крыльца."
     "Девятка прикрыл за собой дверь и догнал меня возле дорожки."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Домой?"
     ns_semyon "Да."
@@ -43,7 +44,8 @@ label ns_ed_3_05564:
     "Когда мы подошли, девушка как раз расстегнула внешний карман чехла и достала оттуда сложенный лист бумаги."
     ns_semyon "Девола?"
     "Она подняла голову."
-    show expression 'ns_ed_devola pioneer_idle_neutral' as ns_d1_devola at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_devola pioneer_idle_neutral' as ns_d1_devola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('devola')
     ns_devola "Семён?"
     ns_devola "Уже от Белой?"
@@ -54,8 +56,10 @@ label ns_ed_3_05564:
     ns_devola "Конечно."
     "Она переставила чехол ближе к своим ногам, освобождая место."
     ns_semyon "Девятка, подождёшь?"
-    show expression 'ns_ed_devola pioneer_idle_neutral' as ns_d1_devola at ns_middle(0.28) with Dissolve(.55)
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72) with Dissolve(.55)
+    show expression 'ns_ed_devola pioneer_idle_neutral' as ns_d1_devola at ns_middle(0.28)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Ага."
     ns_nines "Я возле крыльца буду."
@@ -103,7 +107,8 @@ label ns_ed_3_05564:
     $ ns_reveal_name('devola')
     ns_devola "Спокойной ночи, Семён."
     "Она улыбнулась и потянулась за гитарным чехлом."
-    show expression 'ns_ed_devola pioneer_idle_cheerful' as ns_d1_devola at ns_middle(0.28) with Dissolve(.35)
+    show expression 'ns_ed_devola pioneer_idle_cheerful' as ns_d1_devola at ns_middle(0.28)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "Я подошёл к Девятке."
     $ ns_reveal_name('nines')
     ns_nines "Пойдём?"

@@ -13,7 +13,7 @@ label ns_ed_3_05256:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
     $ ns_background('ext_house_of_mt_night', transition=Dissolve(.75))
     window auto
@@ -21,7 +21,8 @@ label ns_ed_3_05256:
     "За спиной послышался скрип двери."
     "Я обернулся."
     "9S вышел на крыльцо и осторожно прикрыл за собой дверь."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Пойдём?"
     "Я убрал левую руку с перил."
@@ -39,7 +40,8 @@ label ns_ed_3_05256:
     "Несколько шагов я наблюдал за его рукой, пока наконец не решился заговорить."
     ns_semyon "Девятка, можешь убрать его?"
     "Он остановился."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Что?"
     "Я указал на ремешок."

@@ -1,0 +1,1195 @@
+[
+  {
+    "file": "days/day_01/edition_00281.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_00282.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_00283.rpy",
+    "inline_normalized": 1,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 2,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_00340.rpy",
+    "inline_normalized": 4,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 5,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_00452.rpy",
+    "inline_normalized": 5,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 6,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_00514.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_00515.rpy",
+    "inline_normalized": 3,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 4,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_00609.rpy",
+    "inline_normalized": 3,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 4,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_00666.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_00694.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_00696.rpy",
+    "inline_normalized": 1,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 2,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_00814.rpy",
+    "inline_normalized": 4,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 5,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_00871.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_00873.rpy",
+    "inline_normalized": 6,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 7,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_00977.rpy",
+    "inline_normalized": 23,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 24,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_01126.rpy",
+    "inline_normalized": 24,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 25,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_01202.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_01204.rpy",
+    "inline_normalized": 3,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 4,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_01235.rpy",
+    "inline_normalized": 5,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 6,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_01352.rpy",
+    "inline_normalized": 3,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 4,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_01496.rpy",
+    "inline_normalized": 17,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 18,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_01619.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_01621.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_01648.rpy",
+    "inline_normalized": 25,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 26,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_01919.rpy",
+    "inline_normalized": 7,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 8,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_02096.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_02098.rpy",
+    "inline_normalized": 6,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 7,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_02178.rpy",
+    "inline_normalized": 6,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 7,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_02252.rpy",
+    "inline_normalized": 9,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 10,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_02302.rpy",
+    "inline_normalized": 5,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 6,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_02454.rpy",
+    "inline_normalized": 6,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 7,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_02492.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_02494.rpy",
+    "inline_normalized": 4,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 5,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_02552.rpy",
+    "inline_normalized": 3,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 4,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_02629.rpy",
+    "inline_normalized": 3,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 4,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_02672.rpy",
+    "inline_normalized": 5,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 6,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_02785.rpy",
+    "inline_normalized": 6,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 7,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_02847.rpy",
+    "inline_normalized": 4,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 5,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_02957.rpy",
+    "inline_normalized": 2,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 3,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_03033.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_03045.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_03047.rpy",
+    "inline_normalized": 5,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 6,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_03133.rpy",
+    "inline_normalized": 9,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 10,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_03196.rpy",
+    "inline_normalized": 9,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 10,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_03296.rpy",
+    "inline_normalized": 9,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 10,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_03342.rpy",
+    "inline_normalized": 7,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 8,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_03416.rpy",
+    "inline_normalized": 10,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 11,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_00032.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_00033.rpy",
+    "inline_normalized": 7,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 8,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_00155.rpy",
+    "inline_normalized": 17,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 18,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_00310.rpy",
+    "inline_normalized": 18,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 19,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_00505.rpy",
+    "inline_normalized": 9,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 10,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_00686.rpy",
+    "inline_normalized": 1,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 2,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_00819.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "inline_normalized": 27,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 28,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_01087.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_01126.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_01127.rpy",
+    "inline_normalized": 3,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 4,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_01320.rpy",
+    "inline_normalized": 7,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 8,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_01574.rpy",
+    "inline_normalized": 9,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 10,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_01798.rpy",
+    "inline_normalized": 12,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 13,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_02012.rpy",
+    "inline_normalized": 7,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 8,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_02209.rpy",
+    "inline_normalized": 10,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 11,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_02430.rpy",
+    "inline_normalized": 12,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 13,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_02630.rpy",
+    "inline_normalized": 10,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 11,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_02858.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_02859.rpy",
+    "inline_normalized": 18,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 19,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_03169.rpy",
+    "inline_normalized": 20,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 21,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_03492.rpy",
+    "inline_normalized": 13,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 14,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_03688.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_03689.rpy",
+    "inline_normalized": 4,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 5,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_03866.rpy",
+    "inline_normalized": 9,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 10,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_02/edition_04017.rpy",
+    "inline_normalized": 11,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 12,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_00062.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_00063.rpy",
+    "inline_normalized": 6,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 7,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_00162.rpy",
+    "inline_normalized": 3,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 4,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_00279.rpy",
+    "inline_normalized": 15,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 16,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_00459.rpy",
+    "inline_normalized": 28,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 29,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_00621.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_00622.rpy",
+    "inline_normalized": 35,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 36,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_00821.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_00822.rpy",
+    "inline_normalized": 5,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 6,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_00945.rpy",
+    "inline_normalized": 6,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 7,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_01012.rpy",
+    "inline_normalized": 10,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 11,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_01075.rpy",
+    "inline_normalized": 6,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 7,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_01124.rpy",
+    "inline_normalized": 9,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 10,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_01239.rpy",
+    "inline_normalized": 9,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 10,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_01329.rpy",
+    "inline_normalized": 8,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 9,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_01432.rpy",
+    "inline_normalized": 3,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 4,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_01470.rpy",
+    "inline_normalized": 7,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 8,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_01548.rpy",
+    "inline_normalized": 5,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 6,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_01605.rpy",
+    "inline_normalized": 13,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 14,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_01834.rpy",
+    "inline_normalized": 6,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 7,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_01902.rpy",
+    "inline_normalized": 5,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 6,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_01959.rpy",
+    "inline_normalized": 6,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 7,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_02083.rpy",
+    "inline_normalized": 6,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 7,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_02152.rpy",
+    "inline_normalized": 2,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 3,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_02199.rpy",
+    "inline_normalized": 3,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 4,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_02250.rpy",
+    "inline_normalized": 10,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 11,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_02405.rpy",
+    "inline_normalized": 5,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 6,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_02446.rpy",
+    "inline_normalized": 4,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 5,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_02481.rpy",
+    "inline_normalized": 9,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 10,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_02628.rpy",
+    "inline_normalized": 6,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 7,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_02694.rpy",
+    "inline_normalized": 4,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 5,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_02723.rpy",
+    "inline_normalized": 6,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 7,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_02763.rpy",
+    "inline_normalized": 7,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 8,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_02814.rpy",
+    "inline_normalized": 7,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 8,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_02867.rpy",
+    "inline_normalized": 12,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 13,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_03007.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_03008.rpy",
+    "inline_normalized": 14,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 15,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_03176.rpy",
+    "inline_normalized": 19,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 20,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_03314.rpy",
+    "inline_normalized": 15,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 16,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_03460.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_03461.rpy",
+    "inline_normalized": 7,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 8,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_03649.rpy",
+    "inline_normalized": 7,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 8,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_03731.rpy",
+    "inline_normalized": 8,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 9,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_03825.rpy",
+    "inline_normalized": 8,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 9,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_03925.rpy",
+    "inline_normalized": 8,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 9,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_04032.rpy",
+    "inline_normalized": 9,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 10,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_04123.rpy",
+    "inline_normalized": 8,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 9,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_04214.rpy",
+    "inline_normalized": 9,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 10,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_04312.rpy",
+    "inline_normalized": 9,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 10,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_04406.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_04407.rpy",
+    "inline_normalized": 44,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 45,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_04678.rpy",
+    "inline_normalized": 2,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 3,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_04682.rpy",
+    "inline_normalized": 3,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 4,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_04704.rpy",
+    "inline_normalized": 1,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 2,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_04716.rpy",
+    "inline_normalized": 11,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 12,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "inline_normalized": 42,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 43,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_05185.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_05186.rpy",
+    "inline_normalized": 4,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 5,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_05256.rpy",
+    "inline_normalized": 2,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 3,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_05310.rpy",
+    "inline_normalized": 4,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 5,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_05371.rpy",
+    "inline_normalized": 6,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 7,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_05438.rpy",
+    "inline_normalized": 6,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 7,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_05508.rpy",
+    "inline_normalized": 4,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 5,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_05564.rpy",
+    "inline_normalized": 5,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 6,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_05630.rpy",
+    "inline_normalized": 9,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 10,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_05692.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/day_03/edition_05693.rpy",
+    "inline_normalized": 7,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 8,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": false,
+    "only_expected_background_reference_repair": true
+  },
+  {
+    "file": "days/prologue/edition_00018.rpy",
+    "inline_normalized": 12,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 13,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/prologue/edition_00145.rpy",
+    "inline_normalized": 5,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 6,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/prologue/edition_00179.rpy",
+    "inline_normalized": 15,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 16,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "days/start.rpy",
+    "inline_normalized": 0,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "ns_day_intro.rpy",
+    "inline_normalized": 1,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "ns_studio_intro.rpy",
+    "inline_normalized": 2,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 2,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "ns_prologue.rpy",
+    "inline_normalized": 8,
+    "pending_batches_smoothed": 1,
+    "forced_transitions": 9,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "ns_v611_runtime.rpy",
+    "inline_normalized": 1,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  },
+  {
+    "file": "ns_v33_runtime.rpy",
+    "inline_normalized": 1,
+    "pending_batches_smoothed": 0,
+    "forced_transitions": 1,
+    "dialogue_unchanged": true,
+    "non_visual_lines_unchanged": true
+  }
+]

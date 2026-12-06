@@ -13,7 +13,7 @@ label ns_ed_1_02957:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     $ ns_edition_flags['day1_evening_activity'] = 1
     hide ns_ed_frame
     $ ns_background('ext_houses_day', transition=Dissolve(.75))
@@ -29,7 +29,8 @@ label ns_ed_1_02957:
     "9S сидел за столом и что-то записывал в своём блокноте."
     "Из радиоприёмника негромко доносилась музыка."
     "Услышав, как открылась дверь, сосед обернулся."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "О, вернулся!"
     ns_semyon "Ага."
@@ -124,7 +125,8 @@ label ns_ed_1_02998:
     ns_nines "Не забудь закрыть, когда будешь выходить."
     ns_semyon "Помню."
     "9S улыбнулся и вышел из домика."
-    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "Я остался лежать на кровати."
     "Без музыки стало совсем тихо."
     "Посмотрев на потолок, я решил воспользоваться оставшимися минутами и ещё немного полежать."

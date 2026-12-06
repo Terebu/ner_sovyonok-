@@ -13,7 +13,7 @@ label ns_ed_3_00162:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
     $ ns_background('ext_washstand_day', transition=Dissolve(.75))
     window auto
@@ -21,7 +21,8 @@ label ns_ed_3_00162:
     "На этот раз возле умывальников пришлось постоять в очереди."
     "Перед нами двое пионеров пытались поделить один кусок мыла, который постоянно выскальзывал у них из рук."
     "Когда очередная попытка поймать его закончилась падением на землю, 9S посмотрел на соседний освободившийся кран."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Семён, вон там свободно."
     "Я последовал за ним."
@@ -50,7 +51,8 @@ label ns_ed_3_00162:
     ns_semyon "О!"
     ns_semyon "Как удачно."
     "9S посмотрел на меня."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Видишь?"
     ns_nines "Даже торопиться не пришлось."
@@ -74,7 +76,8 @@ label ns_ed_3_00162:
     "Ничего особенного, но после вчерашнего пропущенного завтрака даже овсянка выглядела весьма привлекательно."
     "Получив свою порцию, я отошёл от раздачи."
     "9S ожидал меня неподалёку, придерживая поднос обеими руками."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Возле окна два места свободны."
     "Я посмотрел в указанную сторону."

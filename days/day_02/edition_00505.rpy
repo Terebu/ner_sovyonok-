@@ -13,7 +13,7 @@ label ns_ed_2_00505:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
@@ -22,17 +22,20 @@ label ns_ed_2_00505:
     "Кто-то недавно прошёл здесь с полной лейкой, расплескав по пути воду."
     "Судя по тому, что пятна тянулись от хозяйственного помещения в сторону ближайшей клумбы, искать 6O внутри уже не имело особого смысла."
     "Я свернул с дорожки и вскоре увидел знакомое полотенце, расстеленное на траве."
-    show ns_ed_cg ed2_d2_11_6o_bloom as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed2_d2_11_6o_bloom as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "На нём стояли два пустых цветочных горшка, лежали садовая лопатка и несколько деревянных палочек."
     "А чуть дальше, возле самой клумбы, сидела 6O."
     "Одной рукой она придерживала растение, а другой пыталась воткнуть рядом с ним деревянную палочку."
     ns_semyon "Доброе утро!"
     "Девушка подняла голову и, заметив меня, широко улыбнулась."
-    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Семён!"
     ns_sixo "Доброе утро!"
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Она уже собиралась подняться, но растение, которое до этого придерживала рукой, наклонилось в сторону."
     "6O тут же вернулась к своему занятию."
     $ ns_reveal_name('sixo')
@@ -51,7 +54,8 @@ label ns_ed_2_00505:
     ns_sixo "Да!"
     ns_sixo "Сегодня утром пришла, а он уже вот такой!"
     "Она довольно улыбнулась, однако почти сразу перевела взгляд на наклонившийся стебель."
-    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Только теперь ему немного тяжело."
     ns_sixo "Смотри."
@@ -182,7 +186,8 @@ label ns_ed_2_00505:
     "Я посмотрел на цветок, которому мы только что установили опору."
     ns_semyon "Особенно нашего пациента?"
     "6O улыбнулась."
-    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Особенно его."
     "Я достал карандаш и уже собирался внести запись, но решил сначала уточнить ещё один момент."
@@ -224,7 +229,8 @@ label ns_ed_2_00505:
     ns_semyon "Да уж."
     ns_semyon "К вечеру у тебя вместо оформления получится спортивная тренировка."
     "6O рассмеялась."
-    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Поэтому я и подумала про тележку."
     ns_sixo "Вчера видела одну возле спортивной площадки."
@@ -271,11 +277,13 @@ label ns_ed_2_00505:
     ns_sixo "Я пока здесь закончила."
     "Она взяла горшки, положив поверх них полотенце, и мы направились к хозяйственной постройке."
     # Missing supplied background: хозяйственное помещение, снаружи, день
-    scene black with Dissolve(.75)
+    scene black
+    $ renpy.with_statement(Dissolve(.75), always=True)
     stop ambience fadeout 1.0
     "Подойдя к двери, 6O поставила горшки на землю и достала ключ."
     "Отперев замок, она открыла дверь и забрала свои вещи."
-    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Лейку можешь поставить сразу возле входа."
     ns_sixo "Я её ещё после обеда возьму."
@@ -293,7 +301,8 @@ label ns_ed_2_00505:
     $ ns_reveal_name('sixo')
     ns_sixo "А было бы красиво…"
     "Я рассмеялся."
-    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     ns_semyon "Даже не сомневаюсь."
     ns_semyon "Только выступающим тоже немного места оставь."
     $ ns_reveal_name('sixo')

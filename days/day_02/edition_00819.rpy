@@ -13,5 +13,5 @@ label ns_ed_2_00819:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     jump ns_ed_2_00820

@@ -13,16 +13,19 @@ label ns_ed_3_03825:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
-    scene black with Dissolve(.4)
-    scene black with Dissolve(.75)
+    scene black
+    $ renpy.with_statement(Dissolve(.4), always=True)
+    scene black
+    $ renpy.with_statement(Dissolve(.75), always=True)
     stop ambience fadeout 1.0
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Машина продолжала приближаться."
     "Я приготовился отступить за бетонную плиту, когда справа послышался скрежет металла."
-    show expression 'ns_ed_a2 automata_idle_neutral' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_a2 automata_idle_neutral' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('a2')
     ns_a2 "Семён!"
     ns_a2 "Сюда давай!"
@@ -52,7 +55,8 @@ label ns_ed_3_03825:
     "Я остановился перед оградой."
     "Из металлической рамы торчали обломанные прутья."
     "Чтобы не задеть обломанные прутья плечом, пришлось низко пригнуться."
-    show ns_ed_cg ed3_d3cg_17_a2_rescue as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed3_d3cg_17_a2_rescue as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Придерживая правое запястье возле груди, я выставил левую руку и опёрся ладонью о стену."
     $ ns_reveal_name('a2')
     ns_a2 "Давай."
@@ -62,7 +66,8 @@ label ns_ed_3_03825:
     "Я невольно пригнулся ещё ниже."
     $ ns_reveal_name('a2')
     ns_a2 "Не останавливайся."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Переставляя ноги, я наконец миновал ограду и выпрямился с другой стороны."
     ns_semyon "Прошёл!"
     "A2 дождалась, пока я отойду от металлической рамы, после чего осторожно опустила её обратно."
@@ -84,8 +89,10 @@ label ns_ed_3_03825:
     "Этого оказалось достаточно."
     "Мы направились в глубину арки."
     hide ns_ed_frame
-    scene black with Dissolve(.4)
-    scene black with Dissolve(.75)
+    scene black
+    $ renpy.with_statement(Dissolve(.4), always=True)
+    scene black
+    $ renpy.with_statement(Dissolve(.75), always=True)
     stop ambience fadeout 1.0
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
@@ -95,7 +102,8 @@ label ns_ed_3_03825:
     "Запястье продолжало саднить, а ладонь левой руки оказалась покрыта бетонной пылью."
     "Попытался отдышаться."
     "A2 заметила царапину."
-    show expression 'ns_ed_a2 automata_idle_neutral' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_a2 automata_idle_neutral' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('a2')
     ns_a2 "Рука двигается?"
     "Я осторожно согнул пальцы."

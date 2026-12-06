@@ -13,7 +13,7 @@ label ns_ed_2_01798:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     $ ns_edition_flags['day2_day2_meeting'] = 3
     $ ns_edition_route = 3
     hide ns_ed_frame
@@ -21,15 +21,18 @@ label ns_ed_2_01798:
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Я решил вернуться к хозяйственным постройкам."
-    show ns_ed_cg ed2_d2_04_6o_pot_test as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed2_d2_04_6o_pot_test as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Раз уж удалось выяснить, когда освободится тележка, стоило сообщить об этом 6O. Возможно, она уже определилась с тем, какие цветы хочет сегодня отвезти к эстраде."
     "По крайней мере, времени на подготовку у неё было предостаточно."
     "Когда я подошёл к хозяйственному помещению, дверь оказалась открыта."
     "Возле входа стояло несколько цветочных горшков, причём некоторые из них были настолько большими, что я невольно порадовался наличию тележки."
     "Из помещения показалась 6O с очередным горшком в руках."
     "Заметив меня, она улыбнулась, но приветствовать не спешила, пока не поставила свою ношу рядом с остальными."
-    hide ns_ed_frame with Dissolve(.65)
-    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.55)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
+    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Семён!"
     ns_sixo "Ты уже освободился?"
@@ -100,7 +103,8 @@ label ns_ed_2_01798:
     ns_semyon "Так."
     ns_semyon "Тележку нам пока не дали, цветок мы тоже не взяли."
     "6O рассмеялась."
-    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Зато горшок есть!"
     ns_semyon "Ну, с чего-то ведь нужно начинать."
@@ -127,7 +131,8 @@ label ns_ed_2_01798:
     ns_semyon "Красота требует жертв."
     ns_semyon "Преимущественно от тех, кто её переносит."
     "6O рассмеялась."
-    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "Убедившись, что остальные растения не загораживают вход, она забрала пустой горшок и заперла хозяйственное помещение."
     "После этого мы направились по дорожке в сторону площади."
     hide ns_ed_frame
@@ -137,7 +142,8 @@ label ns_ed_2_01798:
     "Поначалу дорога не вызывала никаких нареканий."
     "Дорожка была достаточно широкой, а небольшие неровности вряд ли могли помешать тележке."
     "Однако возле поворота, где край бетонного покрытия немного возвышался над землёй, 6O остановилась."
-    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Вот здесь."
     "Я посмотрел на дорожку."
@@ -207,7 +213,8 @@ label ns_ed_2_01798:
     ns_sixo "Главное, не пытаться всё сразу увезти."
     ns_semyon "Лучше два раза спокойно пройти, чем один раз очень быстро, а потом полчаса собирать землю."
     "6O рассмеялась."
-    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Вот именно!"
     "Мы продолжили путь, пока впереди не показалась дорожка, ведущая непосредственно к эстраде."
@@ -232,7 +239,8 @@ label ns_ed_2_01798:
     "До начала подготовки оставалось достаточно времени, чтобы вернуться к хозяйственному помещению."
     ns_semyon "Пойдём."
     "6O улыбнулась и направилась обратно по дороге, которую мы только что проверили."
-    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "На этот раз возле куста она специально прошла чуть дальше, прежде чем повернуть."
     "Заметив это, я невольно усмехнулся."
     ns_semyon "Уже запоминаешь маршрут?"
@@ -271,9 +279,11 @@ label ns_ed_2_01798:
     $ ns_reveal_name('sixo')
     ns_sixo "Ничего, научишься!"
     "Я улыбнулся и продолжил путь вместе с ней."
-    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     # Missing supplied background: хозяйственное помещение, снаружи, день | dissolve
-    scene black with Dissolve(.75)
+    scene black
+    $ renpy.with_statement(Dissolve(.75), always=True)
     stop ambience fadeout 1.0
     "Вернувшись к хозяйственной постройке, 6O открыла дверь и отнесла пустой горшок внутрь."
     "Пока она убирала его на место, я подошёл к приготовленным для перевозки растениям."
@@ -282,7 +292,8 @@ label ns_ed_2_01798:
     ns_semyon "Может, этот немного отодвинуть?"
     ns_semyon "А то потом забудешь про него."
     "6O посмотрела туда, куда я показывал."
-    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Ой, точно!"
     "Она переставила маленький горшок к остальным."
@@ -325,7 +336,8 @@ label ns_ed_2_01798:
     ns_semyon "Да мне и самому понравилось."
     ns_semyon "Не каждый день приходится устраивать испытательные заезды с пустым цветочным горшком."
     "6O улыбнулась."
-    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Тогда вечером посмотрим, как настоящие цветы доедут!"
     ns_semyon "Посмотрим."

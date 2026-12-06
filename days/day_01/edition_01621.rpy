@@ -13,7 +13,7 @@ label ns_ed_1_01621:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
     $ ns_background('ext_houses_day', transition=Dissolve(.75))
     window auto

@@ -83,18 +83,18 @@ screen ns_background_gallery():
                 style "nier_ui_button"
                 text_style "nier_ui_button_text"
                 sensitive len(entries) > 1
-                action SetScreenVariable("picture", (picture - 1) % len(entries))
+                action [Function(renpy.transition, Dissolve(.35), always=True), SetScreenVariable("picture", (picture - 1) % len(entries))]
             textbutton "Вернуться в галерею":
                 id "gallery_restore"
                 style "nier_ui_button"
                 text_style "nier_ui_button_text"
-                action SetScreenVariable("fullscreen", False)
+                action [Function(renpy.transition, Dissolve(.35), always=True), SetScreenVariable("fullscreen", False)]
             textbutton "›":
                 style "nier_ui_button"
                 text_style "nier_ui_button_text"
                 sensitive len(entries) > 1
-                action SetScreenVariable("picture", (picture + 1) % len(entries))
-        key "game_menu" action SetScreenVariable("fullscreen", False)
+                action [Function(renpy.transition, Dissolve(.35), always=True), SetScreenVariable("picture", (picture + 1) % len(entries))]
+        key "game_menu" action [Function(renpy.transition, Dissolve(.35), always=True), SetScreenVariable("fullscreen", False)]
     else:
         add Solid("#d8d2bfff")
         add "mods/Nier sovyonok/ui/signal_grid.png":
@@ -116,28 +116,28 @@ screen ns_background_gallery():
                 text_style "nier_ui_button_text"
                 text_size 23
                 selected category == "static"
-                action end_preview + [SetScreenVariable("category", "static"), SetScreenVariable("picture", 0)]
+                action [Function(renpy.transition, Dissolve(.35), always=True), end_preview + [SetScreenVariable("category", "static"), SetScreenVariable("picture", 0)]]
             textbutton "Спрайты":
                 id "gallery_sprites"
                 style "nier_ui_button"
                 text_style "nier_ui_button_text"
                 text_size 23
                 selected category == "sprites"
-                action end_preview + [SetScreenVariable("category", "sprites"), SetScreenVariable("picture", 0)]
+                action [Function(renpy.transition, Dissolve(.35), always=True), end_preview + [SetScreenVariable("category", "sprites"), SetScreenVariable("picture", 0)]]
             textbutton "Сцены":
                 id "gallery_scenes"
                 style "nier_ui_button"
                 text_style "nier_ui_button_text"
                 text_size 23
                 selected category == "scenes"
-                action end_preview + [SetScreenVariable("category", "scenes"), SetScreenVariable("picture", 0)]
+                action [Function(renpy.transition, Dissolve(.35), always=True), end_preview + [SetScreenVariable("category", "scenes"), SetScreenVariable("picture", 0)]]
             textbutton "Музыка":
                 id "gallery_music"
                 style "nier_ui_button"
                 text_style "nier_ui_button_text"
                 text_size 23
                 selected category == "music"
-                action SetScreenVariable("category", "music")
+                action [Function(renpy.transition, Dissolve(.35), always=True), SetScreenVariable("category", "music")]
         if category == "music":
             viewport:
                 xpos .045
@@ -190,7 +190,7 @@ screen ns_background_gallery():
                         xsize int(config.screen_width * .235)
                         padding (18, 13)
                         selected picture == index
-                        action SetScreenVariable("picture", index)
+                        action [Function(renpy.transition, Dissolve(.35), always=True), SetScreenVariable("picture", index)]
             hbox:
                 xpos .045
                 ypos .865
@@ -200,13 +200,13 @@ screen ns_background_gallery():
                     style "nier_ui_button"
                     text_style "nier_ui_button_text"
                     text_size 21
-                    action (SetScreenVariable("picture", previous_page) if previous_page >= 0 else None)
+                    action ([Function(renpy.transition, Dissolve(.35), always=True), SetScreenVariable("picture", previous_page)] if previous_page >= 0 else None)
                 textbutton "Список ›":
                     id "gallery_next_page"
                     style "nier_ui_button"
                     text_style "nier_ui_button_text"
                     text_size 21
-                    action (SetScreenVariable("picture", next_page) if next_page < len(entries) else None)
+                    action ([Function(renpy.transition, Dissolve(.35), always=True), SetScreenVariable("picture", next_page)] if next_page < len(entries) else None)
             add Solid("#45483f"):
                 xpos .318
                 ypos .211
@@ -238,17 +238,17 @@ screen ns_background_gallery():
                     style "nier_ui_button"
                     text_style "nier_ui_button_text"
                     sensitive len(entries) > 1
-                    action SetScreenVariable("picture", (picture - 1) % len(entries))
+                    action [Function(renpy.transition, Dissolve(.35), always=True), SetScreenVariable("picture", (picture - 1) % len(entries))]
                 textbutton "На весь экран":
                     id "gallery_fullscreen"
                     style "nier_ui_button"
                     text_style "nier_ui_button_text"
-                    action SetScreenVariable("fullscreen", True)
+                    action [Function(renpy.transition, Dissolve(.35), always=True), SetScreenVariable("fullscreen", True)]
                 textbutton "›":
                     style "nier_ui_button"
                     text_style "nier_ui_button_text"
                     sensitive len(entries) > 1
-                    action SetScreenVariable("picture", (picture + 1) % len(entries))
+                    action [Function(renpy.transition, Dissolve(.35), always=True), SetScreenVariable("picture", (picture + 1) % len(entries))]
         textbutton "В меню":
             id "gallery_close"
             style "nier_ui_button"
@@ -259,5 +259,5 @@ screen ns_background_gallery():
         key "game_menu" action end_preview + [Hide("ns_background_gallery")]
 
     if category in ("static", "scenes"):
-        key "K_LEFT" action SetScreenVariable("picture", (picture - 1) % len(entries))
-        key "K_RIGHT" action SetScreenVariable("picture", (picture + 1) % len(entries))
+        key "K_LEFT" action [Function(renpy.transition, Dissolve(.35), always=True), SetScreenVariable("picture", (picture - 1) % len(entries))]
+        key "K_RIGHT" action [Function(renpy.transition, Dissolve(.35), always=True), SetScreenVariable("picture", (picture + 1) % len(entries))]

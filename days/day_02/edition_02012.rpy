@@ -13,7 +13,7 @@ label ns_ed_2_02012:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     $ ns_edition_flags['day2_day2_meeting'] = 4
     $ ns_edition_route = 4
     hide ns_ed_frame
@@ -31,7 +31,8 @@ label ns_ed_2_02012:
     "Возле библиотеки никого не оказалось, однако дверь была приоткрыта."
     "Я поднялся на крыльцо, постучал по дверному косяку и заглянул внутрь."
     ns_semyon "Можно?"
-    show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twentyone')
     ns_twentyone "Да, заходи."
     hide ns_ed_frame
@@ -39,17 +40,20 @@ label ns_ed_2_02012:
     window auto
     $ ns_play_ambience('ambience_library_day')
     "21O сидела за столом, на котором вместо привычных читательских карточек лежали ножницы, несколько полосок бумаги и небольшая баночка с клеем."
-    show ns_ed_cg ed2_d2_05_21o_book as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed2_d2_05_21o_book as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Перед ней находилась раскрытая книга с заметно потрёпанной обложкой."
     "Я подошёл ближе."
     "Девушка придерживала одной рукой переплёт, а другой осторожно разглаживала полоску бумаги вдоль внутреннего края обложки."
     ns_semyon "Ремонтируешь?"
-    show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twentyone')
     ns_twentyone "Да."
     ns_twentyone "Обложка начала отходить от корешка."
     "Она провела пальцем вдоль приклеенной полоски, после чего немного приподняла край обложки, проверяя, насколько хорошо та теперь держится."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     $ ns_reveal_name('twentyone')
     ns_twentyone "Ты по поводу списка?"
     "Я достал черновик из нагрудного кармана."
@@ -127,7 +131,8 @@ label ns_ed_2_02012:
     ns_semyon "Удобно."
     ns_semyon "Наконец-то нашлось занятие, в котором моё любимое бездействие приносит пользу."
     "21O улыбнулась."
-    show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('twentyone')
     ns_twentyone "Главное, чтобы ты не решил проверить результат через пять минут."
     ns_semyon "Постараюсь сдержаться."
@@ -267,7 +272,8 @@ label ns_ed_2_02012:
     ns_twentyone "У тебя, кстати, неплохо получилось."
     ns_twentyone "Во второй раз."
     "Я усмехнулся."
-    show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     ns_semyon "То есть первый предпочитаем не учитывать?"
     $ ns_reveal_name('twentyone')
     ns_twentyone "Почему же?"
@@ -294,7 +300,8 @@ label ns_ed_2_02012:
     ns_twentyone "Для сверки, Семён."
     ns_semyon "Ну, это менее торжественно звучит."
     "21O негромко рассмеялась и взяла следующую читательскую карточку."
-    show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     ns_semyon "Ладно."
     ns_semyon "Спасибо за бумагу."
     ns_semyon "И за урок по обращению с книгами."

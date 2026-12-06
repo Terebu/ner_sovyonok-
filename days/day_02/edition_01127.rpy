@@ -13,7 +13,7 @@ label ns_ed_2_01127:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     $ ns_edition_flags['day2_day2_meeting'] = 0
     $ ns_edition_route = 0
     hide ns_ed_frame
@@ -21,7 +21,8 @@ label ns_ed_2_01127:
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Я свернул на дорожку, ведущую к эстраде."
-    show ns_ed_cg ed2_d2_01_2b_measure as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed2_d2_01_2b_measure as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Раз уж сегодня вечером здесь собираются проводить мероприятие, неплохо было бы заранее посмотреть, куда 6O сможет поставить свои цветы."
     "А то с таким энтузиазмом она вполне способна превратить сцену в небольшую оранжерею."
     "Подойдя ближе, я услышал голоса и несколько хлопков."
@@ -32,14 +33,16 @@ label ns_ed_2_01127:
     $ ns_background('ext_stage_normal_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Она стояла возле крайней скамейки с рулеткой в руках."
     "Зацепив металлический конец за деревянное сиденье, девушка протянула ленту в сторону сцены."
     "Однако стоило ей немного отойти, как конец рулетки соскользнул со скамейки и с характерным треском втянулся обратно."
     "2B посмотрела на рулетку и вернулась к скамейке."
     ns_semyon "Помощь нужна?"
     "Услышав мой голос, она подняла голову."
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Семён?"
     ns_twob "Да, придержи здесь, пожалуйста."

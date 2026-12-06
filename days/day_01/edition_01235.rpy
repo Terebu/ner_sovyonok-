@@ -13,14 +13,15 @@ label ns_ed_1_01235:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
     $ ns_background('ext_playground_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "На площадке было почти пусто."
     "У баскетбольного кольца тренировалась беловолосая девушка."
-    show ns_ed_cg ed1_2 as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed1_2 as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Она несколько раз ударила мячом об землю, прицелилась и бросила."
     "Мяч ударился о край кольца и отлетел в сторону."
     "Девушка поймала его, немного отошла назад и повторила бросок."
@@ -35,7 +36,8 @@ label ns_ed_1_01245:
     pass
     if not (ns_edition_flags.get('day1_sugar_help', -1) == 1):
         jump ns_ed_1_01248
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Длинные белые волосы и пионерская форма."
     "Судя по всему, ещё одна представительница нашего отряда."
 label ns_ed_1_01248:
@@ -48,7 +50,8 @@ label ns_ed_1_01254:
     pass
     if not (ns_edition_flags.get('day1_sugar_help', -1) == 0):
         jump ns_ed_1_01256
-    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('a2')
     ns_a2 "Мяч подашь?"
     jump ns_ed_1_01258
@@ -109,7 +112,8 @@ label ns_ed_1_01285:
     ns_semyon "В школе заставляли."
     ns_semyon "С тех пор особого желания не возникало."
     "A2 усмехнулась."
-    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('a2')
     ns_a2 "Знакомо."
     "Она несколько раз ударила мячом об землю."
@@ -199,6 +203,7 @@ label ns_ed_1_01315:
     ns_a2 "Если захочешь ещё покидать — приходи."
     ns_semyon "Договорились."
     "Я помахал ей рукой и направился к выходу."
-    hide ns_d1_a2 with Dissolve(.55)
+    hide ns_d1_a2
+    $ renpy.with_statement(Dissolve(.55), always=True)
     jump ns_ed_1_01352
     jump ns_ed_1_01352

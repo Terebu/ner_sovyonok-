@@ -13,14 +13,16 @@ label ns_ed_1_02552:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     "Со вторым растением мы справились значительно быстрее."
     "6O освободила его из старого горшка, а я тем временем подготовил новый."
     "Постепенно я даже начал запоминать последовательность действий."
-    show ns_ed_cg ed1_1 as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed1_1 as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     ns_semyon "Сначала немного земли на дно, потом растение, потом засыпаем остальное?"
     "6O посмотрела на подготовленный мной горшок."
-    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Да!"
     ns_sixo "Только чуть-чуть земли убери, иначе слишком высоко получится."
@@ -28,7 +30,8 @@ label ns_ed_1_02552:
     $ ns_reveal_name('sixo')
     ns_sixo "Вот теперь хорошо."
     "Она передала мне растение, позволив на этот раз самостоятельно установить его в горшок."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Пока я возился с землёй, девушка с интересом наблюдала за моей работой."
     ns_semyon "Так, вроде бы всё."
     "6O наклонилась ближе и поправила немного выступавший корешок."

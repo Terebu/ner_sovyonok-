@@ -13,7 +13,7 @@ label ns_ed_2_00033:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     call ns_day_intro(2, "Сближение")
     window auto
     $ ns_v33_day = 2
@@ -21,7 +21,8 @@ label ns_ed_2_00033:
     $ ns_play_music('my_daily_life', fadein=1.5)
     window hide
     hide ns_ed_frame
-    scene black with Dissolve(2.5)
+    scene black
+    $ renpy.with_statement(Dissolve(2.5), always=True)
     "Сквозь сон я услышал какой-то шорох, за которым последовал негромкий скрип."
     "Не придав этому особого значения, я перевернулся на другой бок и натянул одеяло повыше."
     "Однако через несколько секунд скрип повторился."
@@ -47,7 +48,8 @@ label ns_ed_2_00033:
     "Я немного приподнялся, опираясь на локоть."
     ns_semyon "Доброе утро…"
     "Услышав мой голос, 9S обернулся."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "О!"
     ns_nines "Наконец-то проснулся!"
@@ -93,7 +95,8 @@ label ns_ed_2_00033:
     ns_semyon "Ладно, извини."
     ns_semyon "Спросонья ворчу."
     "9S улыбнулся."
-    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Да ничего."
     ns_nines "Я и сам удивился, когда ты опять уснул."
@@ -103,7 +106,8 @@ label ns_ed_2_00033:
     "Я посмотрел на часы."
     ns_semyon "Как видишь, не особенно."
     "9S рассмеялся и вернулся к своей кровати."
-    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "Я же некоторое время просидел, упираясь ладонями в колени и окончательно приходя в себя."
     "Спать всё ещё хотелось, но после разговора с соседом ложиться обратно было бы уже как-то неудобно."
     "Да и полчаса дополнительного сна, пожалуй, вполне достаточно."
@@ -128,7 +132,8 @@ label ns_ed_2_00033:
     ns_semyon "У меня пока вообще никакого подхода нет."
     ns_semyon "Я только встал."
     "9S улыбнулся и направился к своему стулу, возле которого стояла обувь."
-    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "Я же поднял свисавший край одеяла и принялся заправлять постель."
     "Особенно стараться не стал, но хотя бы расправил простыню, поправил подушку и накрыл кровать покрывалом."
     "Отойдя в сторону, я сравнил результаты нашей работы."
@@ -154,7 +159,8 @@ label ns_ed_2_00033:
     ns_semyon "Ладно."
     ns_semyon "Не будем затрагивать столь серьёзные разногласия с самого утра."
     "9S недоумённо посмотрел на меня, но, заметив мою улыбку, рассмеялся."
-    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Хорошо!"
     "Он закончил обуваться и поднялся с кровати."
@@ -182,7 +188,8 @@ label ns_ed_2_00033:
     ns_nines "А до этого кем был?"
     ns_semyon "Спящим гражданским лицом."
     "9S рассмеялся."
-    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "Я улыбнулся, убрал ключ в карман и взялся за дверную ручку."
     ns_semyon "Ну что, теперь можно и начинать день."
     jump ns_ed_2_00155

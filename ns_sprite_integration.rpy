@@ -114,19 +114,19 @@ screen ns_sprite_preview(character_index, pose_index, emotion_index, calm, close
                 style "nier_ui_button"
                 text_style "nier_ui_button_text"
                 text_size 23
-                action SetScreenVariable("sprite_calm", not calm)
+                action [Function(renpy.transition, Dissolve(.35), always=True), SetScreenVariable("sprite_calm", not calm)]
         textbutton ("Анимация: выкл." if persistent.ns_sprite_reduce_fx else "Анимация: вкл."):
             id "sprite_animation"
             style "nier_ui_button"
             text_style "nier_ui_button_text"
             text_size 23
-            action [ToggleField(persistent, "ns_sprite_reduce_fx"), Function(renpy.save_persistent)]
+            action [Function(renpy.transition, Dissolve(.35), always=True), ToggleField(persistent, "ns_sprite_reduce_fx"), Function(renpy.save_persistent)]
         textbutton ("Полный рост" if close else "Крупный план"):
             id "sprite_zoom"
             style "nier_ui_button"
             text_style "nier_ui_button_text"
             text_size 23
-            action SetScreenVariable("sprite_close", not close)
+            action [Function(renpy.transition, Dissolve(.35), always=True), SetScreenVariable("sprite_close", not close)]
 
 screen ns_sprite_preview_selector(label, value, field, index, count, reset):
     vbox:
@@ -140,7 +140,7 @@ screen ns_sprite_preview_selector(label, value, field, index, count, reset):
                 style "nier_ui_button"
                 text_style "nier_ui_button_text"
                 padding (14, 8)
-                action [SetScreenVariable(field, (index - 1) % count)] + reset
+                action [Function(renpy.transition, Dissolve(.35), always=True), [SetScreenVariable(field, (index - 1) % count)] + reset]
             text value:
                 style "nier_ui_text"
                 xminimum 225
@@ -152,4 +152,4 @@ screen ns_sprite_preview_selector(label, value, field, index, count, reset):
                 style "nier_ui_button"
                 text_style "nier_ui_button_text"
                 padding (14, 8)
-                action [SetScreenVariable(field, (index + 1) % count)] + reset
+                action [Function(renpy.transition, Dissolve(.35), always=True), [SetScreenVariable(field, (index + 1) % count)] + reset]

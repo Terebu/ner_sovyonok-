@@ -13,16 +13,19 @@ label ns_ed_3_04214:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
-    scene black with Dissolve(.4)
-    scene black with Dissolve(.75)
+    scene black
+    $ renpy.with_statement(Dissolve(.4), always=True)
+    scene black
+    $ renpy.with_statement(Dissolve(.75), always=True)
     stop ambience fadeout 1.0
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Машина продолжала приближаться."
     "Я приготовился отступить за бетонную плиту, когда справа послышался женский голос."
-    show expression 'ns_ed_devola automata_idle_neutral' as ns_d1_devola at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_devola automata_idle_neutral' as ns_d1_devola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('devola')
     ns_devola "Семён!"
     ns_devola "Если собираешься знакомиться с местными, выбрал не самое удачное время!"
@@ -32,7 +35,8 @@ label ns_ed_3_04214:
     "Она махнула рукой, подзывая меня к себе."
     $ ns_reveal_name('devola')
     ns_devola "Давай сюда!"
-    show ns_ed_cg ed3_d3cg_21_devola_rescue as ns_ed_frame zorder 100 with Dissolve(.65)
+    show ns_ed_cg ed3_d3cg_21_devola_rescue as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Я убрал левую ладонь с бетонной плиты и направился к ней."
     "Только приблизившись, заметил, что на Деволе больше не было пионерской формы."
     "Вместо белой рубашки и юбки она была одета в тёмную одежду с широким поясом, а на ногах красовались высокие сапоги."
@@ -41,7 +45,8 @@ label ns_ed_3_04214:
     "Она посмотрела за мою спину."
     $ ns_reveal_name('devola')
     ns_devola "Сейчас пытаюсь найти нам место поспокойнее."
-    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     play sound "sound/sfx/far_steps.ogg" noloop volume 0.250000
     ns_edition_voice_1 "Человек…"
     ns_edition_voice_1 "Подожди."
@@ -108,8 +113,10 @@ label ns_ed_3_04214:
     "Я развернулся и направился туда, стараясь больше не задерживаться."
     "Девола пошла следом."
     hide ns_ed_frame
-    scene black with Dissolve(.4)
-    scene black with Dissolve(.75)
+    scene black
+    $ renpy.with_statement(Dissolve(.4), always=True)
+    scene black
+    $ renpy.with_statement(Dissolve(.75), always=True)
     stop ambience fadeout 1.0
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
@@ -119,7 +126,8 @@ label ns_ed_3_04214:
     "Прислонившись левым плечом к стене, посмотрел на своё запястье."
     "От всей этой беготни царапина снова начала кровоточить."
     "Девола заметила это."
-    show expression 'ns_ed_devola automata_idle_neutral' as ns_d1_devola at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_devola automata_idle_neutral' as ns_d1_devola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('devola')
     ns_devola "Дай посмотреть."
     "Я осторожно протянул ей правую руку."
@@ -140,7 +148,8 @@ label ns_ed_3_04214:
     $ ns_reveal_name('devola')
     ns_devola "Мягко говоря."
     "Она улыбнулась, и я невольно улыбнулся в ответ."
-    show expression 'ns_ed_devola automata_idle_cheerful' as ns_d1_devola at ns_middle(0.5) with Dissolve(.35)
+    show expression 'ns_ed_devola automata_idle_cheerful' as ns_d1_devola at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     "Господи, как же приятно было услышать знакомый голос в этом совершенно незнакомом месте."
     play sound "sound/sfx/fall_metal_door.ogg" noloop volume 0.172385
     "Девола повернулась в сторону прохода, через который мы пришли."

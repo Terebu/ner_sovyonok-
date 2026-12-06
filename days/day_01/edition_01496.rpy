@@ -13,7 +13,7 @@ label ns_ed_1_01496:
     hide ns_d1_a2
     hide ns_d1_devola
     hide ns_d1_popola
-    with Dissolve(.45)
+    $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
     $ ns_background('ext_square_day', transition=Dissolve(.75))
     window auto
@@ -24,7 +24,8 @@ label ns_ed_1_01496:
     "Я подошёл к ним."
     ns_semyon "Ну что, нашли неисправность?"
     "9S поднял голову."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Похоже, да."
     ns_nines "Контакт в соединительной коробке ослаб."
@@ -33,8 +34,10 @@ label ns_ed_1_01496:
     ns_nines "Уже закрепил."
     ns_nines "Теперь нужно проверить."
     "2B посмотрела на него."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.28) with Dissolve(.55)
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.72) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.28)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Готов?"
     $ ns_reveal_name('nines')
@@ -88,15 +91,19 @@ label ns_ed_1_01532:
     ns_edition_announcement "Раз, два, три."
     "9S поднял голову."
     "Голос Белой звучал достаточно отчётливо."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.16) with Dissolve(.55)
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5) with Dissolve(.55)
-    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.84) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.16)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.84)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('white')
     ns_white "Проверка на повышенной громкости."
     ns_white "Раз, два, три."
     "На этот раз голос стал значительно громче, но постороннего треска я не услышал."
     "9S довольно улыбнулся."
-    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.16) with Dissolve(.35)
+    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.16)
+    $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Вот теперь нормально!"
     "2B прислушалась к последним словам Белой и сделала пометку в своём листе."
@@ -118,14 +125,18 @@ label ns_ed_1_01532:
     ns_nines "Увидимся за обедом?"
     ns_semyon "Ага."
     "Он направился к техническому клубу."
-    hide ns_d1_nines with Dissolve(.55)
-    hide ns_d1_twob with Dissolve(.55)
-    hide ns_d1_white with Dissolve(.55)
+    hide ns_d1_nines
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    hide ns_d1_twob
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    hide ns_d1_white
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Я посмотрел на 2B."
     "Она внимательно изучала оставшиеся записи в листе."
     ns_semyon "У тебя ещё много дел?"
     "2B подняла голову."
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Нужно проверить спортивную площадку, затем передать командующей результаты утреннего обхода."
     ns_semyon "И каждый день так?"
@@ -140,8 +151,10 @@ label ns_ed_1_01532:
     "Вместо этого её внимание привлекла клумба на противоположной стороне площади."
     "Там появилась 6O, которая пыталась одновременно нести лейку и небольшой пакет."
     "Заметив нас, она остановилась."
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.28) with Dissolve(.55)
-    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.72) with Dissolve(.55)
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.28)
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "2B!"
     ns_sixo "У тебя есть минутка?"
@@ -187,10 +200,13 @@ label ns_ed_1_01532:
     ns_sixo "Хорошо."
     ns_sixo "Увидимся!"
     "2B направилась в сторону спортивной площадки."
-    hide ns_d1_twob with Dissolve(.55)
-    hide ns_d1_sixo with Dissolve(.55)
+    hide ns_d1_twob
+    $ renpy.with_statement(Dissolve(.55), always=True)
+    hide ns_d1_sixo
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "6O повернулась ко мне."
-    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5) with Dissolve(.55)
+    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Ой, Семён!"
     ns_sixo "Ты уже в библиотеку сходил?"
@@ -207,7 +223,8 @@ label ns_ed_1_01532:
     ns_sixo "Хорошо!"
     ns_sixo "Увидимся за обедом!"
     "Она взяла лейку и вернулась к цветам."
-    hide ns_d1_sixo with Dissolve(.55)
+    hide ns_d1_sixo
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Я посмотрел на часы."
     "До обеда оставалось ещё достаточно времени."
     "Можно было вернуться в домик, начать читать или ещё немного погулять."
