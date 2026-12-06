@@ -1,0 +1,79 @@
+# -*- coding: utf-8 -*-
+init 100030 python:
+    class ScaleShadowQa(object):
+        had_min=False
+        original_min=None
+        old_error=None
+        middle_bounds=None
+    def rf_unprotected_scale(value, viewport=None):
+        width,height=viewport or (config.screen_width,config.screen_height)
+        scaled=value*min(width/float(ns_design_size[0]),height/float(ns_design_size[1]))
+        return int(round(scaled)) if isinstance(value,(int,long)) else scaled
+
+label ns_scale_shadow_qa:
+    $ main_menu=False
+    $ nier_enter_interface()
+    $ ns_reset_story()
+    $ ns_v611_first_bg=False
+    $ ns_day_silence()
+    window hide
+    python:
+        ScaleShadowQa.had_min=hasattr(store,"min")
+        ScaleShadowQa.original_min=getattr(store,"min",None)
+        store.min=u"Мику"
+        try:
+            rf_unprotected_scale(75)
+        except TypeError as error:
+            ScaleShadowQa.old_error=unicode(error)
+        rf_check(ScaleShadowQa.old_error==u"'unicode' object is not callable",'same original traceback reproduced')
+        rf_check(ns_scale(75)==75 and type(ns_scale(75)) is int,'integer ATL position')
+        rf_check(abs(ns_scale(.92)-.92)<.00001,'float zoom')
+        rf_check(ns_scale(75,viewport=(1280,720))==50,'720p unchanged')
+        rf_check(ns_scale(75,viewport=(2560,1080))==75,'ultrawide unchanged')
+        rf_check(store.min==u"Мику",'foreign name not overwritten')
+    $ ns_background('ext_camp_entrance_day',transition=Dissolve(.75))
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(.5)
+    $ renpy.with_statement(Dissolve(.55),always=True)
+    $ renpy.pause(.25,hard=True)
+    $ ScaleShadowQa.middle_bounds=renpy.get_image_bounds('ns_d1_twob')
+    $ rf_check(ScaleShadowQa.middle_bounds is not None,'exact failed show renders')
+    $ rf_capture('twob_middle')
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_far(.5)
+    $ renpy.with_statement(Dissolve(.55),always=True)
+    $ renpy.pause(.2,hard=True)
+    $ rf_check(renpy.get_image_bounds('ns_d1_twob') is not None,'far renders')
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_close(.5)
+    $ renpy.with_statement(Dissolve(.55),always=True)
+    $ renpy.pause(.2,hard=True)
+    $ rf_check(renpy.get_image_bounds('ns_d1_twob') is not None,'close renders')
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(.5)
+    $ renpy.with_statement(Dissolve(.55),always=True)
+    $ renpy.ui.timer(.2,action=Return())
+    $ renpy.pause()
+    if not rf_os.path.exists(ns_launch_dir+'/scale_loaded'):
+        $ rf_check(not renpy.can_load('__ns_scale_shadow'),'QA slot unused')
+        $ renpy.save('__ns_scale_shadow')
+        $ open(ns_launch_dir+'/scale_loaded','w').write('1')
+        $ renpy.load('__ns_scale_shadow')
+    $ renpy.ui.timer(.3,action=Return())
+    $ renpy.pause()
+    $ rf_check(store.min==u"Мику" and ns_scale(75)==75,'shadowed name after load')
+    $ rf_check(renpy.get_image_bounds('ns_d1_twob') is not None,'sprite after load')
+    $ rf_capture('twob_loaded')
+    $ renpy.unlink_save('__ns_scale_shadow')
+    $ ns_background('ext_square_day',transition=Dissolve(.75))
+    $ ns_stage([('show',who,'v33_idle_neutral',None) for who in ('twob','nines','a2','white')],transition=Dissolve(.55))
+    $ renpy.pause(.25,hard=True)
+    $ rf_check(len(ns_d1_cast)==4 and __import__('__builtin__').all(renpy.showing('ns_d1_'+who) for who in ns_d1_cast),'four-sprite layout under shadowed min')
+    $ rf_four_bounds={who:renpy.get_image_bounds('ns_d1_'+who) for who in ns_d1_cast}
+    $ rf_check(__import__('__builtin__').all(box is not None and box[2]>100 and box[3]>500 for box in rf_four_bounds.values()),'four sprite render bounds')
+    $ rf_capture('four_sprites')
+    $ renpy.pause(.25,hard=True)
+    python:
+        if ScaleShadowQa.had_min:
+            store.min=ScaleShadowQa.original_min
+        else:
+            del store.min
+    $ rf_report('scale_shadow',dict(ok=True,old_error_reproduced=ScaleShadowQa.old_error,foreign_name_preserved=True,plans=3,four_sprite_layout=True,save_load=True,middle_bounds=ScaleShadowQa.middle_bounds))
+    $ nier_leave_interface()
+    $ renpy.quit()

@@ -4,7 +4,7 @@ import argparse,json,os,shutil,subprocess,sys,tempfile,time,uuid
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument('--case',required=True,choices=('audio','audio-state','staging','cg','cleanup','platform','routes','menu','edition','edition-visual','day3-bg'))
+    parser.add_argument('--case',required=True,choices=('audio','audio-state','staging','cg','cleanup','platform','routes','menu','edition','edition-visual','day3-bg','scale-shadow'))
     parser.add_argument('--output',type=Path)
     args=parser.parse_args()
     root=Path(__file__).resolve().parent.parent
@@ -22,6 +22,7 @@ def main():
       'routes':(None,'ns_rc4_qa','rc4_result'),
       'edition-visual':('refactor/edition_visual.rpy.source','ns_refactor_edition_visual','edition_visual'),
       'edition':('refactor/edition.rpy.source','ns_refactor_edition','edition'),
+      'scale-shadow':('refactor/scale_shadow.rpy.source','ns_scale_shadow_qa','scale_shadow'),
       'day3-bg':('refactor/day3_backgrounds.rpy.source','ns_day3_bg_qa','day3_bg'),
       'menu':('refactor/menu.rpy.source','ns_refactor_menu','menu')}
     source,label,report=cases[args.case]

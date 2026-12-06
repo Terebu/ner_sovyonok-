@@ -31,6 +31,7 @@ init python:
 
     def ns_stage(operations, transition=Dissolve(.55), auto_layout=True):
         """Apply a batch using native show/hide; optional layout preserves pinned ATL. Returns None."""
+        import __builtin__ as builtin
         transition = _ns_transition(transition)
         before = list(store.ns_d1_cast)
         if not store.ns_v33_cg:
@@ -97,7 +98,7 @@ init python:
             elif not auto_layout and person in before and not cleared:
                 at_list, order = renpy.get_at_list(tag) or [], None
             elif len(cast) > 3:
-                scale = min(ns_scale(.92), config.screen_width * .95 / (len(cast) * 945.0))
+                scale = builtin.min(ns_scale(.92), config.screen_width * .95 / (len(cast) * 945.0))
                 at_list = [Transform(xpos=target, xanchor=.5, ypos=ns_scale(75), yanchor=0.0, zoom=scale)]
                 order = None
             else:

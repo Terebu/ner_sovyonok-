@@ -9,7 +9,9 @@ init -20 python:
         value: number in the 1920x1080 design space; viewport: optional (width,height).
         Physical device scaling remains native Ren'Py. Example: ns_scale(75), ns_scale(.92).
         """
+        # Local module import avoids names shadowed by characters/old saves in store.
+        import __builtin__ as builtin
         width, height = viewport or (config.screen_width, config.screen_height)
-        scaled = value * min(width / float(ns_design_size[0]), height / float(ns_design_size[1]))
+        scaled = value * builtin.min(width / builtin.float(ns_design_size[0]), height / builtin.float(ns_design_size[1]))
         # Ren'Py treats a float position as a fraction of the viewport, even 75.0.
-        return int(round(scaled)) if isinstance(value, (int, long)) else scaled
+        return builtin.int(builtin.round(scaled)) if builtin.isinstance(value, (builtin.int, builtin.long)) else scaled

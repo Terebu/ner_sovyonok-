@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "original_error_reproduced": "'unicode' object is not callable",
+  "native_test": {
+    "ok": true,
+    "plans": 3,
+    "middle_bounds": [
+      525.2999877929688,
+      75.0,
+      869.4000244140625,
+      1545.5999755859375
+    ],
+    "save_load": true,
+    "old_error_reproduced": "'unicode' object is not callable",
+    "foreign_name_preserved": true,
+    "four_sprite_layout": true
+  },
+  "lint_mod_diagnostics": 0,
+  "lint_base_game_diagnostics": 66,
+  "art_and_scenario_unchanged": true,
+  "save_format_unchanged": true,
+  "user_legacy_prologue_edit_preserved": true
+}
