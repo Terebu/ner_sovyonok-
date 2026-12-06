@@ -5,9 +5,13 @@ init 100050 python:
     class EditionQa(object):
         run=0
         choices=0
+        texts=set()
         visited=set()
         day2=set()
         day3=set()
+    def edition_say(who,what,*args,**kwargs):
+        EditionQa.texts.add(what)
+        rf_check(not what.startswith((u"(Локация:",u"(Звук:",u"**Если ",u"Вариант 1.",u"Конец условия")),('editorial metadata in say',what))
     def edition_menu(items,*args,**kwargs):
         options=[(caption,value) for caption,condition,value in items if value is not None and renpy.python.py_eval(condition)]
         n=(EditionQa.run % 8) if len(options)==8 else (EditionQa.run // 8) % len(options)
@@ -25,7 +29,7 @@ label ns_refactor_edition:
     $ edition_original_menu=renpy.exports.menu
     $ edition_original_with=renpy.with_statement
     $ edition_original_callback=config.label_callback
-    $ renpy.exports.say=lambda *args,**kwargs:None
+    $ renpy.exports.say=edition_say
     $ renpy.exports.menu=edition_menu
     $ renpy.exports.with_statement=lambda *args,**kwargs:None
     $ renpy.with_statement=renpy.exports.with_statement
@@ -40,6 +44,11 @@ label edition_route_end:
         rf_check(len(EditionQa.day3)==1,('one rescue route',EditionQa.day3))
         rf_check(ns_edition_route==EditionQa.run%8,('persistent route',ns_edition_route,EditionQa.run))
         rf_check('ns_ed_3_05693' in EditionQa.visited,'third night reached')
+        rf_check((u"Ну как, удалось разобраться, как Уэллс представлял путешествие во времени?" in EditionQa.texts)==('ns_ed_1_02998' in EditionQa.visited and ns_edition_flags.get('day1_book',-1)==0),'book-specific new dialogue: Wells')
+        rf_check((u"Уже добрался до того, что они там сооружают?" in EditionQa.texts)==('ns_ed_1_02998' in EditionQa.visited and ns_edition_flags.get('day1_book',-1)==1),'book-specific new dialogue: Verne')
+        rf_check((u"Смотри, там ещё места есть." in EditionQa.texts)==(ns_edition_route==3 and ns_edition_flags.get('day3_sixo_rest',-1)==0),'new 6O text follows existing flag')
+        rf_check((u"И второе вступление, кстати, хорошо прозвучало." in EditionQa.texts)==(ns_edition_route==6 and ns_edition_flags.get('day3_devola_listen',-1)==0),'new Devola text follows existing flag')
+        EditionQa.texts=set()
         EditionQa.run+=1
         EditionQa.day2,EditionQa.day3=set(),set()
     if EditionQa.run<24:
@@ -53,6 +62,6 @@ label edition_route_end:
         config.label_overrides.pop('ns_day_intro',None)
         config.label_overrides.pop('ns_rc4_continued',None)
         ns_day_silence()
-        rf_report('edition',dict(ok=True,routes=EditionQa.run,choices=EditionQa.choices,visited_labels=len(EditionQa.visited),one_rescue_per_route=True,third_night=True))
+        rf_report('edition',dict(ok=True,routes=EditionQa.run,choices=EditionQa.choices,visited_labels=len(EditionQa.visited),one_rescue_per_route=True,third_night=True,new_conditional_text=True))
         nier_leave_interface()
         renpy.quit()

@@ -1,0 +1,31 @@
+{
+  "text_replacement_complete": true,
+  "source_windows": 19620,
+  "prologue_and_day1": 5789,
+  "day2": 5633,
+  "day3": 8198,
+  "scene_files": 143,
+  "changed_scene_files": 119,
+  "exact_text_and_speakers": true,
+  "old_native_command_sequences_preserved": true,
+  "new_text_only_conditions": 4,
+  "new_route_state": false,
+  "choices": 24,
+  "route_regression_runs": 24,
+  "choice_actions_tested": 408,
+  "evening_and_morning_bus": true,
+  "long_choice_fits": true,
+  "lint_mod_diagnostics": 0,
+  "lint_base_game_diagnostics": 66,
+  "known_preexisting_transition_unresolved": {
+    "file": "days/day_01/edition_02847.rpy",
+    "current_target": "ns_ed_1_02998",
+    "proposed_target": "ns_ed_1_03033",
+    "present_before_text_replacement": true,
+    "changed": false,
+    "status": "awaiting_separate_user_approval",
+    "impact": "После прогулки с A2 выполняется часть текста альтернативного отдыха с 9S."
+  },
+  "prologue_dialogue_statements_checked": 648,
+  "visual_control_screenshots": 3
+}
