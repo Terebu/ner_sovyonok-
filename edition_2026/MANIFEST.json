@@ -108,28 +108,10 @@
     "source_package": "cg/day_02"
   },
   {
-    "file": "cg/day_02/d2_10b_9s_serious.png",
-    "bytes": 3949542,
-    "sha256": "df88e2b21d94bd866320f75b41575c497af20c37fd38b0eba919653c85f67bbe",
-    "source_package": "cg/day_02"
-  },
-  {
     "file": "cg/day_02/d2_11_6o_bloom.png",
     "bytes": 5459194,
     "sha256": "ff70dd18cfc6dfb992457540032c93bbbde2f9bf29b359ff31a4adb6aaddb899",
     "source_package": "cg/day_02"
-  },
-  {
-    "file": "cg/day_03/d3cg12_cabinet_blank.png",
-    "bytes": 2930098,
-    "sha256": "cf084b0a05f5b2ba2021e5e43c456f880774d2686cf846d7a716128e11413d95",
-    "source_package": "cg/day_03"
-  },
-  {
-    "file": "cg/day_03/d3cg_01_morning_clear.png",
-    "bytes": 3220089,
-    "sha256": "4f92ba33d1da85582d90a143b94085deada090d2cb3dd7ed6a6d226a8d78d964",
-    "source_package": "cg/day_03"
   },
   {
     "file": "cg/day_03/d3cg_01_morning_gray_edge.png",

@@ -3,6 +3,8 @@ init 100040 python:
     import time as rf_menu_time
     class RfMenu(object):
         preview_index=0
+        gallery_sprite_steps=0
+        outfit_checked=False
         step=0
         next_time=0
         studio=False
@@ -45,9 +47,18 @@ init 100040 python:
             rf_press("ns_background_gallery","gallery_sprites")
             RfMenu.step=6
         elif step==6:
-            rf_capture("gallery_sprites")
-            rf_press("ns_background_gallery","gallery_music")
-            RfMenu.step=7
+            if not RfMenu.outfit_checked:
+                rf_press("ns_background_gallery","sprite_outfit_next")
+                RfMenu.outfit_checked=True
+            elif RfMenu.gallery_sprite_steps < 8:
+                if RfMenu.gallery_sprite_steps == 0:
+                    rf_capture("gallery_automata_costume")
+                rf_press("ns_background_gallery","sprite_character_next")
+                RfMenu.gallery_sprite_steps+=1
+            else:
+                rf_capture("gallery_original_pioneer")
+                rf_press("ns_background_gallery","gallery_music")
+                RfMenu.step=7
         elif step==7:
             track="asnam_late_august_peace"
             rf_press("ns_background_gallery","gallery_track_"+track)
@@ -93,7 +104,7 @@ init 100040 python:
             for key,value in RfMenu.preferences.items():
                 rf_check(_preferences.volumes.get(key)==value,("preference changed",key))
             rf_capture("original_main_menu")
-            rf_report("menu",dict(ok=True,studio=True,gallery_tabs=4,fullscreen_cg=True,ost_preview=True,credits=True,live_prologue=True,original_menu=True,preferences_restored=True,menu_theme=True,asnam_ogg_tracks=3))
+            rf_report("menu",dict(ok=True,studio=True,gallery_tabs=4,fullscreen_cg=True,ost_preview=True,credits=True,live_prologue=True,original_menu=True,preferences_restored=True,menu_theme=True,asnam_ogg_tracks=3,gallery_original_sprite=True,gallery_automata=True))
             renpy.quit()
     config.periodic_callbacks.append(rf_menu_tick)
 

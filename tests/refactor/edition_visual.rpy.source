@@ -5,6 +5,27 @@ label ns_refactor_edition_visual:
     $ ns_reset_story()
     $ ns_v611_first_bg=False
     $ ns_known_names=list(ns_character_names)
+    python:
+        for key, images in ns_gallery_original_images.items():
+            rf_check(bool(images), ('original gallery catalog', key))
+            for title, image in images:
+                rf_check(renpy.has_image(image, exact=True), ('original sprite', image))
+        for who,title in ns_sprite_characters[:8]:
+            canonical=ns_gallery_costume_keys[who]
+            for outfit in ('pioneer','automata'):
+                rf_check(bool(ns_gallery_costume_catalog[(canonical,outfit)]), ('costume gallery',who,outfit))
+    $ ns_background('ext_square_sunset', transition=None)
+    show el normal pioneer as ns_original_el at Transform(xalign=.28, yalign=1.0)
+    show sh normal pioneer as ns_original_sh at Transform(xalign=.72, yalign=1.0)
+    with Dissolve(.75)
+    $ renpy.ui.timer(1.0,action=Return())
+    ns_edition_el "Шурик, давай быстрее!"
+    $ rf_capture('original_pioneers')
+    python:
+        for tag,title in ns_gallery_original_cast:
+            rf_check(renpy.has_image(tag+' normal '+('pioneer2' if tag=='dv' else 'pioneer'),exact=True), ('prologue sprite',tag))
+        rf_check(renpy.has_image('mt smile pioneer',exact=True),'Olga smile')
+        rf_check(renpy.has_image('sl smile pioneer',exact=True),'Slavya smile')
     $ ns_background('ext_camp_entrance_day', transition=None)
     show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(.28)
     show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(.72)
@@ -51,6 +72,6 @@ label ns_refactor_edition_visual:
             rf_check(renpy.loadable(path),('CG file',title,path))
         for tag in ns_edition_costumes.values():
             rf_check(renpy.has_image(tag,exact=True),('costume tag',tag))
-        rf_report('edition_visual',dict(ok=True,cg=len(ns_edition_gallery),costume_variants=len(ns_edition_costumes),actual_transitions=True,dialogue=True,third_day_end_card=True))
+        rf_report('edition_visual',dict(ok=True,cg=len(ns_edition_gallery),costume_variants=len(ns_edition_costumes),actual_transitions=True,dialogue=True,third_day_end_card=True,original_pioneers=8,gallery_costumes=16))
     $ nier_leave_interface()
     $ renpy.quit()

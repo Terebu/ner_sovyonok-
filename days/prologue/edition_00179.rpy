@@ -5,6 +5,14 @@ label ns_ed_1_00179:
     $ ns_d1_scene_name = "Глава 2. Очередная попытка"
     $ ns_v611_scene = "Глава 2. Очередная попытка"
     hide ns_ed_frame
+    hide ns_original_el
+    hide ns_original_sh
+    hide ns_original_dv
+    hide ns_original_us
+    hide ns_original_sl
+    hide ns_original_mi
+    hide ns_original_un
+    hide ns_original_mt
     hide ns_d1_twob
     hide ns_d1_nines
     hide ns_d1_sixo
@@ -46,19 +54,29 @@ label ns_ed_1_00179:
     ns_edition_al "Обязательно."
     "Я выглянул из-за спинки переднего кресла."
     "Алиса устроилась возле окна, а Ульяна сидела рядом с ней и перебирала содержимое своего пакета."
+    show dv normal pioneer2 as ns_original_dv at Transform(xalign=0.28, yalign=1.0) with Dissolve(.55)
+    show us normal pioneer as ns_original_us at Transform(xalign=0.72, yalign=1.0) with Dissolve(.55)
     "Судя по запасам продовольствия, рыжая рассчитывает ехать как минимум до Владивостока."
     "Ульяна достала очередную конфету и протянула её Алисе."
     "Та некоторое время смотрела на предложенное угощение, но всё-таки забрала."
     "Я откинулся обратно на спинку кресла."
+    hide ns_original_dv with Dissolve(.55)
+    hide ns_original_us with Dissolve(.55)
     "С соседнего ряда доносился разговор Шурика и Электроника, которые к этому моменту успели вернуться в автобус."
+    show el normal pioneer as ns_original_el at Transform(xalign=0.28, yalign=1.0) with Dissolve(.55)
+    show sh normal pioneer as ns_original_sh at Transform(xalign=0.72, yalign=1.0) with Dissolve(.55)
     ns_edition_el "Слушай, а если мы всё-таки поставим второй двигатель?"
     ns_edition_sh "Тогда придётся переделывать всю систему питания."
     ns_edition_el "Ну, у нас же теперь целое лето впереди!"
     ns_edition_sh "Серёж, я тебе предлагаю сначала первый двигатель нормально подключить."
     "Я невольно улыбнулся."
     "Всё как обычно."
+    hide ns_original_el with Dissolve(.55)
+    hide ns_original_sh with Dissolve(.55)
     "Мимо моего кресла прошла Мику, придерживая обеими руками небольшую сумочку."
+    show mi normal pioneer as ns_original_mi at Transform(xalign=0.28, yalign=1.0) with Dissolve(.55)
     "Она остановилась возле Лены, сидевшей через несколько рядов от меня."
+    show un normal pioneer as ns_original_un at Transform(xalign=0.72, yalign=1.0) with Dissolve(.55)
     ns_edition_mi "Леночка, здесь свободно?"
     ns_edition_mi "А то я думала сесть впереди, но там уже занято."
     "Лена убрала лежавшую рядом книгу к себе на колени."
@@ -67,6 +85,8 @@ label ns_ed_1_00179:
     ns_edition_mi "Ой, представляешь, я чуть ноты в музыкальном клубе не оставила!"
     ns_edition_mi "Уже до ворот дошла, а потом вспомнила…"
     "Мику устроилась рядом с Леной и продолжила рассказывать о своих сегодняшних приключениях."
+    hide ns_original_mi with Dissolve(.55)
+    hide ns_original_un with Dissolve(.55)
     "Я перевёл взгляд на пустующее кресло рядом со мной."
     "За всю смену я успел достаточно пообщаться с каждой из них."
     "Помогал Славе, заглядывал к Мику, несколько раз сидел с Леной в библиотеке."
@@ -80,6 +100,7 @@ label ns_ed_1_00179:
     "От этой мысли я немного развеселился."
     "В конце концов, никто не обязан был составлять мне компанию только потому, что мне этого хотелось."
     "Со стороны передней двери послышались шаги."
+    show mt normal pioneer as ns_original_mt at Transform(xalign=0.5, yalign=1.0) with Dissolve(.55)
     ns_edition_ol "Так, ребята!"
     ns_edition_ol "Все по местам!"
     ns_edition_ol "Сейчас отправляемся!"
@@ -98,6 +119,7 @@ label ns_ed_1_00179:
     "Когда перекличка закончилась, Ольга Дмитриевна пересчитала оставшиеся отметки и повернулась к водителю."
     ns_edition_ol "Все на месте."
     ns_edition_ol "Можно ехать."
+    hide ns_original_mt with Dissolve(.55)
     "Она убрала список и заняла свободное кресло в передней части салона."
     play sound "sound/sfx/open_door_1.ogg" noloop volume 0.250000
     "Двери с характерным шипением закрылись."

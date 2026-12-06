@@ -55,6 +55,7 @@ screen ns_background_gallery():
     default music_preview = None
     default fullscreen = False
     default sprite_character = 0
+    default sprite_outfit = 0
     default sprite_pose = 0
     default sprite_emotion = 0
     default sprite_calm = False
@@ -173,7 +174,7 @@ screen ns_background_gallery():
                 sensitive music_preview is not None
                 action end_preview
         elif category == "sprites":
-            use ns_sprite_preview(sprite_character, sprite_pose, sprite_emotion, sprite_calm, sprite_close)
+            use ns_sprite_preview(sprite_character, sprite_pose, sprite_emotion, sprite_calm, sprite_close, sprite_outfit)
         else:
             vbox:
                 xpos .045
@@ -224,7 +225,7 @@ screen ns_background_gallery():
                 xpos .32
                 ypos .865
                 size 24
-            text (("Анимация · " if category == "scenes" else "") + "%d / %d" % (picture + 1, len(entries))):
+            text (("Сцены · " if category == "scenes" else "") + "%d / %d" % (picture + 1, len(entries))):
                 style "nier_ui_text"
                 xpos .045
                 ypos .81

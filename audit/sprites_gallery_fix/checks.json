@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "dialogue": [
+    {
+      "file": "days/prologue/edition_00018.rpy",
+      "dialogue_unchanged": true
+    },
+    {
+      "file": "days/prologue/edition_00145.rpy",
+      "dialogue_unchanged": true
+    },
+    {
+      "file": "days/prologue/edition_00179.rpy",
+      "dialogue_unchanged": true
+    }
+  ],
+  "mod_lint_messages": 0,
+  "base_lint_messages": 66,
+  "gallery_current_cg": 42,
+  "original_cast": 8,
+  "costumes": 16
+}
