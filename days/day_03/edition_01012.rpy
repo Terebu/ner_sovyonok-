@@ -1,0 +1,124 @@
+# -*- coding: utf-8 -*-
+label ns_ed_3_01012:
+    pass
+    $ save_name = "D3-03A-2 — Реванш"
+    $ ns_d1_scene_name = "D3-03A-2 — Реванш"
+    $ ns_v611_scene = "D3-03A-2"
+    hide ns_ed_frame
+    hide ns_d1_twob
+    hide ns_d1_nines
+    hide ns_d1_sixo
+    hide ns_d1_twentyone
+    hide ns_d1_white
+    hide ns_d1_a2
+    hide ns_d1_devola
+    hide ns_d1_popola
+    with Dissolve(.45)
+    $ ns_edition_flags['day3_two_b_walk'] = 1
+    ns_semyon "Ну что, пока я непобедим, предлагаю закончить."
+    "Она приподняла бровь."
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5) with Dissolve(.55)
+    $ ns_reveal_name('twob')
+    ns_twob "Боишься проиграть следующую партию?"
+    ns_semyon "Предпочитаю сохранить положительную статистику."
+    show ns_ed_cg ed3_d3cg_02_2b_cards as ns_ed_frame zorder 100 with Dissolve(.65)
+    "2B усмехнулась и принялась пересчитывать карты."
+    show expression 'ns_ed_twob pioneer_idle_soft_smile' as ns_d1_twob at ns_middle(0.5) with Dissolve(.35)
+    "Дойдя до конца колоды, она ещё раз проверила несколько карт, лежавших на скамейке."
+    $ ns_reveal_name('twob')
+    ns_twob "Все на месте."
+    ns_semyon "Тогда пойдём вернём?"
+    ns_semyon "А то A2 ещё решит, что мы её имущество присвоили."
+    $ ns_reveal_name('twob')
+    ns_twob "Пойдём."
+    "Она убрала колоду в карман, и мы поднялись со скамейки."
+    hide ns_ed_frame with Dissolve(.65)
+    hide ns_ed_frame
+    $ ns_background('ext_path_day', transition=Dissolve(.75))
+    window auto
+    $ ns_play_ambience('ambience_camp_center_day')
+    "A2 удалось найти возле спортивной площадки."
+    "Она сидела на скамейке у ограды и завязывала шнурок на кеде."
+    "Заметив нас, девушка закончила с обувью и выпрямилась."
+    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.55)
+    $ ns_reveal_name('a2')
+    ns_a2 "О. Наигралась?"
+    "2B достала колоду."
+    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.28) with Dissolve(.55)
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.72) with Dissolve(.55)
+    $ ns_reveal_name('twob')
+    ns_twob "Да."
+    ns_twob "Держи."
+    "A2 протянула руку и приняла карты."
+    "Первым делом она осмотрела их края, после чего быстро пролистнула колоду большим пальцем."
+    $ ns_reveal_name('a2')
+    ns_a2 "Ничего не потеряла?"
+    $ ns_reveal_name('twob')
+    ns_twob "Все карты на месте."
+    ns_twob "Проверила."
+    "A2 убрала колоду в карман."
+    "Затем посмотрела на меня."
+    $ ns_reveal_name('a2')
+    ns_a2 "А ты чего с ней ходишь?"
+    ns_semyon "Я сегодня выступал в качестве достойного противника."
+    $ ns_reveal_name('a2')
+    ns_a2 "И кто выиграл?"
+    "Я расправил плечи."
+    ns_semyon "Я."
+    "A2 повернулась к 2B."
+    $ ns_reveal_name('a2')
+    ns_a2 "Серьёзно?"
+    $ ns_reveal_name('twob')
+    ns_twob "Да."
+    "Девушка рассмеялась."
+    show expression 'ns_ed_twob pioneer_idle_soft_smile' as ns_d1_twob at ns_middle(0.72) with Dissolve(.35)
+    $ ns_reveal_name('a2')
+    ns_a2 "Ну надо же!"
+    ns_semyon "Почему вас обеих настолько удивляет моя победа?"
+    $ ns_reveal_name('a2')
+    ns_a2 "Потому что теперь интересно, как долго ты сможешь ей хвастаться."
+    "Она достала колоду обратно и посмотрела на нас."
+    $ ns_reveal_name('a2')
+    ns_a2 "В следующий раз втроём сыграем."
+    ns_a2 "Посмотрим, какой ты достойный противник."
+    ns_semyon "Что скажешь?"
+    $ ns_reveal_name('twob')
+    ns_twob "Не возражаю."
+    ns_twob "Мне всё равно нужен реванш."
+    ns_semyon "Чувствую, зря я сюда пришёл."
+    "A2 рассмеялась и снова убрала карты."
+    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.28) with Dissolve(.35)
+    $ ns_reveal_name('a2')
+    ns_a2 "Поздно."
+    ns_a2 "Уже договорились."
+    "2B посмотрела на часы."
+    $ ns_reveal_name('twob')
+    ns_twob "Ладно."
+    ns_twob "Мне скоро к эстраде нужно."
+    "A2 поднялась со скамейки."
+    $ ns_reveal_name('a2')
+    ns_a2 "А я ещё побегаю."
+    ns_a2 "Увидимся вечером."
+    ns_semyon "Давай."
+    "Она направилась к спортивной площадке, оставив нас возле ограды."
+    "2B повернулась ко мне."
+    $ ns_reveal_name('twob')
+    ns_twob "Спасибо за игру."
+    ns_semyon "И тебе."
+    ns_semyon "В следующий раз постараюсь не смотреть на твоё лицо вместо собственных карт."
+    $ ns_reveal_name('twob')
+    ns_twob "Разумное решение."
+    "Она улыбнулась и направилась к основной аллее."
+    show expression 'ns_ed_twob pioneer_idle_soft_smile' as ns_d1_twob at ns_middle(0.72) with Dissolve(.35)
+    "Я пошёл рядом."
+    ns_semyon "Ты сейчас сразу к эстраде?"
+    $ ns_reveal_name('twob')
+    ns_twob "Да."
+    ns_twob "Хочу проверить, закончили ли с оборудованием."
+    ns_semyon "Тогда мне с тобой по пути."
+    ns_semyon "Всё равно вечером там собираемся."
+    "Мы свернули на дорожку, ведущую к площади."
+    "Интересно, насколько сложно будет играть сразу против обеих?"
+    "Судя по всему, следующая партия обещала быть гораздо веселее сегодняшней."
+    jump ns_ed_3_03008
+    jump ns_ed_3_01075

@@ -227,3 +227,29 @@ call ns_day_intro(1, "Слава человечеству и котлетам")
 ns_v611_cg(cue,mode) остаётся старым **полноэкранным сценическим** входом с ON/OFF и отложенным составом; он не идентичен cutaway ns_cg. ns_gallery_play_track/resume_menu сохранены для сериализованных старых Function actions; новая галерея использует native действия. Прежние ns_v33_* музыкальные функции и 106 меток оставлены для старых сохранений, а не рекомендованы для новых сцен. Их точные прежние контракты зафиксированы исходным коммитом и FUNCTION_AUDIT.md.
 
 Проверки: `python tests/run_refactor.py --case routes` (и audio, audio-state, staging, cg, platform, menu, cleanup). Подробности, зависимости и ограничения — tests/README_REFACTOR.md. Не вызывать служебные `_ns_*` напрямую из сценария.
+
+## Новые материалы дней 1–3 (06.12.2026)
+
+Собственных функций для новых костюмов/статичных CG нет: это зарегистрированные native изображения. Пример постановки:
+```renpy
+$ ns_background("ext_camp_entrance_day", transition=Dissolve(.75))
+show ns_ed_twob pioneer_idle_neutral as ns_d1_twob at ns_middle(.28) with Dissolve(.55)
+show ns_ed_popola pioneer_idle_gentle_smile as ns_d1_popola at ns_middle(.72) with Dissolve(.55)
+ns_twob "Пойдём."
+hide ns_d1_twob with Dissolve(.55)
+hide ns_d1_popola with Dissolve(.55)
+```
+Смена одежды: `show ns_ed_twob automata_idle_neutral as ns_d1_twob at ns_middle(.5) with Dissolve(.55)`. Атрибуты сформированы как outfit_pose_emotion, полный каталог — ns_edition_costumes в ns_edition_assets.rpy. При ручной смене используйте тот же as-tag, чтобы не оставить две копии персонажа. Для 2–3 персонажей выбирайте разные xalign. Имена скрывает прежний механизм ns_reveal_name; новые Character не заменяют его.
+
+Статичный полноэкранный CG поверх сцены:
+```renpy
+hide ns_d1_twob with Dissolve(.4)
+show ns_ed_cg ed3_d3cg_15_2b_rescue as ns_ed_frame zorder 100 with Dissolve(.65)
+"Текст поверх CG использует прежнюю полупрозрачную панель."
+hide ns_ed_frame with Dissolve(.65)
+```
+Для полного просмотра без панели отдельно `window hide`, затем `window auto` перед дальнейшим диалогом. Текущий код не автоматически скрывает актёров при обычном native show CG; сценарист указывает hide, если этого требует постановка. Регистрация CG содержит fit=contain, не растягивайте по независимым осям. Список путей/названий — ns_edition_gallery; старый ns_cg(номер) сохраняет прежнюю анимацию High.
+
+Выборы дней хранятся в native ns_edition_flags (читаемые ключи day1_*, day2_*, day3_*), маршрут второго дня — ns_edition_route 0–7. Доступ через обычные if/menu/jump. Не вызывайте ns_reset_story посреди дня; новый старт дополнительно обнуляет состояния новой редакции. Новые сцены расположены по days/SCENE_INDEX.md; старый RC6 следует сохранять отдельно для совместимости сохранений.
+
+Три ASNAM cue: asnam_late_august_peace, asnam_the_porch_at_twilight, asnam_the_porch_duet. Для native play music рабочие OGG находятся в audio/ost; уровень .65 учитывает предварительную линейную калибровку файлов. Примеры/ограничения — AUDIO_API.md.

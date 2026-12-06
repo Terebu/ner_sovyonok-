@@ -1,0 +1,80 @@
+# -*- coding: utf-8 -*-
+label ns_ed_3_02405:
+    pass
+    $ save_name = "D3-03F-1 — Завтра в это же время"
+    $ ns_d1_scene_name = "D3-03F-1 — Завтра в это же время"
+    $ ns_v611_scene = "D3-03F-1"
+    hide ns_ed_frame
+    hide ns_d1_twob
+    hide ns_d1_nines
+    hide ns_d1_sixo
+    hide ns_d1_twentyone
+    hide ns_d1_white
+    hide ns_d1_a2
+    hide ns_d1_devola
+    hide ns_d1_popola
+    with Dissolve(.45)
+    $ ns_edition_flags['day3_white_tea'] = 0
+    show ns_ed_cg ed3_d3cg_07_white_mug_plan as ns_ed_frame zorder 100 with Dissolve(.65)
+    "Я допил чай и поставил кружку на стол."
+    ns_semyon "Слушайте, а завтра у вас примерно в это же время найдётся свободная минутка?"
+    "Белая повернулась ко мне."
+    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5) with Dissolve(.55)
+    $ ns_reveal_name('white')
+    ns_white "Возможно."
+    ns_white "А что?"
+    ns_semyon "Да вот подумал, что неплохо было бы ещё раз так посидеть."
+    $ ns_reveal_name('white')
+    ns_white "Опять будем обсуждать расположение лагерной мебели?"
+    hide ns_ed_frame with Dissolve(.65)
+    ns_semyon "Предлагаю завтра обойтись исключительно чаем."
+    "Белая улыбнулась."
+    show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.5) with Dissolve(.35)
+    "Затем придвинула лежавшую возле папки записную книжку и открыла её."
+    "Я дождался, пока она просмотрит записи."
+    $ ns_reveal_name('white')
+    ns_white "Завтра около четырёх должна освободиться."
+    "Она закрыла книжку."
+    $ ns_reveal_name('white')
+    ns_white "Приходи."
+    ns_white "Если не появится срочных дел, посидим."
+    ns_semyon "Хорошо."
+    ns_semyon "Тогда около четырёх."
+    "Она улыбнулась и убрала записную книжку обратно к папке."
+    $ ns_reveal_name('white')
+    ns_white "Только не нужно специально искать какой-нибудь повод."
+    "Я рассмеялся."
+    show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.5) with Dissolve(.35)
+    ns_semyon "А я уже собирался придумать ещё одну проблему с расстановкой столов."
+    $ ns_reveal_name('white')
+    ns_white "Оставь их в покое хотя бы до завтра."
+    ns_semyon "Договорились."
+    "Я поднялся и взял свою кружку."
+    ns_semyon "Куда поставить?"
+    "Белая указала на столик возле чайника."
+    "Я отнёс кружку к чайнику, задвинул свой стул и повернулся к Белой."
+    ns_semyon "Спасибо за чай."
+    ns_semyon "И за компанию."
+    $ ns_reveal_name('white')
+    ns_white "Тебе спасибо."
+    ns_white "Хорошо посидели."
+    "Она осталась за столом, держа свою кружку обеими руками."
+    "Папка и схема по-прежнему лежали у дальнего края стола."
+    ns_semyon "Тогда до завтра?"
+    $ ns_reveal_name('white')
+    ns_white "До завтра."
+    ns_white "Хотя вечером ещё наверняка увидимся."
+    ns_semyon "Точно."
+    ns_semyon "На чтениях."
+    "Я подошёл к двери, открыл её и вышел на крыльцо."
+    hide ns_ed_frame
+    $ ns_background('ext_house_of_mt_day', transition=Dissolve(.75))
+    window auto
+    $ ns_play_ambience('ambience_camp_center_day')
+    "Прикрыв за собой дверь, я спустился по ступенькам."
+    "Завтра около четырёх."
+    "На этот раз никаких списков, схем и необходимости что-либо согласовывать."
+    "Просто чай."
+    "Я улыбнулся и направился по аллее в сторону эстрады."
+    jump ns_ed_3_03008
+    jump ns_ed_3_02446

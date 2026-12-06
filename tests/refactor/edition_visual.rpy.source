@@ -1,0 +1,56 @@
+# -*- coding: utf-8 -*-
+label ns_refactor_edition_visual:
+    $ main_menu=False
+    $ nier_enter_interface()
+    $ ns_reset_story()
+    $ ns_v611_first_bg=False
+    $ ns_known_names=list(ns_character_names)
+    $ ns_background('ext_camp_entrance_day', transition=None)
+    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(.28)
+    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(.72)
+    with Dissolve(.75)
+    $ renpy.ui.timer(2.0,action=Return())
+    ns_twob "Проверка обновлённой пионерской формы и читаемости диалога."
+    $ rf_capture('pioneer_dialogue')
+    $ rf_check(0<=renpy.get_image_bounds('ns_d1_twob')[1]<200,'visible pioneer sprite')
+    scene black with Dissolve(.75)
+    show expression 'ns_ed_twob automata_idle_neutral' as ns_d1_twob at ns_middle(.28)
+    show expression 'ns_ed_twentyone automata_idle_neutral' as ns_d1_twentyone at ns_middle(.72)
+    with Dissolve(.75)
+    $ renpy.ui.timer(2.0,action=Return())
+    ns_twentyone "Проверка костюмов Automata. Отсутствующий городской фон временно чёрный."
+    $ rf_capture('automata_dialogue')
+    $ rf_check(0<=renpy.get_image_bounds('ns_d1_twentyone')[1]<200,'visible automata sprite')
+    window hide
+    hide ns_d1_twob
+    hide ns_d1_twentyone
+    show ns_ed_cg ed1_7 as ns_ed_frame
+    with Dissolve(.75)
+    $ renpy.pause(.4,hard=True)
+    $ rf_capture('day1_full_cg')
+    show ns_ed_cg ed2_d2_09_concert as ns_ed_frame
+    with Dissolve(.75)
+    $ renpy.pause(.4,hard=True)
+    $ rf_capture('day2_concert_cg')
+    show ns_ed_cg ed3_d3cg_15_2b_rescue as ns_ed_frame
+    with Dissolve(.75)
+    $ renpy.pause(.4,hard=True)
+    $ rf_capture('day3_rescue_cg')
+    hide ns_ed_frame
+    $ ns_v611_scene = "D3-08A"
+    $ ns_day_silence()
+    scene black with Dissolve(2.5)
+    play nier_intro ns_ui_start volume .5
+    show screen ns_rc4_continued_card
+    $ renpy.pause(1.0,hard=True)
+    $ rf_capture('third_day_continued')
+    hide screen ns_rc4_continued_card
+    stop nier_intro fadeout .3
+    python:
+        for title,path in ns_edition_gallery:
+            rf_check(renpy.loadable(path),('CG file',title,path))
+        for tag in ns_edition_costumes.values():
+            rf_check(renpy.has_image(tag,exact=True),('costume tag',tag))
+        rf_report('edition_visual',dict(ok=True,cg=len(ns_edition_gallery),costume_variants=len(ns_edition_costumes),actual_transitions=True,dialogue=True,third_day_end_card=True))
+    $ nier_leave_interface()
+    $ renpy.quit()

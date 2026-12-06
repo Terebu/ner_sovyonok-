@@ -5,6 +5,6 @@ label ns_v611_start:
     scene black
     with None
     $ ns_reset_story()
-    jump ns611_V3P00
+    jump ns_edition_start
 
 

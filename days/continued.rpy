@@ -33,7 +33,8 @@ screen ns_rc4_continued_card():
         color "#eee7d3"
         align (.5, .45)
         at ns_continued_title_signal
-    text "ПЕРВЫЙ ДЕНЬ ЗАВЕРШЁН":
+    text ("ТРЕТИЙ ДЕНЬ ЗАВЕРШЁН" if ns_v611_scene.startswith("D3-") else "ПЕРВЫЙ ДЕНЬ ЗАВЕРШЁН"):
+        id "continued_day_caption"
         style "nier_ui_text"
         size 28
         kerning 3

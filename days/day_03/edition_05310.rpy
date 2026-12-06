@@ -1,0 +1,112 @@
+# -*- coding: utf-8 -*-
+label ns_ed_3_05310:
+    pass
+    $ save_name = "D3-07C — Расстояние между нами"
+    $ ns_d1_scene_name = "D3-07C — Расстояние между нами"
+    $ ns_v611_scene = "D3-07C"
+    hide ns_ed_frame
+    hide ns_d1_twob
+    hide ns_d1_nines
+    hide ns_d1_sixo
+    hide ns_d1_twentyone
+    hide ns_d1_white
+    hide ns_d1_a2
+    hide ns_d1_devola
+    hide ns_d1_popola
+    with Dissolve(.45)
+    hide ns_ed_frame
+    $ ns_background('ext_house_of_mt_night', transition=Dissolve(.75))
+    window auto
+    $ ns_play_ambience('ambience_camp_center_night')
+    "Я ещё немного постоял возле перил, после чего повернулся к Девятке."
+    ns_semyon "Пойдём домой."
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5) with Dissolve(.55)
+    $ ns_reveal_name('nines')
+    ns_nines "Ага."
+    "Мы спустились с крыльца и направились по основной аллее."
+    hide ns_ed_frame
+    $ ns_background('ext_path_night', transition=Dissolve(.75))
+    window auto
+    $ ns_play_ambience('ambience_camp_center_night')
+    "Возле освещённой развилки теперь был перекрыт подход к тому участку аллеи, где мы вернулись из города."
+    "Мы с Девяткой остановились с безопасной стороны."
+    "Под ним стояли A2 и 2B."
+    "A2 придерживала деревянную табличку, пока 2B закрепляла её на верёвке, натянутой поперёк дорожки."
+    "На табличке крупными буквами было написано: «Проход закрыт»."
+    "Я замедлил шаг."
+    "Заметив нас, Девятка тоже остановился."
+label ns_ed_3_05325:
+    pass
+    if not (ns_edition_flags.get('day3_a2_response', -1) == 0):
+        jump ns_ed_3_05341
+    "A2 обернулась на звук наших шагов."
+    "Её взгляд задержался на моём перевязанном запястье."
+    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5) with Dissolve(.55)
+    $ ns_reveal_name('a2')
+    ns_a2 "Обработали?"
+    "Я приподнял руку."
+    ns_semyon "Да."
+    ns_semyon "Попола помогла."
+    $ ns_reveal_name('a2')
+    ns_a2 "Хорошо."
+    "Она повернулась к 2B и продолжила придерживать табличку."
+    "Мне хотелось подойти к ней."
+    "После того, что произошло в городе, наверняка нашлось бы о чём поговорить."
+    "Однако сама A2 разговора не продолжила."
+    "Я вспомнил, как днём она попросила оставить её одну."
+    ns_semyon "Спокойной ночи."
+    $ ns_reveal_name('a2')
+    ns_a2 "Спокойной."
+    "Я не стал задерживаться и повернулся к Девятке."
+    ns_semyon "Пойдём."
+    "Он поравнялся со мной, и мы продолжили путь."
+    jump ns_ed_3_05363
+label ns_ed_3_05341:
+    pass
+    if not (not (ns_edition_flags.get('day3_a2_response', -1) == 0)):
+        jump ns_ed_3_05363
+    "Когда 2B закончила закреплять табличку, A2 отпустила её и повернулась к нам."
+    $ ns_reveal_name('a2')
+    ns_a2 "Ну что, живой?"
+    "Я показал перевязанное запястье."
+    ns_semyon "Как видишь."
+    "Она подошла ближе."
+    $ ns_reveal_name('a2')
+    ns_a2 "Уже лучше?"
+    ns_semyon "С рукой — да."
+    ns_semyon "С остальным пока не очень."
+    "Девушка перестала улыбаться."
+    ns_semyon "Кстати, спасибо тебе."
+    ns_semyon "Там, под аркой, я не успел нормально поблагодарить."
+    $ ns_reveal_name('a2')
+    ns_a2 "Не за что, Семён."
+    "Я посмотрел на неё."
+    ns_semyon "Хочешь немного поговорить?"
+    "A2 оглянулась на 2B, которая проверяла крепление таблички."
+    $ ns_reveal_name('a2')
+    ns_a2 "Давай завтра."
+    ns_a2 "Сегодня уже хватило разговоров."
+    "Я поправил галстук."
+    ns_semyon "Хорошо."
+    ns_semyon "Мне, наверное, тоже стоит отдохнуть."
+    $ ns_reveal_name('a2')
+    ns_a2 "Вот и отдохни."
+    "Она слегка коснулась моего левого плеча."
+    $ ns_reveal_name('a2')
+    ns_a2 "Спокойной ночи."
+    ns_semyon "И тебе."
+    "Девушка вернулась к 2B, а я подошёл к ожидавшему меня Девятке."
+label ns_ed_3_05363:
+    pass
+    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.28) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72) with Dissolve(.55)
+    $ ns_reveal_name('nines')
+    ns_nines "Домой?"
+    "Я посмотрел на освещённую аллею, ведущую к нашему домику."
+    ns_semyon "Да."
+    ns_semyon "На сегодня точно хватит приключений."
+    "Мы оставили развилку позади."
+    "До домика оставалось пройти всего несколько десятков метров."
+    "На этот раз я никуда не торопился, а Девятка не отходил от меня."
+    jump ns_ed_3_05693
+    jump ns_ed_3_05371

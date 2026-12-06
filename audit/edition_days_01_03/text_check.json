@@ -1,0 +1,726 @@
+{
+  "ok": true,
+  "windows": 14764,
+  "files": [
+    {
+      "file": "days\\edition_start.rpy",
+      "same": true,
+      "windows": 0
+    },
+    {
+      "file": "days\\day_01\\edition_00281.rpy",
+      "same": true,
+      "windows": 0
+    },
+    {
+      "file": "days\\day_01\\edition_00282.rpy",
+      "same": true,
+      "windows": 0
+    },
+    {
+      "file": "days\\day_01\\edition_00283.rpy",
+      "same": true,
+      "windows": 58
+    },
+    {
+      "file": "days\\day_01\\edition_00340.rpy",
+      "same": true,
+      "windows": 127
+    },
+    {
+      "file": "days\\day_01\\edition_00452.rpy",
+      "same": true,
+      "windows": 56
+    },
+    {
+      "file": "days\\day_01\\edition_00514.rpy",
+      "same": true,
+      "windows": 0
+    },
+    {
+      "file": "days\\day_01\\edition_00515.rpy",
+      "same": true,
+      "windows": 106
+    },
+    {
+      "file": "days\\day_01\\edition_00609.rpy",
+      "same": true,
+      "windows": 69
+    },
+    {
+      "file": "days\\day_01\\edition_00666.rpy",
+      "same": true,
+      "windows": 25
+    },
+    {
+      "file": "days\\day_01\\edition_00694.rpy",
+      "same": true,
+      "windows": 3
+    },
+    {
+      "file": "days\\day_01\\edition_00696.rpy",
+      "same": true,
+      "windows": 141
+    },
+    {
+      "file": "days\\day_01\\edition_00814.rpy",
+      "same": true,
+      "windows": 65
+    },
+    {
+      "file": "days\\day_01\\edition_00871.rpy",
+      "same": true,
+      "windows": 3
+    },
+    {
+      "file": "days\\day_01\\edition_00873.rpy",
+      "same": true,
+      "windows": 117
+    },
+    {
+      "file": "days\\day_01\\edition_00977.rpy",
+      "same": true,
+      "windows": 151
+    },
+    {
+      "file": "days\\day_01\\edition_01126.rpy",
+      "same": true,
+      "windows": 75
+    },
+    {
+      "file": "days\\day_01\\edition_01202.rpy",
+      "same": true,
+      "windows": 2
+    },
+    {
+      "file": "days\\day_01\\edition_01204.rpy",
+      "same": true,
+      "windows": 31
+    },
+    {
+      "file": "days\\day_01\\edition_01235.rpy",
+      "same": true,
+      "windows": 108
+    },
+    {
+      "file": "days\\day_01\\edition_01352.rpy",
+      "same": true,
+      "windows": 150
+    },
+    {
+      "file": "days\\day_01\\edition_01496.rpy",
+      "same": true,
+      "windows": 131
+    },
+    {
+      "file": "days\\day_01\\edition_01619.rpy",
+      "same": true,
+      "windows": 3
+    },
+    {
+      "file": "days\\day_01\\edition_01621.rpy",
+      "same": true,
+      "windows": 22
+    },
+    {
+      "file": "days\\day_01\\edition_01648.rpy",
+      "same": true,
+      "windows": 302
+    },
+    {
+      "file": "days\\day_01\\edition_01919.rpy",
+      "same": true,
+      "windows": 179
+    },
+    {
+      "file": "days\\day_01\\edition_02096.rpy",
+      "same": true,
+      "windows": 3
+    },
+    {
+      "file": "days\\day_01\\edition_02098.rpy",
+      "same": true,
+      "windows": 78
+    },
+    {
+      "file": "days\\day_01\\edition_02178.rpy",
+      "same": true,
+      "windows": 76
+    },
+    {
+      "file": "days\\day_01\\edition_02252.rpy",
+      "same": true,
+      "windows": 49
+    },
+    {
+      "file": "days\\day_01\\edition_02302.rpy",
+      "same": true,
+      "windows": 154
+    },
+    {
+      "file": "days\\day_01\\edition_02454.rpy",
+      "same": true,
+      "windows": 35
+    },
+    {
+      "file": "days\\day_01\\edition_02492.rpy",
+      "same": true,
+      "windows": 3
+    },
+    {
+      "file": "days\\day_01\\edition_02494.rpy",
+      "same": true,
+      "windows": 64
+    },
+    {
+      "file": "days\\day_01\\edition_02552.rpy",
+      "same": true,
+      "windows": 92
+    },
+    {
+      "file": "days\\day_01\\edition_02629.rpy",
+      "same": true,
+      "windows": 48
+    },
+    {
+      "file": "days\\day_01\\edition_02672.rpy",
+      "same": true,
+      "windows": 134
+    },
+    {
+      "file": "days\\day_01\\edition_02785.rpy",
+      "same": true,
+      "windows": 67
+    },
+    {
+      "file": "days\\day_01\\edition_02847.rpy",
+      "same": true,
+      "windows": 114
+    },
+    {
+      "file": "days\\day_01\\edition_02957.rpy",
+      "same": true,
+      "windows": 81
+    },
+    {
+      "file": "days\\day_01\\edition_03033.rpy",
+      "same": true,
+      "windows": 11
+    },
+    {
+      "file": "days\\day_01\\edition_03045.rpy",
+      "same": true,
+      "windows": 3
+    },
+    {
+      "file": "days\\day_01\\edition_03047.rpy",
+      "same": true,
+      "windows": 93
+    },
+    {
+      "file": "days\\day_01\\edition_03133.rpy",
+      "same": true,
+      "windows": 68
+    },
+    {
+      "file": "days\\day_01\\edition_03196.rpy",
+      "same": true,
+      "windows": 111
+    },
+    {
+      "file": "days\\day_01\\edition_03296.rpy",
+      "same": true,
+      "windows": 49
+    },
+    {
+      "file": "days\\day_01\\edition_03342.rpy",
+      "same": true,
+      "windows": 84
+    },
+    {
+      "file": "days\\day_01\\edition_03416.rpy",
+      "same": true,
+      "windows": 57
+    },
+    {
+      "file": "days\\day_02\\edition_00032.rpy",
+      "same": true,
+      "windows": 0
+    },
+    {
+      "file": "days\\day_02\\edition_00033.rpy",
+      "same": true,
+      "windows": 135
+    },
+    {
+      "file": "days\\day_02\\edition_00155.rpy",
+      "same": true,
+      "windows": 181
+    },
+    {
+      "file": "days\\day_02\\edition_00310.rpy",
+      "same": true,
+      "windows": 230
+    },
+    {
+      "file": "days\\day_02\\edition_00505.rpy",
+      "same": true,
+      "windows": 227
+    },
+    {
+      "file": "days\\day_02\\edition_00686.rpy",
+      "same": true,
+      "windows": 144
+    },
+    {
+      "file": "days\\day_02\\edition_00819.rpy",
+      "same": true,
+      "windows": 0
+    },
+    {
+      "file": "days\\day_02\\edition_00820.rpy",
+      "same": true,
+      "windows": 328
+    },
+    {
+      "file": "days\\day_02\\edition_01087.rpy",
+      "same": true,
+      "windows": 37
+    },
+    {
+      "file": "days\\day_02\\edition_01126.rpy",
+      "same": true,
+      "windows": 0
+    },
+    {
+      "file": "days\\day_02\\edition_01127.rpy",
+      "same": true,
+      "windows": 229
+    },
+    {
+      "file": "days\\day_02\\edition_01320.rpy",
+      "same": true,
+      "windows": 311
+    },
+    {
+      "file": "days\\day_02\\edition_01574.rpy",
+      "same": true,
+      "windows": 256
+    },
+    {
+      "file": "days\\day_02\\edition_01798.rpy",
+      "same": true,
+      "windows": 250
+    },
+    {
+      "file": "days\\day_02\\edition_02012.rpy",
+      "same": true,
+      "windows": 227
+    },
+    {
+      "file": "days\\day_02\\edition_02209.rpy",
+      "same": true,
+      "windows": 262
+    },
+    {
+      "file": "days\\day_02\\edition_02430.rpy",
+      "same": true,
+      "windows": 240
+    },
+    {
+      "file": "days\\day_02\\edition_02630.rpy",
+      "same": true,
+      "windows": 267
+    },
+    {
+      "file": "days\\day_02\\edition_02858.rpy",
+      "same": true,
+      "windows": 0
+    },
+    {
+      "file": "days\\day_02\\edition_02859.rpy",
+      "same": true,
+      "windows": 369
+    },
+    {
+      "file": "days\\day_02\\edition_03169.rpy",
+      "same": true,
+      "windows": 364
+    },
+    {
+      "file": "days\\day_02\\edition_03492.rpy",
+      "same": true,
+      "windows": 211
+    },
+    {
+      "file": "days\\day_02\\edition_03688.rpy",
+      "same": true,
+      "windows": 0
+    },
+    {
+      "file": "days\\day_02\\edition_03689.rpy",
+      "same": true,
+      "windows": 203
+    },
+    {
+      "file": "days\\day_02\\edition_03866.rpy",
+      "same": true,
+      "windows": 179
+    },
+    {
+      "file": "days\\day_02\\edition_04017.rpy",
+      "same": true,
+      "windows": 179
+    },
+    {
+      "file": "days\\day_03\\edition_00062.rpy",
+      "same": true,
+      "windows": 0
+    },
+    {
+      "file": "days\\day_03\\edition_00063.rpy",
+      "same": true,
+      "windows": 111
+    },
+    {
+      "file": "days\\day_03\\edition_00162.rpy",
+      "same": true,
+      "windows": 123
+    },
+    {
+      "file": "days\\day_03\\edition_00279.rpy",
+      "same": true,
+      "windows": 191
+    },
+    {
+      "file": "days\\day_03\\edition_00459.rpy",
+      "same": true,
+      "windows": 217
+    },
+    {
+      "file": "days\\day_03\\edition_00621.rpy",
+      "same": true,
+      "windows": 0
+    },
+    {
+      "file": "days\\day_03\\edition_00622.rpy",
+      "same": true,
+      "windows": 229
+    },
+    {
+      "file": "days\\day_03\\edition_00821.rpy",
+      "same": true,
+      "windows": 0
+    },
+    {
+      "file": "days\\day_03\\edition_00822.rpy",
+      "same": true,
+      "windows": 124
+    },
+    {
+      "file": "days\\day_03\\edition_00945.rpy",
+      "same": true,
+      "windows": 75
+    },
+    {
+      "file": "days\\day_03\\edition_01012.rpy",
+      "same": true,
+      "windows": 70
+    },
+    {
+      "file": "days\\day_03\\edition_01075.rpy",
+      "same": true,
+      "windows": 55
+    },
+    {
+      "file": "days\\day_03\\edition_01124.rpy",
+      "same": true,
+      "windows": 135
+    },
+    {
+      "file": "days\\day_03\\edition_01239.rpy",
+      "same": true,
+      "windows": 103
+    },
+    {
+      "file": "days\\day_03\\edition_01329.rpy",
+      "same": true,
+      "windows": 109
+    },
+    {
+      "file": "days\\day_03\\edition_01432.rpy",
+      "same": true,
+      "windows": 38
+    },
+    {
+      "file": "days\\day_03\\edition_01470.rpy",
+      "same": true,
+      "windows": 85
+    },
+    {
+      "file": "days\\day_03\\edition_01548.rpy",
+      "same": true,
+      "windows": 62
+    },
+    {
+      "file": "days\\day_03\\edition_01605.rpy",
+      "same": true,
+      "windows": 279
+    },
+    {
+      "file": "days\\day_03\\edition_01834.rpy",
+      "same": true,
+      "windows": 75
+    },
+    {
+      "file": "days\\day_03\\edition_01902.rpy",
+      "same": true,
+      "windows": 69
+    },
+    {
+      "file": "days\\day_03\\edition_01959.rpy",
+      "same": true,
+      "windows": 145
+    },
+    {
+      "file": "days\\day_03\\edition_02083.rpy",
+      "same": true,
+      "windows": 80
+    },
+    {
+      "file": "days\\day_03\\edition_02152.rpy",
+      "same": true,
+      "windows": 58
+    },
+    {
+      "file": "days\\day_03\\edition_02199.rpy",
+      "same": true,
+      "windows": 58
+    },
+    {
+      "file": "days\\day_03\\edition_02250.rpy",
+      "same": true,
+      "windows": 171
+    },
+    {
+      "file": "days\\day_03\\edition_02405.rpy",
+      "same": true,
+      "windows": 44
+    },
+    {
+      "file": "days\\day_03\\edition_02446.rpy",
+      "same": true,
+      "windows": 35
+    },
+    {
+      "file": "days\\day_03\\edition_02481.rpy",
+      "same": true,
+      "windows": 161
+    },
+    {
+      "file": "days\\day_03\\edition_02628.rpy",
+      "same": true,
+      "windows": 68
+    },
+    {
+      "file": "days\\day_03\\edition_02694.rpy",
+      "same": true,
+      "windows": 29
+    },
+    {
+      "file": "days\\day_03\\edition_02723.rpy",
+      "same": true,
+      "windows": 41
+    },
+    {
+      "file": "days\\day_03\\edition_02763.rpy",
+      "same": true,
+      "windows": 55
+    },
+    {
+      "file": "days\\day_03\\edition_02814.rpy",
+      "same": true,
+      "windows": 55
+    },
+    {
+      "file": "days\\day_03\\edition_02867.rpy",
+      "same": true,
+      "windows": 160
+    },
+    {
+      "file": "days\\day_03\\edition_03007.rpy",
+      "same": true,
+      "windows": 0
+    },
+    {
+      "file": "days\\day_03\\edition_03008.rpy",
+      "same": true,
+      "windows": 171
+    },
+    {
+      "file": "days\\day_03\\edition_03176.rpy",
+      "same": true,
+      "windows": 142
+    },
+    {
+      "file": "days\\day_03\\edition_03314.rpy",
+      "same": true,
+      "windows": 145
+    },
+    {
+      "file": "days\\day_03\\edition_03460.rpy",
+      "same": true,
+      "windows": 0
+    },
+    {
+      "file": "days\\day_03\\edition_03461.rpy",
+      "same": true,
+      "windows": 174
+    },
+    {
+      "file": "days\\day_03\\edition_03649.rpy",
+      "same": true,
+      "windows": 85
+    },
+    {
+      "file": "days\\day_03\\edition_03731.rpy",
+      "same": true,
+      "windows": 101
+    },
+    {
+      "file": "days\\day_03\\edition_03825.rpy",
+      "same": true,
+      "windows": 104
+    },
+    {
+      "file": "days\\day_03\\edition_03925.rpy",
+      "same": true,
+      "windows": 116
+    },
+    {
+      "file": "days\\day_03\\edition_04032.rpy",
+      "same": true,
+      "windows": 100
+    },
+    {
+      "file": "days\\day_03\\edition_04123.rpy",
+      "same": true,
+      "windows": 100
+    },
+    {
+      "file": "days\\day_03\\edition_04214.rpy",
+      "same": true,
+      "windows": 99
+    },
+    {
+      "file": "days\\day_03\\edition_04312.rpy",
+      "same": true,
+      "windows": 99
+    },
+    {
+      "file": "days\\day_03\\edition_04406.rpy",
+      "same": true,
+      "windows": 0
+    },
+    {
+      "file": "days\\day_03\\edition_04407.rpy",
+      "same": true,
+      "windows": 295
+    },
+    {
+      "file": "days\\day_03\\edition_04678.rpy",
+      "same": true,
+      "windows": 0
+    },
+    {
+      "file": "days\\day_03\\edition_04682.rpy",
+      "same": true,
+      "windows": 23
+    },
+    {
+      "file": "days\\day_03\\edition_04704.rpy",
+      "same": true,
+      "windows": 14
+    },
+    {
+      "file": "days\\day_03\\edition_04716.rpy",
+      "same": true,
+      "windows": 139
+    },
+    {
+      "file": "days\\day_03\\edition_04863.rpy",
+      "same": true,
+      "windows": 369
+    },
+    {
+      "file": "days\\day_03\\edition_05185.rpy",
+      "same": true,
+      "windows": 0
+    },
+    {
+      "file": "days\\day_03\\edition_05186.rpy",
+      "same": true,
+      "windows": 69
+    },
+    {
+      "file": "days\\day_03\\edition_05256.rpy",
+      "same": true,
+      "windows": 55
+    },
+    {
+      "file": "days\\day_03\\edition_05310.rpy",
+      "same": true,
+      "windows": 60
+    },
+    {
+      "file": "days\\day_03\\edition_05371.rpy",
+      "same": true,
+      "windows": 74
+    },
+    {
+      "file": "days\\day_03\\edition_05438.rpy",
+      "same": true,
+      "windows": 73
+    },
+    {
+      "file": "days\\day_03\\edition_05508.rpy",
+      "same": true,
+      "windows": 57
+    },
+    {
+      "file": "days\\day_03\\edition_05564.rpy",
+      "same": true,
+      "windows": 68
+    },
+    {
+      "file": "days\\day_03\\edition_05630.rpy",
+      "same": true,
+      "windows": 66
+    },
+    {
+      "file": "days\\day_03\\edition_05692.rpy",
+      "same": true,
+      "windows": 0
+    },
+    {
+      "file": "days\\day_03\\edition_05693.rpy",
+      "same": true,
+      "windows": 99
+    },
+    {
+      "file": "days\\prologue\\edition_00018.rpy",
+      "same": true,
+      "windows": 173
+    },
+    {
+      "file": "days\\prologue\\edition_00145.rpy",
+      "same": true,
+      "windows": 42
+    },
+    {
+      "file": "days\\prologue\\edition_00179.rpy",
+      "same": true,
+      "windows": 115
+    }
+  ]
+}

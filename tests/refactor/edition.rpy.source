@@ -1,0 +1,58 @@
+# -*- coding: utf-8 -*-
+init 100050 python:
+    edition_day2=set("ns_ed_2_%05d" % i for i in (1127,1320,1574,1798,2012,2209,2430,2630))
+    edition_day3=set("ns_ed_3_%05d" % i for i in (3649,3731,3825,3925,4032,4123,4214,4312))
+    class EditionQa(object):
+        run=0
+        choices=0
+        visited=set()
+        day2=set()
+        day3=set()
+    def edition_menu(items,*args,**kwargs):
+        options=[(caption,value) for caption,condition,value in items if value is not None and renpy.python.py_eval(condition)]
+        n=(EditionQa.run % 8) if len(options)==8 else (EditionQa.run // 8) % len(options)
+        EditionQa.choices+=1
+        return options[n][1]
+    def edition_label(name,abnormal):
+        EditionQa.visited.add(name)
+        if name in edition_day2:EditionQa.day2.add(name)
+        if name in edition_day3:EditionQa.day3.add(name)
+
+label ns_refactor_edition:
+    $ main_menu=False
+    $ config.predict_statements=0
+    $ edition_original_say=renpy.exports.say
+    $ edition_original_menu=renpy.exports.menu
+    $ edition_original_with=renpy.with_statement
+    $ edition_original_callback=config.label_callback
+    $ renpy.exports.say=lambda *args,**kwargs:None
+    $ renpy.exports.menu=edition_menu
+    $ renpy.exports.with_statement=lambda *args,**kwargs:None
+    $ renpy.with_statement=renpy.exports.with_statement
+    $ config.label_callback=edition_label
+    $ config.label_overrides['ns_day_intro']='ns_launch_fast_day'
+    $ config.label_overrides['ns_rc4_continued']='edition_route_end'
+    jump ns_v611_start
+
+label edition_route_end:
+    python:
+        rf_check(len(EditionQa.day2)==1,('one afternoon route',EditionQa.day2))
+        rf_check(len(EditionQa.day3)==1,('one rescue route',EditionQa.day3))
+        rf_check(ns_edition_route==EditionQa.run%8,('persistent route',ns_edition_route,EditionQa.run))
+        rf_check('ns_ed_3_05693' in EditionQa.visited,'third night reached')
+        EditionQa.run+=1
+        EditionQa.day2,EditionQa.day3=set(),set()
+    if EditionQa.run<24:
+        jump ns_v611_start
+    python:
+        renpy.exports.say=edition_original_say
+        renpy.exports.menu=edition_original_menu
+        renpy.exports.with_statement=edition_original_with
+        renpy.with_statement=edition_original_with
+        config.label_callback=edition_original_callback
+        config.label_overrides.pop('ns_day_intro',None)
+        config.label_overrides.pop('ns_rc4_continued',None)
+        ns_day_silence()
+        rf_report('edition',dict(ok=True,routes=EditionQa.run,choices=EditionQa.choices,visited_labels=len(EditionQa.visited),one_rescue_per_route=True,third_night=True))
+        nier_leave_interface()
+        renpy.quit()

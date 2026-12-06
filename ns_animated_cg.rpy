@@ -378,11 +378,16 @@ init 36 python:
     ]
 
 screen ns_cg_preview(number, size):
-    # This scope owns one current preview. Changing page drops the old instance.
     default displayed_cg = None
-    if displayed_cg is None or getattr(displayed_cg, "number", None) != number:
-        $ displayed_cg = NsAnimatedCg(number)
-    add displayed_cg:
-        id "cg_preview_image"
-        xysize size
-        fit "contain"
+    if isinstance(number, (int, long)):
+        if displayed_cg is None or getattr(displayed_cg, "number", None) != number:
+            $ displayed_cg = NsAnimatedCg(number)
+        add displayed_cg:
+            id "cg_preview_image"
+            xysize size
+            fit "contain"
+    else:
+        add number:
+            id "cg_preview_image"
+            xysize size
+            fit "contain"

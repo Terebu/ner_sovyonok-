@@ -47,11 +47,11 @@ init 50 python:
     def ns_gallery_play_track(track):
         renpy.music.play(ns611_ost_path + track + ".ogg", channel="music",
                          loop=True, fadeout=.35, fadein=.35,
-                         relative_volume=.60, if_changed=True)
+                         relative_volume=ns_v611_music_gains.get(track, .60), if_changed=True)
 
     def ns_gallery_resume_menu():
         renpy.music.play(nier_menu_music, channel="music", loop=True,
-                         fadeout=.35, fadein=.45, relative_volume=.60, if_changed=True)
+                         fadeout=.35, fadein=.45, relative_volume=ns_edition_menu_gain, if_changed=True)
 
 
     ns_reset_day1 = ns_reset_story

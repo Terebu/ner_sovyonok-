@@ -1,0 +1,69 @@
+[
+  {
+    "path": "sound/sfx/fall_metal_door.ogg",
+    "input_lufs": -10.73,
+    "gain": 0.1723852091026961,
+    "effective_lufs": -26.0
+  },
+  {
+    "path": "sound/sfx/click_3.ogg",
+    "input_lufs": -25.26,
+    "gain": 0.25,
+    "effective_lufs": -37.30119982655925
+  },
+  {
+    "path": "sound/sfx/concert_applause.ogg",
+    "input_lufs": -17.78,
+    "gain": 0.25,
+    "effective_lufs": -29.82119982655925
+  },
+  {
+    "path": "sound/sfx/open_door_1.ogg",
+    "input_lufs": -22.0,
+    "gain": 0.25,
+    "effective_lufs": -34.04119982655925
+  },
+  {
+    "path": "sound/sfx/click_2.ogg",
+    "input_lufs": -25.0,
+    "gain": 0.25,
+    "effective_lufs": -37.04119982655925
+  },
+  {
+    "path": "sound/sfx/far_steps.ogg",
+    "input_lufs": -48.57,
+    "gain": 0.25,
+    "effective_lufs": -60.61119982655925
+  },
+  {
+    "path": "audio\\ui\\click.ogg",
+    "input_lufs": -15.59,
+    "gain_db": -13.41,
+    "effective_lufs": -29.0
+  },
+  {
+    "path": "audio\\ui\\confirm.ogg",
+    "input_lufs": -21.060000000000002,
+    "gain_db": -7.939999999999998,
+    "effective_lufs": -29.0
+  },
+  {
+    "path": "audio\\ui\\hover.ogg",
+    "input_lufs": -22.189999999999998,
+    "gain_db": -6.810000000000002,
+    "effective_lufs": -29.0
+  },
+  {
+    "path": "audio\\ui\\start.ogg",
+    "input_lufs": -20.41,
+    "gain_db": -8.59,
+    "effective_lufs": -29.0
+  },
+  {
+    "path": "mm_filess/Cold_Porcelain.mp3",
+    "input_lufs": -11.53,
+    "gain": 0.23795783009563967,
+    "effective_lufs": -24.0,
+    "file_unchanged": true
+  }
+]

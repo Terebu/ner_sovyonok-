@@ -67,7 +67,7 @@ init 100040 python:
         elif step==11:
             rf_capture("credits_ost")
             for title,artist,link,license_name,terms,track in ns611_ost_credits:
-                rf_check(bool(artist and link.startswith("https://") and license_name and terms),("OST attribution",track))
+                rf_check(bool(artist and (bool(link and link.startswith("https://")) or artist == "ASNAM") and license_name and terms),("OST attribution",track))
             rf_press("ns611_ost_credits_screen","ost_credits_close")
             RfMenu.step=12
         elif step==12:

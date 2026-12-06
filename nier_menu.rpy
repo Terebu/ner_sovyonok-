@@ -168,7 +168,7 @@ label nier_sovyonok_menu:
         call ns_studio_intro
     $ renpy.music.set_volume(0.0, channel="nier_menu_video")
     $ ns_set_volume("music", 1.0, delay=0)
-    play music nier_menu_music fadein 1.5 volume 0.6
+    play music nier_menu_music fadein 1.5 volume ns_edition_menu_gain
     call screen nier_sovyonok_main_menu
     stop music fadeout 1.0
     $ renpy.music.stop(channel="nier_menu_video")

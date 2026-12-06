@@ -4,7 +4,7 @@ import argparse,json,os,shutil,subprocess,sys,tempfile,time,uuid
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument('--case',required=True,choices=('audio','audio-state','staging','cg','cleanup','platform','routes','menu'))
+    parser.add_argument('--case',required=True,choices=('audio','audio-state','staging','cg','cleanup','platform','routes','menu','edition','edition-visual'))
     parser.add_argument('--output',type=Path)
     args=parser.parse_args()
     root=Path(__file__).resolve().parent.parent
@@ -20,6 +20,8 @@ def main():
       'cleanup':('refactor/cleanup.rpy.source','ns_refactor_cleanup','rc4_result'),
       'platform':('refactor/platform.rpy.source','ns_refactor_platform','platform'),
       'routes':(None,'ns_rc4_qa','rc4_result'),
+      'edition-visual':('refactor/edition_visual.rpy.source','ns_refactor_edition_visual','edition_visual'),
+      'edition':('refactor/edition.rpy.source','ns_refactor_edition','edition'),
       'menu':('refactor/menu.rpy.source','ns_refactor_menu','menu')}
     source,label,report=cases[args.case]
     pairs=[('refactor/common.rpy.source','ns_refactor_common_temp.rpy'),('refactor/routes.rpy.source','ns_refactor_routes_temp.rpy')]

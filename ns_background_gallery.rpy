@@ -59,7 +59,7 @@ screen ns_background_gallery():
     default sprite_emotion = 0
     default sprite_calm = False
     default sprite_close = False
-    $ menu_audio = Function(renpy.music.play, nier_menu_music, channel="music", loop=True, fadeout=.35, fadein=.45, relative_volume=.60, if_changed=True)
+    $ menu_audio = Function(renpy.music.play, nier_menu_music, channel="music", loop=True, fadeout=.35, fadein=.45, relative_volume=ns_edition_menu_gain, if_changed=True)
     $ end_preview = [menu_audio, SetScreenVariable("music_preview", None)] if music_preview else []
     $ entries = ns_cg_gallery_items if category == "scenes" else ns_background_gallery_items["static"]
     $ current = entries[picture]
@@ -158,12 +158,12 @@ screen ns_background_gallery():
                                 text_xalign 0.0
                                 xsize 640
                                 selected music_preview == track_id
-                                action [Function(renpy.music.play, ns611_ost_path + track_id + ".ogg", channel="music", loop=True, fadeout=.35, fadein=.35, relative_volume=.60, if_changed=True), SetScreenVariable("music_preview", track_id)]
-                            textbutton "Источник ↗":
+                                action [Function(renpy.music.play, ns611_ost_path + track_id + ".ogg", channel="music", loop=True, fadeout=.35, fadein=.35, relative_volume=ns_v611_music_gains.get(track_id, .60), if_changed=True), SetScreenVariable("music_preview", track_id)]
+                            textbutton ("Источник ↗" if source else "Материал автора"):
                                 id ("gallery_source_" + track_id)
                                 style "nier_ui_button"
                                 text_style "nier_ui_button_text"
-                                action OpenURL(source)
+                                action (OpenURL(source) if source else NullAction())
             textbutton "Вернуть музыку меню":
                 id "gallery_music_stop"
                 xpos .045

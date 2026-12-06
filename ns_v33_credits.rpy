@@ -57,7 +57,7 @@ screen ns_v33_credits_screen():
                 if source:
                     textbutton "Источник ↗":
                         id ("credits_source_%d" % index)
-                        action OpenURL(source)
+                        action (OpenURL(source) if source else NullAction())
                         style "nier_ui_button"
                         text_style "nier_ui_button_text"
                         text_size 20
@@ -122,11 +122,11 @@ screen ns611_ost_credits_screen():
                     textbutton "Источник ↗":
                         style "nier_ui_button"
                         text_style "nier_ui_button_text"
-                        action OpenURL(link)
+                        action (OpenURL(link) if link else NullAction())
                     textbutton (license_name + " ↗"):
                         style "nier_ui_button"
                         text_style "nier_ui_button_text"
-                        action OpenURL(terms)
+                        action (OpenURL(terms) if terms and terms.startswith("http") else NullAction())
     hbox:
         xpos 0.075
         yalign 0.93

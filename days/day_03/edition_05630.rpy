@@ -1,0 +1,122 @@
+# -*- coding: utf-8 -*-
+label ns_ed_3_05630:
+    pass
+    $ save_name = "D3-07H — Не просить доказательств"
+    $ ns_d1_scene_name = "D3-07H — Не просить доказательств"
+    $ ns_v611_scene = "D3-07H"
+    hide ns_ed_frame
+    hide ns_d1_twob
+    hide ns_d1_nines
+    hide ns_d1_sixo
+    hide ns_d1_twentyone
+    hide ns_d1_white
+    hide ns_d1_a2
+    hide ns_d1_devola
+    hide ns_d1_popola
+    with Dissolve(.45)
+    hide ns_ed_frame
+    $ ns_background('ext_house_of_mt_night', transition=Dissolve(.75))
+    window auto
+    $ ns_play_ambience('ambience_camp_center_night')
+    "За спиной послышались шаги."
+    "Я обернулся и увидел Пополу, выходившую из домика Белой."
+    show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.5) with Dissolve(.55)
+    $ ns_reveal_name('popola')
+    ns_popola "Ну что, домой собираетесь?"
+    ns_semyon "Да."
+    ns_semyon "А ты?"
+    $ ns_reveal_name('popola')
+    ns_popola "Мне ещё в медпункт нужно зайти."
+    ns_popola "Оставила там сумку после волейбола."
+    "Я посмотрел на Девятку, ожидавшего меня возле двери."
+    ns_semyon "Может, проводим?"
+    show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.28) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72) with Dissolve(.55)
+    $ ns_reveal_name('nines')
+    ns_nines "Давай."
+    "Попола улыбнулась и первой спустилась с крыльца."
+    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.28) with Dissolve(.35)
+    "Мы последовали за ней."
+    hide ns_ed_frame
+    $ ns_background('ext_path_night', transition=Dissolve(.75))
+    window auto
+    $ ns_play_ambience('ambience_camp_center_night')
+    "До медпункта добрались без особых разговоров."
+    "Я несколько раз ловил себя на том, что присматриваюсь к движениям Пополы."
+    "После разговора с Белой даже самые обыкновенные вещи невольно привлекали моё внимание."
+    "И это начинало раздражать меня самого."
+    hide ns_ed_frame
+    $ ns_background('ext_aidpost_night', transition=Dissolve(.75))
+    window auto
+    $ ns_play_ambience('ambience_camp_center_night')
+    "Поднимаясь на крыльцо, Попола взялась за перила и осторожно перенесла вес на здоровую ногу."
+    "На колене по-прежнему оставался пластырь."
+    "Девушка заметила мой взгляд и остановилась на верхней ступеньке."
+    show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.5) with Dissolve(.55)
+    $ ns_reveal_name('popola')
+    ns_popola "Что такое?"
+    "Я уже собирался спросить, действительно ли она чувствует боль так же, как я."
+    "Может быть, даже попросить её каким-нибудь образом это доказать."
+    "Однако вовремя осёкся."
+    "И что она должна сделать?"
+    "Снять пластырь?"
+    "Удариться коленом, чтобы удовлетворить моё любопытство?"
+    ns_semyon "Ты сама-то как себя чувствуешь?"
+    "Попола, кажется, не ожидала такого вопроса."
+    "Она отпустила перила и посмотрела на колено."
+    $ ns_reveal_name('popola')
+    ns_popola "Саднит, когда сильно сгибаю ногу."
+    ns_popola "А в остальном…"
+    "Девушка присела на скамейку возле двери."
+    $ ns_reveal_name('popola')
+    ns_popola "Устала, если честно."
+    "Я поднялся на крыльцо."
+    ns_semyon "После сегодняшнего дня неудивительно."
+    $ ns_reveal_name('popola')
+    ns_popola "Да уж."
+    ns_popola "Хотя волейбол мне всё равно понравился."
+    "Она улыбнулась и осторожно выпрямила ногу."
+    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5) with Dissolve(.35)
+    ns_semyon "Завтра тоже собираешься играть?"
+    "Попола задумалась."
+    $ ns_reveal_name('popola')
+    ns_popola "Посмотрю, как буду себя чувствовать."
+    ns_popola "Сегодня уже достаточно."
+    ns_semyon "Ну, счёт никто не отнимет."
+    $ ns_reveal_name('popola')
+    ns_popola "Вот именно!"
+    "Она негромко рассмеялась."
+    show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5) with Dissolve(.35)
+    "Я поправил край повязки и опустил руку."
+    "Расспрашивать Пополу о том, как именно она чувствует боль, сейчас не хотелось."
+    ns_semyon "Спасибо тебе за сегодняшний день."
+    "Попола подняла голову."
+    $ ns_reveal_name('popola')
+    ns_popola "И тебе, Семён."
+    "Она посидела ещё несколько секунд, после чего поднялась и достала ключ от медпункта."
+    $ ns_reveal_name('popola')
+    ns_popola "Ладно."
+    ns_popola "Заберу сумку и тоже пойду отдыхать."
+    ns_semyon "Тогда спокойной ночи."
+    $ ns_reveal_name('popola')
+    ns_popola "Спокойной ночи."
+    ns_popola "И береги руку."
+    "Я приподнял перевязанное запястье."
+    ns_semyon "Постараюсь."
+    "Попола открыла дверь и вошла в медпункт."
+    "Я спустился с крыльца к Девятке, который всё это время ожидал меня возле дорожки."
+    show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.28) with Dissolve(.55)
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72) with Dissolve(.55)
+    $ ns_reveal_name('nines')
+    ns_nines "Теперь домой?"
+    ns_semyon "Да."
+    ns_semyon "Пора отдыхать."
+    hide ns_ed_frame
+    $ ns_background('ext_path_night', transition=Dissolve(.75))
+    window auto
+    $ ns_play_ambience('ambience_camp_center_night')
+    "Мы вернулись на освещённую аллею и направились к своему домику."
+    "На сегодня разговоров хватит."
+    "Оставалось добраться до кровати."
+    jump ns_ed_3_05693
+    jump ns_ed_3_05692

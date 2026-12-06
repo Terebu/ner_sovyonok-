@@ -1,0 +1,62 @@
+# -*- coding: utf-8 -*-
+label ns_ed_3_02694:
+    pass
+    $ save_name = "D3-03G-2 — До вечернего выступления"
+    $ ns_d1_scene_name = "D3-03G-2 — До вечернего выступления"
+    $ ns_v611_scene = "D3-03G-2"
+    hide ns_ed_frame
+    hide ns_d1_twob
+    hide ns_d1_nines
+    hide ns_d1_sixo
+    hide ns_d1_twentyone
+    hide ns_d1_white
+    hide ns_d1_a2
+    hide ns_d1_devola
+    hide ns_d1_popola
+    with Dissolve(.45)
+    $ ns_edition_flags['day3_devola_listen'] = 1
+    "Я поднялся со скамейки и потянулся."
+    ns_semyon "Ну, тогда не буду мешать."
+    ns_semyon "Удачной репетиции."
+    show expression 'ns_ed_devola pioneer_idle_neutral' as ns_d1_devola at ns_middle(0.5) with Dissolve(.55)
+    $ ns_reveal_name('devola')
+    ns_devola "Уже уходишь?"
+    ns_semyon "Да."
+    ns_semyon "Думаю, ещё по лагерю прогуляться."
+    ns_semyon "А вечером послушаю, что у тебя получилось."
+    show ns_ed_cg ed3_d3cg_08_devola_rehearsal as ns_ed_frame zorder 100 with Dissolve(.65)
+    "Она улыбнулась."
+    $ ns_reveal_name('devola')
+    ns_devola "Хорошо."
+    ns_devola "Спасибо, что помог с тем местом, где Попола обычно вступает."
+    ns_semyon "Не за что."
+    ns_semyon "Правда, музыкальный критик из меня весьма своеобразный."
+    "Девола посмотрела на подчёркнутое слово в тексте."
+    $ ns_reveal_name('devola')
+    ns_devola "Это я уже заметила."
+    "Я рассмеялся."
+    show expression 'ns_ed_devola pioneer_idle_cheerful' as ns_d1_devola at ns_middle(0.5) with Dissolve(.35)
+    hide ns_ed_frame with Dissolve(.65)
+    "Девушка переложила лист с карандашом на раскрытый гитарный чехол, расположив их так, чтобы текст оставался перед глазами."
+    "Саму гитару она оставила на коленях."
+    $ ns_reveal_name('devola')
+    ns_devola "Ладно."
+    ns_devola "Ещё пару раз сыграю и уберу всё в медпункт до вечера."
+    ns_semyon "Тогда увидимся на эстраде."
+    $ ns_reveal_name('devola')
+    ns_devola "Увидимся!"
+    "Я спустился с крыльца."
+    "За спиной снова послышались гитарные аккорды."
+    "Обернувшись, увидел, что Девола уже вернулась к началу песни."
+    "Она внимательно смотрела на текст, время от времени переводя взгляд на гриф гитары."
+    "Не став больше её отвлекать, я направился по дорожке."
+    hide ns_ed_frame
+    $ ns_background('ext_path_day', transition=Dissolve(.75))
+    window auto
+    $ ns_play_ambience('ambience_camp_center_day')
+    stop music fadeout 2
+    "До вечернего мероприятия ещё оставалось время."
+    "Интересно будет услышать, как прозвучит эта песня перед зрителями."
+    "И особенно интересно, сумеет ли она спеть ту самую строчку с серьёзным лицом."
+    jump ns_ed_3_03008
+    jump ns_ed_3_02723
