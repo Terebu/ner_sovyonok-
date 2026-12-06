@@ -42,7 +42,7 @@ label ns_ed_3_05630:
     $ renpy.with_statement(Dissolve(.35), always=True)
     "Мы последовали за ней."
     hide ns_ed_frame
-    $ ns_background('ext_path_night', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg02_camp_alley_night', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_night')
     "До медпункта добрались без особых разговоров."
@@ -121,7 +121,7 @@ label ns_ed_3_05630:
     ns_semyon "Да."
     ns_semyon "Пора отдыхать."
     hide ns_ed_frame
-    $ ns_background('ext_path_night', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg02_camp_alley_night', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_night')
     "Мы вернулись на освещённую аллею и направились к своему домику."

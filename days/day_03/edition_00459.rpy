@@ -15,7 +15,7 @@ label ns_ed_3_00459:
     hide ns_d1_popola
     $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
-    $ ns_background('ext_playground_day', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg01_forest_bypass_clear', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Белая подошла к началу тропинки и посмотрела на деревья по обеим сторонам."
@@ -337,7 +337,7 @@ label ns_ed_3_00459:
     "Всего один стул."
     "Главное — не начинать составлять списки."
     hide ns_ed_frame
-    $ ns_background('ext_stage_normal_day', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg03_stage_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Добравшись до площадки, я увидел, как девушка ставит принесённый стул возле боковой части сцены."

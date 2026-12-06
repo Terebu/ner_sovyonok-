@@ -68,7 +68,7 @@ label ns_ed_3_01239:
     "Теперь обе конструкции стояли устойчиво, не мешая зрителям проходить между рядами."
     "Наконец можно было садиться."
     hide ns_ed_frame
-    $ ns_background('ext_stage_normal_day', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg03_stage_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Когда я добрался до свободного места, 9S уже перелистывал страницу."

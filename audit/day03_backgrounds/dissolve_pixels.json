@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "frames": [
+    {
+      "file": "lamp_blend_00.bmp",
+      "alpha": 0.026828913563326236,
+      "mean_error": 0.2567407460203361
+    },
+    {
+      "file": "lamp_blend_01.bmp",
+      "alpha": 0.2280555813180596,
+      "mean_error": 0.2759186801876205
+    },
+    {
+      "file": "lamp_blend_02.bmp",
+      "alpha": 0.3618293481121792,
+      "mean_error": 0.27968258474078006
+    },
+    {
+      "file": "lamp_blend_03.bmp",
+      "alpha": 0.5619091914906935,
+      "mean_error": 0.28103918096058067
+    },
+    {
+      "file": "lamp_blend_04.bmp",
+      "alpha": 0.7173615683403001,
+      "mean_error": 0.2785753924674933
+    },
+    {
+      "file": "lamp_blend_05.bmp",
+      "alpha": 0.850940959620023,
+      "mean_error": 0.2766803108234526
+    }
+  ]
+}

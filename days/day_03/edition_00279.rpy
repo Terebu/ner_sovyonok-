@@ -20,8 +20,6 @@ label ns_ed_3_00279:
     $ ns_play_ambience('ambience_camp_center_day')
     "Спустившись с крыльца столовой, мы направились к домику командующей."
     "После завтрака идти куда-либо хотелось гораздо меньше, чем до него, однако откладывать вчерашнюю договорённость я не собирался."
-    show ns_ed_cg ed3_d3cg_01_morning_gray_edge as ns_ed_frame zorder 100
-    $ renpy.with_statement(Dissolve(.65), always=True)
     "К тому же самому было интересно ещё раз посмотреть на место, где нашёл пластинку."
     "Вчера я даже не подумал осмотреть землю вокруг корня."
     hide ns_ed_frame
@@ -99,7 +97,7 @@ label ns_ed_3_00279:
     ns_white "Показывай дальше."
     "Я обогнул выступавший край ограды и первым вышел на тропу."
     hide ns_ed_frame
-    $ ns_background('ext_playground_day', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg01_forest_clear', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Утром здесь было значительно приятнее, чем вчера перед обедом."
@@ -184,6 +182,9 @@ label ns_ed_3_00279:
     "Я остановился возле края тропы."
     "Ничего особенно примечательного здесь не было."
     "По крайней мере, пока я не посмотрел чуть правее."
+    show ns_d1_bg v611_ext_ns_d3_bg01_forest_gray_edge
+    show ns_ed_cg ed3_d3cg_01_morning_gray_edge as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "Среди травы виднелась узкая серая полоска."
     "Поначалу я принял её за край бетонной дорожки."
     "Однако она выглядела слишком ровной для куска бетона, лежащего посреди леса."
@@ -203,9 +204,14 @@ label ns_ed_3_00279:
     "Отсюда можно было различить лишь узкий участок сухой серой поверхности."
     "Ни начала, ни конца этого покрытия видно не было."
     "Я попытался посмотреть на него под другим углом и отступил на шаг."
+    hide ns_ed_frame
+    show ns_d1_bg v611_ext_ns_d3_bg01_forest_clear
+    $ renpy.with_statement(Dissolve(.75), always=True)
     "Серая полоска исчезла из виду."
     ns_semyon "Странно."
     "Я вернулся на прежнее место."
+    show ns_d1_bg v611_ext_ns_d3_bg01_forest_gray_edge
+    $ renpy.with_statement(Dissolve(.75), always=True)
     "Кромка снова стала видна."
     "9S заметил мои перемещения."
     $ ns_reveal_name('nines')
@@ -262,7 +268,7 @@ label ns_ed_3_00279:
     "Да и тот звук вполне мог оказаться обыкновенным треском ветки."
     "Когда впереди показалась ограда спортивной площадки, Белая остановилась возле развилки."
     hide ns_ed_frame
-    $ ns_background('ext_playground_day', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg01_forest_bypass_clear', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "9S, шедший последним, вышел из-за деревьев и поравнялся с нами."

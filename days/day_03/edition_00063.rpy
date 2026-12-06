@@ -34,7 +34,7 @@ label ns_ed_3_00063:
     "На этот раз голос прозвучал гораздо ближе."
     ns_semyon "Да встаю я…"
     hide ns_ed_frame
-    $ ns_background('int_house_of_un_day', transition=Dissolve(.75))
+    $ ns_background('int_ns_d3_bg05_cabin_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_int_cabin_day')
     "Приоткрыв один глаз, я обнаружил возле своей кровати 9S."

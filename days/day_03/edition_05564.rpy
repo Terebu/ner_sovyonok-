@@ -30,7 +30,7 @@ label ns_ed_3_05564:
     $ ns_reveal_name('nines')
     ns_nines "Хорошо."
     hide ns_ed_frame
-    $ ns_background('ext_path_night', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg02_camp_alley_night', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_night')
     "Мы направились по освещённой аллее."
@@ -114,7 +114,7 @@ label ns_ed_3_05564:
     ns_nines "Пойдём?"
     ns_semyon "Да."
     hide ns_ed_frame
-    $ ns_background('ext_path_night', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg02_camp_alley_night', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_night')
     "Мы вернулись на основную аллею."

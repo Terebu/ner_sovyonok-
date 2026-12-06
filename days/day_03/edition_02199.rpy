@@ -55,7 +55,7 @@ label ns_ed_3_02199:
     $ ns_play_ambience('ambience_camp_center_day')
     "Спустившись с крыльца, я перехватил книги поудобнее и направился к мастерской."
     hide ns_ed_frame
-    $ ns_background('ext_clubs_day', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg04_workshop_awning_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Под навесом действительно стоял свободный стол."

@@ -1,0 +1,182 @@
+[
+  {
+    "file": "edition_2026/backgrounds/day_03/bg06_city_street_empty.png",
+    "sha256": "d5a8793c6224dd3aa7baa5fc76a4ee2806b65d5e91285d7c995513d9c558de89",
+    "bytes": 3362523,
+    "source": "bg/bg06_city_street_empty.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "file": "edition_2026/backgrounds/day_03/bg01_forest_clear.png",
+    "sha256": "a1b741e7997890f609d6f3a6adda165407971cf86bb2f576b6479702a817a92b",
+    "bytes": 2838498,
+    "source": "bg/bg01_forest_clear.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "file": "edition_2026/backgrounds/day_03/bg01_forest_gray_edge.png",
+    "sha256": "679a0164f40b0c67b9d754d44f7c86519fe7d6da85fe224c74eceddcbe3bba43",
+    "bytes": 2837408,
+    "source": "bg/bg01_forest_gray_edge.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "file": "edition_2026/backgrounds/day_03/bg01_forest_bypass_clear.png",
+    "sha256": "1204528839706692e7d38b6cba3bffa8d2ad4f31aec4317cf169770f1af15751",
+    "bytes": 3690154,
+    "source": "bg/bg01_forest_bypass_clear.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "file": "edition_2026/backgrounds/day_03/bg01_forest_bypass_closed_day.png",
+    "sha256": "d5b2efc7b7afef733245d47f50c07b30f939445ce3d461f9c6049ed3e59d1994",
+    "bytes": 3689701,
+    "source": "bg/bg01_forest_bypass_closed_day.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "file": "edition_2026/backgrounds/day_03/bg02_camp_alley_night.png",
+    "sha256": "649fa20dd24090abb7a0d98a5061f3a140c6df10511a010ae408e8d643237143",
+    "bytes": 3190307,
+    "source": "bg/bg02_camp_alley_night.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "file": "edition_2026/backgrounds/day_03/bg03_stage_day.png",
+    "sha256": "3bd970d2305a8b9ec0dbd6579dba078d17912671c8421056ca22b09305676df2",
+    "bytes": 2935733,
+    "source": "bg/bg03_stage_day.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "file": "edition_2026/backgrounds/day_03/bg03_stage_dusk.png",
+    "sha256": "8698732eed7b6ed1aa643d4538722f1963e96df06eb367829cd836331e490aab",
+    "bytes": 2366514,
+    "source": "bg/bg03_stage_dusk.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "file": "edition_2026/backgrounds/day_03/bg03_stage_night.png",
+    "sha256": "978ce86f680eaa61c415b408b57863ad66317c7c8fb3c9f68ad0b66577ec251e",
+    "bytes": 1569883,
+    "source": "bg/bg03_stage_night.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "file": "edition_2026/backgrounds/day_03/bg04_workshop_awning_day.png",
+    "sha256": "ac6e7cbca4575029aaa177156831376b87235d882a86af60ef1a580c4e5349a4",
+    "bytes": 3594597,
+    "source": "bg/bg04_workshop_awning_day.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "file": "edition_2026/backgrounds/day_03/bg04_workshop_awning_night.png",
+    "sha256": "56d576e25991d7a7af102a0e8c5a127a49ce7fe713dcc493a96707d95ff3b8f9",
+    "bytes": 3036546,
+    "source": "bg/bg04_workshop_awning_night.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "file": "edition_2026/backgrounds/day_03/bg05_cabin_day.png",
+    "sha256": "3c975a3ca99f0eb32de8f920b18fe2a291f9def69421772ef51090b6d224c145",
+    "bytes": 2180260,
+    "source": "bg/bg05_cabin_day.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "file": "edition_2026/backgrounds/day_03/bg05_cabin_ceiling_light.png",
+    "sha256": "e4683eb3da0dbb0e1dfa8bd3716d608448c817061d8a5ec34a4d3e875bebd990",
+    "bytes": 2496754,
+    "source": "bg/bg05_cabin_ceiling_light.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "file": "edition_2026/backgrounds/day_03/bg05_cabin_desk_lamp.png",
+    "sha256": "0255a6af4e2c0127e883bae250b144a4c3ec50c6b0ad160417c8095a6959315b",
+    "bytes": 1995237,
+    "source": "bg/bg05_cabin_desk_lamp.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "file": "edition_2026/backgrounds/day_03/bg07_arch_cabinet_closed.png",
+    "sha256": "2b4f6d6ef351e90d1736d8889604e55d096cc8743cc83efec97e422768811aba",
+    "bytes": 3010917,
+    "source": "bg/bg07_arch_cabinet_closed.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "file": "edition_2026/backgrounds/day_03/bg07_arch_cabinet_open.png",
+    "sha256": "a23fb0989ef5709aa7a4210d6b3608ad0db80b38163bfeacff9ab942fbdd64c1",
+    "bytes": 2820268,
+    "source": "bg/bg07_arch_cabinet_open.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "file": "edition_2026/backgrounds/day_03/bg07_arch_faint_light.png",
+    "sha256": "4b2ddc5792ebd01683ed2b5b40fa9b2d8518dbbc33519cc40e9a60e85a9a860a",
+    "bytes": 2776640,
+    "source": "bg/bg07_arch_faint_light.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "file": "edition_2026/backgrounds/day_03/bg08_camp_alley_closed_night.png",
+    "sha256": "76c47e2e23fc3b867624195087546165532dce78565828dd52ee731bec5d3f3e",
+    "bytes": 3177654,
+    "source": "bg/bg08_camp_alley_closed_night.png",
+    "size": [
+      1920,
+      1080
+    ]
+  }
+]

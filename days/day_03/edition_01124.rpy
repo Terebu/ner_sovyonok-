@@ -49,7 +49,7 @@ label ns_ed_3_01124:
     "Ну вот."
     "Можно было спокойно слушать."
     hide ns_ed_frame
-    $ ns_background('ext_stage_normal_day', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg03_stage_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "На сцену поднялся 9S."
@@ -143,6 +143,8 @@ label ns_ed_3_01124:
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
+    show ns_d1_bg v611_ext_ns_d3_bg01_forest_bypass_closed_day
+    $ renpy.with_statement(Dissolve(.75), always=True)
     "До реки мы дошли по основной дорожке, не сворачивая на закрытый обход."
     "9S нёс книгу с собой, придерживая большим пальцем выступавшую из неё закладку."
     hide ns_ed_frame

@@ -15,7 +15,7 @@ label ns_ed_3_03461:
     hide ns_d1_popola
     $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
-    $ ns_background('ext_path_night', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg02_camp_alley_night', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_night')
     "Я отошёл к краю асфальтовой дорожки, чтобы не мешать тем, кто ещё возвращался с эстрады."
@@ -66,16 +66,11 @@ label ns_ed_3_03461:
     "Я невольно зажмурился."
     "Тёплый жёлтый свет лагерного фонаря исчез."
     "Вместо него в глаза ударил яркий рассеянный свет."
-    show ns_ed_cg ed3_d3cg_11_city_machine as ns_ed_frame zorder 100
-    $ renpy.with_statement(Dissolve(.65), always=True)
     "Я прикрыл лицо ладонью и отвернулся."
     ns_semyon "Какого чёрта?!"
     "Потребовалось несколько секунд, прежде чем я смог нормально открыть глаза."
     hide ns_ed_frame
-    scene black
-    $ renpy.with_statement(Dissolve(.4), always=True)
-    scene black
-    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ ns_background('ext_ns_d3_bg06_city_street_empty', transition=Dissolve(.75))
     stop ambience fadeout 1.0
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
@@ -172,6 +167,7 @@ label ns_ed_3_03461:
     "Шаги?"
     "Я убрал левую руку с плиты и приготовился отойти за неё."
     "Однако прежде, чем успел это сделать, на перекрёстке появилось движение."
+    show ns_d1_bg v611_ext_ns_d3_city_machine
     show ns_ed_cg ed3_d3cg_11_city_machine as ns_ed_frame zorder 100
     $ renpy.with_statement(Dissolve(.65), always=True)
     "Из-за угла ближайшего здания показалась странная металлическая конструкция."

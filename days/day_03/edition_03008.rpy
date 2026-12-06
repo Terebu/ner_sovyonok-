@@ -87,7 +87,7 @@ label ns_ed_3_03042:
     ns_twentyone "Скоро начнём."
     "Попрощавшись с ней, я вышел из-под навеса."
     hide ns_ed_frame
-    $ ns_background('ext_stage_normal_day', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg03_stage_dusk', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_evening')
     "Возле сцены уже собралось довольно много людей."
@@ -245,7 +245,7 @@ label ns_ed_3_03135:
     "Некоторые поднялись со своих мест, чтобы размяться или прогуляться до столов с книгами."
     "Я же решил пока никуда не уходить."
     hide ns_ed_frame
-    $ ns_background('ext_stage_normal_day', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg03_stage_dusk', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_evening')
     "Солнце почти скрылось за деревьями."

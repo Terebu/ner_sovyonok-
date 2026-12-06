@@ -15,7 +15,7 @@ label ns_ed_3_03314:
     hide ns_d1_popola
     $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
-    $ ns_background('ext_stage_normal_day', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg03_stage_dusk', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_evening')
     "Следующим выступал парень с губной гармошкой."
@@ -136,7 +136,7 @@ label ns_ed_3_03386:
     "Никаких поручений больше не осталось."
     "Даже удивительно."
     hide ns_ed_frame
-    $ ns_background('ext_stage_normal_night', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg03_stage_night', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_night')
     "Постепенно выступления подошли к концу."
@@ -230,7 +230,7 @@ label ns_ed_3_03440:
     pass
     "Я вышел с площадки."
     hide ns_ed_frame
-    $ ns_background('ext_path_night', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg02_camp_alley_night', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_night')
     "После освещённой эстрады глазам потребовалось некоторое время, чтобы привыкнуть к полумраку лагерной аллеи."

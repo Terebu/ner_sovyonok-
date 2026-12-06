@@ -26,7 +26,7 @@ label ns_ed_3_05371:
     ns_nines "Ага."
     "Мы спустились с крыльца и направились к жилым домикам."
     hide ns_ed_frame
-    $ ns_background('ext_path_night', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg02_camp_alley_night', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_night')
     "Проходя мимо площади, я заметил знакомую фигуру на скамейке под фонарём."

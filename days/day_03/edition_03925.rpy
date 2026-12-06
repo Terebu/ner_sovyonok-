@@ -15,10 +15,7 @@ label ns_ed_3_03925:
     hide ns_d1_popola
     $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
-    scene black
-    $ renpy.with_statement(Dissolve(.4), always=True)
-    scene black
-    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ ns_background('ext_ns_d3_city_machine', transition=Dissolve(.75))
     stop ambience fadeout 1.0
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
@@ -132,10 +129,7 @@ label ns_ed_3_03925:
     "6O взялась за мою ладонь и осторожно перешагнула через плиту."
     "Мы вместе отошли от входа."
     hide ns_ed_frame
-    scene black
-    $ renpy.with_statement(Dissolve(.4), always=True)
-    scene black
-    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ ns_background('ext_ns_d3_bg07_arch_cabinet_closed', transition=Dissolve(.75))
     stop ambience fadeout 1.0
     window auto
     $ ns_play_ambience('ambience_camp_center_day')

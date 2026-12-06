@@ -30,7 +30,7 @@ label ns_ed_3_05256:
     ns_semyon "Хочется уже домой."
     "Мы спустились по ступенькам и направились по освещённой аллее к жилым домикам."
     hide ns_ed_frame
-    $ ns_background('ext_path_night', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg02_camp_alley_night', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_night')
     "Некоторое время мы шли молча."

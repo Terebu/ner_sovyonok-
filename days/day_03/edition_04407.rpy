@@ -15,10 +15,7 @@ label ns_ed_3_04407:
     hide ns_d1_popola
     $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
-    scene black
-    $ renpy.with_statement(Dissolve(.4), always=True)
-    scene black
-    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ ns_background('ext_ns_d3_bg07_arch_cabinet_closed', transition=Dissolve(.75))
     stop ambience fadeout 1.0
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
@@ -138,6 +135,8 @@ label ns_ed_3_04457:
     "Позади раздался металлический щелчок."
     "Я обернулся."
     "9S стоял возле встроенного в стену металлического шкафа, на который я до этого даже не обратил внимания."
+    show ns_d1_bg v611_ext_ns_d3_bg07_arch_cabinet_open
+    $ renpy.with_statement(Dissolve(.75), always=True)
     "Его дверца была приоткрыта, а внутри горел небольшой жёлтый огонёк."
     "Девятка наклонился, рассматривая содержимое."
     ns_semyon "Что там?"
@@ -145,8 +144,6 @@ label ns_ed_3_04457:
     ns_nines "Подожди секунду."
     "Он осторожно приоткрыл дверцу шире."
     "Внутри обнаружилось несколько тёмных панелей, соединённых с уходившими в стену деталями."
-    show ns_ed_cg ed3_d3cg_12_cabinet_name as ns_ed_frame zorder 100
-    $ renpy.with_statement(Dissolve(.65), always=True)
     "Возле одной из них находилась тонкая металлическая пластинка со светлой полоской по краю."
     "Я невольно подался вперёд."
     ns_semyon "Слушай, а это не похоже на то, что мы вчера нашли?"
@@ -442,6 +439,8 @@ label ns_ed_3_04608:
     ns_semyon "Что ещё?"
     "Девятка приблизил лицо к светящейся панели."
     "На её поверхности появилась короткая строка, которую я смог прочитать даже со своего места."
+    show ns_ed_cg ed3_d3cg_12_cabinet_name as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     "«Совёнок»."
     "Ниже находилось ещё несколько обозначений."
     "Среди них было моё имя."
@@ -451,6 +450,8 @@ label ns_ed_3_04608:
     $ ns_reveal_name('nines')
     ns_nines "Держи!"
     "Я снова прижал её ладонью."
+    hide ns_ed_frame
+    $ renpy.with_statement(Dissolve(.65), always=True)
     ns_semyon "Девятка…"
     ns_semyon "Там моё имя."
     $ ns_reveal_name('nines')

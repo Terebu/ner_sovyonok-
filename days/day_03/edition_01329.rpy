@@ -25,7 +25,7 @@ label ns_ed_3_01329:
     "Впрочем, в этом лагере по одному цвету волос определить человека было довольно затруднительно."
     "Только подойдя ближе, я узнал A2."
     hide ns_ed_frame
-    $ ns_background('ext_clubs_day', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg04_workshop_awning_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Девушка стояла под навесом мастерской, придерживая широкий деревянный щит."

@@ -8209,5 +8209,113 @@
     "sha256": "f42a8a20251d95ce29cdebd696a3696bc3512887571d360de1d77ec9b83b6b4e",
     "source_package": "The_Porch_Duet_16bit.flac",
     "source_sha256": "f0cf02c92f36f50a8b802ebc5d4f22903672edc2fe7944720578f5dba2e10b60"
+  },
+  {
+    "file": "backgrounds/day_03/bg06_city_street_empty.png",
+    "bytes": 3362523,
+    "sha256": "d5a8793c6224dd3aa7baa5fc76a4ee2806b65d5e91285d7c995513d9c558de89",
+    "source_package": "NieR_Sovyonok_Day03_BG_18files.zip"
+  },
+  {
+    "file": "backgrounds/day_03/bg01_forest_clear.png",
+    "bytes": 2838498,
+    "sha256": "a1b741e7997890f609d6f3a6adda165407971cf86bb2f576b6479702a817a92b",
+    "source_package": "NieR_Sovyonok_Day03_BG_18files.zip"
+  },
+  {
+    "file": "backgrounds/day_03/bg01_forest_gray_edge.png",
+    "bytes": 2837408,
+    "sha256": "679a0164f40b0c67b9d754d44f7c86519fe7d6da85fe224c74eceddcbe3bba43",
+    "source_package": "NieR_Sovyonok_Day03_BG_18files.zip"
+  },
+  {
+    "file": "backgrounds/day_03/bg01_forest_bypass_clear.png",
+    "bytes": 3690154,
+    "sha256": "1204528839706692e7d38b6cba3bffa8d2ad4f31aec4317cf169770f1af15751",
+    "source_package": "NieR_Sovyonok_Day03_BG_18files.zip"
+  },
+  {
+    "file": "backgrounds/day_03/bg01_forest_bypass_closed_day.png",
+    "bytes": 3689701,
+    "sha256": "d5b2efc7b7afef733245d47f50c07b30f939445ce3d461f9c6049ed3e59d1994",
+    "source_package": "NieR_Sovyonok_Day03_BG_18files.zip"
+  },
+  {
+    "file": "backgrounds/day_03/bg02_camp_alley_night.png",
+    "bytes": 3190307,
+    "sha256": "649fa20dd24090abb7a0d98a5061f3a140c6df10511a010ae408e8d643237143",
+    "source_package": "NieR_Sovyonok_Day03_BG_18files.zip"
+  },
+  {
+    "file": "backgrounds/day_03/bg03_stage_day.png",
+    "bytes": 2935733,
+    "sha256": "3bd970d2305a8b9ec0dbd6579dba078d17912671c8421056ca22b09305676df2",
+    "source_package": "NieR_Sovyonok_Day03_BG_18files.zip"
+  },
+  {
+    "file": "backgrounds/day_03/bg03_stage_dusk.png",
+    "bytes": 2366514,
+    "sha256": "8698732eed7b6ed1aa643d4538722f1963e96df06eb367829cd836331e490aab",
+    "source_package": "NieR_Sovyonok_Day03_BG_18files.zip"
+  },
+  {
+    "file": "backgrounds/day_03/bg03_stage_night.png",
+    "bytes": 1569883,
+    "sha256": "978ce86f680eaa61c415b408b57863ad66317c7c8fb3c9f68ad0b66577ec251e",
+    "source_package": "NieR_Sovyonok_Day03_BG_18files.zip"
+  },
+  {
+    "file": "backgrounds/day_03/bg04_workshop_awning_day.png",
+    "bytes": 3594597,
+    "sha256": "ac6e7cbca4575029aaa177156831376b87235d882a86af60ef1a580c4e5349a4",
+    "source_package": "NieR_Sovyonok_Day03_BG_18files.zip"
+  },
+  {
+    "file": "backgrounds/day_03/bg04_workshop_awning_night.png",
+    "bytes": 3036546,
+    "sha256": "56d576e25991d7a7af102a0e8c5a127a49ce7fe713dcc493a96707d95ff3b8f9",
+    "source_package": "NieR_Sovyonok_Day03_BG_18files.zip"
+  },
+  {
+    "file": "backgrounds/day_03/bg05_cabin_day.png",
+    "bytes": 2180260,
+    "sha256": "3c975a3ca99f0eb32de8f920b18fe2a291f9def69421772ef51090b6d224c145",
+    "source_package": "NieR_Sovyonok_Day03_BG_18files.zip"
+  },
+  {
+    "file": "backgrounds/day_03/bg05_cabin_ceiling_light.png",
+    "bytes": 2496754,
+    "sha256": "e4683eb3da0dbb0e1dfa8bd3716d608448c817061d8a5ec34a4d3e875bebd990",
+    "source_package": "NieR_Sovyonok_Day03_BG_18files.zip"
+  },
+  {
+    "file": "backgrounds/day_03/bg05_cabin_desk_lamp.png",
+    "bytes": 1995237,
+    "sha256": "0255a6af4e2c0127e883bae250b144a4c3ec50c6b0ad160417c8095a6959315b",
+    "source_package": "NieR_Sovyonok_Day03_BG_18files.zip"
+  },
+  {
+    "file": "backgrounds/day_03/bg07_arch_cabinet_closed.png",
+    "bytes": 3010917,
+    "sha256": "2b4f6d6ef351e90d1736d8889604e55d096cc8743cc83efec97e422768811aba",
+    "source_package": "NieR_Sovyonok_Day03_BG_18files.zip"
+  },
+  {
+    "file": "backgrounds/day_03/bg07_arch_cabinet_open.png",
+    "bytes": 2820268,
+    "sha256": "a23fb0989ef5709aa7a4210d6b3608ad0db80b38163bfeacff9ab942fbdd64c1",
+    "source_package": "NieR_Sovyonok_Day03_BG_18files.zip"
+  },
+  {
+    "file": "backgrounds/day_03/bg07_arch_faint_light.png",
+    "bytes": 2776640,
+    "sha256": "4b2ddc5792ebd01683ed2b5b40fa9b2d8518dbbc33519cc40e9a60e85a9a860a",
+    "source_package": "NieR_Sovyonok_Day03_BG_18files.zip"
+  },
+  {
+    "file": "backgrounds/day_03/bg08_camp_alley_closed_night.png",
+    "bytes": 3177654,
+    "sha256": "76c47e2e23fc3b867624195087546165532dce78565828dd52ee731bec5d3f3e",
+    "source_package": "NieR_Sovyonok_Day03_BG_18files.zip"
   }
 ]

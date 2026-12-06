@@ -27,13 +27,11 @@ label ns_ed_3_05693:
     ns_nines "Заходи."
     "Он придержал дверь, пропуская меня внутрь."
     hide ns_ed_frame
-    $ ns_background('int_house_of_un_night', transition=Dissolve(.75))
+    $ ns_background('int_ns_d3_bg05_cabin_ceiling_light', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_int_cabin_night')
     "Девятка включил свет."
     "Я осмотрел комнату."
-    show ns_ed_cg ed3_d3cg_14_leave_the_lamp as ns_ed_frame zorder 100
-    $ renpy.with_statement(Dissolve(.65), always=True)
     "Две кровати, письменный стол, шкаф, радиоприёмник возле окна."
     "На моей тумбочке лежала книга, которую я взял ещё в первый день, а рядом с ней — вчерашний черновик списка и карандаш."
     "Всё осталось на своих местах."
@@ -123,12 +121,14 @@ label ns_ed_3_05733:
     "Я проследил за его движениями."
     "Когда верхний свет погас, комната осталась освещена мягким светом настольной лампы."
     hide ns_ed_frame
-    $ ns_background('int_house_of_un_night', transition=Dissolve(.75))
+    $ ns_background('int_ns_d3_bg05_cabin_desk_lamp', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_int_cabin_night')
     show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
+    show ns_ed_cg ed3_d3cg_14_leave_the_lamp as ns_ed_frame zorder 100
+    $ renpy.with_statement(Dissolve(.65), always=True)
     ns_nines "Так лучше?"
     ns_semyon "Да."
     ns_semyon "Оставь её, пожалуйста."

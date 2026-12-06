@@ -15,7 +15,7 @@ label ns_ed_3_01075:
     hide ns_d1_popola
     $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
-    $ ns_background('ext_stage_normal_day', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg03_stage_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     show ns_ed_cg ed3_d3cg_03_9s_reading as ns_ed_frame zorder 100

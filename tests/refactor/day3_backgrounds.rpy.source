@@ -1,0 +1,62 @@
+# -*- coding: utf-8 -*-
+init 100030 python:
+    import time as bg18_time
+    class Bg18Frames(object):
+        active=False
+        next_capture=0
+        frame=0
+    def bg18_transition_capture():
+        if not Bg18Frames.active or bg18_time.time()<Bg18Frames.next_capture:
+            return
+        Bg18Frames.next_capture=bg18_time.time()+.10
+        renpy.screenshot(ns_launch_dir+'/lamp_blend_%02d.bmp' % Bg18Frames.frame)
+        Bg18Frames.frame+=1
+    config.periodic_callbacks.append(bg18_transition_capture)
+
+label ns_day3_bg_qa:
+    $ main_menu=False
+    $ nier_enter_interface()
+    $ ns_reset_story()
+    $ ns_v611_first_bg=False
+    $ ns_day_silence()
+    window hide
+    python:
+        rf_check(len(ns_day03_background_files)==19,'18 BG + existing machine CG alias')
+        gallery_paths=set(path for title,path in ns_background_gallery_items['static'])
+        for key,path in ns_day03_background_files.items():
+            rf_check(renpy.loadable(path), ('day3 BG loadable',key))
+            ns_background(key,transition=Dissolve(.15))
+            renpy.pause(.08,hard=True)
+            box=renpy.get_image_bounds('ns_d1_bg')
+            rf_check(box and box[2]==config.screen_width and box[3]==config.screen_height,('full frame',key,box))
+            if not key.endswith('city_machine'):rf_check(path in gallery_paths,('BG gallery',key))
+            if key.endswith(('city_street_empty','city_machine','stage_dusk','cabin_desk_lamp','arch_cabinet_open','camp_alley_closed_night')):
+                rf_capture(key)
+    $ ns_background('int_ns_d3_bg05_cabin_ceiling_light', transition=Dissolve(.75))
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(.5)
+    $ renpy.with_statement(Dissolve(.55),always=True)
+    $ rf_capture("lamp_before")
+    $ Bg18Frames.active=True
+    show ns_d1_bg v611_int_ns_d3_bg05_cabin_desk_lamp
+    $ renpy.with_statement(Dissolve(.75),always=True)
+    $ Bg18Frames.active=False
+    $ rf_check(Bg18Frames.frame>=2,"lamp transition frames captured")
+    $ rf_capture("lamp_after")
+    $ renpy.ui.timer(.2,action=Return())
+    $ renpy.pause()
+    if not rf_os.path.exists(ns_launch_dir+'/lamp_loaded'):
+        $ rf_check(not renpy.can_load('__ns_bg18_state'),'reserved QA slot unused')
+        $ renpy.save('__ns_bg18_state')
+        $ open(ns_launch_dir+'/lamp_loaded','w').write('1')
+        $ ns_background('ext_square_day',transition=Dissolve(.3))
+        $ renpy.load('__ns_bg18_state')
+    $ renpy.ui.timer(.3,action=Return())
+    $ renpy.pause()
+    $ rf_check(renpy.get_attributes('ns_d1_bg')==('v611_int_ns_d3_bg05_cabin_desk_lamp',),'lamp state survives load')
+    $ rf_check(renpy.showing('ns_d1_nines'),'sprite retained in local state/save')
+    $ rf_check(ns_v33_background.startswith('int_'),'interior acoustics retained')
+    $ rf_capture('lamp_loaded')
+    $ renpy.unlink_save('__ns_bg18_state')
+    $ rf_report('day3_bg',dict(ok=True,backgrounds=18,rendered_states=19,fullscreen=True,gallery=True,local_state_save_load=True,cast_retained=True))
+    $ nier_leave_interface()
+    $ renpy.quit()

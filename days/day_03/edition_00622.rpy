@@ -16,7 +16,7 @@ label ns_ed_3_00622:
     $ renpy.with_statement(Dissolve(.45), always=True)
     $ ns_play_music('so_good_to_be_careless', fadein=1.5)
     hide ns_ed_frame
-    $ ns_background('ext_stage_normal_day', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg03_stage_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Я уже собирался уходить, когда со стороны первого ряда меня окликнула A2."
@@ -425,7 +425,7 @@ label ns_ed_3_00810:
 label ns_ed_3_00813:
     pass
     hide ns_ed_frame
-    $ ns_background('ext_stage_normal_day', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg03_stage_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Добравшись до эстрады, я остановился возле крайнего зрительского ряда."

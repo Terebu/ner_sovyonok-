@@ -73,6 +73,8 @@ label ns_ed_3_04736:
     $ ns_reveal_name('nines')
     ns_nines "Всё!"
     ns_nines "Отходим!"
+    show ns_d1_bg v611_ext_ns_d3_bg07_arch_cabinet_closed
+    $ renpy.with_statement(Dissolve(.75), always=True)
     "Он закрыл наружную дверцу шкафа и поспешил к нам."
     "2B покинула край арки и направилась следом."
     "Я вздрогнул."
@@ -80,6 +82,8 @@ label ns_ed_3_04736:
     "Чем-то похожий на шум текущей воды."
     "Только теперь он доносился из глубины арки."
     "Передо мной начало меняться освещение."
+    show ns_d1_bg v611_ext_ns_d3_bg07_arch_faint_light
+    $ renpy.with_statement(Dissolve(.75), always=True)
     "На потрескавшемся асфальте появился участок мягкого жёлтого света."
     "Я поднял голову."
     show ns_ed_cg ed3_d3cg_13_return_opening as ns_ed_frame zorder 100
@@ -109,9 +113,8 @@ label ns_ed_3_04736:
     "Зато сосна впереди была видна всё отчётливее."
     "Я переступил границу освещённого участка."
     hide ns_ed_frame
-    $ renpy.with_statement(Dissolve(.65), always=True)
     hide ns_ed_frame
-    $ ns_background('ext_path_night', transition=Dissolve(.75))
+    $ ns_background('ext_ns_d3_bg02_camp_alley_night', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_night')
     "Под ногами оказался ровный асфальт."
