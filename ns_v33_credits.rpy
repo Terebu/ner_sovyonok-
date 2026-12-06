@@ -3,6 +3,7 @@
 init python:
     # Title, author, license, source, category.
     ns_v33_credits = [
+        ("The Unremembered Hours", "ASNAM", "Предоставлено автором проекта", None, "Главная тема меню"),
         ("Page turned", "Beussa", "CC0 1.0", "https://freesound.org/people/Beussa/sounds/749880/", "Новый звук"),
         ("Shuffling Playing Cards.wav", "pwausc1", "CC0 1.0", "https://freesound.org/people/pwausc1/sounds/118265/", "Новый звук"),
         ("Interface Sounds", "Kenney", "CC0 1.0", "https://kenney.nl/assets/interface-sounds", "Звуки интерфейса"),
@@ -39,7 +40,7 @@ screen ns_v33_credits_screen():
         ypos 0.16
         xsize int(config.screen_width * 0.85)
         spacing 18
-        text "Сценарий — Lebedev Aleksey\nКод и постановка сборки — Codex\nГрафика, спрайты и логотип — ChatGPT / материалы автора\nВидео меню и Cold_Porcelain — Gemini":
+        text "Сценарий — Lebedev Aleksey\nКод и постановка сборки — Codex\nГрафика, спрайты и логотип — ChatGPT / материалы автора\nВидео меню — Gemini\nГлавная тема — The Unremembered Hours / ASNAM":
             style "nier_ui_text"
             size 22
         text "Источники и авторы":
