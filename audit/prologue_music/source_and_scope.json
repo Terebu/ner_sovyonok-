@@ -1,0 +1,25 @@
+{
+  "track": "Goodbye, I Hope We Meet Again",
+  "artist": "Purrple Cat",
+  "source": "https://purrplecat.itch.io/nostalgia-and-moving-on",
+  "license": "CC BY 4.0",
+  "path": "audio\\ost\\goodbye_i_hope_we_meet_again.ogg",
+  "sha256": "7376b876b20a975d76c273432fb3a06e3714e8ae6db3ec115137a0c592e23e54",
+  "native_volume": 0.393185996,
+  "loop": false,
+  "scene_diff": {
+    "days/edition_start.rpy": {
+      "original_lines_preserved": true,
+      "added_lines": 2
+    },
+    "days/prologue/edition_00145.rpy": {
+      "original_lines_preserved": true,
+      "added_lines": 2
+    },
+    "days/prologue/edition_00179.rpy": {
+      "original_lines_preserved": true,
+      "added_lines": 3
+    }
+  },
+  "unrelated_user_file_excluded": "days/prologue/001_v3p00.rpy"
+}

@@ -225,7 +225,7 @@ init python:
         [
             "Goodbye, I Hope We Meet Again",
             "Purrple Cat",
-            "https://archive.org/details/purrplecat-nostalgia-and-moving-on",
+            "https://purrplecat.itch.io/nostalgia-and-moving-on",
             "CC BY 4.0",
             "https://creativecommons.org/licenses/by/4.0/",
             "goodbye_i_hope_we_meet_again"

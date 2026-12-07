@@ -8,6 +8,7 @@ init 100030 python:
         entry=False
         bus_continuity=False
         morning=False
+        music_checks=[]
     editorial_forbidden=(u'Общая ветка.', u'Объединение веток.', u'Звуки разговоров пионеров, работающего двигателя.')
     class EditorialChoice(object):
         def __init__(self, caption):
@@ -20,6 +21,29 @@ init 100030 python:
     def editorial_say(who,what,*args,**kwargs):
         rf_check(what not in editorial_forbidden,('editorial note reached dialogue',what))
         EditorialQa.dialogue+=1
+        score_points = {
+            u"Солнце медленно опускалось за соснами, оставляя на небе широкие полосы золотистого и багрового цвета.": ("square", True),
+            u"Стоило мне выйти за ворота, как я оказался посреди привычной суеты.": ("bus_stop", False),
+            u"Я поднялся по ступенькам автобуса и, придерживаясь за поручень, оказался в салоне.": ("boarding", False),
+            u"Я повернулся к окну.": ("departure", True),
+            u"Я устроился поудобнее, опёрся головой о спинку кресла и закрыл глаза.": ("sleep", False),
+            u"Свет ударил прямо в глаза.": ("morning", False),
+        }
+        if what in score_points:
+            point, playing = score_points[what]
+            renpy.pause(3.2, hard=True)
+            path = renpy.music.get_playing(channel="music")
+            expected = "mods/Nier sovyonok/audio/ost/goodbye_i_hope_we_meet_again.ogg"
+            if point == "morning":
+                rf_check(path == "mods/Nier sovyonok/audio/ost/gentle_breeze.ogg", ("approved day-one music retained", path))
+            else:
+                rf_check(path == expected if playing else path is None, ("prologue score", point, path))
+            if playing:
+                rf_check(not renpy.music.get_loop(channel="music"), "prologue music must not loop")
+                gain = renpy.audio.audio.get_channel("music").context.tertiary_volume
+                rf_check(abs(gain - ns_v611_music_gains["goodbye_i_hope_we_meet_again"] * .70) < .00001, ("score gain", gain))
+                rf_check(renpy.music.get_pos(channel="music") is not None, "music decoder advances")
+            EditorialQa.music_checks.append(point)
         open(ns_launch_dir+"/progress.txt","w").write((u"%d: " % EditorialQa.dialogue+what).encode("utf-8"))
         if what==u"Я поднялся по ступенькам автобуса и, придерживаясь за поручень, оказался в салоне.":
             rf_check(renpy.get_attributes('ns_d1_bg')==('v611_int_bus_people_sunset',),'evening bus on entry')
@@ -50,10 +74,11 @@ label ns_editorial_qa:
 
 label ns_editorial_qa_end:
     $ rf_check(EditorialQa.entry and EditorialQa.bus_continuity and EditorialQa.morning,'prologue and awakening checked')
+    $ rf_check(EditorialQa.music_checks == ['square','bus_stop','boarding','departure','sleep','morning'], ('music checkpoints', EditorialQa.music_checks))
     $ renpy.exports.say=EditorialQa.original_say
     $ renpy.exports.menu=EditorialQa.original_menu
     $ config.label_overrides.pop('ns_ed_1_00340',None)
-    $ rf_report('editorial',dict(ok=True,dialogue_windows=EditorialQa.dialogue,choices=EditorialQa.choices,evening_bus=True,morning_bus=True,metadata_hidden=True,real_transitions=True))
+    $ rf_report('editorial',dict(ok=True,dialogue_windows=EditorialQa.dialogue,choices=EditorialQa.choices,evening_bus=True,morning_bus=True,metadata_hidden=True,real_transitions=True,prologue_music=EditorialQa.music_checks,music_noloop=True,calibrated_gain=True))
     $ ns_day_silence()
     window hide
     hide screen say
