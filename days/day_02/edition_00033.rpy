@@ -18,7 +18,7 @@ label ns_ed_2_00033:
     window auto
     $ ns_v33_day = 2
     show screen ns_v33_clock
-    $ ns_play_music('my_daily_life', fadein=1.5)
+    $ ns_play_music('my_daily_life', fadein=1.5, loop=True)
     window hide
     hide ns_ed_frame
     scene black

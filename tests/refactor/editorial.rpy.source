@@ -13,6 +13,7 @@ init 100030 python:
         recordings=[]
         preferences=None
         boarding_music_pos=None
+        music_wrap=None
     editorial_forbidden=(u'Общая ветка.', u'Объединение веток.', u'Звуки разговоров пионеров, работающего двигателя.')
     class EditorialChoice(object):
         def __init__(self, caption):
@@ -29,6 +30,31 @@ init 100030 python:
         while time.time()<deadline:
             renpy.ui.timer(.1,action=Return())
             renpy.pause()
+
+    def editorial_loop_probe(path, gain):
+        # Seek only in QA: reach the real end of the unchanged OGG in two seconds.
+        import time
+        tail="<from 199.44 loop 0>"+path
+        renpy.music.play(tail,channel="music",loop=True,fadeout=0,relative_volume=gain)
+        last=None
+        samples=[]
+        deadline=time.time()+9
+        wrapped=False
+        while time.time()<deadline:
+            editorial_wait(.2)
+            pos=renpy.music.get_pos(channel="music")
+            if pos is None:
+                continue
+            samples.append(pos)
+            if last is not None and pos < last-.4:
+                wrapped=True
+                break
+            last=pos
+        rf_check(wrapped,("ambient crossed real OGG end",samples))
+        rf_check(abs(renpy.audio.audio.get_channel("music").context.tertiary_volume-gain)<.00001,"normal loop preserves gain")
+        EditorialQa.music_wrap=dict(ok=True,positions=samples,gain=gain,seek=199.44)
+        renpy.music.play(path,channel="music",loop=True,fadeout=0,relative_volume=gain)
+        editorial_wait(.2)
 
     def editorial_record(name, seconds=3):
         if not rf_os.environ.get("NS_BUS_AUDIO_RECORD"):
@@ -114,16 +140,19 @@ init 100030 python:
             expected = "mods/Nier sovyonok/audio/ost/goodbye_i_hope_we_meet_again.ogg"
             if point == "morning":
                 rf_check(path == "mods/Nier sovyonok/audio/ost/gentle_breeze.ogg", ("approved day-one music retained", path))
+                rf_check(renpy.music.get_loop(channel="music")==[path],"day-one ambient loops")
             else:
                 if not playing and path is not None:
                     ch=renpy.audio.audio.get_channel("music")
                     rf_report("unexpected_music",dict(point=point,path=path,pos=renpy.music.get_pos(channel="music"),loop=renpy.music.get_loop(channel="music"),last=ch.context.last_filenames,queue=[q.filename for q in ch.queue],skipping=config.skipping))
                 rf_check(path == expected if playing else path is None, ("prologue score", point, path))
             if playing:
-                rf_check(not renpy.music.get_loop(channel="music"), "prologue music must not loop")
+                rf_check(renpy.music.get_loop(channel="music")==[expected], "prologue ambient must loop")
                 gain = renpy.audio.audio.get_channel("music").context.tertiary_volume
                 rf_check(abs(gain - ns_v611_music_gains["goodbye_i_hope_we_meet_again"] * .70) < .00001, ("score gain", gain))
                 rf_check(renpy.music.get_pos(channel="music") is not None, "music decoder advances")
+            if point=="square":
+                editorial_loop_probe(expected,gain)
             if point=="boarding":
                 EditorialQa.boarding_music_pos=renpy.music.get_pos(channel="music")
             if point=="departure":
@@ -172,7 +201,7 @@ label ns_editorial_qa_end:
     $ renpy.exports.say=EditorialQa.original_say
     $ renpy.exports.menu=EditorialQa.original_menu
     $ config.label_overrides.pop('ns_ed_1_00340',None)
-    $ rf_report('editorial',dict(ok=True,dialogue_windows=EditorialQa.dialogue,choices=EditorialQa.choices,evening_bus=True,morning_bus=True,metadata_hidden=True,real_transitions=True,prologue_music=EditorialQa.music_checks,music_noloop=True,calibrated_gain=True,bus_audio=EditorialQa.bus_checks,output_recordings=EditorialQa.recordings))
+    $ rf_report('editorial',dict(ok=True,dialogue_windows=EditorialQa.dialogue,choices=EditorialQa.choices,evening_bus=True,morning_bus=True,metadata_hidden=True,real_transitions=True,prologue_music=EditorialQa.music_checks,music_loop=True,natural_music_wrap=EditorialQa.music_wrap,calibrated_gain=True,bus_audio=EditorialQa.bus_checks,output_recordings=EditorialQa.recordings))
     $ ns_day_silence()
     window hide
     hide screen say

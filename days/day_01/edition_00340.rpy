@@ -14,7 +14,7 @@ label ns_ed_1_00340:
     hide ns_d1_devola
     hide ns_d1_popola
     $ renpy.with_statement(Dissolve(.45), always=True)
-    $ ns_play_music('a_promise_from_distant_days', fadein=2.0)
+    $ ns_play_music('a_promise_from_distant_days', fadein=2.0, loop=True)
     $ ns_background("ext_camp_entrance_day")
     $ ns_cg(6)
     "Из-за ворот вышла девушка, которую я прежде здесь не встречал."

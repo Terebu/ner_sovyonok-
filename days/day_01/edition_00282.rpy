@@ -18,5 +18,5 @@ label ns_ed_1_00282:
     window auto
     $ ns_v33_day = 1
     show screen ns_v33_clock
-    $ ns_play_music('my_daily_life', fadein=1.5)
+    $ ns_play_music('my_daily_life', fadein=1.5, loop=True)
     jump ns_ed_1_00283

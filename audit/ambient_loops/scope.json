@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-07",
+  "changed_scenes": [
+    "days\\edition_start.rpy",
+    "days\\day_01\\edition_00282.rpy",
+    "days\\day_01\\edition_00340.rpy",
+    "days\\day_01\\edition_01619.rpy",
+    "days\\day_01\\edition_02096.rpy",
+    "days\\day_02\\edition_00033.rpy",
+    "days\\day_02\\edition_00820.rpy",
+    "days\\day_02\\edition_02859.rpy",
+    "days\\day_03\\edition_00063.rpy",
+    "days\\day_03\\edition_00622.rpy",
+    "days\\day_03\\edition_03008.rpy",
+    "days\\prologue\\edition_00179.rpy"
+  ],
+  "music_api_changed": false,
+  "scope": "Current prologue and days 1-3 background cues, explicit loop=True / native loop; six ASNAM performances remain one-shot",
+  "menu_unchanged": true,
+  "source_files_unchanged": true,
+  "loop_probe_offset": 199.44
+}

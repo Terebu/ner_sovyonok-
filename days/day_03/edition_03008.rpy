@@ -14,7 +14,7 @@ label ns_ed_3_03008:
     hide ns_d1_devola
     hide ns_d1_popola
     $ renpy.with_statement(Dissolve(.45), always=True)
-    $ ns_play_music('reflection_on_water', fadein=1.5)
+    $ ns_play_music('reflection_on_water', fadein=1.5, loop=True)
     hide ns_ed_frame
     $ ns_background('ext_dining_hall_near_sunset', transition=Dissolve(.75))
     window auto

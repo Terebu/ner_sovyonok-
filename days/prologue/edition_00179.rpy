@@ -36,7 +36,7 @@ label ns_ed_1_00179:
     $ ns_play_ambience('ns_amb_bus')
     # Ремарка сценария: Звуки разговоров пионеров, работающего двигателя.
     # Музыкальный эмбиент входит уже при посадке в салон.
-    play music "mods/Nier sovyonok/audio/ost/goodbye_i_hope_we_meet_again.ogg" noloop fadeout 1.5 fadein 3.0 volume (ns_v611_music_gains["goodbye_i_hope_we_meet_again"] * .70)
+    play music "mods/Nier sovyonok/audio/ost/goodbye_i_hope_we_meet_again.ogg" loop fadeout 1.5 fadein 3.0 volume (ns_v611_music_gains["goodbye_i_hope_we_meet_again"] * .70)
     "Я поднялся по ступенькам автобуса и, придерживаясь за поручень, оказался в салоне."
     "Внутри стоял привычный преддорожный шум."
     "Пионеры переговаривались, перекликались через проход, устраивали свои вещи на полках и спорили о том, кому досталось место у окна."
@@ -221,7 +221,7 @@ label ns_ed_1_00179:
     "Мы медленно тронулись с места."
     # Продолжаем текущую подложку; если она закончилась, возвращаем её при отъезде.
     if renpy.music.get_playing(channel="music") != "mods/Nier sovyonok/audio/ost/goodbye_i_hope_we_meet_again.ogg":
-        play music "mods/Nier sovyonok/audio/ost/goodbye_i_hope_we_meet_again.ogg" noloop fadeout 1.5 fadein 3.0 volume (ns_v611_music_gains["goodbye_i_hope_we_meet_again"] * .70)
+        play music "mods/Nier sovyonok/audio/ost/goodbye_i_hope_we_meet_again.ogg" loop fadeout 1.5 fadein 3.0 volume (ns_v611_music_gains["goodbye_i_hope_we_meet_again"] * .70)
     "Я повернулся к окну."
     "Сначала мимо проплыли стоявшие неподалёку деревья, затем показались ворота «Совёнка»."
     "Я проследил за ними взглядом."
