@@ -9,6 +9,10 @@ init 100030 python:
         bus_continuity=False
         morning=False
         music_checks=[]
+        bus_checks=[]
+        recordings=[]
+        preferences=None
+        boarding_music_pos=None
     editorial_forbidden=(u'Общая ветка.', u'Объединение веток.', u'Звуки разговоров пионеров, работающего двигателя.')
     class EditorialChoice(object):
         def __init__(self, caption):
@@ -18,31 +22,113 @@ init 100030 python:
         options=[(caption,value) for caption,condition,value in items if value is not None and renpy.python.py_eval(condition)]
         EditorialQa.choices+=1
         return options[0][1]
+    def editorial_wait(seconds):
+        # Timed hard pauses may return early in 7.4; measure real elapsed time.
+        import time
+        deadline=time.time()+seconds
+        while time.time()<deadline:
+            renpy.ui.timer(.1,action=Return())
+            renpy.pause()
+
+    def editorial_record(name, seconds=3):
+        if not rf_os.environ.get("NS_BUS_AUDIO_RECORD"):
+            return
+        import time
+        target=ns_launch_dir+"/"+name+".json"
+        with open(ns_launch_dir+"/record_request.json","w") as request:
+            rf_json.dump(dict(name=name,seconds=seconds),request)
+        deadline=time.time()+20
+        while not rf_os.path.exists(target):
+            rf_check(time.time()<deadline,("WASAPI timeout",name))
+            renpy.pause(.1,hard=True)
+        with open(target) as recorded:
+            result=rf_json.load(recorded)
+        rf_check(result.get("ok"),result)
+        rf_check(result['peak_db'] < -1.0,("output headroom",result))
+        EditorialQa.recordings.append(result)
+
+    def editorial_bus_check(what):
+        points={
+            u"Стоило мне выйти за ворота, как я оказался посреди привычной суеты.": ("outside_idle", "mods/Nier sovyonok/audio/sfx/bus_idle_outside.ogg", 1.0),
+            u"Я поднялся по ступенькам автобуса и, придерживаясь за поручень, оказался в салоне.": ("inside_idle", "mods/Nier sovyonok/audio/sfx/bus_idle_inside.ogg", 1.0),
+            u"Затем двери с характерным шипением закрылись.": ("door_close", "mods/Nier sovyonok/audio/sfx/bus_idle_inside.ogg", 1.0),
+            u"Двигатель загудел громче.": ("moving", "mods/Nier sovyonok/audio/sfx/bus_moving_inside.ogg", 1.0),
+            u"Я уснул.": ("asleep", None, None),
+            u"Свет ударил прямо в глаза.": ("morning", None, None),
+        }
+        if what not in points:
+            return
+        point,path,gain=points[what]
+        editorial_wait(2.1 if point=="moving" else .15)
+        rf_check(renpy.music.get_playing(channel="sound")==path,("bus engine",point,renpy.music.get_playing(channel="sound")))
+        if path:
+            context=renpy.audio.audio.get_channel("sound").context
+            rf_check(abs(context.tertiary_volume-gain)<.00001,("engine gain",point))
+            rf_check(renpy.music.get_loop(channel="sound")==[path],("engine loop",point))
+            rf_check(renpy.music.get_playing(channel="ambience") is not None,"nature retained with engine")
+            rf_check(renpy.music.get_playing(channel="nier_crowd")==ns_pioneer_chatter,"pioneers retained with engine")
+        if point in ("outside_idle","door_close"):
+            door="sound/sfx/ikarus_open_doors.ogg" if point=="outside_idle" else "mods/Nier sovyonok/audio/sfx/bus_door_close_drrumi.ogg"
+            auto=[c.get_playing() for name,c in renpy.audio.audio.channels.items() if isinstance(name,ns_audio_string) and name.startswith("audio ")]
+            rf_check(door in auto,("door on separate native audio channel",point,auto))
+        if point=="outside_idle":
+            renpy.pause(2.8,hard=True)
+            editorial_record("outside_full")
+            if rf_os.environ.get("NS_BUS_AUDIO_RECORD"):
+                renpy.music.stop(channel="sound",fadeout=0)
+                renpy.pause(.2,hard=True)
+                editorial_record("outside_without_engine")
+                renpy.music.play(path,channel="sound",loop=True,fadeout=0,fadein=.4,relative_volume=gain)
+                renpy.music.set_pause(True,channel="ambience")
+                renpy.music.set_pause(True,channel="nier_crowd")
+                renpy.pause(.7,hard=True)
+                editorial_record("outside_engine_only")
+                renpy.music.stop(channel="sound",fadeout=0)
+                renpy.pause(.2,hard=True)
+                editorial_record("outside_silence")
+                renpy.music.play(path,channel="sound",loop=True,fadeout=0,fadein=.4,relative_volume=gain)
+                renpy.music.set_pause(False,channel="ambience")
+                renpy.music.set_pause(False,channel="nier_crowd")
+        elif point in ("inside_idle","moving"):
+            editorial_record(point+"_full")
+        elif point=="door_close":
+            editorial_record("door_close_full",2)
+        EditorialQa.bus_checks.append(point)
+
     def editorial_say(who,what,*args,**kwargs):
         rf_check(what not in editorial_forbidden,('editorial note reached dialogue',what))
         EditorialQa.dialogue+=1
+        editorial_bus_check(what)
         score_points = {
             u"Солнце медленно опускалось за соснами, оставляя на небе широкие полосы золотистого и багрового цвета.": ("square", True),
             u"Стоило мне выйти за ворота, как я оказался посреди привычной суеты.": ("bus_stop", False),
-            u"Я поднялся по ступенькам автобуса и, придерживаясь за поручень, оказался в салоне.": ("boarding", False),
+            u"Я поднялся по ступенькам автобуса и, придерживаясь за поручень, оказался в салоне.": ("boarding", True),
             u"Я повернулся к окну.": ("departure", True),
             u"Я устроился поудобнее, опёрся головой о спинку кресла и закрыл глаза.": ("sleep", False),
             u"Свет ударил прямо в глаза.": ("morning", False),
         }
         if what in score_points:
             point, playing = score_points[what]
-            renpy.pause(3.2, hard=True)
+            editorial_wait(3.2)
             path = renpy.music.get_playing(channel="music")
             expected = "mods/Nier sovyonok/audio/ost/goodbye_i_hope_we_meet_again.ogg"
             if point == "morning":
                 rf_check(path == "mods/Nier sovyonok/audio/ost/gentle_breeze.ogg", ("approved day-one music retained", path))
             else:
+                if not playing and path is not None:
+                    ch=renpy.audio.audio.get_channel("music")
+                    rf_report("unexpected_music",dict(point=point,path=path,pos=renpy.music.get_pos(channel="music"),loop=renpy.music.get_loop(channel="music"),last=ch.context.last_filenames,queue=[q.filename for q in ch.queue],skipping=config.skipping))
                 rf_check(path == expected if playing else path is None, ("prologue score", point, path))
             if playing:
                 rf_check(not renpy.music.get_loop(channel="music"), "prologue music must not loop")
                 gain = renpy.audio.audio.get_channel("music").context.tertiary_volume
                 rf_check(abs(gain - ns_v611_music_gains["goodbye_i_hope_we_meet_again"] * .70) < .00001, ("score gain", gain))
                 rf_check(renpy.music.get_pos(channel="music") is not None, "music decoder advances")
+            if point=="boarding":
+                EditorialQa.boarding_music_pos=renpy.music.get_pos(channel="music")
+            if point=="departure":
+                rf_check(renpy.music.get_pos(channel="music") > EditorialQa.boarding_music_pos,"bus ambient continues without restart")
+                editorial_record("moving_with_music_full")
             EditorialQa.music_checks.append(point)
         open(ns_launch_dir+"/progress.txt","w").write((u"%d: " % EditorialQa.dialogue+what).encode("utf-8"))
         if what==u"Я поднялся по ступенькам автобуса и, придерживаясь за поручень, оказался в салоне.":
@@ -65,6 +151,13 @@ init 100030 python:
 
 label ns_editorial_qa:
     $ main_menu=False
+    $ config.skipping=None
+    if rf_os.environ.get("NS_BUS_AUDIO_RECORD"):
+        $ EditorialQa.preferences=(dict(_preferences.volumes),dict(_preferences.mute))
+        python:
+            for mixer in ("nier_music","nier_sfx","nier_ambience","sfx"):
+                _preferences.volumes[mixer]=.75
+                _preferences.mute[mixer]=False
     $ EditorialQa.original_say=staticmethod(renpy.exports.say)
     $ EditorialQa.original_menu=staticmethod(renpy.exports.menu)
     $ renpy.exports.menu=editorial_menu
@@ -75,10 +168,11 @@ label ns_editorial_qa:
 label ns_editorial_qa_end:
     $ rf_check(EditorialQa.entry and EditorialQa.bus_continuity and EditorialQa.morning,'prologue and awakening checked')
     $ rf_check(EditorialQa.music_checks == ['square','bus_stop','boarding','departure','sleep','morning'], ('music checkpoints', EditorialQa.music_checks))
+    $ rf_check(EditorialQa.bus_checks==['outside_idle','inside_idle','door_close','moving','asleep','morning'],('bus checkpoints',EditorialQa.bus_checks))
     $ renpy.exports.say=EditorialQa.original_say
     $ renpy.exports.menu=EditorialQa.original_menu
     $ config.label_overrides.pop('ns_ed_1_00340',None)
-    $ rf_report('editorial',dict(ok=True,dialogue_windows=EditorialQa.dialogue,choices=EditorialQa.choices,evening_bus=True,morning_bus=True,metadata_hidden=True,real_transitions=True,prologue_music=EditorialQa.music_checks,music_noloop=True,calibrated_gain=True))
+    $ rf_report('editorial',dict(ok=True,dialogue_windows=EditorialQa.dialogue,choices=EditorialQa.choices,evening_bus=True,morning_bus=True,metadata_hidden=True,real_transitions=True,prologue_music=EditorialQa.music_checks,music_noloop=True,calibrated_gain=True,bus_audio=EditorialQa.bus_checks,output_recordings=EditorialQa.recordings))
     $ ns_day_silence()
     window hide
     hide screen say
@@ -90,4 +184,9 @@ label ns_editorial_qa_end:
     $ renpy.pause(.2,hard=True)
     hide screen choice
     $ nier_leave_interface()
+    if EditorialQa.preferences is not None:
+        $ _preferences.volumes.clear()
+        $ _preferences.volumes.update(EditorialQa.preferences[0])
+        $ _preferences.mute.clear()
+        $ _preferences.mute.update(EditorialQa.preferences[1])
     $ renpy.quit()

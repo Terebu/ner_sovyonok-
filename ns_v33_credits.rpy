@@ -3,6 +3,8 @@
 init python:
     # Title, author, license, source, category.
     ns_v33_credits = [
+        ("Bus door closing and bus leaving 10 (первые 3 секунды)", "drrumi", "CC0 1.0", "https://freesound.org/people/drrumi/sounds/837921/", "Дверь автобуса"),
+        ("bus_idle / bus_interior_moving / ikarus_open_doors", "Soviet Games / авторы звуков БЛ", "Ресурсы оригинальной игры", "https://store.steampowered.com/app/331470/Everlasting_Summer/", "Автобус оригинального БЛ"),
         ("The Unremembered Hours", "ASNAM", "Предоставлено автором проекта", None, "Главная тема меню"),
         ("Page turned", "Beussa", "CC0 1.0", "https://freesound.org/people/Beussa/sounds/749880/", "Новый звук"),
         ("Shuffling Playing Cards.wav", "pwausc1", "CC0 1.0", "https://freesound.org/people/pwausc1/sounds/118265/", "Новый звук"),
@@ -63,7 +65,7 @@ screen ns_v33_credits_screen():
                         text_style "nier_ui_button_text"
                         text_size 20
                         padding (12, 6)
-                if kind == "Окружение":
+                if kind in ("Окружение", "Дверь автобуса"):
                     textbutton "Лицензия CC0 1.0 ↗":
                         action OpenURL("https://creativecommons.org/publicdomain/zero/1.0/")
                         style "nier_ui_button"

@@ -1,0 +1,30 @@
+{
+  "max_tolerance_db": 0.5,
+  "note": "Vorbis re-encoding changes decoded RMS slightly; exact sample count required",
+  "files": [
+    {
+      "file": "audio/sfx/bus_idle_outside.ogg",
+      "expected_gain": 0.55,
+      "measured_gain": 0.5390308085270484,
+      "gain_error_db": -0.17498202637583699,
+      "source_samples": 447612,
+      "output_samples": 447612
+    },
+    {
+      "file": "audio/sfx/bus_idle_inside.ogg",
+      "expected_gain": 0.26,
+      "measured_gain": 0.25446136642556444,
+      "gain_error_db": -0.18702986028809526,
+      "source_samples": 447612,
+      "output_samples": 447612
+    },
+    {
+      "file": "audio/sfx/bus_moving_inside.ogg",
+      "expected_gain": 0.3,
+      "measured_gain": 0.2990100442353609,
+      "gain_error_db": -0.02870954979593475,
+      "source_samples": 1387745,
+      "output_samples": 1387745
+    }
+  ]
+}

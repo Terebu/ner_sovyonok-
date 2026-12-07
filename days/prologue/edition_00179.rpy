@@ -23,6 +23,8 @@ label ns_ed_1_00179:
     hide ns_d1_popola
     $ renpy.with_statement(Dissolve(.45), always=True)
     $ ns_background('int_bus_people_sunset')
+    # Заходим в салон стоящего автобуса: холостой ход тише наружного.
+    play sound "mods/Nier sovyonok/audio/sfx/bus_idle_inside.ogg" loop fadeout .5 fadein .8
     $ ns_play_ambience('ns_amb_bus')
     window auto
     # Ремарка сценария: Общая ветка.
@@ -33,6 +35,8 @@ label ns_ed_1_00179:
     window auto
     $ ns_play_ambience('ns_amb_bus')
     # Ремарка сценария: Звуки разговоров пионеров, работающего двигателя.
+    # Музыкальный эмбиент входит уже при посадке в салон.
+    play music "mods/Nier sovyonok/audio/ost/goodbye_i_hope_we_meet_again.ogg" noloop fadeout 1.5 fadein 3.0 volume (ns_v611_music_gains["goodbye_i_hope_we_meet_again"] * .70)
     "Я поднялся по ступенькам автобуса и, придерживаясь за поручень, оказался в салоне."
     "Внутри стоял привычный преддорожный шум."
     "Пионеры переговаривались, перекликались через проход, устраивали свои вещи на полках и спорили о том, кому досталось место у окна."
@@ -206,16 +210,18 @@ label ns_ed_1_00179:
     $ renpy.with_statement(Dissolve(.55), always=True)
     "Она убрала список и заняла свободное кресло в передней части салона."
     "На несколько секунд в автобусе стало заметно тише."
-    play sound "sound/sfx/open_door_1.ogg" noloop volume 0.250000
+    play audio "mods/Nier sovyonok/audio/sfx/bus_door_close_drrumi.ogg" volume .65
     "Затем двери с характерным шипением закрылись."
     "Я машинально посмотрел в сторону выхода."
     "Всё."
     "Теперь назад уже не выйти, по крайней мере без лишних объяснений."
+    play sound "mods/Nier sovyonok/audio/sfx/bus_moving_inside.ogg" loop fadeout .7 fadein 1.2
     "Двигатель загудел громче."
     "Автобус слегка дёрнулся, и я почувствовал, как под креслом изменилась вибрация."
     "Мы медленно тронулись с места."
-    # Реприза той же композиции только после начала движения.
-    play music "mods/Nier sovyonok/audio/ost/goodbye_i_hope_we_meet_again.ogg" noloop fadeout 1.5 fadein 3.0 volume (ns_v611_music_gains["goodbye_i_hope_we_meet_again"] * .70)
+    # Продолжаем текущую подложку; если она закончилась, возвращаем её при отъезде.
+    if renpy.music.get_playing(channel="music") != "mods/Nier sovyonok/audio/ost/goodbye_i_hope_we_meet_again.ogg":
+        play music "mods/Nier sovyonok/audio/ost/goodbye_i_hope_we_meet_again.ogg" noloop fadeout 1.5 fadein 3.0 volume (ns_v611_music_gains["goodbye_i_hope_we_meet_again"] * .70)
     "Я повернулся к окну."
     "Сначала мимо проплыли стоявшие неподалёку деревья, затем показались ворота «Совёнка»."
     "Я проследил за ними взглядом."
@@ -318,6 +324,7 @@ label ns_ed_1_00179:
     "Лена ответила."
     "Потом ещё что-то."
     "Слова уже не складывались в предложения."
+    stop sound fadeout 2.5
     window hide
     hide ns_ed_frame
     scene black

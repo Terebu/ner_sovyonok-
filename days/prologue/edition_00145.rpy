@@ -26,6 +26,9 @@ label ns_ed_1_00145:
     $ renpy.with_statement(Dissolve(.45), always=True)
     $ ns_background('ext_bus_sunset')
     $ ns_play_ambience('ns_amb_departure')
+    # Двигатель на sound; двери на audio не прерывают его и фон пионеров.
+    play sound "mods/Nier sovyonok/audio/sfx/bus_idle_outside.ogg" loop fadeout .5 fadein 1.0
+    play audio "sound/sfx/ikarus_open_doors.ogg" volume .35
     window auto
     # Ремарка сценария: Площадка перед воротами лагеря.
     "Стоило мне выйти за ворота, как я оказался посреди привычной суеты."
