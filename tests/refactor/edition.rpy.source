@@ -3,14 +3,52 @@ init 100050 python:
     edition_day2=set("ns_ed_2_%05d" % i for i in (1127,1320,1574,1798,2012,2209,2430,2630))
     edition_day3=set("ns_ed_3_%05d" % i for i in (3649,3731,3825,3925,4032,4123,4214,4312))
     class EditionQa(object):
+        cast_missing={}
+        cast_checks=0
+        pending_exit=[]
+        blocked_cast={}
         run=0
         choices=0
         texts=set()
         visited=set()
+        run_visited=set()
         day2=set()
         day3=set()
     def edition_say(who,what,*args,**kwargs):
         EditionQa.texts.add(what)
+        if os.environ.get("NS_CAST_AUDIT"):
+            for filename,people in EditionQa.blocked_cast.items():
+                if renpy.get_filename_line()[0].endswith(filename):
+                    for person in people:
+                        rf_check("ns_d1_"+person not in renpy.get_showing_tags(), ("departed actor resurrected",person,renpy.get_filename_line(),what))
+                        EditionQa.cast_checks+=1
+            if EditionQa.pending_exit:
+                for person in EditionQa.pending_exit:
+                    rf_check((person if person.startswith("ns_") else "ns_d1_"+person) not in renpy.get_showing_tags(), ("departed actor still visible",person,renpy.get_filename_line(),what))
+                    EditionQa.cast_checks+=1
+                EditionQa.pending_exit=[]
+            for cue in rf_cast_exit_cues:
+                if what == cue["text"] and renpy.get_filename_line()[0].endswith(cue["file"]):
+                    EditionQa.pending_exit=cue["people"]
+                    if cue.get("until_file_end"):
+                        EditionQa.blocked_cast[cue["file"]]=set(EditionQa.blocked_cast.get(cue["file"],[]))|set(cue["until_file_end"])
+
+            cast_map=[("ns_"+person,"ns_d1_"+person) for person in ("twob","nines","sixo","twentyone","white","a2","devola","popola")]
+            cast_map += [("ns_edition_"+name,"ns_original_"+tag) for name,tag in (("el","el"),("sh","sh"),("al","dv"),("ul","us"),("sl","sl"),("mi","mi"),("le","un"),("ol","mt"))]
+            for variable,tag in cast_map:
+                if who is getattr(store,variable):
+                    tags=renpy.get_showing_tags()
+                    if tag not in tags and "ns_ed_frame" not in tags and not store.ns_v33_cg:
+                        location=renpy.get_filename_line()
+                        if (location[0].endswith("day_03/edition_04863.rpy") and what in (u"2B?",u"Что случилось?")) or (location[0].endswith("day_03/edition_04407.rpy") and what in (u"9S?",u"9S, сюда.")):
+                            continue  # Explicitly offscreen voices, before the visible entrance.
+                        if location[0].endswith("prologue/edition_00018.rpy") and what in (u"Алиса!",u"Ульяна!",u"Семён!",u"Вы собираетесь сегодня уезжать?"):
+                            continue  # Olga calls from the path, then approaches the group.
+                        if location[0].endswith("prologue/edition_00179.rpy") and variable in ("ns_edition_al","ns_edition_ul") and what==u"Здесь!":
+                            continue  # Roll call: the shot remains on Olga; responses come from seats.
+                        key=unicode(location)+variable+what
+                        EditionQa.cast_missing[key]=dict(location=location,person=variable,text=what,tags=list(tags),route=store.ns_edition_route)
+
         rf_check(not what.startswith((u"(Локация:",u"(Звук:",u"**Если ",u"Вариант 1.",u"Конец условия")),('editorial metadata in say',what))
     def edition_menu(items,*args,**kwargs):
         options=[(caption,value) for caption,condition,value in items if value is not None and renpy.python.py_eval(condition)]
@@ -19,10 +57,15 @@ init 100050 python:
         return options[n][1]
     def edition_label(name,abnormal):
         EditionQa.visited.add(name)
+        EditionQa.run_visited.add(name)
         if name in edition_day2:EditionQa.day2.add(name)
         if name in edition_day3:EditionQa.day3.add(name)
 
 label ns_refactor_edition:
+    python:
+        rf_cast_exit_cues=[]
+        if os.environ.get("NS_CAST_AUDIT"):
+            rf_cast_exit_cues=rf_json.load(renpy.file("mods/Nier sovyonok/audit/cast_staging/exit_cues.json"))
     $ main_menu=False
     $ config.predict_statements=0
     $ edition_original_say=renpy.exports.say
@@ -44,12 +87,16 @@ label edition_route_end:
         rf_check(len(EditionQa.day3)==1,('one rescue route',EditionQa.day3))
         rf_check(ns_edition_route==EditionQa.run%8,('persistent route',ns_edition_route,EditionQa.run))
         rf_check('ns_ed_3_05693' in EditionQa.visited,'third night reached')
-        rf_check((u"Ну как, удалось разобраться, как Уэллс представлял путешествие во времени?" in EditionQa.texts)==('ns_ed_1_02998' in EditionQa.visited and ns_edition_flags.get('day1_book',-1)==0),'book-specific new dialogue: Wells')
-        rf_check((u"Уже добрался до того, что они там сооружают?" in EditionQa.texts)==('ns_ed_1_02998' in EditionQa.visited and ns_edition_flags.get('day1_book',-1)==1),'book-specific new dialogue: Verne')
+        rf_check((u"Ну как, удалось разобраться, как Уэллс представлял путешествие во времени?" in EditionQa.texts)==('ns_ed_1_02998' in EditionQa.run_visited and ns_edition_flags.get('day1_book',-1)==0),'book-specific new dialogue: Wells')
+        rf_check((u"Уже добрался до того, что они там сооружают?" in EditionQa.texts)==('ns_ed_1_02998' in EditionQa.run_visited and ns_edition_flags.get('day1_book',-1)==1),'book-specific new dialogue: Verne')
         rf_check((u"Смотри, там ещё места есть." in EditionQa.texts)==(ns_edition_route==3 and ns_edition_flags.get('day3_sixo_rest',-1)==0),'new 6O text follows existing flag')
         rf_check((u"И второе вступление, кстати, хорошо прозвучало." in EditionQa.texts)==(ns_edition_route==6 and ns_edition_flags.get('day3_devola_listen',-1)==0),'new Devola text follows existing flag')
         EditionQa.texts=set()
+        EditionQa.run_visited=set()
+        EditionQa.blocked_cast={}
         EditionQa.run+=1
+        if os.environ.get("NS_CAST_AUDIT"):
+            rf_report("cast_progress",dict(ok=True,runs=EditionQa.run,missing=EditionQa.cast_missing.values(),exit_checks=EditionQa.cast_checks))
         EditionQa.day2,EditionQa.day3=set(),set()
     if EditionQa.run<24:
         jump ns_v611_start
@@ -62,6 +109,10 @@ label edition_route_end:
         config.label_overrides.pop('ns_day_intro',None)
         config.label_overrides.pop('ns_rc4_continued',None)
         ns_day_silence()
+        if os.environ.get("NS_CAST_AUDIT"):
+            rf_report('cast_missing',dict(ok=True,missing=EditionQa.cast_missing.values(),exit_checks=EditionQa.cast_checks))
+            if os.environ.get('NS_CAST_REQUIRE_CLEAN'):
+                rf_check(not EditionQa.cast_missing, ('visible dialogue without sprite',EditionQa.cast_missing.values()))
         rf_report('edition',dict(ok=True,routes=EditionQa.run,choices=EditionQa.choices,visited_labels=len(EditionQa.visited),one_rescue_per_route=True,third_night=True,new_conditional_text=True))
         nier_leave_interface()
         renpy.quit()

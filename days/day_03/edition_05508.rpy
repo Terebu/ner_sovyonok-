@@ -110,12 +110,12 @@ label ns_ed_3_05548:
     ns_white "Спокойной ночи, Семён."
     ns_semyon "И вам."
     "Она вернулась в домик и прикрыла за собой дверь."
+    hide ns_d1_white
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "За окном по-прежнему горела настольная лампа."
     "Я спустился по ступенькам и поравнялся с Девяткой."
     ns_semyon "Пойдём."
     ns_semyon "И помнишь насчёт света?"
-    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')

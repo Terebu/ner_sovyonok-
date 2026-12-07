@@ -151,6 +151,8 @@ label ns_ed_3_03074:
     "6O остановилась возле крайнего ряда и принялась оглядываться."
     "Я поднял руку."
     "Заметив меня, девушка улыбнулась и поспешила к скамейке."
+    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     ns_sixo "Семён!"
     ns_sixo "Ты всё-таки место нашёл!"
     ns_semyon "Как видишь."
@@ -358,6 +360,8 @@ label ns_ed_3_03169:
     "Попола устроилась на свободном месте среди слушателей и повернулась к сцене."
     # Дополнительный текст редакции под существующим условием.
     if ns_edition_flags.get('day3_sixo_rest', -1) == 0:
+        show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5)
+        $ renpy.with_statement(Dissolve(.55), always=True)
         "Сидевшая рядом со мной 6O заметила Пополу."
         ns_sixo "Семён, пойдём к ней?"
         ns_sixo "Смотри, там ещё места есть."

@@ -71,6 +71,9 @@ label ns_ed_1_00873:
     $ ns_reveal_name('nines')
     ns_nines "Доброе утро, 6O!"
     "Девушка подняла голову."
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.28)
+    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     ns_sixo "Девять-Эс!"
     ns_sixo "Доброе утро!"
     "Она улыбнулась и поднялась с корточек, отряхивая колени."

@@ -121,6 +121,8 @@ label ns_ed_1_02216:
     $ ns_reveal_name('twob')
     ns_twob "Полагаю, принцип тот же."
     "9S поставил стакан на стол."
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Но ведь с новыми людьми тоже интересно знакомиться!"
     $ ns_reveal_name('twob')
@@ -178,8 +180,6 @@ label ns_ed_1_02238:
     "Для первого дня вполне неплохо."
     hide ns_d1_twob
     $ renpy.with_statement(Dissolve(.55), always=True)
-    hide ns_d1_nines
-    $ renpy.with_statement(Dissolve(.55), always=True)
     "Мы отнесли подносы и направились к выходу."
     "9S посмотрел на меня."
     ns_nines "Ну, тогда увидимся позже!"
@@ -187,6 +187,8 @@ label ns_ed_1_02238:
     ns_semyon "Удачи с записями."
     ns_nines "Спасибо!"
     "Он направился обратно к жилым домикам."
+    hide ns_d1_nines
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Похоже, после обеда у него наконец появилось немного времени, которое можно было потратить не на ремонт очередной лагерной техники."
     "Хотя, зная моего соседа, долго без неё он вряд ли просидит."
     jump ns_ed_1_02252

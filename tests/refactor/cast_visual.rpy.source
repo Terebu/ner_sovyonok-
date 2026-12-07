@@ -1,0 +1,64 @@
+# -*- coding: utf-8 -*-
+# QA only: runs real authored scenes, with their real transitions enabled.
+init 100060 python:
+    class CastVisualQa(object):
+        index=-1
+        capture=0
+        results=[]
+        cases=[
+            ("ns_ed_1_00515",0,{},[(u"Командующая, прибывший пионер доставлен.",["twob","white"],[],"white_and_escort"),(u"Я проводил её взглядом.",["white"],["twob"],"escort_has_left")]),
+            ("ns_ed_1_00977",0,{},[(u"Если места хватит.",["nines","devola","popola"],[],"twins_first_reply")]),
+            ("ns_ed_1_01235",0,{"day1_sugar_help":1},[(u"Мяч подашь?",["a2"],[],"a2_before_introduction")]),
+            ("ns_ed_1_02785",0,{},[(u"Подожди, вот здесь ещё кое-что написано.",["sixo","twentyone"],[],"library_continuation"),(u"Я проводил девушку взглядом, пока она не скрылась за поворотом.",[],["sixo","twentyone"],"sixo_has_left")]),
+            ("ns_ed_3_04407",4,{},[(u"Я посмотрел на обоих.",["twob","nines","twentyone"],["sixo","white","a2","devola","popola"],"city_route4_cast"),(u"Спасибо!",["nines","twentyone"],["sixo","white","a2","devola","popola"],"city_route4_reply")]),
+            ("ns_ed_3_04863",6,{},[(u"Если тебе сейчас не хочется возвращаться в свой домик, можем устроить тебя в другом месте.",["white"],["devola","a2","sixo","twentyone","twob"],"briefing_after_departures")]),
+            ("ns_ed_1_00145",0,{},[(u"Да всё нормально будет!",["ns_original_el","ns_original_sh","ns_original_sl"],[],"original_pioneers_loading")]),
+            ("ns_ed_1_00179",0,{},[(u"Алис, а давай в города играть?",["ns_original_dv","ns_original_us"],[],"original_girls_bus")])]
+
+    def cast_visual_say(who,what,*args,**kwargs):
+        case=CastVisualQa.cases[CastVisualQa.index]
+        text,present,absent,name=case[3][CastVisualQa.capture]
+        if what!=text:
+            return
+        visible=renpy.get_showing_tags()
+        for person in present:
+            tag=person if person.startswith("ns_") else "ns_d1_"+person
+            rf_check(tag in visible,("visual required actor",name,tag,visible))
+        for person in absent:
+            tag=person if person.startswith("ns_") else "ns_d1_"+person
+            rf_check(tag not in visible,("visual departed actor",name,tag,visible))
+        cv_original_say(who,what,interact=False)
+        renpy.pause(.7,hard=True)
+        rf_capture(name)
+        CastVisualQa.results.append(dict(frame=name,tags=list(visible)))
+        CastVisualQa.capture+=1
+        if CastVisualQa.capture==len(case[3]):
+            renpy.jump("ns_cast_visual_next")
+
+label ns_cast_visual:
+    if rf_os.environ.get("NS_CAST_VISUAL_ORIGINALS"):
+        $ CastVisualQa.cases=CastVisualQa.cases[-2:]
+    $ main_menu=False
+    $ config.predict_statements=0
+    $ nier_enter_interface()
+    $ cv_original_say=renpy.exports.say
+    $ renpy.exports.say=cast_visual_say
+    jump ns_cast_visual_next
+
+label ns_cast_visual_next:
+    $ CastVisualQa.index+=1
+    if CastVisualQa.index>=len(CastVisualQa.cases):
+        $ renpy.exports.say=cv_original_say
+        $ ns_day_silence()
+        $ rf_report("cast_visual",dict(ok=True,actual_scenes=len(CastVisualQa.cases),actual_transitions=True,frames=CastVisualQa.results))
+        $ nier_leave_interface()
+        $ renpy.quit()
+    $ ns_reset_story()
+    $ ns_v611_first_bg=False
+    $ ns_known_names=[]
+    $ ns_edition_route=CastVisualQa.cases[CastVisualQa.index][1]
+    $ ns_edition_flags.update(CastVisualQa.cases[CastVisualQa.index][2])
+    $ CastVisualQa.capture=0
+    # The library fragment continues its preceding scene without a new BG command.
+    $ ns_background('int_library_day' if CastVisualQa.cases[CastVisualQa.index][0]=='ns_ed_1_02785' else 'ext_square_day', transition=Dissolve(.75))
+    $ renpy.jump(CastVisualQa.cases[CastVisualQa.index][0])

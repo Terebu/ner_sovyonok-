@@ -378,6 +378,8 @@ label ns_ed_2_03251:
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Возле информационной доски 21O остановилась и достала из кармана несколько кнопок."
+    show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Я подошёл к ней и помог развернуть объявление, придерживая верхний край, чтобы лист не подхватило ветром."
 label ns_ed_2_03374:
     pass

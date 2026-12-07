@@ -20,6 +20,8 @@ label ns_ed_1_00696:
     $ ns_play_ambience('ambience_camp_center_day')
     play sound "sound/sfx/open_door_1.ogg" noloop volume 0.250000
     "На пороге появился невысокий паренёк в пионерской форме."
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Короткие белые волосы, голубые глаза, довольно миловидное лицо."
     "Если бы не шорты вместо юбки, я, наверное, принял бы его за девушку."
     "У них тут все белобрысые, что ли?"

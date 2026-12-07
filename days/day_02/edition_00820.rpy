@@ -348,14 +348,13 @@ label ns_ed_2_00820:
     ns_popola "И тебе."
     "Мы разошлись."
     "Девола с Пополой направились к выбранному столику, а я осторожно пробрался между пионерами к месту, где сидела 21O."
+    hide ns_d1_devola
+    hide ns_d1_popola
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Она уже успела приступить к супу."
     "Подойдя ближе, я поставил поднос на свободный край стола."
     ns_semyon "Здесь не занято?"
     "21O подняла голову."
-    show expression 'ns_ed_devola pioneer_idle_neutral' as ns_d1_devola at ns_middle(0.16)
-    $ renpy.with_statement(Dissolve(.55), always=True)
-    show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.5)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.84)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twentyone')
@@ -487,6 +486,8 @@ label ns_ed_2_00820:
     ns_twob "Хорошо."
     ns_twob "Я тогда продолжу осмотр."
     "После этого она направилась к выходу."
+    hide ns_d1_twob
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "21O допила компот и собрала посуду."
     $ ns_reveal_name('twentyone')
     ns_twentyone "Я после обеда вернусь в библиотеку."
@@ -516,6 +517,8 @@ label ns_ed_2_00820:
     ns_twentyone "Да."
     ns_twentyone "Увидимся позже."
     "Она направилась к библиотеке."
+    hide ns_d1_twentyone
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Я остался возле крыльца и ещё раз посмотрел на часы."
     "До начала подготовки оставалось чуть больше часа."
     "Если учесть время на дорогу до эстрады, в моём распоряжении имелось примерно пятьдесят минут."

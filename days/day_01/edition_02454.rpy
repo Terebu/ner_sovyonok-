@@ -87,6 +87,8 @@ label ns_ed_1_02454:
     "Она повернулась и направилась в сторону жилых домиков."
     hide ns_d1_twob
     $ renpy.with_statement(Dissolve(.55), always=True)
+    hide ns_d1_twob
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Я проводил её взглядом."
     "Некоторое время ещё стоял на месте, наблюдая, как девушка удаляется по дорожке."
     "А ведь неплохо погуляли."
@@ -96,7 +98,5 @@ label ns_ed_1_02454:
     "Не знаю, что именно изменилось за эти несколько часов."
     "Наверное, просто появилась возможность немного узнать друг друга."
     "Я развернулся и направился в сторону ближайшей свободной скамейки."
-    show expression 'ns_ed_twob pioneer_idle_soft_smile' as ns_d1_twob at ns_middle(0.5)
-    $ renpy.with_statement(Dissolve(.35), always=True)
     "До полдника оставалось ещё достаточно времени."
     jump ns_ed_1_02492

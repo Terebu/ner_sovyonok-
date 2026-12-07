@@ -124,17 +124,15 @@ label ns_ed_2_00155:
     ns_semyon "Договорились."
     ns_semyon "Увидимся."
     "Сосед помахал мне рукой и направился по аллее к клубам."
+    hide ns_d1_nines
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Я же свернул к информационной доске."
     "По мере приближения до меня начали долетать отдельные фразы."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('a2')
     ns_a2 "Да какая разница, когда?"
     ns_a2 "Я могу и сейчас."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.16)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.84)

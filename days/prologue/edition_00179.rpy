@@ -62,6 +62,9 @@ label ns_ed_1_00179:
     "Зато история её получения была несколько интереснее."
     "Я посмотрел в сторону передних кресел."
     "Ульяна уже устроилась рядом с Алисой."
+    show dv normal pioneer2 as ns_original_dv at Transform(xpos=.28, xanchor=.5, yalign=1.0)
+    show us normal pioneer as ns_original_us at Transform(xpos=.72, xanchor=.5, yalign=1.0)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Рыжая девочка сидела у окна, а её соседка, судя по всему, успела занять место ещё до того, как остальные закончили погрузку вещей."
     "Ульяна что-то перебирала в своём пакете."
     ns_edition_ul "Алис, а давай в города играть?"
@@ -76,9 +79,9 @@ label ns_ed_1_00179:
     "Вот это я понимаю — настойчивость."
     "Человеку уже прямо сказали, что он собирается спать, а он всё равно умудрился оставить за собой право на продолжение игры."
     "Ульяна, похоже, решила, что договорённость достигнута."
-    show dv normal pioneer2 as ns_original_dv at Transform(xalign=0.28, yalign=1.0)
+    show dv normal pioneer2 as ns_original_dv at Transform(xpos=0.28, xanchor=.5, yalign=1.0)
     $ renpy.with_statement(Dissolve(.55), always=True)
-    show us normal pioneer as ns_original_us at Transform(xalign=0.72, yalign=1.0)
+    show us normal pioneer as ns_original_us at Transform(xpos=0.72, xanchor=.5, yalign=1.0)
     $ renpy.with_statement(Dissolve(.55), always=True)
     "Она достала из пакета ещё одну конфету и протянула её Алисе."
     "Та не сразу отреагировала."
@@ -194,6 +197,7 @@ label ns_ed_1_00179:
     "Я посмотрел в сторону входа."
     "Ольга Дмитриевна стояла возле водителя с тем самым списком, который держала на площади."
     "Она развернула его и принялась проверять фамилии."
+    # Перекличка: камера на вожатой, ответы девочек слышны с кресел вне кадра.
     ns_edition_ol "Двачевская!"
     ns_edition_al "Здесь!"
     ns_edition_ol "Сидорова!"

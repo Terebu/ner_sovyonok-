@@ -66,6 +66,10 @@ label ns_ed_1_00977:
     ns_nines "Пойдём."
     "Я последовал за ним."
     "За столом, к которому мы направлялись, сидели две девушки."
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.16)
+    show expression 'ns_ed_devola pioneer_idle_neutral' as ns_d1_devola at ns_middle(0.5)
+    show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.84)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Обе рыжие, с зелёными глазами и настолько похожими лицами, что я невольно замедлил шаг."
     "Отличались они главным образом причёсками."
     "У одной волосы свободно лежали на плечах, у другой были аккуратно собраны."
@@ -164,6 +168,8 @@ label ns_ed_1_01046:
     $ renpy.with_statement(Dissolve(.55), always=True)
     "Длинные белые волосы свободно лежали на спине."
     "Рукава рубашки были слегка подвёрнуты, а красный галстук завязан куда менее аккуратно, чем у 2B."
+    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     ns_edition_voice_0 "Тебе тоже?"
     ns_semyon "Ага."
     "Она положила ложку обратно и немного отступила в сторону."
@@ -189,6 +195,8 @@ label ns_ed_1_01046:
     $ ns_reveal_name('a2')
     ns_a2 "Угу."
     "Она направилась к своему столу."
+    hide ns_d1_a2
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Я проводил её взглядом."
     "Не особо разговорчивая."
     "Хотя, с другой стороны, знакомиться со всеми подряд возле сахарницы действительно было несколько странно."

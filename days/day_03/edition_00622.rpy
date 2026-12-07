@@ -246,6 +246,8 @@ label ns_ed_3_00622:
     ns_twentyone "Тогда больше ничего не нужно."
     ns_twentyone "Спасибо."
     "Она ещё раз сверилась со своим листом, попрощалась с нами и направилась обратно в сторону библиотеки."
+    hide ns_d1_twentyone
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Я посмотрел ей вслед."
     "Интересно, какие книги выберут остальные?"
     "Одно дело — читать что-нибудь самому, сидя в тишине, и совсем другое — выбрать небольшой отрывок, который захочется прочитать перед десятками людей."
@@ -307,6 +309,8 @@ label ns_ed_3_00622:
     ns_a2 "Увидимся за обедом."
     ns_semyon "Давай."
     "Я проводил её взглядом и вернулся к боковой части сцены."
+    hide ns_d1_a2
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Судя по времени, до обеда оставалось совсем немного."
 label ns_ed_3_00737:
     pass
@@ -315,8 +319,6 @@ label ns_ed_3_00737:
     "Девятка присел возле стены и расправил оставшийся участок провода."
     "Я посмотрел на два стула."
     ns_semyon "Тебе ещё долго с ним возиться?"
-    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.16)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.84)
@@ -355,6 +357,8 @@ label ns_ed_3_00755:
     if not (True):
         jump ns_ed_3_00772
     "Девятка расправил провод вдоль стены и убрал лишнюю длину возле колонки."
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Затем прошёл по краю сцены, проверяя, не выступает ли где-нибудь провод в проход."
     "У ступенек он остановился, ещё раз посмотрел под ноги и повернулся ко мне."
     $ ns_reveal_name('nines')
@@ -399,6 +403,8 @@ label ns_ed_3_00772:
     $ ns_background('int_dining_hall_people_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_dining_hall_full')
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "За обедом я с особым удовольствием обнаружил, что никто не собирается просить меня что-нибудь перенести, проверить или переписать."
     "Даже Девятка, к моему удивлению, не стал обсуждать устройство микрофона."
     "Мы спокойно поели, не поглядывая каждые несколько минут на часы и не пытаясь выяснить, сколько времени осталось до очередного поручения."
@@ -416,6 +422,8 @@ label ns_ed_3_00772:
     ns_semyon "Увидимся позже."
     ns_nines "Ага!"
     "Он спустился по ступенькам и направился по аллее."
+    hide ns_d1_nines
+    $ renpy.with_statement(Dissolve(.55), always=True)
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto

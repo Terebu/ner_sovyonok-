@@ -20,6 +20,8 @@ label ns_ed_3_04682:
     ns_semyon "Попробуй."
     ns_semyon "Только один раз."
     "Девятка кивнул и снова поднёс прибор к панели."
+    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     ns_nines "Сейчас…"
     "Я продолжал удерживать створку, пока он занимался светящейся панелью."
     "На экране прибора появилось несколько строк."

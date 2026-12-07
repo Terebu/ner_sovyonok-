@@ -61,6 +61,8 @@ label ns_ed_1_01248:
     "Я переставил ногу и остановил его подошвой кеда."
     "Девушка заметила это и направилась в мою сторону."
     "Она подошла, остановилась в нескольких шагах и посмотрела на мяч."
+    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
 label ns_ed_1_01254:
     pass
     if not (ns_edition_flags.get('day1_sugar_help', -1) == 0):

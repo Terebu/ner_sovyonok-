@@ -102,6 +102,9 @@ label ns_ed_3_01239:
     show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
     "21O подошла к ступенькам."
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.28)
+    show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     ns_twentyone "Хорошо получилось."
     ns_twentyone "Только в последнем абзаце можешь читать чуть медленнее."
     ns_twentyone "Там несколько действий подряд."

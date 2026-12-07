@@ -172,9 +172,9 @@ label ns_ed_1_02998:
     ns_nines "Не забудь закрыть, когда будешь выходить."
     ns_semyon "Помню."
     "9S улыбнулся и вышел из домика."
+    hide ns_d1_nines
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Дверь за ним закрылась."
-    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5)
-    $ renpy.with_statement(Dissolve(.35), always=True)
     "Я остался лежать на кровати."
     "Без музыки стало совсем тихо."
     "За окном ещё слышались голоса пионеров, но теперь они доносились приглушённо, словно находились где-то далеко."

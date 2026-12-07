@@ -326,6 +326,8 @@ label ns_ed_3_03435:
         jump ns_ed_3_03440
     "Девятка поднялся вместе со мной."
     "Прижав книгу к боку, он посмотрел на оставшееся возле сцены оборудование."
+    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Я сначала помогу с оборудованием, потом книгу отнесу."
     ns_nines "Увидимся в домике?"

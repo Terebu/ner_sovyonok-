@@ -79,6 +79,8 @@ label ns_ed_3_05341:
     if not (not (ns_edition_flags.get('day3_a2_response', -1) == 0)):
         jump ns_ed_3_05363
     "Когда 2B закончила закреплять табличку, A2 отпустила её и повернулась к нам."
+    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('a2')
     ns_a2 "Ну что, живой?"
     "Я показал перевязанное запястье."

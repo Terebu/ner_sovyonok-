@@ -58,6 +58,8 @@ label ns_ed_1_01204:
     ns_nines "Спасибо!"
     ns_nines "Увидимся!"
     "Он помахал мне рукой и направился за вещами."
+    hide ns_d1_nines
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Я некоторое время смотрел ему вслед, пока его фигура не скрылась за деревьями."
     "Ну что ж."
     hide ns_d1_nines

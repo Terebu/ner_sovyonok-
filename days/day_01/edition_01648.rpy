@@ -455,7 +455,11 @@ label ns_ed_1_01840:
     $ ns_reveal_name('devola')
     ns_devola "Попола, наши сокровища уже пользуются спросом."
     "Попола вышла на крыльцо."
+    hide ns_d1_popola
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Я услышал, как она немного передвинула что-то снаружи, после чего вернулась с полотенцем, на котором была заметная прореха."
+    show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(.5)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Тем самым, которое Девола отложила раньше."
     $ ns_reveal_name('popola')
     ns_popola "Такое подойдёт?"
@@ -499,6 +503,8 @@ label ns_ed_1_01840:
     $ ns_reveal_name('sixo')
     ns_sixo "Хорошо!"
     "Она помахала нам рукой и вышла из медпункта."
+    hide ns_d1_sixo
+    $ renpy.with_statement(Dissolve(.55), always=True)
     hide ns_d1_popola
     $ renpy.with_statement(Dissolve(.55), always=True)
     hide ns_d1_devola

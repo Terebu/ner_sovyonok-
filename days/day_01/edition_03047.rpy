@@ -143,6 +143,8 @@ label ns_ed_1_03047:
     $ ns_reveal_name('white')
     ns_white "И тебе, Семён."
     "Белая направилась к окну для сдачи посуды."
+    hide ns_d1_white
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Я проводил её взглядом."
     "В обычной обстановке она производила впечатление человека, у которого на каждую минуту расписано несколько дел вперёд."
     "Но сейчас, за ужином, в ней было что-то заметно более непринуждённое."
@@ -155,8 +157,6 @@ label ns_ed_1_03101:
     "Подойдя к окну для сдачи посуды, я заметил A2."
     "Она уже поставила свою тарелку на стойку и собиралась уходить."
     "Когда я приблизился, девушка перевела взгляд на мой поднос."
-    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('a2')
@@ -170,6 +170,8 @@ label ns_ed_1_03101:
     ns_semyon "А то ещё пришлось бы знакомиться с особенностями местной уборки."
     "A2 коротко усмехнулась."
     "Она немного подождала, пока я освобожу поднос, после чего направилась к выходу."
+    hide ns_d1_a2
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Я пошёл следом."
     $ ns_reveal_name('a2')
     $ ns_reveal_name('a2')

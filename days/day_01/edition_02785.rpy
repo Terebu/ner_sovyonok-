@@ -14,6 +14,9 @@ label ns_ed_1_02785:
     hide ns_d1_devola
     hide ns_d1_popola
     $ renpy.with_statement(Dissolve(.45), always=True)
+    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.28)
+    show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Мы ещё довольно долго просидели в библиотеке."
     "6O продолжала изучать условия выращивания разных цветов."
     "Она то возвращалась к оглавлению, то перелистывала страницы, сравнивая сведения из двух книг."
@@ -140,6 +143,8 @@ label ns_ed_1_02785:
     ns_sixo "Ага!"
     ns_sixo "До встречи, Семён!"
     "Она помахала мне рукой и направилась к домикам."
+    hide ns_d1_sixo
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Я проводил девушку взглядом, пока она не скрылась за поворотом."
     "Похоже, сегодняшний поход в библиотеку оказался для неё весьма продуктивным."
     "И, судя по всему, завтра возле клумб опять будет чем заняться."

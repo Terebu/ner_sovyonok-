@@ -228,9 +228,11 @@ label ns_ed_2_00413:
     $ ns_reveal_name('a2')
     ns_a2 "Сам и выступишь."
     "С этими словами она направилась к спортивной площадке."
+    hide ns_d1_a2
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Я улыбнулся и повернулся к информационной доске."
-    show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5)
-    $ renpy.with_statement(Dissolve(.35), always=True)
+    hide ns_d1_a2
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "21O как раз закончила переносить имена на оборот листа."
     $ ns_reveal_name('twentyone')
     ns_twentyone "Вот."
@@ -329,6 +331,8 @@ label ns_ed_2_00413:
     $ ns_reveal_name('twob')
     ns_twob "Хорошо."
     "Белая попрощалась с нами и направилась в сторону столовой."
+    hide ns_d1_white
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Я проводил её взглядом, после чего снова посмотрел на список."
     "И ведь никто не заставлял меня этим заниматься."
     "Сам подошёл, сам предложил."
@@ -351,6 +355,8 @@ label ns_ed_2_00413:
     ns_twob "Если выяснишь что-нибудь по подготовке площадки, сообщи мне."
     ns_semyon "Договорились."
     "Она направилась к эстраде, оставив нас с 21O возле доски."
+    hide ns_d1_twob
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Я перевернул лист и принялся выбирать, с кого начать."
     "Дойдя до имени 6O, остановился."
     "На лицевой стороне напротив неё значилось «Оформление», а на обороте 21O поставила вопросительный знак."

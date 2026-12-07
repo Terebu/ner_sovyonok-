@@ -18,6 +18,9 @@ label ns_ed_1_03296:
     $ ns_background('ext_stage_normal_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_evening')
+    show expression 'ns_ed_devola pioneer_idle_neutral' as ns_d1_devola at ns_middle(0.28)
+    show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.72)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Вечер постепенно становился темнее."
     "Остатки дневного света почти исчезли за крышами, а на площадке уже отчётливо чувствовалось приближение ночи."
     "Я не заметил, сколько именно прошло времени."

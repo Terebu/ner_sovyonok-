@@ -38,13 +38,15 @@ label ns_ed_1_00145:
     "От двигателя тянуло бензином."
     "Вместе с запахом нагретой резины, дорожной пыли и сосновой хвои он составлял весьма своеобразный аромат окончания лагерной смены."
     "Шурик и Электроник всё ещё возились со своей коробкой."
+    show el normal pioneer as ns_original_el at Transform(xpos=.5, xanchor=.5, yalign=1.0)
+    $ renpy.with_statement(Dissolve(.55), always=True)
     "Теперь они пытались разместить её в багажном отсеке автобуса."
     "Электроник поддерживал нижнюю часть, а Шурик осторожно направлял коробку внутрь, следя за тем, чтобы выступающие провода не зацепились за края."
     "Неподалёку от них Славя помогала водителю укладывать оставшиеся сумки."
     "Она держала в руках одну из них, но, заметив коробку кибернетиков, повернулась к ребятам."
-    show sl normal pioneer as ns_original_sl at Transform(xalign=0.3, yalign=1.0)
+    show sl normal pioneer as ns_original_sl at Transform(xpos=0.16, xanchor=.5, yalign=1.0)
     $ renpy.with_statement(Dissolve(.55), always=True)
-    show sh normal pioneer as ns_original_sh at Transform(xalign=0.72, yalign=1.0)
+    show sh normal pioneer as ns_original_sh at Transform(xpos=0.84, xanchor=.5, yalign=1.0)
     $ renpy.with_statement(Dissolve(.55), always=True)
     ns_edition_sl "Серёж, подожди немного."
     ns_edition_sl "Если мы вашу коробку положим сверху, она не помнётся?"
@@ -65,6 +67,7 @@ label ns_ed_1_00145:
     "Я невольно улыбнулся."
     "Похоже, даже в последние минуты смены их робот продолжал требовать к себе внимания."
     hide ns_original_sh
+    hide ns_original_el
     $ renpy.with_statement(Dissolve(.55), always=True)
     "Славя тем временем вернулась к остальным вещам."
     "Именно тогда она заметила меня."
@@ -74,7 +77,7 @@ label ns_ed_1_00145:
     ns_semyon "Нет уж."
     ns_semyon "В мои планы это не входит."
     "Славя улыбнулась."
-    show sl smile pioneer as ns_original_sl at Transform(xalign=0.3, yalign=1.0)
+    show sl smile pioneer as ns_original_sl at Transform(xpos=0.3, xanchor=.5, yalign=1.0)
     $ renpy.with_statement(Dissolve(.55), always=True)
     ns_edition_sl "Давай вещи."
     ns_edition_sl "Здесь ещё немного места осталось."
