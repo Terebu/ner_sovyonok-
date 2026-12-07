@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "comparisons": [
+    {
+      "file": "original_high",
+      "size": [
+        2378,
+        1338
+      ],
+      "identical": true,
+      "max_difference": 0
+    },
+    {
+      "file": "refactored_high",
+      "size": [
+        2378,
+        1338
+      ],
+      "identical": true,
+      "max_difference": 0
+    },
+    {
+      "file": "migrated_old_cg",
+      "size": [
+        2378,
+        1338
+      ],
+      "identical": true,
+      "max_difference": 0
+    }
+  ]
+}

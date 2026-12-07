@@ -14,6 +14,8 @@ init 100030 python:
         preferences=None
         boarding_music_pos=None
         music_wrap=None
+        window_view=False
+        cabin_return=False
     editorial_forbidden=(u'Общая ветка.', u'Объединение веток.', u'Звуки разговоров пионеров, работающего двигателя.')
     class EditorialChoice(object):
         def __init__(self, caption):
@@ -125,6 +127,23 @@ init 100030 python:
         rf_check(what not in editorial_forbidden,('editorial note reached dialogue',what))
         EditorialQa.dialogue+=1
         editorial_bus_check(what)
+        if what==u"Сначала мимо проплыли стоявшие неподалёку деревья, затем показались ворота «Совёнка».":
+            rf_check(renpy.get_attributes("ns_d1_bg")==("v611_int_bus_window_sunset",),"window cutaway after turn")
+            rf_check(renpy.music.get_playing(channel="sound")=="mods/Nier sovyonok/audio/sfx/bus_moving_inside.ogg","engine continues under window")
+            rf_check(renpy.music.get_playing(channel="nier_crowd")==ns_pioneer_chatter,"pioneers continue under window")
+            EditorialQa.window_view=True
+            kwargs['interact']=False
+            EditorialQa.original_say(who,what,*args,**kwargs)
+            editorial_wait(.35)
+            rf_capture("bus_window")
+        if what==u"Я перевёл взгляд на соседнее кресло.":
+            rf_check(renpy.get_attributes("ns_d1_bg")==("v611_int_bus_people_sunset",),"return from window to cabin")
+            EditorialQa.cabin_return=True
+            kwargs['interact']=False
+            EditorialQa.original_say(who,what,*args,**kwargs)
+            editorial_wait(.35)
+            rf_capture("bus_cabin_return")
+
         score_points = {
             u"Солнце медленно опускалось за соснами, оставляя на небе широкие полосы золотистого и багрового цвета.": ("square", True),
             u"Стоило мне выйти за ворота, как я оказался посреди привычной суеты.": ("bus_stop", False),
@@ -198,10 +217,11 @@ label ns_editorial_qa_end:
     $ rf_check(EditorialQa.entry and EditorialQa.bus_continuity and EditorialQa.morning,'prologue and awakening checked')
     $ rf_check(EditorialQa.music_checks == ['square','bus_stop','boarding','departure','sleep','morning'], ('music checkpoints', EditorialQa.music_checks))
     $ rf_check(EditorialQa.bus_checks==['outside_idle','inside_idle','door_close','moving','asleep','morning'],('bus checkpoints',EditorialQa.bus_checks))
+    $ rf_check(EditorialQa.window_view and EditorialQa.cabin_return,"window staging checked")
     $ renpy.exports.say=EditorialQa.original_say
     $ renpy.exports.menu=EditorialQa.original_menu
     $ config.label_overrides.pop('ns_ed_1_00340',None)
-    $ rf_report('editorial',dict(ok=True,dialogue_windows=EditorialQa.dialogue,choices=EditorialQa.choices,evening_bus=True,morning_bus=True,metadata_hidden=True,real_transitions=True,prologue_music=EditorialQa.music_checks,music_loop=True,natural_music_wrap=EditorialQa.music_wrap,calibrated_gain=True,bus_audio=EditorialQa.bus_checks,output_recordings=EditorialQa.recordings))
+    $ rf_report('editorial',dict(ok=True,dialogue_windows=EditorialQa.dialogue,choices=EditorialQa.choices,evening_bus=True,morning_bus=True,window_view=EditorialQa.window_view,cabin_return=EditorialQa.cabin_return,metadata_hidden=True,real_transitions=True,prologue_music=EditorialQa.music_checks,music_loop=True,natural_music_wrap=EditorialQa.music_wrap,calibrated_gain=True,bus_audio=EditorialQa.bus_checks,output_recordings=EditorialQa.recordings))
     $ ns_day_silence()
     window hide
     hide screen say

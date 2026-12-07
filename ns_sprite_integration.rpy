@@ -80,7 +80,7 @@ screen ns_sprite_preview(character_index, pose_index, emotion_index, calm, close
         ypos .215
         xysize (preview_w, preview_h)
         add Solid("#b6b1a1")
-        add "mods/Nier sovyonok/ui/signal_grid.png":
+        add "mods/Nier sovyonok/ui/signal_grid.webp":
             xysize (preview_w, preview_h)
             alpha .22
         if close:

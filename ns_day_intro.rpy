@@ -47,7 +47,7 @@ screen ns_day_splash(day_number, subtitle="", duration=3.8):
     modal True
     zorder 100
     add Solid("#1b1e19")
-    add "mods/Nier sovyonok/ui/signal_grid.png":
+    add "mods/Nier sovyonok/ui/signal_grid.webp":
         xysize (config.screen_width, config.screen_height)
         alpha 0.45
 

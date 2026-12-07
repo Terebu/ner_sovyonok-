@@ -223,6 +223,7 @@ label ns_ed_1_00179:
     if renpy.music.get_playing(channel="music") != "mods/Nier sovyonok/audio/ost/goodbye_i_hope_we_meet_again.ogg":
         play music "mods/Nier sovyonok/audio/ost/goodbye_i_hope_we_meet_again.ogg" loop fadeout 1.5 fadein 3.0 volume (ns_v611_music_gains["goodbye_i_hope_we_meet_again"] * .70)
     "Я повернулся к окну."
+    $ ns_background('int_bus_window_sunset', transition=Dissolve(.75))
     "Сначала мимо проплыли стоявшие неподалёку деревья, затем показались ворота «Совёнка»."
     "Я проследил за ними взглядом."
     "Знакомая территория постепенно оставалась позади."
@@ -275,6 +276,7 @@ label ns_ed_1_00179:
     "Я выпрямился, несколько раз моргнул и слегка потёр переносицу."
     "За окном всё так же тянулся лес."
     "Ничего не изменилось."
+    $ ns_background('int_bus_people_sunset', transition=Dissolve(.75))
     "Я перевёл взгляд на соседнее кресло."
     "Пустое."
     "Потом посмотрел вперёд, где Мику продолжала что-то рассказывать Лене."

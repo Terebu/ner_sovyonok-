@@ -5,7 +5,7 @@ screen ns_studio_card():
     modal True
     zorder 100
     add Solid("#171a16")
-    add "mods/Nier sovyonok/ui/signal_grid.png":
+    add "mods/Nier sovyonok/ui/signal_grid.webp":
         xysize (config.screen_width, config.screen_height)
         alpha 0.35
     add Solid("#d8d2bf"):

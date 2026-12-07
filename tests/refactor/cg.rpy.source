@@ -1,3 +1,4 @@
+default rf_legacy_saved_cg = None
 # -*- coding: utf-8 -*-
 init 100020 python:
     import gc as rf_gc
@@ -99,6 +100,80 @@ init 100020 python:
                 return found
         return None
 
+init 100060 python:
+    def rf_make_legacy_cg():
+        manifest_path=config.gamedir+"/mods/Nier sovyonok/audit/webp_conversion/manifest.json"
+        with open(manifest_path) as source:
+            manifest=rf_json.load(source)
+        original_data=ns_cg_layer_data[6]
+        reverse=dict((row["target"][len("cg/animated/"):],row["source"][len("cg/animated/"):]) for row in manifest["files"] if row["target"].startswith("cg/animated/"))
+        def old_names(value):
+            if isinstance(value,ns_audio_string):return reverse.get(value,value)
+            if isinstance(value,list):return [old_names(x) for x in value]
+            if isinstance(value,tuple):return tuple(old_names(x) for x in value)
+            return value
+        try:
+            ns_cg_layer_data[6]=old_names(original_data)
+            legacy=NsAnimatedCg(6,quality="high")
+        finally:
+            ns_cg_layer_data[6]=original_data
+        roundtrip=renpy.loadsave.loads(renpy.loadsave.dumps(legacy))
+        rf_check(not [name for name in roundtrip.images if name.endswith(".png")],"old CG pickle paths upgraded")
+        return legacy
+
+    def rf_verify_webp_decoders():
+        manifest_path=config.gamedir+"/mods/Nier sovyonok/audit/webp_conversion/manifest.json"
+        if not rf_os.path.exists(manifest_path):
+            return
+        import pygame_sdl2 as pg
+        from renpy.display import im as native_im
+        with open(manifest_path) as source:
+            manifest=rf_json.load(source)
+        loaded=store.rf_legacy_saved_cg
+        missing=[image.filename for image in loaded.images.values() if not renpy.loadable(image.filename)]
+        old_paths=[image.filename for image in loaded.images.values() if image.filename.endswith(".png")]
+        rf_check(not missing and not old_paths,"old CG actual save/load uses only WebP")
+        rf_report("legacy_cg_paths",dict(serialized_png=True,actual_save_load=True,missing=missing,old_paths=old_paths,compatible=True))
+        renpy.show("rf_legacy_webp",what=RfFixedClock(loaded))
+        renpy.pause(.4,hard=True)
+        rf_capture("migrated_old_cg")
+        renpy.hide("rf_legacy_webp")
+        def surface_bytes(surface):
+            normalized=surface.convert_alpha()
+            normalized.lock()
+            try:
+                width,height=normalized.get_size()
+                pitch=normalized.get_pitch()
+                raw=rf_ctypes.string_at(normalized._pixels_address,pitch*height)
+                data="".join(raw[y*pitch:y*pitch+width*4] for y in range(height))
+                return data,normalized.get_shifts()[3]//8
+            finally:
+                normalized.unlock()
+        checked=0
+        flattened=0
+        for row in manifest["files"]:
+            if not row["target"].startswith(("cg/","edition_2026/cg/","edition_2026/backgrounds/","ui/")):
+                continue
+            old_path=rf_os.path.join(manifest["backup"],row["source"])
+            with open(old_path,"rb") as original:
+                before=native_im.Data(original.read(),row["source"]).load()
+            after=native_im.Image(ns_asset_root+row["target"]).load()
+            rf_check(before.get_size()==after.get_size()==(row["width"],row["height"]),("native WebP dimensions",row["source"]))
+            old_bytes,old_alpha=surface_bytes(before)
+            new_bytes,new_alpha=surface_bytes(after)
+            rf_check(old_bytes[old_alpha::4]==new_bytes[new_alpha::4],("native alpha mismatch",row["source"]))
+            if old_bytes!=new_bytes:
+                for color in ((0,0,0),(255,255,255),(51,51,46),(200,228,255)):
+                    left=pg.Surface(before.get_size());left.fill(color);left.blit(before,(0,0))
+                    right=pg.Surface(after.get_size());right.fill(color);right.blit(after,(0,0))
+                    rf_check(surface_bytes(left)[0]==surface_bytes(right)[0],("native fringe/color mismatch",row["source"],color))
+                flattened+=1
+            checked+=1
+            if checked%50==0:
+                rf_report("webp_decode_progress",dict(checked=checked,last=row["target"]))
+        rf_check(checked==303,("all non-sprite runtime graphics decoded",checked))
+        rf_report("webp_decoders",dict(ok=True,images=checked,exact_alpha=True,raw_or_four_background_pixels_identical=True,flattened_checks=flattened))
+
 label ns_refactor_cg:
     $ main_menu = False
     $ nier_enter_interface()
@@ -108,6 +183,24 @@ label ns_refactor_cg:
     $ ns_day_silence()
     window hide
     scene black
+    if rf_os.environ.get("NS_WEBP_QA"):
+        $ rf_check(rf_os.path.exists(config.gamedir+"/mods/Nier sovyonok/audit/webp_conversion/manifest.json"),"WebP migration manifest exists")
+        if not rf_os.path.exists(ns_launch_dir+"/legacy_cg_loaded"):
+            $ rf_legacy_saved_cg=rf_make_legacy_cg()
+            $ rf_check([name for name in rf_legacy_saved_cg.images if name.endswith(".png")],"save fixture contains legacy PNG paths")
+        $ renpy.ui.timer(.2,action=Return())
+        $ renpy.pause()
+        $ renpy.checkpoint()
+        if not rf_os.path.exists(ns_launch_dir+"/legacy_cg_loaded"):
+            $ rf_check(not renpy.can_load("__ns_webp_legacy_cg"),"reserved legacy CG slot unused")
+            $ renpy.save("__ns_webp_legacy_cg")
+            $ open(ns_launch_dir+"/legacy_cg_loaded","w").write("1")
+            $ renpy.load("__ns_webp_legacy_cg")
+        $ renpy.ui.timer(.3,action=Return())
+        $ renpy.pause()
+        $ rf_verify_webp_decoders()
+        $ renpy.unlink_save("__ns_webp_legacy_cg")
+        $ rf_legacy_saved_cg=None
     $ rf_check(persistent.ns_cg_quality in ("high","low","static"), "quality default")
     $ renpy.show("rf_cg", what=RfFixedClock(RfBaselineCg(6)))
     $ renpy.pause(.4, hard=True)

@@ -77,7 +77,7 @@ screen nier_signal_background():
             add "nier_menu_background" at nier_signal_effect
         else:
             add "nier_menu_background"
-        add "mods/Nier sovyonok/ui/signal_grid.png":
+        add "mods/Nier sovyonok/ui/signal_grid.webp":
             xysize (config.screen_width, config.screen_height)
         add Solid("#eee7d3"):
             xsize config.screen_width

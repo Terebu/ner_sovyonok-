@@ -8,8 +8,8 @@ init 990 python:
     # Register assets once; select the mod cursor through the saved store state.
     if config.mouse is None:
         config.mouse = {}
-    config.mouse["nier_pointer"] = [("mods/Nier sovyonok/ui/cursor.png", 8, 8)]
-    config.mouse["nier_link"] = [("mods/Nier sovyonok/ui/cursor_hover.png", 8, 8)]
+    config.mouse["nier_pointer"] = [("mods/Nier sovyonok/ui/cursor.webp", 8, 8)]
+    config.mouse["nier_link"] = [("mods/Nier sovyonok/ui/cursor_hover.webp", 8, 8)]
 
     def nier_sync_interface():
         active = getattr(store, "nier_ui_active", False) and not getattr(store, "main_menu", False)
@@ -68,10 +68,10 @@ style nier_ui_text is default:
 style nier_ui_button is button:
     hover_sound ns_ui_hover
     activate_sound ns_ui_click
-    background Frame("mods/Nier sovyonok/ui/panel.png", 10, 10)
-    hover_background Frame("mods/Nier sovyonok/ui/panel_hover.png", 10, 10)
-    selected_background Frame("mods/Nier sovyonok/ui/panel_hover.png", 10, 10)
-    insensitive_background Frame("mods/Nier sovyonok/ui/panel.png", 10, 10)
+    background Frame("mods/Nier sovyonok/ui/panel.webp", 10, 10)
+    hover_background Frame("mods/Nier sovyonok/ui/panel_hover.webp", 10, 10)
+    selected_background Frame("mods/Nier sovyonok/ui/panel_hover.webp", 10, 10)
+    insensitive_background Frame("mods/Nier sovyonok/ui/panel.webp", 10, 10)
     padding (24, 14)
     mouse "nier_link"
 
@@ -138,7 +138,7 @@ screen say(who, what, side_image=None, two_window=False):
     if not renpy.get_screen("choice"):
         window:
             id "window"
-            background Transform(Frame("mods/Nier sovyonok/ui/panel.png", 10, 10), alpha=.80)
+            background Transform(Frame("mods/Nier sovyonok/ui/panel.webp", 10, 10), alpha=.80)
             xpos 0.075
             ypos 0.765
             xanchor 0.0
@@ -161,7 +161,7 @@ screen say(who, what, side_image=None, two_window=False):
 
         if who:
             frame:
-                background Frame("mods/Nier sovyonok/ui/panel_hover.png", 10, 10)
+                background Frame("mods/Nier sovyonok/ui/panel_hover.webp", 10, 10)
                 xpos 0.075
                 xanchor 0.0
                 yanchor 1.0

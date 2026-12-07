@@ -97,7 +97,7 @@ screen ns_background_gallery():
         key "game_menu" action [Function(renpy.transition, Dissolve(.35), always=True), SetScreenVariable("fullscreen", False)]
     else:
         add Solid("#d8d2bfff")
-        add "mods/Nier sovyonok/ui/signal_grid.png":
+        add "mods/Nier sovyonok/ui/signal_grid.webp":
             xysize (config.screen_width, config.screen_height)
             alpha 0.15
         text ("АРХИВ / СПРАЙТЫ" if category == "sprites" else "АРХИВ / СЦЕНЫ" if category == "scenes" else "АРХИВ / МУЗЫКА" if category == "music" else "АРХИВ / ФОНЫ"):

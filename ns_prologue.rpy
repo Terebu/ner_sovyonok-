@@ -56,7 +56,7 @@ screen ns_prologue_credits():
         xsize 520
         ysize 104
         padding (24, 16)
-        background Frame("mods/Nier sovyonok/ui/panel_hover.png", 10, 10)
+        background Frame("mods/Nier sovyonok/ui/panel_hover.webp", 10, 10)
         at ns_credit_band_in
         vbox:
             spacing 7

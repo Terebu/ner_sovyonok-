@@ -4,7 +4,7 @@ import argparse,json,os,shutil,subprocess,sys,tempfile,time,uuid
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument('--case',required=True,choices=('audio','audio-state','staging','cg','cleanup','platform','routes','menu','edition','edition-visual','day3-bg','scale-shadow','editorial'))
+    parser.add_argument('--case',required=True,choices=('audio','audio-state','staging','cg','cleanup','platform','routes','menu','edition','edition-visual','day3-bg','scale-shadow','editorial','webp'))
     parser.add_argument('--output',type=Path)
     args=parser.parse_args()
     root=Path(__file__).resolve().parent.parent
@@ -17,6 +17,7 @@ def main():
       'audio-state':('refactor/audio_state.rpy.source','ns_refactor_audio_state','audio_state'),
       'staging':('refactor/staging.rpy.source','ns_refactor_staging','staging'),
       'cg':('refactor/cg.rpy.source','ns_refactor_cg','cg'),
+      'webp':('refactor/cg.rpy.source','ns_refactor_cg','cg'),
       'cleanup':('refactor/cleanup.rpy.source','ns_refactor_cleanup','rc4_result'),
       'platform':('refactor/platform.rpy.source','ns_refactor_platform','platform'),
       'routes':(None,'ns_rc4_qa','rc4_result'),
@@ -31,10 +32,11 @@ def main():
     if source:pairs.append((source,'ns_refactor_case_temp.rpy'))
     targets=[];recorder=None
     env=os.environ.copy()
-    for key in ('NS_AUDIO_API_QA','NS_AUDIO_MISC_QA','NS_REFACTOR_CASE','NS_RC4_QA','NS_SELFTEST'):
+    for key in ('NS_AUDIO_API_QA','NS_AUDIO_MISC_QA','NS_REFACTOR_CASE','NS_RC4_QA','NS_SELFTEST','NS_WEBP_QA'):
         env.pop(key,None)
     env.pop('PYTHONPATH',None)  # Keep Python 3 test dependencies out of RenPy's Python 2.
     env.update(NS_LAUNCH_SMOKE=str(output),RENPY_PERFORMANCE_TEST='0')
+    if args.case=='webp':env['NS_WEBP_QA']='1'
     if args.case=='platform':env['RENPY_VARIANT']='touch pc'
     if label:env['NS_REFACTOR_CASE']=label
     else:env['NS_AUDIO_API_QA']='1'
@@ -55,9 +57,9 @@ def main():
         if result.returncode:raise RuntimeError('RenPy failed: '+str(output))
         data=json.loads((output/(report+'.json')).read_text(encoding='utf-8'))
         if data.get('ok') is not True:raise RuntimeError('QA reported failure: '+str(output))
-        if args.case in ('cg','staging'):
+        if args.case in ('cg','webp','staging'):
             from verify_refactor_artifacts import verify_cg,verify_staging
-            (verify_cg if args.case=='cg' else verify_staging)(output)
+            (verify_cg if args.case in ('cg','webp') else verify_staging)(output)
         checks={k:v for k,v in data.items() if not isinstance(v,(dict,list))}
         print(json.dumps(dict(ok=True,case=args.case,output=str(output),report=report+'.json',checks=checks),ensure_ascii=False))
     finally:

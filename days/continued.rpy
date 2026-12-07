@@ -16,7 +16,7 @@ screen ns_rc4_continued_card():
     modal True
     zorder 100
     add Solid("#1b1e19")
-    add "mods/Nier sovyonok/ui/signal_grid.png":
+    add "mods/Nier sovyonok/ui/signal_grid.webp":
         xysize (config.screen_width, config.screen_height)
         alpha .45
     for line_y in (.29, .71):
