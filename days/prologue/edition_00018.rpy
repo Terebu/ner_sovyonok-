@@ -64,7 +64,6 @@ label ns_ed_1_00018:
     "Судя по выражению лица Генды, его этот вопрос тоже не особенно интересовал."
     "Со стороны жилых домиков послышались знакомые голоса."
     show el normal pioneer as ns_original_el at Transform(xalign=0.28, yalign=1.0)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show sh normal pioneer as ns_original_sh at Transform(xalign=0.72, yalign=1.0)
     $ renpy.with_statement(Dissolve(.55), always=True)
     ns_edition_el "Шурик, давай быстрее!"
@@ -95,7 +94,6 @@ label ns_ed_1_00018:
     "Они перехватили коробку поудобнее и продолжили путь."
     "Электроник что-то говорил своему товарищу о том, как лучше разместить оборудование, а Шурик время от времени перебивал его, напоминая о необходимости соблюдать осторожность."
     hide ns_original_el
-    $ renpy.with_statement(Dissolve(.55), always=True)
     hide ns_original_sh
     $ renpy.with_statement(Dissolve(.55), always=True)
     "Я проводил их взглядом."
@@ -116,7 +114,6 @@ label ns_ed_1_00018:
     "Я уже почти дошёл до поворота, когда из-за деревьев внезапно выскочила рыжая фигура."
     "Следом за ней раздался другой голос."
     show us normal pioneer as ns_original_us at Transform(xalign=0.72, yalign=1.0)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show dv normal pioneer2 as ns_original_dv at Transform(xalign=0.28, yalign=1.0)
     $ renpy.with_statement(Dissolve(.55), always=True)
     ns_edition_al "Рыжая, стой!"

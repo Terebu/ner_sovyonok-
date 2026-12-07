@@ -184,9 +184,7 @@ label ns_ed_2_03251:
     "Я поднялся со скамейки и направился навстречу 6O."
     "Заметив меня, она улыбнулась."
     show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.5)
-    $ renpy.with_statement(Dissolve(.35), always=True)
     show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
@@ -515,7 +513,6 @@ label ns_ed_2_03409:
     $ ns_reveal_name('white')
     ns_white "Обе подтвердили?"
     show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twentyone')

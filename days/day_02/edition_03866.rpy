@@ -91,7 +91,6 @@ label ns_ed_2_03866:
     $ ns_reveal_name('white')
     ns_white "А ты уже посмотрел?"
     show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')

@@ -29,7 +29,7 @@ label ns_ed_1_01496:
     "Я подошёл ближе."
     ns_semyon "Ну что, нашли неисправность?"
     "9S поднял голову и приветливо улыбнулся."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    show ns_ed_nines pioneer_idle_neutral as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Похоже, да."
@@ -43,9 +43,8 @@ label ns_ed_1_01496:
     ns_nines "Сначала проверим, а там будет видно."
     "Он присел возле ящика, убрал отвёртку и закрыл крышку соединительной коробки."
     "2B посмотрела на него."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.72)
+    show ns_ed_nines pioneer_idle_neutral as ns_d1_nines at ns_middle(0.28)
+    show ns_ed_twob pioneer_idle_neutral as ns_d1_twob at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Готов?"
@@ -114,16 +113,16 @@ label ns_ed_1_01532:
     ns_edition_announcement "Проверка на повышенной громкости."
     ns_edition_announcement "Раз, два, три."
     "Громкость заметно увеличилась."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.16)
+    show ns_ed_nines pioneer_idle_neutral as ns_d1_nines at ns_middle(0.16)
     $ renpy.with_statement(Dissolve(.55), always=True)
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5)
+    show ns_ed_twob pioneer_idle_neutral as ns_d1_twob at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
-    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.84)
+    show ns_ed_white pioneer_idle_neutral as ns_d1_white at ns_middle(0.84)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('white')
     "Теперь голос Белой разносился по всей площади, но никаких посторонних тресков или неприятных помех я не услышал."
     "9S довольно улыбнулся."
-    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.16)
+    show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at ns_middle(0.16)
     $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Вот теперь нормально!"
@@ -155,16 +154,14 @@ label ns_ed_1_01532:
     "Если так пойдёт дальше, к концу смены ему можно будет поручить ремонт всего лагеря."
     "Впрочем, судя по его энтузиазму, он вряд ли станет возражать."
     hide ns_d1_nines
-    $ renpy.with_statement(Dissolve(.55), always=True)
     hide ns_d1_twob
-    $ renpy.with_statement(Dissolve(.55), always=True)
     hide ns_d1_white
     $ renpy.with_statement(Dissolve(.55), always=True)
     "Я повернулся к 2B."
     "Она внимательно изучала оставшиеся записи в своём листе."
     ns_semyon "У тебя ещё много дел?"
     "2B подняла голову."
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5)
+    show ns_ed_twob pioneer_idle_neutral as ns_d1_twob at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Нужно проверить спортивную площадку, затем передать командующей результаты утреннего обхода."
@@ -182,9 +179,8 @@ label ns_ed_1_01532:
     "Там появилась 6O."
     "Она пыталась одновременно удерживать небольшую лейку и пакет, содержимое которого, судя по форме, было довольно хрупким."
     "Заметив нас, девушка остановилась и приветливо помахала рукой."
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
-    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.72)
+    show ns_ed_twob pioneer_idle_neutral as ns_d1_twob at ns_middle(0.28)
+    show ns_ed_sixo pioneer_idle_neutral as ns_d1_sixo at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "2B!"
@@ -242,15 +238,15 @@ label ns_ed_1_01532:
     ns_sixo "Увидимся!"
     "2B коротко кивнула и направилась в сторону спортивной площадки."
     hide ns_d1_twob
+    show ns_ed_sixo as ns_d1_sixo at ns_middle(.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     "Похоже, проверка громкоговорителя закончилась, но остальные пункты её утреннего обхода ещё оставались невыполненными."
     "Я проводил её взглядом."
     hide ns_d1_twob
-    $ renpy.with_statement(Dissolve(.55), always=True)
     hide ns_d1_sixo
     $ renpy.with_statement(Dissolve(.55), always=True)
     "Затем 6O повернулась ко мне."
-    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5)
+    show ns_ed_sixo pioneer_idle_neutral as ns_d1_sixo at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Ой, Семён!"

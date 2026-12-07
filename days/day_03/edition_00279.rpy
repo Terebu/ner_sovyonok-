@@ -50,7 +50,6 @@ label ns_ed_3_00279:
     ns_white "Доброе утро."
     ns_white "Уже позавтракали?"
     show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
@@ -149,7 +148,6 @@ label ns_ed_3_00279:
     ns_nines "Больше ничего не видно."
     "Белая подошла к нам с другой стороны дерева."
     show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('white')
@@ -369,7 +367,6 @@ label ns_ed_3_00279:
     ns_white "Спортивную площадку закрывать нет необходимости."
     "Девятка посмотрел на ограду."
     show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')

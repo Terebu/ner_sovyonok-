@@ -24,7 +24,8 @@ label ns_ed_1_00515:
     "Я переступил порог и снял сумку с плеча, поставив её возле двери."
     "Первым делом посмотрел на письменный стол, за которым обычно сидела прежняя вожатая."
     "За ним действительно находилась женщина."
-    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.72)
+    show ns_ed_white pioneer_idle_neutral as ns_d1_white at ns_middle(0.72)
+    show ns_ed_white as ns_d1_white at ns_middle(.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     "На вид ей было лет двадцать пять."
     "Длинные светлые волосы аккуратно лежали на плечах."
@@ -34,7 +35,8 @@ label ns_ed_1_00515:
     "Не та, которую изображают, пытаясь произвести впечатление на окружающих, а скорее привычка держать себя в руках и заниматься делом."
     "Женщина отложила ручку и подняла голову."
     "2B остановилась рядом со мной."
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.28)
+    show ns_ed_white as ns_d1_white at ns_middle(.72)
+    show ns_ed_twob pioneer_idle_neutral as ns_d1_twob at ns_middle(0.28)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Командующая, прибывший пионер доставлен."
@@ -48,6 +50,7 @@ label ns_ed_1_00515:
     ns_semyon "Спасибо, что проводила."
     "2B коротко кивнула, вышла из домика и прикрыла за собой дверь."
     hide ns_d1_twob
+    show ns_ed_white as ns_d1_white at ns_middle(.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     "Я проводил её взглядом."
     "Вот так просто."
@@ -55,13 +58,14 @@ label ns_ed_1_00515:
     "Никаких дополнительных пожеланий, напутствий или попыток познакомиться поближе."
     "Пожалуй, с организацией здесь всё действительно было довольно строго."
     hide ns_d1_twob
+    show ns_ed_white as ns_d1_white at ns_middle(.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     "Я снова посмотрел на женщину за столом."
     "Она указала на стоящий напротив неё стул."
     ns_white "Присаживайся."
     "Я подошёл к столу и сел."
     "Женщина придвинула к себе раскрытую тетрадь."
-    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5)
+    show ns_ed_white pioneer_idle_neutral as ns_d1_white at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('white')
     ns_white "Для начала представлюсь."

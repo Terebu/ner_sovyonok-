@@ -24,7 +24,6 @@ label ns_ed_1_01126:
     ns_popola "Хотелось бы закончить со шкафами до того, как кто-нибудь придёт."
     "Девола отодвинула стул и подняла поднос."
     show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_devola pioneer_idle_neutral' as ns_d1_devola at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('devola')
@@ -46,9 +45,7 @@ label ns_ed_1_01126:
     ns_semyon "Постараюсь."
     "Обе сестры подняли подносы и направились к месту, где оставляли посуду."
     hide ns_d1_popola
-    $ renpy.with_statement(Dissolve(.55), always=True)
     hide ns_d1_devola
-    $ renpy.with_statement(Dissolve(.55), always=True)
     hide ns_d1_sixo
     $ renpy.with_statement(Dissolve(.55), always=True)
     "Я проводил их взглядом."
@@ -63,7 +60,6 @@ label ns_ed_1_01126:
     ns_sixo "Почти всегда."
     ns_sixo "Очень редко можно встретить одну без другой."
     show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
@@ -188,7 +184,6 @@ label ns_ed_1_01126:
     ns_nines "Ну вот."
     ns_nines "Планов на утро прибавилось."
     show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')

@@ -35,7 +35,7 @@ label ns_ed_1_02178:
     "Вроде бы те же дорожки, те же домики, те же столы и скамейки."
     "Но за ними находились совершенно незнакомые люди."
     "2B обратила внимание на то, что я рассматриваю зал."
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5)
+    show ns_ed_twob pioneer_idle_neutral as ns_d1_twob at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Ищешь кого-то?"
@@ -89,9 +89,8 @@ label ns_ed_1_02198:
     "Сосед нахмурился и предпринял ещё одну попытку."
     ns_semyon "Ну, пока жаловаться не на что."
     "Заметив мой взгляд, 9S поднял голову."
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72)
+    show ns_ed_twob pioneer_idle_neutral as ns_d1_twob at ns_middle(0.28)
+    show ns_ed_nines pioneer_idle_neutral as ns_d1_nines at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Что?"
@@ -121,7 +120,7 @@ label ns_ed_1_02216:
     $ ns_reveal_name('twob')
     ns_twob "Полагаю, принцип тот же."
     "9S поставил стакан на стол."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72)
+    show ns_ed_nines pioneer_idle_neutral as ns_d1_nines at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Но ведь с новыми людьми тоже интересно знакомиться!"
@@ -137,7 +136,7 @@ label ns_ed_1_02216:
     ns_semyon "Вот видишь."
     ns_semyon "Ещё есть над чем работать."
     "9S рассмеялся."
-    show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.72)
+    show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.35), always=True)
     "2B покачала головой и продолжила есть."
     "Общая сцена"
@@ -179,6 +178,7 @@ label ns_ed_1_02238:
     "А теперь уже мог спокойно пошутить с 9S, перекинуться парой фраз с 2B и наблюдать за остальными, пытаясь понемногу разобраться в их характерах."
     "Для первого дня вполне неплохо."
     hide ns_d1_twob
+    show ns_ed_nines as ns_d1_nines at ns_middle(.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     "Мы отнесли подносы и направились к выходу."
     "9S посмотрел на меня."

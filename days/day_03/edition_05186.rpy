@@ -20,7 +20,7 @@ label ns_ed_3_05186:
     $ ns_play_ambience('ambience_camp_center_night')
     "Я убрал правую руку с перил и повернулся к двери."
     "Девятка уже стоял на крыльце."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    show ns_ed_nines pioneer_idle_neutral as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Ну что, домой?"
@@ -40,7 +40,7 @@ label ns_ed_3_05186:
     "Ещё совсем недавно я видел её в чёрном платье посреди разрушенного города."
     "Теперь же она выглядела так, будто мы просто встретились после вечернего мероприятия."
     "Заметив нас, девушка направилась навстречу."
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.5)
+    show ns_ed_twob pioneer_idle_neutral as ns_d1_twob at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Семён, как рука?"
@@ -52,9 +52,8 @@ label ns_ed_3_05186:
     "Она посмотрела на Девятку."
     $ ns_reveal_name('twob')
     ns_twob "Вы домой?"
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72)
+    show ns_ed_twob pioneer_idle_neutral as ns_d1_twob at ns_middle(0.28)
+    show ns_ed_nines pioneer_idle_neutral as ns_d1_nines at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Ага."
@@ -139,6 +138,7 @@ label ns_ed_3_05243:
     ns_semyon "И тебе."
     "Она направилась по соседней аллее."
     hide ns_d1_twob
+    show ns_ed_nines as ns_d1_nines at ns_middle(.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     "Я проводил её взглядом."
     "В городе мне оставалось только выполнять её указания, стараясь поскорее выбраться с улицы."

@@ -95,12 +95,10 @@ label ns_ed_1_00179:
     "Причём, кажется, не особенно возражала бы против того, чтобы по дороге сделать несколько остановок исключительно ради пополнения запасов."
     "Впрочем, после сегодняшнего вечера я уже не удивлялся её способности находить приключения даже там, где их совершенно не требовалось."
     hide ns_original_dv
-    $ renpy.with_statement(Dissolve(.55), always=True)
     hide ns_original_us
     $ renpy.with_statement(Dissolve(.55), always=True)
     "С соседнего ряда донёсся знакомый голос."
     show el normal pioneer as ns_original_el at Transform(xalign=0.28, yalign=1.0)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show sh normal pioneer as ns_original_sh at Transform(xalign=0.72, yalign=1.0)
     $ renpy.with_statement(Dissolve(.55), always=True)
     ns_edition_el "Слушай, а если мы всё-таки поставим второй двигатель?"
@@ -123,17 +121,18 @@ label ns_ed_1_00179:
     "Мне бы их оптимизм."
     "Я снова посмотрел в проход."
     hide ns_original_el
-    $ renpy.with_statement(Dissolve(.55), always=True)
     hide ns_original_sh
     $ renpy.with_statement(Dissolve(.55), always=True)
     "Мимо моего кресла прошла Мику, придерживая обеими руками небольшую сумочку."
     "Она двигалась между сиденьями, стараясь никого не задеть, и время от времени оглядывалась в поисках свободного места."
     show mi normal pioneer as ns_original_mi at Transform(xalign=0.28, yalign=1.0)
+    show mi normal pioneer as ns_original_mi at Transform(xpos=.5, xanchor=.5, yalign=1.0)
     $ renpy.with_statement(Dissolve(.55), always=True)
     "Через несколько рядов от меня сидела Лена."
     "Девушка устроилась у окна и читала книгу, положив её рядом с собой."
     "Мику остановилась возле её кресла."
-    show un normal pioneer as ns_original_un at Transform(xalign=0.72, yalign=1.0)
+    show mi normal pioneer as ns_original_mi at Transform(xpos=.28, xanchor=.5, yalign=1.0)
+    show un normal pioneer as ns_original_un at Transform(xpos=.72, xanchor=.5, yalign=1.0)
     $ renpy.with_statement(Dissolve(.55), always=True)
     ns_edition_mi "Леночка, здесь свободно?"
     ns_edition_mi "А то я думала сесть впереди, но там уже занято."
@@ -155,7 +154,6 @@ label ns_ed_1_00179:
     "Лена слушала её, иногда отвечая короткими репликами."
     "Книга так и осталась лежать у неё на коленях."
     hide ns_original_mi
-    $ renpy.with_statement(Dissolve(.55), always=True)
     hide ns_original_un
     $ renpy.with_statement(Dissolve(.55), always=True)
     "Я перевёл взгляд на пустующее кресло рядом со мной."

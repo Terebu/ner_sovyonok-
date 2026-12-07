@@ -32,7 +32,6 @@ label ns_ed_3_05630:
     "Я посмотрел на Девятку, ожидавшего меня возле двери."
     ns_semyon "Может, проводим?"
     show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
@@ -128,7 +127,6 @@ label ns_ed_3_05630:
     "Она улыбнулась, открыла дверь и вошла в медпункт."
     "Я ещё несколько секунд постоял на крыльце, после чего спустился к Девятке."
     show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')

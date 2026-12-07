@@ -19,7 +19,7 @@ label ns_ed_3_05508:
     window auto
     $ ns_play_ambience('ambience_camp_center_night')
     "Я убрал правую руку с перил и уже собирался спуститься с крыльца, когда за спиной послышался голос Белой."
-    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5)
+    show ns_ed_white pioneer_idle_neutral as ns_d1_white at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('white')
     ns_white "Семён, подожди."
@@ -67,7 +67,7 @@ label ns_ed_3_05528:
     ns_semyon "Не хочу пока ничего отменять."
     ns_semyon "Давайте завтра решим."
     "Белая чуть улыбнулась."
-    show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.5)
+    show ns_ed_white pioneer_idle_slight_smile as ns_d1_white at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('white')
     ns_white "Хорошо."
@@ -116,7 +116,8 @@ label ns_ed_3_05548:
     "Я спустился по ступенькам и поравнялся с Девяткой."
     ns_semyon "Пойдём."
     ns_semyon "И помнишь насчёт света?"
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72)
+    show ns_ed_nines pioneer_idle_neutral as ns_d1_nines at ns_middle(0.72)
+    show ns_ed_nines as ns_d1_nines at ns_middle(.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Помню."

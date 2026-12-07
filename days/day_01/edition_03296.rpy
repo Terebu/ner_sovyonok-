@@ -133,7 +133,6 @@ label ns_ed_1_03296:
     "Получалось удивительно естественно."
     "В какой-то момент Девола заметила, что я прислушиваюсь, и повернулась ко мне."
     show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_devola pioneer_idle_neutral' as ns_d1_devola at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('devola')

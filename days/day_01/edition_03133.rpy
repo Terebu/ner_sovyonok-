@@ -69,7 +69,6 @@ label ns_ed_1_03133:
     ns_devola "А вот и наш первый слушатель!"
     "Попола повернула голову в мою сторону."
     show expression 'ns_ed_devola pioneer_idle_neutral' as ns_d1_devola at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('popola')

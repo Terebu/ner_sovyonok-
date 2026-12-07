@@ -25,10 +25,8 @@ label ns_ed_1_02252:
     "2B остановилась неподалёку."
     $ ns_reveal_name('nines')
     show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.72)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     hide ns_d1_nines
-    $ renpy.with_statement(Dissolve(.55), always=True)
     hide ns_d1_twob
     $ renpy.with_statement(Dissolve(.55), always=True)
     show ns_ed_cg ed1_7 as ns_ed_frame zorder 100

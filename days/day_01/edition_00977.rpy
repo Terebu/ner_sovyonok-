@@ -25,7 +25,6 @@ label ns_ed_1_00977:
     $ ns_reveal_name('twob')
     ns_twob "Ты закончила с цветами?"
     show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
@@ -161,9 +160,7 @@ label ns_ed_1_01046:
     "Я остановился рядом, дожидаясь, пока она закончит."
     "Девушка положила в стакан две ложки и только после этого обратила на меня внимание."
     hide ns_d1_nines
-    $ renpy.with_statement(Dissolve(.55), always=True)
     hide ns_d1_devola
-    $ renpy.with_statement(Dissolve(.55), always=True)
     hide ns_d1_popola
     $ renpy.with_statement(Dissolve(.55), always=True)
     "Длинные белые волосы свободно лежали на спине."
@@ -213,7 +210,6 @@ label ns_ed_1_01046:
     ns_semyon "Если обмен именами можно считать знакомством, то да."
     "Девола посмотрела в сторону стола, за которым теперь сидела A2."
     show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_devola pioneer_idle_neutral' as ns_d1_devola at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('devola')

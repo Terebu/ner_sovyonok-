@@ -83,7 +83,6 @@ label ns_ed_3_01075:
     "Он рассмеялся и закрыл книгу, оставив закладку на прежнем месте."
     "Со стороны сцены нас окликнула 21O."
     show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twentyone')

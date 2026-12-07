@@ -62,7 +62,6 @@ label ns_ed_3_04682:
     ns_nines "Сейчас не будем."
     "2B повернулась к нам."
     show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_twob automata_idle_neutral' as ns_d1_twob at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')

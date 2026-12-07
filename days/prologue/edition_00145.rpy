@@ -68,6 +68,7 @@ label ns_ed_1_00145:
     "Похоже, даже в последние минуты смены их робот продолжал требовать к себе внимания."
     hide ns_original_sh
     hide ns_original_el
+    show sl normal pioneer as ns_original_sl at Transform(xpos=.5, xanchor=.5, yalign=1.0)
     $ renpy.with_statement(Dissolve(.55), always=True)
     "Славя тем временем вернулась к остальным вещам."
     "Именно тогда она заметила меня."
@@ -78,6 +79,7 @@ label ns_ed_1_00145:
     ns_semyon "В мои планы это не входит."
     "Славя улыбнулась."
     show sl smile pioneer as ns_original_sl at Transform(xpos=0.3, xanchor=.5, yalign=1.0)
+    show sl smile pioneer as ns_original_sl at Transform(xpos=.5, xanchor=.5, yalign=1.0)
     $ renpy.with_statement(Dissolve(.55), always=True)
     ns_edition_sl "Давай вещи."
     ns_edition_sl "Здесь ещё немного места осталось."

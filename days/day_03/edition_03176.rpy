@@ -96,9 +96,7 @@ label ns_ed_3_03198:
     "Она подняла голову и посмотрела на собравшихся."
     "Последние разговоры среди зрителей постепенно стихли."
     show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.16)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.5)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_devola pioneer_idle_neutral' as ns_d1_devola at ns_middle(0.84)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('devola')

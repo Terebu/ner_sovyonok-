@@ -6,14 +6,14 @@ init 100060 python:
         capture=0
         results=[]
         cases=[
-            ("ns_ed_1_00515",0,{},[(u"Командующая, прибывший пионер доставлен.",["twob","white"],[],"white_and_escort"),(u"Я проводил её взглядом.",["white"],["twob"],"escort_has_left")]),
+            ("ns_ed_1_00515",0,{},[(u"На вид ей было лет двадцать пять.",["white"],[],"white_alone_initial"),(u"Командующая, прибывший пионер доставлен.",["twob","white"],[],"white_and_escort"),(u"Я проводил её взглядом.",["white"],["twob"],"escort_has_left")]),
             ("ns_ed_1_00977",0,{},[(u"Если места хватит.",["nines","devola","popola"],[],"twins_first_reply")]),
             ("ns_ed_1_01235",0,{"day1_sugar_help":1},[(u"Мяч подашь?",["a2"],[],"a2_before_introduction")]),
             ("ns_ed_1_02785",0,{},[(u"Подожди, вот здесь ещё кое-что написано.",["sixo","twentyone"],[],"library_continuation"),(u"Я проводил девушку взглядом, пока она не скрылась за поворотом.",[],["sixo","twentyone"],"sixo_has_left")]),
-            ("ns_ed_3_04407",4,{},[(u"Я посмотрел на обоих.",["twob","nines","twentyone"],["sixo","white","a2","devola","popola"],"city_route4_cast"),(u"Спасибо!",["nines","twentyone"],["sixo","white","a2","devola","popola"],"city_route4_reply")]),
+            ("ns_ed_3_04407",4,{},[(u"Я посмотрел на обоих.",["twob","nines","twentyone"],["sixo","white","a2","devola","popola"],"city_route4_cast"),(u"Спасибо!",["nines","twentyone"],["sixo","white","a2","devola","popola"],"city_route4_reply"),(u"Неудобно…",["twob","nines","twentyone"],["sixo","white","a2","devola","popola"],"city_cabinet_group")]),
             ("ns_ed_3_04863",6,{},[(u"Если тебе сейчас не хочется возвращаться в свой домик, можем устроить тебя в другом месте.",["white"],["devola","a2","sixo","twentyone","twob"],"briefing_after_departures")]),
-            ("ns_ed_1_00145",0,{},[(u"Да всё нормально будет!",["ns_original_el","ns_original_sh","ns_original_sl"],[],"original_pioneers_loading")]),
-            ("ns_ed_1_00179",0,{},[(u"Алис, а давай в города играть?",["ns_original_dv","ns_original_us"],[],"original_girls_bus")])]
+            ("ns_ed_1_00145",0,{},[(u"Да всё нормально будет!",["ns_original_el","ns_original_sh","ns_original_sl"],[],"original_pioneers_loading"),(u"Семён!",["ns_original_sl"],["ns_original_el","ns_original_sh"],"slavya_alone")]),
+            ("ns_ed_1_00179",0,{},[(u"Алис, а давай в города играть?",["ns_original_dv","ns_original_us"],[],"original_girls_bus"),(u"Через несколько рядов от меня сидела Лена.",["ns_original_mi"],[],"miku_alone"),(u"Леночка, здесь свободно?",["ns_original_mi","ns_original_un"],[],"miku_and_lena")])]
 
     def cast_visual_say(who,what,*args,**kwargs):
         case=CastVisualQa.cases[CastVisualQa.index]
@@ -27,6 +27,24 @@ init 100060 python:
         for person in absent:
             tag=person if person.startswith("ns_") else "ns_d1_"+person
             rf_check(tag not in visible,("visual departed actor",name,tag,visible))
+        actors=[tag for tag in visible if tag.startswith("ns_original_") or (tag.startswith("ns_d1_") and tag!="ns_d1_bg")]
+        if len(actors)>1:
+            horizontal=[]
+            for actor in actors:
+                transform=renpy.get_at_list(actor)[0]
+                context=getattr(getattr(transform,"context",None),"context",{})
+                horizontal.append(context.get("pos",transform.state.xpos))
+            rf_check(len(set(horizontal))==len(horizontal),("distinct group slots",name,horizontal))
+        if len(actors)==1:
+            transform=renpy.get_at_list(actors[0])[0]
+            context=getattr(getattr(transform,"context",None),"context",{})
+            position=context.get("pos",transform.state.xpos)
+            anchor=.5 if "pos" in context else transform.state.xanchor
+            rf_check((position,anchor)==(.5,.5),("solo must be centered",name,actors,position,anchor))
+        if name=="slavya_alone":
+            rf_check(renpy.get_attributes("ns_original_sl")==("normal","pioneer"),("original Slavya image retained",renpy.get_attributes("ns_original_sl")))
+        if name in ("white_alone_initial","escort_has_left"):
+            rf_check(renpy.get_attributes("ns_d1_white")==("pioneer_idle_neutral",),("White expression retained",name,renpy.get_attributes("ns_d1_white")))
         cv_original_say(who,what,interact=False)
         renpy.pause(.7,hard=True)
         rf_capture(name)

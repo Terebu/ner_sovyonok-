@@ -30,7 +30,6 @@ label ns_ed_3_02814:
     "Кажется, только что добровольно создал себе проблему."
     "6O закончила распределять игроков и отошла к сетке."
     show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')

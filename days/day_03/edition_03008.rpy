@@ -170,7 +170,6 @@ label ns_ed_3_03076:
     "В руках она держала тонкую папку с листами."
     "Дождавшись, пока собравшиеся закончат разговаривать, девушка придвинулась к микрофону."
     show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twentyone')
@@ -323,7 +322,6 @@ label ns_ed_3_03135:
     ns_popola "Ну что, готова?"
     "Девола поправила ремень чехла."
     show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.28)
-    $ renpy.with_statement(Dissolve(.55), always=True)
     show expression 'ns_ed_devola pioneer_idle_neutral' as ns_d1_devola at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('devola')
