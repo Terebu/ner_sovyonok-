@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "backgrounds": 18,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "bytes_added": 51569594,
+  "source_bg_markers": 54,
+  "changed_scene_files": 34,
+  "native_states": 19,
+  "save_load": true,
+  "gallery": true,
+  "dissolve_intermediate_frames": true,
+  "routes": 24,
+  "route_choices": 408,
+  "lint_mod_diagnostics": 0,
+  "lint_base_game_diagnostics": 66,
+  "dialogue_and_audio_unchanged": true,
+  "missing": [
+    "Ночной экстерьер домика Семёна/9S (соответствие ext_house_of_un_day)"
+  ],
+  "media_tracked_by_git": false
+}

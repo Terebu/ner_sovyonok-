@@ -1,11 +1,19 @@
 # -*- coding: utf-8 -*-
-default ns_audio_channels = {}
+# Only logical channel levels are ours. Playback/loops/pause belong to Ren'Py.
+default ns_audio_levels = None
 
 init 40 python:
     import math as ns_audio_math
     from renpy.compat import basestring as ns_audio_string
 
+    ns_sound_files = ns_v611_sfx_files
+    ns_sound_gains = ns_v611_sfx_gains
+
     ns_audio_control_channels = ("music", "ambience", "sound", "nier_crowd")
+    ns_room_sensitive_audio = set([ns_bus_nature, ns_pioneer_chatter] + [
+        path for cue, path in ns_v611_ambience_files.items()
+        if cue not in ("ambience_dining_hall_full", "ambience_library_day",
+                       "ambience_medstation_inside_day") and not cue.startswith("ambience_int_")])
 
     def _ns_audio_number(value, name, limit=None):
         if isinstance(value, bool):
@@ -22,103 +30,166 @@ init 40 python:
         if not isinstance(loop, bool) or not isinstance(restart, bool):
             raise ValueError("loop and restart must be True or False")
         return (_ns_audio_number(volume, "volume", 1.0),
-                _ns_audio_number(fadein, "fadein"),
-                _ns_audio_number(fadeout, "fadeout"))
+                _ns_audio_number(fadein, "fadein"), _ns_audio_number(fadeout, "fadeout"))
 
     def _ns_audio_resolve(cue, files, gains):
         if not isinstance(cue, ns_audio_string):
-            raise ValueError("Audio cue must be a library key or a game-relative file path")
+            raise ValueError("Use a library key or game-relative file path")
         path = files.get(cue, cue)
         if not renpy.loadable(path):
-            raise ValueError("Audio file not found for cue " + repr(cue))
+            raise ValueError("Audio file not found: " + repr(cue))
         return path, _ns_audio_number(gains.get(cue, 1.0), "library gain", 1.0)
 
-    def _ns_audio_state(channel, state):
-        channels = dict(store.ns_audio_channels)
-        channels[channel] = dict(state)
-        store.ns_audio_channels = channels
-
-    def _ns_audio_apply_volume(channel, delay=0, location=None):
-        state = store.ns_audio_channels.get(channel, {})
-        level = state.get("channel_volume", 1.0) if channel == "sound" else state.get("volume", 1.0)
-        if channel in ("ambience", "nier_crowd"):
-            location = location if location is not None else (getattr(store, "ns_v33_background", None) or "")
-            level *= .08 if location.startswith("int_") else 1.0
-        current = renpy.audio.audio.get_channel(channel).get_context().secondary_volume
-        if current != level:
+    def _ns_audio_apply_volume(channel, delay=0, location=None, path=None):
+        level = (store.ns_audio_levels or {}).get(channel, 1.0)
+        path = path or renpy.music.get_playing(channel=channel)
+        location = location if location is not None else (getattr(store, "ns_v33_background", None) or "")
+        if channel in ("ambience", "nier_crowd") and path in ns_room_sensitive_audio and location.startswith("int_"):
+            level *= .08
+        if renpy.audio.audio.get_channel(channel).context.secondary_volume != level:
             renpy.music.set_volume(level, delay=delay, channel=channel)
 
-    def _ns_audio_play(cue, path, channel, gain, volume, fadein, fadeout, loop, restart=False):
-        volume, fadein, fadeout = _ns_audio_options(volume, fadein, fadeout, loop, restart)
-        previous = store.ns_audio_channels.get(channel, {})
-        state = dict(cue=cue, path=path, gain=gain, volume=volume, loop=loop,
-                     active=True, paused=False, channel_volume=previous.get("channel_volume", 1.0))
-        same = (previous.get("path") == path and previous.get("loop") == loop
-                and previous.get("gain") == gain and renpy.music.get_playing(channel=channel) == path)
-        _ns_audio_state(channel, state)
-        _ns_audio_apply_volume(channel, delay=(fadein if same and not restart else 0))
-        if same and not restart and (channel != "sound" or previous.get("volume") == volume):
+    def _ns_play_track(path, channel, gain, volume, fadein, fadeout, loop, restart=False):
+        relative = gain * volume
+        _ns_audio_apply_volume(channel, path=path)
+        same = (renpy.music.get_playing(channel=channel) == path
+                and (renpy.music.get_loop(channel=channel) or []) == ([path] if loop else []))
+        if same and not restart:
+            # 7.4 has no public live relative-volume setter. Keep this version-specific
+            # bridge here: update native context/loop entries, never a second queue.
+            with renpy.audio.audio.lock:
+                native = renpy.audio.audio.get_channel(channel)
+                context = native.copy_context()
+                old_gain = context.tertiary_volume
+                context.tertiary_volume = relative
+                base = context.secondary_volume
+                if relative > 0 and fadein:
+                    native.set_secondary_volume(base * old_gain / relative, 0)
+                native.set_secondary_volume(base, fadein if relative > 0 else 0)
+                for queued in native.queue:
+                    if queued.filename == path:
+                        queued.relative_volume = relative
             renpy.music.set_pause(False, channel=channel)
             return
-        relative = gain * volume if channel == "sound" else gain
         renpy.music.play(path, channel=channel, loop=loop, fadein=fadein,
-                         fadeout=(0 if restart else fadeout), if_changed=False,
-                         relative_volume=relative)
+                         fadeout=(0 if restart else fadeout), relative_volume=relative)
 
-    def ns_audio_volume(channel, volume, delay=.4):
+    def ns_set_volume(channel, volume, delay=.4):
+        """Set a channel fader (0..1), independently of recording and mixer gains. Returns None."""
         if channel not in ns_audio_control_channels:
             raise ValueError("Unsupported audio channel " + repr(channel))
         volume = _ns_audio_number(volume, "volume", 1.0)
         delay = _ns_audio_number(delay, "delay")
-        state = dict(store.ns_audio_channels.get(channel, {}))
-        state["channel_volume" if channel == "sound" else "volume"] = volume
-        _ns_audio_state(channel, state)
+        levels = dict(store.ns_audio_levels or {})
+        levels[channel] = volume
+        store.ns_audio_levels = levels
         _ns_audio_apply_volume(channel, delay)
 
-    def ns_audio_stop(channel, fadeout=.5):
-        if not renpy.music.channel_defined(channel):
-            raise ValueError("Unknown audio channel " + repr(channel))
+    def ns_stop_audio(channel, fadeout=.5):
+        """Native stop; no saved active flag can resurrect the recording. Returns None."""
         fadeout = _ns_audio_number(fadeout, "fadeout")
-        if channel in ns_audio_control_channels:
-            state = dict(store.ns_audio_channels.get(channel, {}))
-            state.update(active=False, paused=False)
-            _ns_audio_state(channel, state)
-        if channel == "ambience":
-            store.ns_active_ambience_cue = "STOP"
+        if not renpy.music.channel_defined(channel):
+            raise ValueError("Unknown channel " + repr(channel))
         if channel == "music":
             store.ns_v611_last_underscore = None
         renpy.music.stop(channel=channel, fadeout=fadeout)
 
-    def ns_audio_pause(channel, paused=True):
+    def ns_pause_audio(channel, paused=True):
+        """Pause/resume the native channel; its context handles save/rollback. Returns None."""
         if channel not in ns_audio_control_channels or not isinstance(paused, bool):
-            raise ValueError("Use a supported channel and paused=True or False")
-        state = dict(store.ns_audio_channels.get(channel, {}))
-        state["paused"] = paused
-        _ns_audio_state(channel, state)
+            raise ValueError("Use a supported channel and paused=True/False")
         renpy.music.set_pause(paused, channel=channel)
 
-    def ns_audio_restore():
+    def ns_restore_audio():
+        """Migrate RC4.2 levels once, then restore only native looping contexts. Returns None."""
+        if store.ns_audio_levels is None:
+            levels = {}
+            for channel, old in getattr(store, "ns_audio_channels", {}).items():
+                if channel not in ns_audio_control_channels:
+                    continue
+                levels[channel] = old.get("channel_volume", 1.0)
+                native = renpy.audio.audio.get_channel(channel)
+                if channel != "sound" and old.get("path") in native.context.last_filenames:
+                    native.copy_context().tertiary_volume *= old.get("volume", 1.0)
+            store.ns_audio_levels = levels
+        # A retired dictionary is read only for migration, never playback authority.
+        if hasattr(store, "ns_audio_channels"):
+            store.ns_audio_channels = {}
         for channel in ns_audio_control_channels:
-            _ns_audio_apply_volume(channel)
-        ambience = store.ns_audio_channels.get("ambience", {})
-        if "active" in ambience or ambience.get("path"):
-            for channel in ("ambience", "nier_crowd"):
-                state = dict(store.ns_audio_channels.get(channel, {}))
-                if state.get("active") and state.get("loop"):
-                    _ns_audio_play(state["cue"], state["path"], channel, state["gain"],
-                                   state["volume"], .25, 0, True, True)
-                    if state.get("paused"):
-                        ns_audio_pause(channel)
-                elif not state.get("active"):
-                    renpy.music.stop(channel=channel)
+            native = renpy.audio.audio.get_channel(channel)
+            context = native.context
+            paths, relative, paused = list(context.last_filenames), context.tertiary_volume, context.pause
+            _ns_audio_apply_volume(channel, path=paths[0] if paths else None)
+            if paths:
+                renpy.music.play(paths, channel=channel, loop=True, fadeout=0,
+                                 fadein=.25, relative_volume=relative)
+                renpy.music.set_pause(paused, channel=channel)
+
+    def ns_play_ambience(cue, volume=1.0, fadein=.9, fadeout=None, loop=True,
+                    restart=False, crowd_volume=None):
+        """Play calibrated ambience/composition; volume is recording gain, returns None."""
+        fadeout = (.45 if cue == "STOP" else .85) if fadeout is None else fadeout
+        volume, fadein, fadeout = _ns_audio_options(volume, fadein, fadeout, loop, restart)
+        if crowd_volume is not None:
+            crowd_volume = _ns_audio_number(crowd_volume, "crowd_volume", 1.0)
+        if cue == "STOP":
+            ns_stop_audio("ambience", fadeout)
+            ns_stop_audio("nier_crowd", fadeout)
             return
-        cue = getattr(store, "ns_active_ambience_cue", None)
-        location = getattr(store, "ns_v33_background", None) or ""
-        if cue is None:
-            if location in ("int_bus", "int_bus_people_day", "int_bus_people_sunset", "int_bus_window_sunset"):
-                cue = "ns_amb_bus"
-            elif location in ("ext_bus", "ext_bus_sunset") and store.ns_v611_scene == "V3P00":
-                cue = "ns_amb_departure"
-        if cue is not None:
-            ns_v611_amb(cue, fadein=.25, fadeout=0, restart=True)
+        nature_cue = "ns_amb_bus" if cue == "ns_amb_departure" else cue
+        path, gain = _ns_audio_resolve(nature_cue, ns_v611_ambience_files, ns_v611_amb_gains)
+        if cue == "ns_amb_departure":
+            crowd = volume if crowd_volume is None else crowd_volume
+            _ns_play_track(ns_pioneer_chatter, "nier_crowd", ns_v611_amb_gains[cue],
+                           crowd, fadein, fadeout, loop, restart)
+        elif cue != "ns_amb_bus" or store.ns_v33_background not in ("int_bus_people_day", "int_bus_people_sunset", "int_bus_window_sunset"):
+            ns_stop_audio("nier_crowd", fadeout)
+        elif crowd_volume is not None:
+            _ns_play_track(ns_pioneer_chatter, "nier_crowd", ns_v611_amb_gains["ns_amb_departure"], crowd_volume, fadein, fadeout, loop, False)
+        _ns_play_track(path, "ambience", gain, volume, fadein, fadeout, loop, restart)
+
+    def ns_play_music(cue, direction=None, volume=1.0, fadein=None,
+                      fadeout=None, loop=False, restart=False):
+        """Play one musical intention; scene mapping and pauses are preserved. Returns None."""
+        if not isinstance(cue, ns_audio_string):
+            raise ValueError("Music cue must be a library key or a game-relative file path")
+        legacy_kind = None
+        legacy_time = None
+        if direction is not None:
+            if not isinstance(direction, ns_audio_string):
+                raise ValueError("Use direction='fadein 2' or keyword arguments")
+            parts = direction.split()
+            if len(parts) != 2 or parts[0] not in ("fadein", "fadeout"):
+                raise ValueError("direction must be 'fadein N' or 'fadeout N'")
+            legacy_kind, legacy_time = parts[0], _ns_audio_number(parts[1], "direction time")
+        if fadein is None:
+            fadein = legacy_time if legacy_kind == "fadein" else .6
+        if fadeout is None:
+            fadeout = legacy_time if legacy_kind == "fadeout" else (.6 if cue == "STOP" else .45 if cue.startswith("dev_") else 1.5)
+        volume, fadein, fadeout = _ns_audio_options(volume, fadein, fadeout, loop, restart)
+        if cue == "STOP":
+            ns_stop_audio("music", fadeout)
+            return
+        track = ns611_ost_scenes.get(store.ns_v611_scene, {}).get(cue, ns611_ost_defaults.get(cue))
+        if track is None:
+            path, gain = _ns_audio_resolve(cue, {}, {})
+            track = path
+        else:
+            path = ns611_ost_path + track + ".ogg"
+            path, gain = _ns_audio_resolve(path, {}, {path: ns_v611_music_gains[track]})
+        if (not cue.startswith("dev_") and not restart and not loop
+                and store.ns_v611_last_underscore in (track, path)
+                and renpy.music.get_playing(channel="music") is None):
+            return
+        _ns_play_track(path, "music", gain, volume, fadein, fadeout, loop, restart)
+        store.ns_v611_last_underscore = None if cue.startswith("dev_") else path
+
+    def ns_play_sound(cue, volume=1.0, fadein=0, fadeout=0, loop=False, restart=True):
+        """Play a calibrated effect using the native sound channel. Returns None."""
+        volume, fadein, fadeout = _ns_audio_options(volume, fadein, fadeout, loop, restart)
+        if cue == "STOP":
+            ns_stop_audio("sound", fadeout)
+            return
+        path, gain = _ns_audio_resolve(cue, ns_v611_sfx_files, ns_v611_sfx_gains)
+        _ns_play_track(path, "sound", gain, volume, fadein, fadeout, loop, restart)
 

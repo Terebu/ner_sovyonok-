@@ -1,0 +1,202 @@
+[
+  {
+    "scene": "V3P01",
+    "dialogue_windows": 71,
+    "staging_commands": 2
+  },
+  {
+    "scene": "V3P02",
+    "dialogue_windows": 90,
+    "staging_commands": 4
+  },
+  {
+    "scene": "V3P03A",
+    "dialogue_windows": 51,
+    "staging_commands": 9
+  },
+  {
+    "scene": "V3P03B",
+    "dialogue_windows": 47,
+    "staging_commands": 2
+  },
+  {
+    "scene": "V3P04",
+    "dialogue_windows": 55,
+    "staging_commands": 9
+  },
+  {
+    "scene": "V3P05",
+    "dialogue_windows": 104,
+    "staging_commands": 5
+  },
+  {
+    "scene": "V3P06",
+    "dialogue_windows": 137,
+    "staging_commands": 7
+  },
+  {
+    "scene": "V3D100",
+    "dialogue_windows": 104,
+    "staging_commands": 3
+  },
+  {
+    "scene": "V3D101",
+    "dialogue_windows": 99,
+    "staging_commands": 1
+  },
+  {
+    "scene": "V3D102",
+    "dialogue_windows": 121,
+    "staging_commands": 4
+  },
+  {
+    "scene": "V3D103",
+    "dialogue_windows": 126,
+    "staging_commands": 2
+  },
+  {
+    "scene": "V2C021",
+    "dialogue_windows": 129,
+    "staging_commands": 17
+  },
+  {
+    "scene": "V3D104",
+    "dialogue_windows": 33,
+    "staging_commands": 0
+  },
+  {
+    "scene": "V3D1B",
+    "dialogue_windows": 72,
+    "staging_commands": 0
+  },
+  {
+    "scene": "V3D1B2",
+    "dialogue_windows": 164,
+    "staging_commands": 6
+  },
+  {
+    "scene": "V3D1A",
+    "dialogue_windows": 34,
+    "staging_commands": 0
+  },
+  {
+    "scene": "V3D1AOK",
+    "dialogue_windows": 125,
+    "staging_commands": 4
+  },
+  {
+    "scene": "V3D1ANO",
+    "dialogue_windows": 86,
+    "staging_commands": 4
+  },
+  {
+    "scene": "V3D1N",
+    "dialogue_windows": 95,
+    "staging_commands": 3
+  },
+  {
+    "scene": "V3D1N2",
+    "dialogue_windows": 128,
+    "staging_commands": 0
+  },
+  {
+    "scene": "V3D1O",
+    "dialogue_windows": 71,
+    "staging_commands": 0
+  },
+  {
+    "scene": "V3D1O2",
+    "dialogue_windows": 148,
+    "staging_commands": 0
+  },
+  {
+    "scene": "V3D1L",
+    "dialogue_windows": 53,
+    "staging_commands": 6
+  },
+  {
+    "scene": "V3D1L2",
+    "dialogue_windows": 143,
+    "staging_commands": 0
+  },
+  {
+    "scene": "V3D1D",
+    "dialogue_windows": 63,
+    "staging_commands": 6
+  },
+  {
+    "scene": "V3D1DYES",
+    "dialogue_windows": 116,
+    "staging_commands": 1
+  },
+  {
+    "scene": "V3D1DNO",
+    "dialogue_windows": 73,
+    "staging_commands": 0
+  },
+  {
+    "scene": "V3D1WHITE",
+    "dialogue_windows": 237,
+    "staging_commands": 11
+  },
+  {
+    "scene": "V5D1SEE",
+    "dialogue_windows": 52,
+    "staging_commands": 4
+  },
+  {
+    "scene": "V3C1S",
+    "dialogue_windows": 67,
+    "staging_commands": 4
+  },
+  {
+    "scene": "V3D1DINNER",
+    "dialogue_windows": 156,
+    "staging_commands": 5
+  },
+  {
+    "scene": "V3D1W",
+    "dialogue_windows": 171,
+    "staging_commands": 3
+  },
+  {
+    "scene": "V3D1WA",
+    "dialogue_windows": 156,
+    "staging_commands": 2
+  },
+  {
+    "scene": "V3D1WN",
+    "dialogue_windows": 162,
+    "staging_commands": 0
+  },
+  {
+    "scene": "V3D1WO",
+    "dialogue_windows": 158,
+    "staging_commands": 3
+  },
+  {
+    "scene": "V3D1WL",
+    "dialogue_windows": 156,
+    "staging_commands": 1
+  },
+  {
+    "scene": "V3D1WD",
+    "dialogue_windows": 184,
+    "staging_commands": 0
+  },
+  {
+    "scene": "V3D1WW",
+    "dialogue_windows": 150,
+    "staging_commands": 2
+  },
+  {
+    "scene": "V3C1N",
+    "dialogue_windows": 127,
+    "staging_commands": 1
+  },
+  {
+    "scene": "V5D1NIGHT",
+    "dialogue_windows": 133,
+    "staging_commands": 1
+  }
+]

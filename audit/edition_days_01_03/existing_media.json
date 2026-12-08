@@ -1,0 +1,28 @@
+{
+  "baseline_files": 1739,
+  "changed": [
+    {
+      "file": "audio/ui/click.ogg",
+      "before": "d1d1a64f52d3e1ef74204e74f5b063977c8fad0a406d2dd271fbf39ba220acf9",
+      "after": "95b340888fa8bc17a91c43ae8c2868e85c139cd3e23b48185fe98d8ab39b1cfe"
+    },
+    {
+      "file": "audio/ui/confirm.ogg",
+      "before": "5bfc300cd437ecfbf5ec6db24700600e5a747c762d19f1644637efea0acdc72b",
+      "after": "63baba531fd9d577e0d4e35fc8f683e0b9b3813ba170a537f80e1a37780ae6a0"
+    },
+    {
+      "file": "audio/ui/hover.ogg",
+      "before": "efe7c61ee117daf7a919b2cb3c0e6b99a4c6c83eb98ab9dcd3d06758c722628f",
+      "after": "1fc4cece5fd941d310fcbdc999012d2873f5cc154d87d9f060134bf69cfe4b04"
+    },
+    {
+      "file": "audio/ui/start.ogg",
+      "before": "30964b3c5f3955645565231afe9a9da6810bbd54fc892b64425f087c84dd2b75",
+      "after": "fba860a21249782fd5e89ca4af5a79c22f19e5e9fc1ccaad4fe06e3c39819466"
+    }
+  ],
+  "missing": [],
+  "excluded_generated_bytecode": true,
+  "baseline_media_files": 1429
+}

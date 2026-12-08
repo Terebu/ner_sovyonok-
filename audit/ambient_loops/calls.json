@@ -1,0 +1,110 @@
+{
+  "background": [
+    {
+      "file": "days/edition_start.rpy",
+      "line": 9,
+      "type": "native",
+      "statement": "play music \"mods/Nier sovyonok/audio/ost/goodbye_i_hope_we_meet_again.ogg\" loop fadeout 1.5 fadein 3.0 volume (ns_v611_music_gains[\"goodbye_i_hope_we_meet_again\"] * .70)"
+    },
+    {
+      "file": "days/day_01/edition_00282.rpy",
+      "line": 21,
+      "type": "library",
+      "statement": "$ ns_play_music('my_daily_life', fadein=1.5, loop=True)"
+    },
+    {
+      "file": "days/day_01/edition_00340.rpy",
+      "line": 17,
+      "type": "library",
+      "statement": "$ ns_play_music('a_promise_from_distant_days', fadein=2.0, loop=True)"
+    },
+    {
+      "file": "days/day_01/edition_01619.rpy",
+      "line": 17,
+      "type": "library",
+      "statement": "$ ns_play_music('so_good_to_be_careless', fadein=1.5, loop=True)"
+    },
+    {
+      "file": "days/day_01/edition_02096.rpy",
+      "line": 17,
+      "type": "library",
+      "statement": "$ ns_play_music('reflection_on_water', fadein=1.5, loop=True)"
+    },
+    {
+      "file": "days/day_02/edition_00033.rpy",
+      "line": 21,
+      "type": "library",
+      "statement": "$ ns_play_music('my_daily_life', fadein=1.5, loop=True)"
+    },
+    {
+      "file": "days/day_02/edition_00820.rpy",
+      "line": 17,
+      "type": "library",
+      "statement": "$ ns_play_music('so_good_to_be_careless', fadein=1.5, loop=True)"
+    },
+    {
+      "file": "days/day_02/edition_02859.rpy",
+      "line": 17,
+      "type": "library",
+      "statement": "$ ns_play_music('so_good_to_be_careless', fadein=1.5, loop=True)"
+    },
+    {
+      "file": "days/day_03/edition_00063.rpy",
+      "line": 21,
+      "type": "library",
+      "statement": "$ ns_play_music('my_daily_life', fadein=1.5, loop=True)"
+    },
+    {
+      "file": "days/day_03/edition_00622.rpy",
+      "line": 17,
+      "type": "library",
+      "statement": "$ ns_play_music('so_good_to_be_careless', fadein=1.5, loop=True)"
+    },
+    {
+      "file": "days/day_03/edition_03008.rpy",
+      "line": 17,
+      "type": "library",
+      "statement": "$ ns_play_music('reflection_on_water', fadein=1.5, loop=True)"
+    },
+    {
+      "file": "days/prologue/edition_00179.rpy",
+      "line": 39,
+      "type": "native",
+      "statement": "play music \"mods/Nier sovyonok/audio/ost/goodbye_i_hope_we_meet_again.ogg\" loop fadeout 1.5 fadein 3.0 volume (ns_v611_music_gains[\"goodbye_i_hope_we_meet_again\"] * .70)"
+    },
+    {
+      "file": "days/prologue/edition_00179.rpy",
+      "line": 224,
+      "type": "native",
+      "statement": "play music \"mods/Nier sovyonok/audio/ost/goodbye_i_hope_we_meet_again.ogg\" loop fadeout 1.5 fadein 3.0 volume (ns_v611_music_gains[\"goodbye_i_hope_we_meet_again\"] * .70)"
+    }
+  ],
+  "performances_unchanged": [
+    {
+      "file": "days/day_01/edition_03133.rpy",
+      "line": 64
+    },
+    {
+      "file": "days/day_01/edition_03196.rpy",
+      "line": 41
+    },
+    {
+      "file": "days/day_01/edition_03296.rpy",
+      "line": 64
+    },
+    {
+      "file": "days/day_02/edition_03492.rpy",
+      "line": 194
+    },
+    {
+      "file": "days/day_03/edition_02481.rpy",
+      "line": 138
+    },
+    {
+      "file": "days/day_03/edition_03176.rpy",
+      "line": 131
+    }
+  ],
+  "ambient_calls": 260,
+  "only_loop_settings_changed": true
+}

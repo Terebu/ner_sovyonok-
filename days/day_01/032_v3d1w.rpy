@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
 label ns611_V3D1W:
     $ ns_v611_scene = 'V3D1W'
-    $ save_name = "RC4 · Без третьей метлы"
+    $ save_name = "RC6 · Без третьей метлы"
     window auto
-    $ ns_v611_bg('ext_washstand_sunset', 'fade')
-    $ ns_v611_amb('ambience_camp_center_evening')
-    $ ns_v33_show('b2', 'arms_crossed_neutral', 'center')
+    $ ns_background('ext_washstand_sunset', transition=Dissolve(.75))
+    $ ns_play_ambience('ambience_camp_center_evening')
+    $ ns_show('b2', 'arms_crossed_neutral', 'center')
     "2B ждала возле умывальника."
     "Папка лежала у неё под рукой на сухом краю скамьи, рядом стоял пустой стакан."
     "Услышав мои шаги, она посмотрела на часы, затем на меня."
@@ -163,9 +163,9 @@ label ns611_V3D1W:
     ns_semyon "Помню."
     ns_semyon "Мы."
     "Она чуть улыбнулась и пошла к столовой возвращать стакан."
-    $ ns_v611_bg('int_house_of_mt_sunset', 'fade')
-    $ ns_v611_amb('ambience_int_cabin_evening')
-    $ ns_v33_show('white', 'idle_neutral', 'center')
+    $ ns_background('int_house_of_mt_sunset', transition=Dissolve(.75))
+    $ ns_play_ambience('ambience_int_cabin_evening')
+    $ ns_show('white', 'idle_neutral', 'center')
     "Белая приняла папку у порога."
     "В кабинет я заходить не стал."
     ns_white "Спасибо."
@@ -182,4 +182,3 @@ label ns611_V3D1W:
     "До домика дошёл обычным шагом."
     "Папка больше не тянула руку, и именно отсутствие этой небольшой тяжести заставляло вспоминать скамейку, на которой мы сидели рядом."
     jump ns611_V3C1N
-    jump ns_rc4_continued

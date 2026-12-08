@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 init python:
-    ns611_ost_path = "mods/Nier sovyonok/audio/ost/"
+    ns611_ost_path = ns_asset_root + "audio/ost/"
     ns611_ost_defaults = {
         "my_daily_life": "gentle_breeze",
         "so_good_to_be_careless": "coffee_jelly",
@@ -225,7 +225,7 @@ init python:
         [
             "Goodbye, I Hope We Meet Again",
             "Purrple Cat",
-            "https://archive.org/details/purrplecat-nostalgia-and-moving-on",
+            "https://purrplecat.itch.io/nostalgia-and-moving-on",
             "CC BY 4.0",
             "https://creativecommons.org/licenses/by/4.0/",
             "goodbye_i_hope_we_meet_again"

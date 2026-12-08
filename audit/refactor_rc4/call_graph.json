@@ -1,0 +1,4172 @@
+{
+  "labels": {
+    "ns611_V3C2M": {
+      "file": "days/continued.rpy",
+      "line": 46,
+      "targets": [
+        "ns_rc4_continued"
+      ],
+      "functions": []
+    },
+    "ns_rc4_continued": {
+      "file": "days/continued.rpy",
+      "line": 49,
+      "targets": [
+        "nier_sovyonok_menu"
+      ],
+      "functions": [
+        "ns_day_silence"
+      ]
+    },
+    "ns611_V3P01": {
+      "file": "days/day_01/001_v3p01.rpy",
+      "line": 2,
+      "targets": [
+        "ns_day_intro",
+        "ns611_V3P02",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v611_amb",
+        "ns_v611_bg",
+        "ns_v611_music"
+      ]
+    },
+    "ns611_V3P02": {
+      "file": "days/day_01/002_v3p02.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3P03A",
+        "ns611_V3P03B",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_cg_cutaway",
+        "ns_reveal_name",
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg",
+        "ns_v611_music"
+      ]
+    },
+    "ns611_V3P03A": {
+      "file": "days/day_01/003_v3p03a.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3P04",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_hide",
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg"
+      ]
+    },
+    "ns611_V3P03B": {
+      "file": "days/day_01/004_v3p03b.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3P04",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_hide",
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg"
+      ]
+    },
+    "ns611_V3P04": {
+      "file": "days/day_01/005_v3p04.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3P05",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_hide",
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg",
+        "ns_v611_sfx"
+      ]
+    },
+    "ns611_V3P05": {
+      "file": "days/day_01/006_v3p05.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3P06",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg",
+        "ns_v611_sfx"
+      ]
+    },
+    "ns611_V3P06": {
+      "file": "days/day_01/007_v3p06.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3D100",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_cg_cutaway",
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg"
+      ]
+    },
+    "ns611_V3D100": {
+      "file": "days/day_01/008_v3d100.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3D101",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg",
+        "ns_v611_music"
+      ]
+    },
+    "ns611_V3D101": {
+      "file": "days/day_01/009_v3d101.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3D102",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg"
+      ]
+    },
+    "ns611_V3D102": {
+      "file": "days/day_01/010_v3d102.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3D103",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg",
+        "ns_v611_music",
+        "ns_v611_sfx"
+      ]
+    },
+    "ns611_V3D103": {
+      "file": "days/day_01/011_v3d103.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V2C021",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg",
+        "ns_v611_music"
+      ]
+    },
+    "ns611_V2C021": {
+      "file": "days/day_01/012_v2c021.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3D104",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_hide",
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg"
+      ]
+    },
+    "ns611_V3D104": {
+      "file": "days/day_01/013_v3d104.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3D1B",
+        "ns611_V3D1A",
+        "ns611_V3D1N",
+        "ns611_V3D1O",
+        "ns611_V3D1L",
+        "ns611_V3D1D",
+        "ns611_V3D1WHITE",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v611_amb",
+        "ns_v611_bg",
+        "ns_v611_music"
+      ]
+    },
+    "ns611_V3D1B": {
+      "file": "days/day_01/014_v3d1b.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3D1B2",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg",
+        "ns_v611_music"
+      ]
+    },
+    "ns611_V3D1B2": {
+      "file": "days/day_01/015_v3d1b2.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V5D1SEE",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_cg_cutaway",
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg",
+        "ns_v611_sfx"
+      ]
+    },
+    "ns611_V3D1A": {
+      "file": "days/day_01/016_v3d1a.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3D1AOK",
+        "ns611_V3D1ANO",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg",
+        "ns_v611_music"
+      ]
+    },
+    "ns611_V3D1AOK": {
+      "file": "days/day_01/017_v3d1aok.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V5D1SEE",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg"
+      ]
+    },
+    "ns611_V3D1ANO": {
+      "file": "days/day_01/018_v3d1ano.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V5D1SEE",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg"
+      ]
+    },
+    "ns611_V3D1N": {
+      "file": "days/day_01/019_v3d1n.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3D1N2",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg",
+        "ns_v611_music"
+      ]
+    },
+    "ns611_V3D1N2": {
+      "file": "days/day_01/020_v3d1n2.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V5D1SEE",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg"
+      ]
+    },
+    "ns611_V3D1O": {
+      "file": "days/day_01/021_v3d1o.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3D1O2",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg",
+        "ns_v611_music"
+      ]
+    },
+    "ns611_V3D1O2": {
+      "file": "days/day_01/022_v3d1o2.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V5D1SEE",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg"
+      ]
+    },
+    "ns611_V3D1L": {
+      "file": "days/day_01/023_v3d1l.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3D1L2",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_cg_cutaway",
+        "ns_reveal_name",
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg",
+        "ns_v611_music"
+      ]
+    },
+    "ns611_V3D1L2": {
+      "file": "days/day_01/024_v3d1l2.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V5D1SEE",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg"
+      ]
+    },
+    "ns611_V3D1D": {
+      "file": "days/day_01/025_v3d1d.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3D1DYES",
+        "ns611_V3D1DNO",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg",
+        "ns_v611_music"
+      ]
+    },
+    "ns611_V3D1DYES": {
+      "file": "days/day_01/026_v3d1dyes.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V5D1SEE",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_cg_cutaway",
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg"
+      ]
+    },
+    "ns611_V3D1DNO": {
+      "file": "days/day_01/027_v3d1dno.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V5D1SEE",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg"
+      ]
+    },
+    "ns611_V3D1WHITE": {
+      "file": "days/day_01/028_v3d1white.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V5D1SEE",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_hide",
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg"
+      ]
+    },
+    "ns611_V5D1SEE": {
+      "file": "days/day_01/029_v5d1see.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3C1S",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v611_amb",
+        "ns_v611_bg",
+        "ns_v611_music"
+      ]
+    },
+    "ns611_V3C1S": {
+      "file": "days/day_01/030_v3c1s.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3D1DINNER",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_hide",
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg",
+        "ns_v611_music"
+      ]
+    },
+    "ns611_V3D1DINNER": {
+      "file": "days/day_01/031_v3d1dinner.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3D1W",
+        "ns611_V3D1WA",
+        "ns611_V3D1WN",
+        "ns611_V3D1WO",
+        "ns611_V3D1WL",
+        "ns611_V3D1WD",
+        "ns611_V3D1WW",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_hide",
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg",
+        "ns_v611_music"
+      ]
+    },
+    "ns611_V3D1W": {
+      "file": "days/day_01/032_v3d1w.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3C1N",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg"
+      ]
+    },
+    "ns611_V3D1WA": {
+      "file": "days/day_01/033_v3d1wa.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3C1N",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_hide",
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg"
+      ]
+    },
+    "ns611_V3D1WN": {
+      "file": "days/day_01/034_v3d1wn.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3C1N",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg"
+      ]
+    },
+    "ns611_V3D1WO": {
+      "file": "days/day_01/035_v3d1wo.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3C1N",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_hide",
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg"
+      ]
+    },
+    "ns611_V3D1WL": {
+      "file": "days/day_01/036_v3d1wl.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3C1N",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg"
+      ]
+    },
+    "ns611_V3D1WD": {
+      "file": "days/day_01/037_v3d1wd.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3C1N",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg"
+      ]
+    },
+    "ns611_V3D1WW": {
+      "file": "days/day_01/038_v3d1ww.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3C1N",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg"
+      ]
+    },
+    "ns611_V3C1N": {
+      "file": "days/day_01/039_v3c1n.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V5D1NIGHT",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_hide",
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg",
+        "ns_v611_music"
+      ]
+    },
+    "ns611_V5D1NIGHT": {
+      "file": "days/day_01/040_v5d1night.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3C2M",
+        "ns_rc4_continued"
+      ],
+      "functions": [
+        "ns_v33_hide",
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg",
+        "ns_v611_music"
+      ]
+    },
+    "ns611_V3P00": {
+      "file": "days/prologue/001_v3p00.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3P01",
+        "ns_v611_invalid_exit"
+      ],
+      "functions": [
+        "ns_cg_cutaway",
+        "ns_v611_amb",
+        "ns_v611_bg",
+        "ns_v611_music",
+        "ns_v611_reveal_opening"
+      ]
+    },
+    "ns_v611_start": {
+      "file": "days/start.rpy",
+      "line": 2,
+      "targets": [
+        "ns611_V3P00"
+      ],
+      "functions": [
+        "nier_enter_interface",
+        "ns_reset_day1",
+        "ns_v33_reset"
+      ]
+    },
+    "nier_sovyonok_menu": {
+      "file": "nier_menu.rpy",
+      "line": 162,
+      "targets": [
+        "ns_studio_intro",
+        "nier_sovyonok_first"
+      ],
+      "functions": [
+        "nier_enter_interface",
+        "nier_leave_interface",
+        "ns_audio_volume"
+      ]
+    },
+    "nier_sovyonok_first": {
+      "file": "nier_menu.rpy",
+      "line": 181,
+      "targets": [
+        "ns_v611_start"
+      ],
+      "functions": []
+    },
+    "ns_scene_1": {
+      "file": "ns_day1.rpy",
+      "line": 3,
+      "targets": [
+        "ns_day_intro",
+        "ns_d1_s01"
+      ],
+      "functions": [
+        "nier_enter_interface",
+        "ns_reset_day1"
+      ]
+    },
+    "ns_d1_s01": {
+      "file": "ns_day1.rpy",
+      "line": 12,
+      "targets": [
+        "ns_d1_s02"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s02": {
+      "file": "ns_day1.rpy",
+      "line": 69,
+      "targets": [
+        "ns_d1_s03"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_reveal_name",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s03": {
+      "file": "ns_day1.rpy",
+      "line": 173,
+      "targets": [
+        "ns_d1_s04"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_reveal_name",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s04": {
+      "file": "ns_day1.rpy",
+      "line": 269,
+      "targets": [
+        "ns_d1_s05"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_reveal_name",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s05": {
+      "file": "ns_day1.rpy",
+      "line": 357,
+      "targets": [
+        "ns_d1_s6a",
+        "ns_d1_s6b",
+        "ns_d1_s6c",
+        "ns_d1_s6d"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_reveal_name",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s6a": {
+      "file": "ns_day1.rpy",
+      "line": 473,
+      "targets": [
+        "ns_d1_s07"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s6b": {
+      "file": "ns_day1.rpy",
+      "line": 585,
+      "targets": [
+        "ns_d1_s07"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_reveal_name",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s6c": {
+      "file": "ns_day1.rpy",
+      "line": 735,
+      "targets": [
+        "ns_d1_s07"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_reveal_name",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s6d": {
+      "file": "ns_day1.rpy",
+      "line": 866,
+      "targets": [
+        "ns_d1_s07"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_reveal_name",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s07": {
+      "file": "ns_day1.rpy",
+      "line": 990,
+      "targets": [
+        "ns_d1_s08"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_reveal_name",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s08": {
+      "file": "ns_day1.rpy",
+      "line": 1091,
+      "targets": [
+        "ns_d1_s8a",
+        "ns_d1_s8b",
+        "ns_d1_s8c",
+        "ns_d1_s8d",
+        "ns_d1_s8e",
+        "ns_d1_s8f"
+      ],
+      "functions": [
+        "ns_d1_audio"
+      ]
+    },
+    "ns_d1_s8a": {
+      "file": "ns_day1.rpy",
+      "line": 1116,
+      "targets": [
+        "ns_d1_s09"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s8b": {
+      "file": "ns_day1.rpy",
+      "line": 1195,
+      "targets": [
+        "ns_d1_s09"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s8c": {
+      "file": "ns_day1.rpy",
+      "line": 1286,
+      "targets": [
+        "ns_d1_s09"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_reveal_name",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s8d": {
+      "file": "ns_day1.rpy",
+      "line": 1368,
+      "targets": [
+        "ns_d1_s09"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s8e": {
+      "file": "ns_day1.rpy",
+      "line": 1446,
+      "targets": [
+        "ns_d1_s09"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_reveal_name",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s8f": {
+      "file": "ns_day1.rpy",
+      "line": 1517,
+      "targets": [
+        "ns_d1_s09"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s09": {
+      "file": "ns_day1.rpy",
+      "line": 1620,
+      "targets": [],
+      "functions": [
+        "ns_d1_audio",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s9a": {
+      "file": "ns_day1.rpy",
+      "line": 1683,
+      "targets": [
+        "ns_d1_s10"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s9b": {
+      "file": "ns_day1.rpy",
+      "line": 1740,
+      "targets": [
+        "ns_d1_s10"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s9c": {
+      "file": "ns_day1.rpy",
+      "line": 1805,
+      "targets": [
+        "ns_d1_s10"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s9d": {
+      "file": "ns_day1.rpy",
+      "line": 1873,
+      "targets": [
+        "ns_d1_s10"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s9e": {
+      "file": "ns_day1.rpy",
+      "line": 1922,
+      "targets": [
+        "ns_d1_s10"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s9f": {
+      "file": "ns_day1.rpy",
+      "line": 1979,
+      "targets": [
+        "ns_d1_s10"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s10": {
+      "file": "ns_day1.rpy",
+      "line": 2041,
+      "targets": [
+        "ns_d1_s11"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_reveal_name",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s11": {
+      "file": "ns_day1.rpy",
+      "line": 2129,
+      "targets": [
+        "ns_d1_s12"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s12": {
+      "file": "ns_day1.rpy",
+      "line": 2269,
+      "targets": [
+        "ns_d1_s13"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_s13": {
+      "file": "ns_day1.rpy",
+      "line": 2329,
+      "targets": [
+        "ns_d1_after"
+      ],
+      "functions": [
+        "ns_d1_audio",
+        "ns_revision_stage"
+      ]
+    },
+    "ns_d1_after": {
+      "file": "ns_day1.rpy",
+      "line": 2383,
+      "targets": [
+        "nier_sovyonok_menu"
+      ],
+      "functions": []
+    },
+    "ns_day_intro": {
+      "file": "ns_day_intro.rpy",
+      "line": 92,
+      "targets": [],
+      "functions": [
+        "ns_day_silence"
+      ]
+    },
+    "ns_prologue": {
+      "file": "ns_prologue.rpy",
+      "line": 110,
+      "targets": [
+        "ns_prologue_after"
+      ],
+      "functions": [
+        "nier_enter_interface"
+      ]
+    },
+    "ns_prologue_after": {
+      "file": "ns_prologue.rpy",
+      "line": 197,
+      "targets": [
+        "nier_sovyonok_menu"
+      ],
+      "functions": []
+    },
+    "ns_studio_intro": {
+      "file": "ns_studio_intro.rpy",
+      "line": 43,
+      "targets": [],
+      "functions": []
+    },
+    "ns_v33_complete": {
+      "file": "ns_v33_runtime.rpy",
+      "line": 155,
+      "targets": [
+        "nier_sovyonok_menu"
+      ],
+      "functions": []
+    },
+    "ns_v33_missing_transition": {
+      "file": "ns_v33_runtime.rpy",
+      "line": 167,
+      "targets": [],
+      "functions": []
+    },
+    "ns_v33_start": {
+      "file": "ns_v33_story.rpy",
+      "line": 33,
+      "targets": [
+        "ns33_V3P00"
+      ],
+      "functions": [
+        "nier_enter_interface",
+        "ns_reset_day1",
+        "ns_v33_reset"
+      ]
+    },
+    "ns33_V3P00": {
+      "file": "ns_v33_story.rpy",
+      "line": 40,
+      "targets": [
+        "ns33_V3P01",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_v33_bg",
+        "ns_v33_scene_music"
+      ]
+    },
+    "ns33_V3P01": {
+      "file": "ns_v33_story.rpy",
+      "line": 71,
+      "targets": [
+        "ns33_V3P02",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_v33_bg",
+        "ns_v33_scene_music"
+      ]
+    },
+    "ns33_V3P02": {
+      "file": "ns_v33_story.rpy",
+      "line": 92,
+      "targets": [
+        "ns33_V3P03A",
+        "ns33_V3P03B",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3P03A": {
+      "file": "ns_v33_story.rpy",
+      "line": 129,
+      "targets": [
+        "ns33_V3P04",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3P03B": {
+      "file": "ns_v33_story.rpy",
+      "line": 155,
+      "targets": [
+        "ns33_V3P04",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3P04": {
+      "file": "ns_v33_story.rpy",
+      "line": 180,
+      "targets": [
+        "ns33_V3P05",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3P05": {
+      "file": "ns_v33_story.rpy",
+      "line": 204,
+      "targets": [
+        "ns33_V3P06",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3P06": {
+      "file": "ns_v33_story.rpy",
+      "line": 252,
+      "targets": [
+        "ns33_V3D100",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3D100": {
+      "file": "ns_v33_story.rpy",
+      "line": 299,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3D101",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3D101": {
+      "file": "ns_v33_story.rpy",
+      "line": 342,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3D102",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3D102": {
+      "file": "ns_v33_story.rpy",
+      "line": 398,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3D103",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3D103": {
+      "file": "ns_v33_story.rpy",
+      "line": 446,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V2C021",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V2C021": {
+      "file": "ns_v33_story.rpy",
+      "line": 489,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3D104",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3D104": {
+      "file": "ns_v33_story.rpy",
+      "line": 639,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3D1B",
+        "ns33_V3D1A",
+        "ns33_V3D1N",
+        "ns33_V3D1O",
+        "ns33_V3D1L",
+        "ns33_V3D1D",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_v33_bg",
+        "ns_v33_scene_music"
+      ]
+    },
+    "ns33_V3D1B": {
+      "file": "ns_v33_story.rpy",
+      "line": 681,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3D1B2",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3D1B2": {
+      "file": "ns_v33_story.rpy",
+      "line": 725,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C1S",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3D1W": {
+      "file": "ns_v33_story.rpy",
+      "line": 762,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C1N",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3D1A": {
+      "file": "ns_v33_story.rpy",
+      "line": 802,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3D1AOK",
+        "ns33_V3D1ANO",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3D1AOK": {
+      "file": "ns_v33_story.rpy",
+      "line": 844,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C1S",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3D1ANO": {
+      "file": "ns_v33_story.rpy",
+      "line": 887,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C1S",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3D1N": {
+      "file": "ns_v33_story.rpy",
+      "line": 913,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3D1N2",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3D1N2": {
+      "file": "ns_v33_story.rpy",
+      "line": 950,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C1S",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3D1O": {
+      "file": "ns_v33_story.rpy",
+      "line": 994,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3D1O2",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3D1O2": {
+      "file": "ns_v33_story.rpy",
+      "line": 1032,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C1S",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3D1L": {
+      "file": "ns_v33_story.rpy",
+      "line": 1074,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3D1L2",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3D1L2": {
+      "file": "ns_v33_story.rpy",
+      "line": 1116,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C1S",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3D1D": {
+      "file": "ns_v33_story.rpy",
+      "line": 1154,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3D1DYES",
+        "ns33_V3D1DNO",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3D1DYES": {
+      "file": "ns_v33_story.rpy",
+      "line": 1204,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C1S",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3D1DNO": {
+      "file": "ns_v33_story.rpy",
+      "line": 1244,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C1S",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3C1S": {
+      "file": "ns_v33_story.rpy",
+      "line": 1276,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3D1W",
+        "ns33_V3C1N",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_music_cue",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3C1N": {
+      "file": "ns_v33_story.rpy",
+      "line": 1322,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C2M",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3C2M": {
+      "file": "ns_v33_story.rpy",
+      "line": 1359,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C2SEL",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3C2SEL": {
+      "file": "ns_v33_story.rpy",
+      "line": 1411,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3DISPATCH2",
+        "ns33_V3DISPATCH2",
+        "ns33_V3DISPATCH2",
+        "ns33_V3DISPATCH2",
+        "ns33_V3DISPATCH2",
+        "ns33_V3DISPATCH2",
+        "ns33_V3DISPATCH2",
+        "ns33_V3DISPATCH2",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_v33_bg",
+        "ns_v33_scene_music"
+      ]
+    },
+    "ns33_V3DISPATCH2": {
+      "file": "ns_v33_story.rpy",
+      "line": 1454,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V2B201",
+        "ns33_V2N201",
+        "ns33_V3A2",
+        "ns33_V3O2",
+        "ns33_V3L2",
+        "ns33_V3W2",
+        "ns33_V3S2ENTRY",
+        "ns33_V3S2ENTRY",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_v33_scene_music"
+      ]
+    },
+    "ns33_V2B201": {
+      "file": "ns_v33_story.rpy",
+      "line": 1491,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V2B202",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V2B202": {
+      "file": "ns_v33_story.rpy",
+      "line": 1567,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C2E",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V2N201": {
+      "file": "ns_v33_story.rpy",
+      "line": 1636,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C2E",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3A2": {
+      "file": "ns_v33_story.rpy",
+      "line": 1690,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C2E",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3O2": {
+      "file": "ns_v33_story.rpy",
+      "line": 1794,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C2E",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3L2": {
+      "file": "ns_v33_story.rpy",
+      "line": 1872,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C2E",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show",
+        "ns_v33_show_cg"
+      ]
+    },
+    "ns33_V3W2": {
+      "file": "ns_v33_story.rpy",
+      "line": 1970,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C2E",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3S2ENTRY": {
+      "file": "ns_v33_story.rpy",
+      "line": 2040,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V22D201",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V22D201": {
+      "file": "ns_v33_story.rpy",
+      "line": 2069,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V22D202",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V22D202": {
+      "file": "ns_v33_story.rpy",
+      "line": 2183,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3DINV",
+        "ns33_V3P2",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3DINV": {
+      "file": "ns_v33_story.rpy",
+      "line": 2240,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C2E",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3P2": {
+      "file": "ns_v33_story.rpy",
+      "line": 2276,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C2E",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3C2E": {
+      "file": "ns_v33_story.rpy",
+      "line": 2345,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C2N",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3C2N": {
+      "file": "ns_v33_story.rpy",
+      "line": 2374,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V2N202",
+        "ns33_V3C2N_OTHER",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_v33_scene_music"
+      ]
+    },
+    "ns33_V2N202": {
+      "file": "ns_v33_story.rpy",
+      "line": 2389,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C3M",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3C2N_OTHER": {
+      "file": "ns_v33_story.rpy",
+      "line": 2462,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C3M",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3C3M": {
+      "file": "ns_v33_story.rpy",
+      "line": 2491,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V2B301",
+        "ns33_V2N301",
+        "ns33_V3A3",
+        "ns33_V3O3",
+        "ns33_V3L3",
+        "ns33_V3W3",
+        "ns33_V22D301",
+        "ns33_V3P3",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V2B301": {
+      "file": "ns_v33_story.rpy",
+      "line": 2531,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V2B302R",
+        "ns33_V2B302F",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show",
+        "ns_v33_show_cg"
+      ]
+    },
+    "ns33_V2B302R": {
+      "file": "ns_v33_story.rpy",
+      "line": 2614,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C3E",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V2B302F": {
+      "file": "ns_v33_story.rpy",
+      "line": 2657,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C3E",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V2N301": {
+      "file": "ns_v33_story.rpy",
+      "line": 2688,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V2N302R",
+        "ns33_V2N302F",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V2N302R": {
+      "file": "ns_v33_story.rpy",
+      "line": 2766,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C3E",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show",
+        "ns_v33_show_cg"
+      ]
+    },
+    "ns33_V2N302F": {
+      "file": "ns_v33_story.rpy",
+      "line": 2862,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C3E",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3A3": {
+      "file": "ns_v33_story.rpy",
+      "line": 2911,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C3E",
+        "ns33_V3C3E",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show",
+        "ns_v33_show_cg"
+      ]
+    },
+    "ns33_V3O3": {
+      "file": "ns_v33_story.rpy",
+      "line": 3009,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C3E",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show",
+        "ns_v33_show_cg"
+      ]
+    },
+    "ns33_V3L3": {
+      "file": "ns_v33_story.rpy",
+      "line": 3092,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C3E",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3W3": {
+      "file": "ns_v33_story.rpy",
+      "line": 3158,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C3E",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show",
+        "ns_v33_show_cg"
+      ]
+    },
+    "ns33_V22D301": {
+      "file": "ns_v33_story.rpy",
+      "line": 3216,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C3E",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_music_cue",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3P3": {
+      "file": "ns_v33_story.rpy",
+      "line": 3308,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C3E",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show",
+        "ns_v33_show_cg"
+      ]
+    },
+    "ns33_V3C3E": {
+      "file": "ns_v33_story.rpy",
+      "line": 3386,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V22D302",
+        "ns33_V3CONCERT",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V22D302": {
+      "file": "ns_v33_story.rpy",
+      "line": 3416,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V22D303R",
+        "ns33_V22D303F",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_music_cue",
+        "ns_v33_scene_music",
+        "ns_v33_show",
+        "ns_v33_show_cg"
+      ]
+    },
+    "ns33_V22D303R": {
+      "file": "ns_v33_story.rpy",
+      "line": 3487,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C3AFTER",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V22D303F": {
+      "file": "ns_v33_story.rpy",
+      "line": 3535,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C3AFTER",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3CONCERT": {
+      "file": "ns_v33_story.rpy",
+      "line": 3568,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3C3AFTER",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_music_cue",
+        "ns_v33_scene_music",
+        "ns_v33_show",
+        "ns_v33_show_cg"
+      ]
+    },
+    "ns33_V3C3AFTER": {
+      "file": "ns_v33_story.rpy",
+      "line": 3615,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V2NEP_R",
+        "ns33_V2NEP_F",
+        "ns33_V3NIGHT",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_scene_music"
+      ]
+    },
+    "ns33_V2NEP_R": {
+      "file": "ns_v33_story.rpy",
+      "line": 3654,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3MORNING",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V2NEP_F": {
+      "file": "ns_v33_story.rpy",
+      "line": 3703,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3MORNING",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3NIGHT": {
+      "file": "ns_v33_story.rpy",
+      "line": 3734,
+      "targets": [
+        "ns_day_intro",
+        "ns33_V3MORNING",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns33_V3MORNING": {
+      "file": "ns_v33_story.rpy",
+      "line": 3763,
+      "targets": [
+        "ns_day_intro",
+        "ns_v33_complete",
+        "ns_v33_missing_transition"
+      ],
+      "functions": [
+        "ns_reveal_name",
+        "ns_v33_bg",
+        "ns_v33_hide",
+        "ns_v33_scene_music",
+        "ns_v33_show"
+      ]
+    },
+    "ns_v611_end": {
+      "file": "ns_v611_runtime.rpy",
+      "line": 130,
+      "targets": [
+        "nier_sovyonok_menu"
+      ],
+      "functions": []
+    },
+    "ns_v611_invalid_exit": {
+      "file": "ns_v611_runtime.rpy",
+      "line": 142,
+      "targets": [],
+      "functions": []
+    },
+    "ns_launch_audio_probe": {
+      "file": "tests/ns_launch_smoke.rpy",
+      "line": 246,
+      "targets": [
+        "ns_day_intro"
+      ],
+      "functions": [
+        "ns_cg_cutaway",
+        "ns_launch_capture",
+        "ns_launch_fast_story",
+        "ns_v33_hide",
+        "ns_v33_show",
+        "ns_v611_amb",
+        "ns_v611_bg",
+        "ns_v611_music"
+      ]
+    },
+    "ns_launch_fast_day": {
+      "file": "tests/ns_launch_smoke.rpy",
+      "line": 306,
+      "targets": [],
+      "functions": []
+    },
+    "ns_launch_story_reached_end": {
+      "file": "tests/ns_launch_smoke.rpy",
+      "line": 310,
+      "targets": [
+        "ns_launch_sprite_story"
+      ],
+      "functions": []
+    },
+    "ns_launch_smoke": {
+      "file": "tests/ns_launch_smoke.rpy",
+      "line": 334,
+      "targets": [
+        "nier_sovyonok_menu"
+      ],
+      "functions": []
+    },
+    "ns_launch_sprite_story": {
+      "file": "tests/ns_launch_smoke.rpy",
+      "line": 341,
+      "targets": [],
+      "functions": [
+        "ns_launch_capture",
+        "ns_v611_bg"
+      ]
+    },
+    "ns_transition_qa": {
+      "file": "tests/ns_launch_smoke.rpy",
+      "line": 390,
+      "targets": [],
+      "functions": [
+        "nier_enter_interface",
+        "ns_launch_capture",
+        "ns_reset_day1",
+        "ns_v33_hide",
+        "ns_v33_reset",
+        "ns_v33_show",
+        "ns_v611_bg"
+      ]
+    },
+    "ns_gate_qa": {
+      "file": "tests/ns_launch_smoke.rpy",
+      "line": 470,
+      "targets": [
+        "ns611_V3P02"
+      ],
+      "functions": [
+        "nier_enter_interface",
+        "ns_reset_day1",
+        "ns_v33_reset"
+      ]
+    },
+    "ns_gate_qa_end": {
+      "file": "tests/ns_launch_smoke.rpy",
+      "line": 483,
+      "targets": [],
+      "functions": []
+    },
+    "ns_gate_route_qa": {
+      "file": "tests/ns_launch_smoke.rpy",
+      "line": 518,
+      "targets": [
+        "ns611_V3P03A"
+      ],
+      "functions": [
+        "nier_enter_interface",
+        "ns_reset_day1",
+        "ns_v33_reset"
+      ]
+    },
+    "ns_gate_route_end": {
+      "file": "tests/ns_launch_smoke.rpy",
+      "line": 531,
+      "targets": [
+        "ns611_V3P03B"
+      ],
+      "functions": []
+    },
+    "ns_evening_qa": {
+      "file": "tests/ns_launch_smoke.rpy",
+      "line": 561,
+      "targets": [
+        "ns_v611_start"
+      ],
+      "functions": []
+    },
+    "ns_evening_qa_end": {
+      "file": "tests/ns_launch_smoke.rpy",
+      "line": 568,
+      "targets": [],
+      "functions": [
+        "ns_launch_capture",
+        "ns_v611_bg"
+      ]
+    },
+    "ns_room_audio_qa": {
+      "file": "tests/ns_launch_smoke.rpy",
+      "line": 584,
+      "targets": [],
+      "functions": [
+        "nier_enter_interface",
+        "ns_reset_day1",
+        "ns_v33_reset",
+        "ns_v611_amb",
+        "ns_v611_bg"
+      ]
+    },
+    "ns_rc4_qa": {
+      "file": "tests/ns_launch_smoke.rpy",
+      "line": 637,
+      "targets": [
+        "ns_v611_start"
+      ],
+      "functions": []
+    },
+    "ns_rc4_qa_route_end": {
+      "file": "tests/ns_launch_smoke.rpy",
+      "line": 655,
+      "targets": [
+        "ns_v611_start",
+        "ns_rc4_continued"
+      ],
+      "functions": []
+    },
+    "ns_rc4_review": {
+      "file": "tests/ns_launch_smoke.rpy",
+      "line": 693,
+      "targets": [
+        "ns_gate_qa"
+      ],
+      "functions": []
+    },
+    "ns_rc4_review_gate_end": {
+      "file": "tests/ns_launch_smoke.rpy",
+      "line": 697,
+      "targets": [
+        "ns_rc4_continued"
+      ],
+      "functions": []
+    },
+    "ns_bus_audio_qa": {
+      "file": "tests/ns_launch_smoke.rpy",
+      "line": 706,
+      "targets": [],
+      "functions": [
+        "nier_enter_interface",
+        "ns_day_silence",
+        "ns_reset_day1",
+        "ns_v33_reset",
+        "ns_v611_amb",
+        "ns_v611_bg"
+      ]
+    },
+    "ns_selftest_intro": {
+      "file": "tests/ns_selftest.rpy",
+      "line": 30,
+      "targets": [],
+      "functions": []
+    },
+    "ns_selftest_day_end": {
+      "file": "tests/ns_selftest.rpy",
+      "line": 34,
+      "targets": [],
+      "functions": []
+    },
+    "ns_selftest": {
+      "file": "tests/ns_selftest.rpy",
+      "line": 154,
+      "targets": [],
+      "functions": [
+        "ns_rec_play",
+        "ns_test_assets",
+        "ns_test_route",
+        "ns_test_screen",
+        "ns_test_static"
+      ]
+    }
+  },
+  "reachable_labels": [
+    "nier_sovyonok_first",
+    "nier_sovyonok_menu",
+    "ns611_V2C021",
+    "ns611_V3C1N",
+    "ns611_V3C1S",
+    "ns611_V3C2M",
+    "ns611_V3D100",
+    "ns611_V3D101",
+    "ns611_V3D102",
+    "ns611_V3D103",
+    "ns611_V3D104",
+    "ns611_V3D1A",
+    "ns611_V3D1ANO",
+    "ns611_V3D1AOK",
+    "ns611_V3D1B",
+    "ns611_V3D1B2",
+    "ns611_V3D1D",
+    "ns611_V3D1DINNER",
+    "ns611_V3D1DNO",
+    "ns611_V3D1DYES",
+    "ns611_V3D1L",
+    "ns611_V3D1L2",
+    "ns611_V3D1N",
+    "ns611_V3D1N2",
+    "ns611_V3D1O",
+    "ns611_V3D1O2",
+    "ns611_V3D1W",
+    "ns611_V3D1WA",
+    "ns611_V3D1WD",
+    "ns611_V3D1WHITE",
+    "ns611_V3D1WL",
+    "ns611_V3D1WN",
+    "ns611_V3D1WO",
+    "ns611_V3D1WW",
+    "ns611_V3P00",
+    "ns611_V3P01",
+    "ns611_V3P02",
+    "ns611_V3P03A",
+    "ns611_V3P03B",
+    "ns611_V3P04",
+    "ns611_V3P05",
+    "ns611_V3P06",
+    "ns611_V5D1NIGHT",
+    "ns611_V5D1SEE",
+    "ns_day_intro",
+    "ns_rc4_continued",
+    "ns_studio_intro",
+    "ns_v611_invalid_exit",
+    "ns_v611_start"
+  ],
+  "edges": [
+    [
+      "ns611_V3C2M",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns_rc4_continued",
+      "nier_sovyonok_menu"
+    ],
+    [
+      "ns611_V3P01",
+      "ns_day_intro"
+    ],
+    [
+      "ns611_V3P01",
+      "ns611_V3P02"
+    ],
+    [
+      "ns611_V3P01",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3P02",
+      "ns611_V3P03A"
+    ],
+    [
+      "ns611_V3P02",
+      "ns611_V3P03B"
+    ],
+    [
+      "ns611_V3P02",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3P03A",
+      "ns611_V3P04"
+    ],
+    [
+      "ns611_V3P03A",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3P03B",
+      "ns611_V3P04"
+    ],
+    [
+      "ns611_V3P03B",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3P04",
+      "ns611_V3P05"
+    ],
+    [
+      "ns611_V3P04",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3P05",
+      "ns611_V3P06"
+    ],
+    [
+      "ns611_V3P05",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3P06",
+      "ns611_V3D100"
+    ],
+    [
+      "ns611_V3P06",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D100",
+      "ns611_V3D101"
+    ],
+    [
+      "ns611_V3D100",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D101",
+      "ns611_V3D102"
+    ],
+    [
+      "ns611_V3D101",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D102",
+      "ns611_V3D103"
+    ],
+    [
+      "ns611_V3D102",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D103",
+      "ns611_V2C021"
+    ],
+    [
+      "ns611_V3D103",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V2C021",
+      "ns611_V3D104"
+    ],
+    [
+      "ns611_V2C021",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D104",
+      "ns611_V3D1B"
+    ],
+    [
+      "ns611_V3D104",
+      "ns611_V3D1A"
+    ],
+    [
+      "ns611_V3D104",
+      "ns611_V3D1N"
+    ],
+    [
+      "ns611_V3D104",
+      "ns611_V3D1O"
+    ],
+    [
+      "ns611_V3D104",
+      "ns611_V3D1L"
+    ],
+    [
+      "ns611_V3D104",
+      "ns611_V3D1D"
+    ],
+    [
+      "ns611_V3D104",
+      "ns611_V3D1WHITE"
+    ],
+    [
+      "ns611_V3D104",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D1B",
+      "ns611_V3D1B2"
+    ],
+    [
+      "ns611_V3D1B",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D1B2",
+      "ns611_V5D1SEE"
+    ],
+    [
+      "ns611_V3D1B2",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D1A",
+      "ns611_V3D1AOK"
+    ],
+    [
+      "ns611_V3D1A",
+      "ns611_V3D1ANO"
+    ],
+    [
+      "ns611_V3D1A",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D1AOK",
+      "ns611_V5D1SEE"
+    ],
+    [
+      "ns611_V3D1AOK",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D1ANO",
+      "ns611_V5D1SEE"
+    ],
+    [
+      "ns611_V3D1ANO",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D1N",
+      "ns611_V3D1N2"
+    ],
+    [
+      "ns611_V3D1N",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D1N2",
+      "ns611_V5D1SEE"
+    ],
+    [
+      "ns611_V3D1N2",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D1O",
+      "ns611_V3D1O2"
+    ],
+    [
+      "ns611_V3D1O",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D1O2",
+      "ns611_V5D1SEE"
+    ],
+    [
+      "ns611_V3D1O2",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D1L",
+      "ns611_V3D1L2"
+    ],
+    [
+      "ns611_V3D1L",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D1L2",
+      "ns611_V5D1SEE"
+    ],
+    [
+      "ns611_V3D1L2",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D1D",
+      "ns611_V3D1DYES"
+    ],
+    [
+      "ns611_V3D1D",
+      "ns611_V3D1DNO"
+    ],
+    [
+      "ns611_V3D1D",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D1DYES",
+      "ns611_V5D1SEE"
+    ],
+    [
+      "ns611_V3D1DYES",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D1DNO",
+      "ns611_V5D1SEE"
+    ],
+    [
+      "ns611_V3D1DNO",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D1WHITE",
+      "ns611_V5D1SEE"
+    ],
+    [
+      "ns611_V3D1WHITE",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V5D1SEE",
+      "ns611_V3C1S"
+    ],
+    [
+      "ns611_V5D1SEE",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3C1S",
+      "ns611_V3D1DINNER"
+    ],
+    [
+      "ns611_V3C1S",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D1DINNER",
+      "ns611_V3D1W"
+    ],
+    [
+      "ns611_V3D1DINNER",
+      "ns611_V3D1WA"
+    ],
+    [
+      "ns611_V3D1DINNER",
+      "ns611_V3D1WN"
+    ],
+    [
+      "ns611_V3D1DINNER",
+      "ns611_V3D1WO"
+    ],
+    [
+      "ns611_V3D1DINNER",
+      "ns611_V3D1WL"
+    ],
+    [
+      "ns611_V3D1DINNER",
+      "ns611_V3D1WD"
+    ],
+    [
+      "ns611_V3D1DINNER",
+      "ns611_V3D1WW"
+    ],
+    [
+      "ns611_V3D1DINNER",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D1W",
+      "ns611_V3C1N"
+    ],
+    [
+      "ns611_V3D1W",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D1WA",
+      "ns611_V3C1N"
+    ],
+    [
+      "ns611_V3D1WA",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D1WN",
+      "ns611_V3C1N"
+    ],
+    [
+      "ns611_V3D1WN",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D1WO",
+      "ns611_V3C1N"
+    ],
+    [
+      "ns611_V3D1WO",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D1WL",
+      "ns611_V3C1N"
+    ],
+    [
+      "ns611_V3D1WL",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D1WD",
+      "ns611_V3C1N"
+    ],
+    [
+      "ns611_V3D1WD",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3D1WW",
+      "ns611_V3C1N"
+    ],
+    [
+      "ns611_V3D1WW",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3C1N",
+      "ns611_V5D1NIGHT"
+    ],
+    [
+      "ns611_V3C1N",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V5D1NIGHT",
+      "ns611_V3C2M"
+    ],
+    [
+      "ns611_V5D1NIGHT",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns611_V3P00",
+      "ns611_V3P01"
+    ],
+    [
+      "ns611_V3P00",
+      "ns_v611_invalid_exit"
+    ],
+    [
+      "ns_v611_start",
+      "ns611_V3P00"
+    ],
+    [
+      "nier_sovyonok_menu",
+      "ns_studio_intro"
+    ],
+    [
+      "nier_sovyonok_menu",
+      "nier_sovyonok_first"
+    ],
+    [
+      "nier_sovyonok_first",
+      "ns_v611_start"
+    ],
+    [
+      "ns_scene_1",
+      "ns_day_intro"
+    ],
+    [
+      "ns_scene_1",
+      "ns_d1_s01"
+    ],
+    [
+      "ns_d1_s01",
+      "ns_d1_s02"
+    ],
+    [
+      "ns_d1_s02",
+      "ns_d1_s03"
+    ],
+    [
+      "ns_d1_s03",
+      "ns_d1_s04"
+    ],
+    [
+      "ns_d1_s04",
+      "ns_d1_s05"
+    ],
+    [
+      "ns_d1_s05",
+      "ns_d1_s6a"
+    ],
+    [
+      "ns_d1_s05",
+      "ns_d1_s6b"
+    ],
+    [
+      "ns_d1_s05",
+      "ns_d1_s6c"
+    ],
+    [
+      "ns_d1_s05",
+      "ns_d1_s6d"
+    ],
+    [
+      "ns_d1_s6a",
+      "ns_d1_s07"
+    ],
+    [
+      "ns_d1_s6b",
+      "ns_d1_s07"
+    ],
+    [
+      "ns_d1_s6c",
+      "ns_d1_s07"
+    ],
+    [
+      "ns_d1_s6d",
+      "ns_d1_s07"
+    ],
+    [
+      "ns_d1_s07",
+      "ns_d1_s08"
+    ],
+    [
+      "ns_d1_s08",
+      "ns_d1_s8a"
+    ],
+    [
+      "ns_d1_s08",
+      "ns_d1_s8b"
+    ],
+    [
+      "ns_d1_s08",
+      "ns_d1_s8c"
+    ],
+    [
+      "ns_d1_s08",
+      "ns_d1_s8d"
+    ],
+    [
+      "ns_d1_s08",
+      "ns_d1_s8e"
+    ],
+    [
+      "ns_d1_s08",
+      "ns_d1_s8f"
+    ],
+    [
+      "ns_d1_s8a",
+      "ns_d1_s09"
+    ],
+    [
+      "ns_d1_s8b",
+      "ns_d1_s09"
+    ],
+    [
+      "ns_d1_s8c",
+      "ns_d1_s09"
+    ],
+    [
+      "ns_d1_s8d",
+      "ns_d1_s09"
+    ],
+    [
+      "ns_d1_s8e",
+      "ns_d1_s09"
+    ],
+    [
+      "ns_d1_s8f",
+      "ns_d1_s09"
+    ],
+    [
+      "ns_d1_s9a",
+      "ns_d1_s10"
+    ],
+    [
+      "ns_d1_s9b",
+      "ns_d1_s10"
+    ],
+    [
+      "ns_d1_s9c",
+      "ns_d1_s10"
+    ],
+    [
+      "ns_d1_s9d",
+      "ns_d1_s10"
+    ],
+    [
+      "ns_d1_s9e",
+      "ns_d1_s10"
+    ],
+    [
+      "ns_d1_s9f",
+      "ns_d1_s10"
+    ],
+    [
+      "ns_d1_s10",
+      "ns_d1_s11"
+    ],
+    [
+      "ns_d1_s11",
+      "ns_d1_s12"
+    ],
+    [
+      "ns_d1_s12",
+      "ns_d1_s13"
+    ],
+    [
+      "ns_d1_s13",
+      "ns_d1_after"
+    ],
+    [
+      "ns_d1_after",
+      "nier_sovyonok_menu"
+    ],
+    [
+      "ns_prologue",
+      "ns_prologue_after"
+    ],
+    [
+      "ns_prologue_after",
+      "nier_sovyonok_menu"
+    ],
+    [
+      "ns_v33_complete",
+      "nier_sovyonok_menu"
+    ],
+    [
+      "ns_v33_start",
+      "ns33_V3P00"
+    ],
+    [
+      "ns33_V3P00",
+      "ns33_V3P01"
+    ],
+    [
+      "ns33_V3P00",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3P01",
+      "ns33_V3P02"
+    ],
+    [
+      "ns33_V3P01",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3P02",
+      "ns33_V3P03A"
+    ],
+    [
+      "ns33_V3P02",
+      "ns33_V3P03B"
+    ],
+    [
+      "ns33_V3P02",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3P03A",
+      "ns33_V3P04"
+    ],
+    [
+      "ns33_V3P03A",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3P03B",
+      "ns33_V3P04"
+    ],
+    [
+      "ns33_V3P03B",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3P04",
+      "ns33_V3P05"
+    ],
+    [
+      "ns33_V3P04",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3P05",
+      "ns33_V3P06"
+    ],
+    [
+      "ns33_V3P05",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3P06",
+      "ns33_V3D100"
+    ],
+    [
+      "ns33_V3P06",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3D100",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3D100",
+      "ns33_V3D101"
+    ],
+    [
+      "ns33_V3D100",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3D101",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3D101",
+      "ns33_V3D102"
+    ],
+    [
+      "ns33_V3D101",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3D102",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3D102",
+      "ns33_V3D103"
+    ],
+    [
+      "ns33_V3D102",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3D103",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3D103",
+      "ns33_V2C021"
+    ],
+    [
+      "ns33_V3D103",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V2C021",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V2C021",
+      "ns33_V3D104"
+    ],
+    [
+      "ns33_V2C021",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3D104",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3D104",
+      "ns33_V3D1B"
+    ],
+    [
+      "ns33_V3D104",
+      "ns33_V3D1A"
+    ],
+    [
+      "ns33_V3D104",
+      "ns33_V3D1N"
+    ],
+    [
+      "ns33_V3D104",
+      "ns33_V3D1O"
+    ],
+    [
+      "ns33_V3D104",
+      "ns33_V3D1L"
+    ],
+    [
+      "ns33_V3D104",
+      "ns33_V3D1D"
+    ],
+    [
+      "ns33_V3D104",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3D1B",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3D1B",
+      "ns33_V3D1B2"
+    ],
+    [
+      "ns33_V3D1B",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3D1B2",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3D1B2",
+      "ns33_V3C1S"
+    ],
+    [
+      "ns33_V3D1B2",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3D1W",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3D1W",
+      "ns33_V3C1N"
+    ],
+    [
+      "ns33_V3D1W",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3D1A",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3D1A",
+      "ns33_V3D1AOK"
+    ],
+    [
+      "ns33_V3D1A",
+      "ns33_V3D1ANO"
+    ],
+    [
+      "ns33_V3D1A",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3D1AOK",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3D1AOK",
+      "ns33_V3C1S"
+    ],
+    [
+      "ns33_V3D1AOK",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3D1ANO",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3D1ANO",
+      "ns33_V3C1S"
+    ],
+    [
+      "ns33_V3D1ANO",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3D1N",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3D1N",
+      "ns33_V3D1N2"
+    ],
+    [
+      "ns33_V3D1N",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3D1N2",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3D1N2",
+      "ns33_V3C1S"
+    ],
+    [
+      "ns33_V3D1N2",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3D1O",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3D1O",
+      "ns33_V3D1O2"
+    ],
+    [
+      "ns33_V3D1O",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3D1O2",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3D1O2",
+      "ns33_V3C1S"
+    ],
+    [
+      "ns33_V3D1O2",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3D1L",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3D1L",
+      "ns33_V3D1L2"
+    ],
+    [
+      "ns33_V3D1L",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3D1L2",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3D1L2",
+      "ns33_V3C1S"
+    ],
+    [
+      "ns33_V3D1L2",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3D1D",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3D1D",
+      "ns33_V3D1DYES"
+    ],
+    [
+      "ns33_V3D1D",
+      "ns33_V3D1DNO"
+    ],
+    [
+      "ns33_V3D1D",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3D1DYES",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3D1DYES",
+      "ns33_V3C1S"
+    ],
+    [
+      "ns33_V3D1DYES",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3D1DNO",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3D1DNO",
+      "ns33_V3C1S"
+    ],
+    [
+      "ns33_V3D1DNO",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3C1S",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3C1S",
+      "ns33_V3D1W"
+    ],
+    [
+      "ns33_V3C1S",
+      "ns33_V3C1N"
+    ],
+    [
+      "ns33_V3C1S",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3C1N",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3C1N",
+      "ns33_V3C2M"
+    ],
+    [
+      "ns33_V3C1N",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3C2M",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3C2M",
+      "ns33_V3C2SEL"
+    ],
+    [
+      "ns33_V3C2M",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3C2SEL",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3C2SEL",
+      "ns33_V3DISPATCH2"
+    ],
+    [
+      "ns33_V3C2SEL",
+      "ns33_V3DISPATCH2"
+    ],
+    [
+      "ns33_V3C2SEL",
+      "ns33_V3DISPATCH2"
+    ],
+    [
+      "ns33_V3C2SEL",
+      "ns33_V3DISPATCH2"
+    ],
+    [
+      "ns33_V3C2SEL",
+      "ns33_V3DISPATCH2"
+    ],
+    [
+      "ns33_V3C2SEL",
+      "ns33_V3DISPATCH2"
+    ],
+    [
+      "ns33_V3C2SEL",
+      "ns33_V3DISPATCH2"
+    ],
+    [
+      "ns33_V3C2SEL",
+      "ns33_V3DISPATCH2"
+    ],
+    [
+      "ns33_V3C2SEL",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3DISPATCH2",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3DISPATCH2",
+      "ns33_V2B201"
+    ],
+    [
+      "ns33_V3DISPATCH2",
+      "ns33_V2N201"
+    ],
+    [
+      "ns33_V3DISPATCH2",
+      "ns33_V3A2"
+    ],
+    [
+      "ns33_V3DISPATCH2",
+      "ns33_V3O2"
+    ],
+    [
+      "ns33_V3DISPATCH2",
+      "ns33_V3L2"
+    ],
+    [
+      "ns33_V3DISPATCH2",
+      "ns33_V3W2"
+    ],
+    [
+      "ns33_V3DISPATCH2",
+      "ns33_V3S2ENTRY"
+    ],
+    [
+      "ns33_V3DISPATCH2",
+      "ns33_V3S2ENTRY"
+    ],
+    [
+      "ns33_V3DISPATCH2",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V2B201",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V2B201",
+      "ns33_V2B202"
+    ],
+    [
+      "ns33_V2B201",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V2B202",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V2B202",
+      "ns33_V3C2E"
+    ],
+    [
+      "ns33_V2B202",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V2N201",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V2N201",
+      "ns33_V3C2E"
+    ],
+    [
+      "ns33_V2N201",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3A2",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3A2",
+      "ns33_V3C2E"
+    ],
+    [
+      "ns33_V3A2",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3O2",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3O2",
+      "ns33_V3C2E"
+    ],
+    [
+      "ns33_V3O2",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3L2",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3L2",
+      "ns33_V3C2E"
+    ],
+    [
+      "ns33_V3L2",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3W2",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3W2",
+      "ns33_V3C2E"
+    ],
+    [
+      "ns33_V3W2",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3S2ENTRY",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3S2ENTRY",
+      "ns33_V22D201"
+    ],
+    [
+      "ns33_V3S2ENTRY",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V22D201",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V22D201",
+      "ns33_V22D202"
+    ],
+    [
+      "ns33_V22D201",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V22D202",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V22D202",
+      "ns33_V3DINV"
+    ],
+    [
+      "ns33_V22D202",
+      "ns33_V3P2"
+    ],
+    [
+      "ns33_V22D202",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3DINV",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3DINV",
+      "ns33_V3C2E"
+    ],
+    [
+      "ns33_V3DINV",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3P2",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3P2",
+      "ns33_V3C2E"
+    ],
+    [
+      "ns33_V3P2",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3C2E",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3C2E",
+      "ns33_V3C2N"
+    ],
+    [
+      "ns33_V3C2E",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3C2N",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3C2N",
+      "ns33_V2N202"
+    ],
+    [
+      "ns33_V3C2N",
+      "ns33_V3C2N_OTHER"
+    ],
+    [
+      "ns33_V3C2N",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V2N202",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V2N202",
+      "ns33_V3C3M"
+    ],
+    [
+      "ns33_V2N202",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3C2N_OTHER",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3C2N_OTHER",
+      "ns33_V3C3M"
+    ],
+    [
+      "ns33_V3C2N_OTHER",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3C3M",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3C3M",
+      "ns33_V2B301"
+    ],
+    [
+      "ns33_V3C3M",
+      "ns33_V2N301"
+    ],
+    [
+      "ns33_V3C3M",
+      "ns33_V3A3"
+    ],
+    [
+      "ns33_V3C3M",
+      "ns33_V3O3"
+    ],
+    [
+      "ns33_V3C3M",
+      "ns33_V3L3"
+    ],
+    [
+      "ns33_V3C3M",
+      "ns33_V3W3"
+    ],
+    [
+      "ns33_V3C3M",
+      "ns33_V22D301"
+    ],
+    [
+      "ns33_V3C3M",
+      "ns33_V3P3"
+    ],
+    [
+      "ns33_V3C3M",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V2B301",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V2B301",
+      "ns33_V2B302R"
+    ],
+    [
+      "ns33_V2B301",
+      "ns33_V2B302F"
+    ],
+    [
+      "ns33_V2B301",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V2B302R",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V2B302R",
+      "ns33_V3C3E"
+    ],
+    [
+      "ns33_V2B302R",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V2B302F",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V2B302F",
+      "ns33_V3C3E"
+    ],
+    [
+      "ns33_V2B302F",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V2N301",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V2N301",
+      "ns33_V2N302R"
+    ],
+    [
+      "ns33_V2N301",
+      "ns33_V2N302F"
+    ],
+    [
+      "ns33_V2N301",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V2N302R",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V2N302R",
+      "ns33_V3C3E"
+    ],
+    [
+      "ns33_V2N302R",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V2N302F",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V2N302F",
+      "ns33_V3C3E"
+    ],
+    [
+      "ns33_V2N302F",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3A3",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3A3",
+      "ns33_V3C3E"
+    ],
+    [
+      "ns33_V3A3",
+      "ns33_V3C3E"
+    ],
+    [
+      "ns33_V3A3",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3O3",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3O3",
+      "ns33_V3C3E"
+    ],
+    [
+      "ns33_V3O3",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3L3",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3L3",
+      "ns33_V3C3E"
+    ],
+    [
+      "ns33_V3L3",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3W3",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3W3",
+      "ns33_V3C3E"
+    ],
+    [
+      "ns33_V3W3",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V22D301",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V22D301",
+      "ns33_V3C3E"
+    ],
+    [
+      "ns33_V22D301",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3P3",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3P3",
+      "ns33_V3C3E"
+    ],
+    [
+      "ns33_V3P3",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3C3E",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3C3E",
+      "ns33_V22D302"
+    ],
+    [
+      "ns33_V3C3E",
+      "ns33_V3CONCERT"
+    ],
+    [
+      "ns33_V3C3E",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V22D302",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V22D302",
+      "ns33_V22D303R"
+    ],
+    [
+      "ns33_V22D302",
+      "ns33_V22D303F"
+    ],
+    [
+      "ns33_V22D302",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V22D303R",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V22D303R",
+      "ns33_V3C3AFTER"
+    ],
+    [
+      "ns33_V22D303R",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V22D303F",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V22D303F",
+      "ns33_V3C3AFTER"
+    ],
+    [
+      "ns33_V22D303F",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3CONCERT",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3CONCERT",
+      "ns33_V3C3AFTER"
+    ],
+    [
+      "ns33_V3CONCERT",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3C3AFTER",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3C3AFTER",
+      "ns33_V2NEP_R"
+    ],
+    [
+      "ns33_V3C3AFTER",
+      "ns33_V2NEP_F"
+    ],
+    [
+      "ns33_V3C3AFTER",
+      "ns33_V3NIGHT"
+    ],
+    [
+      "ns33_V3C3AFTER",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V2NEP_R",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V2NEP_R",
+      "ns33_V3MORNING"
+    ],
+    [
+      "ns33_V2NEP_R",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V2NEP_F",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V2NEP_F",
+      "ns33_V3MORNING"
+    ],
+    [
+      "ns33_V2NEP_F",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3NIGHT",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3NIGHT",
+      "ns33_V3MORNING"
+    ],
+    [
+      "ns33_V3NIGHT",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns33_V3MORNING",
+      "ns_day_intro"
+    ],
+    [
+      "ns33_V3MORNING",
+      "ns_v33_complete"
+    ],
+    [
+      "ns33_V3MORNING",
+      "ns_v33_missing_transition"
+    ],
+    [
+      "ns_v611_end",
+      "nier_sovyonok_menu"
+    ],
+    [
+      "ns_launch_audio_probe",
+      "ns_day_intro"
+    ],
+    [
+      "ns_launch_story_reached_end",
+      "ns_launch_sprite_story"
+    ],
+    [
+      "ns_launch_smoke",
+      "nier_sovyonok_menu"
+    ],
+    [
+      "ns_gate_qa",
+      "ns611_V3P02"
+    ],
+    [
+      "ns_gate_route_qa",
+      "ns611_V3P03A"
+    ],
+    [
+      "ns_gate_route_end",
+      "ns611_V3P03B"
+    ],
+    [
+      "ns_evening_qa",
+      "ns_v611_start"
+    ],
+    [
+      "ns_rc4_qa",
+      "ns_v611_start"
+    ],
+    [
+      "ns_rc4_qa_route_end",
+      "ns_v611_start"
+    ],
+    [
+      "ns_rc4_qa_route_end",
+      "ns_rc4_continued"
+    ],
+    [
+      "ns_rc4_review",
+      "ns_gate_qa"
+    ],
+    [
+      "ns_rc4_review_gate_end",
+      "ns_rc4_continued"
+    ]
+  ],
+  "current_scene_coverage": [
+    "V2C021",
+    "V3C1N",
+    "V3C1S",
+    "V3D100",
+    "V3D101",
+    "V3D102",
+    "V3D103",
+    "V3D104",
+    "V3D1A",
+    "V3D1ANO",
+    "V3D1AOK",
+    "V3D1B",
+    "V3D1B2",
+    "V3D1D",
+    "V3D1DINNER",
+    "V3D1DNO",
+    "V3D1DYES",
+    "V3D1L",
+    "V3D1L2",
+    "V3D1N",
+    "V3D1N2",
+    "V3D1O",
+    "V3D1O2",
+    "V3D1W",
+    "V3D1WA",
+    "V3D1WD",
+    "V3D1WHITE",
+    "V3D1WL",
+    "V3D1WN",
+    "V3D1WO",
+    "V3D1WW",
+    "V3P01",
+    "V3P02",
+    "V3P03A",
+    "V3P03B",
+    "V3P04",
+    "V3P05",
+    "V3P06",
+    "V5D1NIGHT",
+    "V5D1SEE"
+  ],
+  "individual_routes": [
+    "a2",
+    "b2",
+    "n9",
+    "o21",
+    "o6",
+    "sisters",
+    "white"
+  ],
+  "modes": {
+    "fade": 56,
+    "dissolve": 18,
+    "cut": 3
+  }
+}

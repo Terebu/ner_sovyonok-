@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
 label ns611_V3D104:
     $ ns_v611_scene = 'V3D104'
-    $ save_name = "RC4 · Свободное место"
+    $ save_name = "RC6 · Свободное место"
     window auto
-    $ ns_v611_bg('int_dining_hall_people_day', 'fade')
-    $ ns_v611_amb('ambience_dining_hall_full')
-    $ ns_v611_music('my_daily_life', 'fadein 2')
+    $ ns_background('int_dining_hall_people_day', transition=Dissolve(.75))
+    $ ns_play_ambience('ambience_dining_hall_full')
+    $ ns_play_music('my_daily_life', 'fadein 2')
     "Горн на обед протрубил, когда у эстрады ещё спорили, кому нести последний стул, и к столовой я добрался в самом хвосте общей волны."
     "Столовая гудела, как улей: дежурные с мокрыми тряпками сновали между столами, у двери кто-то из малышни выпрашивал второй компот, а очередь к раздаче выползала хвостом на улицу."
     "Я встал в конец и следующие десять минут прожил жизнью человека, который продвигается к цели по полшага: суп, второе, хлеб, компот."
@@ -61,4 +61,3 @@ label ns611_V3D104:
         "Сесть к Белой":
             $ v3_d1 = "white"
             jump ns611_V3D1WHITE
-    jump ns_rc4_continued

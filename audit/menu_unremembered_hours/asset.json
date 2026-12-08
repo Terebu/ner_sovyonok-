@@ -1,0 +1,12 @@
+{
+  "source": "C:\\Users\\Admin\\Downloads\\The_Unremembered_Hours.mp3",
+  "file": "mm_filess/The_Unremembered_Hours.mp3",
+  "artist": "ASNAM",
+  "bytes": 4329885,
+  "sha256": "5525896cafbec14e24e50e960b2f3eb13b7ddf104730a2aa16ab996d65dac8b6",
+  "input_lufs": -13.02,
+  "input_true_peak": -0.17,
+  "relative_volume": 0.28248799749157066,
+  "calculated_lufs": -24,
+  "unchanged_copy": true
+}

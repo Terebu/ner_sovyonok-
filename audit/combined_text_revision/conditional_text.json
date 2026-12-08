@@ -1,0 +1,77 @@
+[
+  {
+    "day": 1,
+    "extra_conditional": {
+      "day": 1,
+      "start": 8754,
+      "end": 8764,
+      "flag": "ns_edition_flags.get('day1_book', -1) == 0",
+      "anchor_p": 3013
+    },
+    "location": [
+      "days/day_01/edition_02957.rpy",
+      108
+    ],
+    "windows": 7
+  },
+  {
+    "day": 1,
+    "extra_conditional": {
+      "day": 1,
+      "start": 8766,
+      "end": 8776,
+      "flag": "ns_edition_flags.get('day1_book', -1) == 1",
+      "anchor_p": 3013
+    },
+    "location": [
+      "days/day_01/edition_02957.rpy",
+      108
+    ],
+    "windows": 8
+  },
+  {
+    "day": 1,
+    "extra_conditional": {
+      "day": 1,
+      "start": 8777,
+      "end": 8779,
+      "flag": null,
+      "anchor_p": 3013
+    },
+    "location": [
+      "days/day_01/edition_02957.rpy",
+      108
+    ],
+    "windows": 1
+  },
+  {
+    "day": 3,
+    "extra_conditional": {
+      "day": 3,
+      "start": 26994,
+      "end": 27016,
+      "flag": "ns_edition_flags.get('day3_sixo_rest', -1) == 0",
+      "anchor_p": 3171
+    },
+    "location": [
+      "days/day_03/edition_03008.rpy",
+      298
+    ],
+    "windows": 12
+  },
+  {
+    "day": 3,
+    "extra_conditional": {
+      "day": 3,
+      "start": 27464,
+      "end": 27480,
+      "flag": "ns_edition_flags.get('day3_devola_listen', -1) == 0",
+      "before_label": 3294
+    },
+    "location": [
+      "days/day_03/edition_03176.rpy",
+      229
+    ],
+    "windows": 9
+  }
+]

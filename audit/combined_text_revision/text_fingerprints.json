@@ -1,0 +1,20 @@
+[
+  {
+    "day": 1,
+    "windows": 5789,
+    "text_and_speakers_sha256": "755f3723aa42077b585e867f822eb2a606ef1e1a6e268ea7b684681a003c7f2a",
+    "matches_document": true
+  },
+  {
+    "day": 2,
+    "windows": 5633,
+    "text_and_speakers_sha256": "b1acb6865ce2ee5996274d72323d40a12e314c17c3effa55315d0d76b926d273",
+    "matches_document": true
+  },
+  {
+    "day": 3,
+    "windows": 8198,
+    "text_and_speakers_sha256": "8d284e6e07622f66bcba9ae6b4168ce2ba9d3105e76bd082903dddf7542cf4f0",
+    "matches_document": true
+  }
+]

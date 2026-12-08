@@ -1,0 +1,1020 @@
+{
+  "backgrounds": [
+    {
+      "key": "ext_aidpost_sunset",
+      "target": "ext_aidpost_day",
+      "effective_path": "images/bg/ext_aidpost_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_clubs_sunset",
+      "target": "ext_clubs_day",
+      "effective_path": "images/bg/ext_clubs_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_path2_sunset",
+      "target": "ext_path_sunset",
+      "effective_path": "mods/Nier sovyonok/backgrounds/evening/forest_path_evening.webp",
+      "loadable": true
+    },
+    {
+      "key": "int_dining_hall_people_sunset",
+      "target": "int_dining_hall_sunset",
+      "effective_path": "images/bg/int_dining_hall_sunset.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_beach_day",
+      "target": "ext_beach_day",
+      "effective_path": "images/bg/ext_beach_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_road_sunset",
+      "target": "ext_road_sunset",
+      "effective_path": "images/bg/ext_road_sunset.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_square_night",
+      "target": "ext_square_night",
+      "effective_path": "images/bg/ext_square_night.jpg",
+      "loadable": true
+    },
+    {
+      "key": "bg_x_city_crossroads",
+      "target": "ext_square_day_city",
+      "effective_path": "images/bg/ext_square_day_city.jpg",
+      "loadable": true
+    },
+    {
+      "key": "bg_x_lake_towers",
+      "target": "ext_island_night",
+      "effective_path": "images/bg/ext_island_night.jpg",
+      "loadable": true
+    },
+    {
+      "key": "bg_x_path_seam",
+      "target": "ext_road_night2",
+      "effective_path": "images/bg/ext_road_night2.jpg",
+      "loadable": true
+    },
+    {
+      "key": "bg_x_service_arch",
+      "target": "ext_old_building_night",
+      "effective_path": "images/bg/ext_old_building_night.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_aidpost_day",
+      "target": "ext_aidpost_day",
+      "effective_path": "images/bg/ext_aidpost_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_aidpost_night",
+      "target": "ext_aidpost_night",
+      "effective_path": "images/bg/ext_aidpost_night.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_apple_orchard_day",
+      "target": "ext_polyana_day",
+      "effective_path": "images/bg/ext_polyana_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_beach_night",
+      "target": "ext_beach_night",
+      "effective_path": "images/bg/ext_beach_night.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_beach_sunset",
+      "target": "ext_beach_sunset",
+      "effective_path": "images/bg/ext_beach_sunset.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_boathouse_day",
+      "target": "ext_boathouse_day",
+      "effective_path": "images/bg/ext_boathouse_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_boathouse_night",
+      "target": "ext_boathouse_night",
+      "effective_path": "mods/Nier sovyonok/backgrounds/evening/pier_evening.webp",
+      "loadable": true
+    },
+    {
+      "key": "ext_boathouse_sunset",
+      "target": "ext_boathouse_night",
+      "effective_path": "mods/Nier sovyonok/backgrounds/evening/pier_evening.webp",
+      "loadable": true
+    },
+    {
+      "key": "ext_camp_entrance_day",
+      "target": "ext_camp_entrance_day",
+      "effective_path": "images/bg/ext_camp_entrance_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_clubs_day",
+      "target": "ext_clubs_day",
+      "effective_path": "images/bg/ext_clubs_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_dining_hall_day",
+      "target": "ext_dining_hall_near_day",
+      "effective_path": "images/bg/ext_dining_hall_near_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_dining_hall_near_day",
+      "target": "ext_dining_hall_near_day",
+      "effective_path": "images/bg/ext_dining_hall_near_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_forest_clearing_day",
+      "target": "ext_polyana_day",
+      "effective_path": "images/bg/ext_polyana_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_forest_clearing_sunset",
+      "target": "ext_polyana_sunset",
+      "effective_path": "mods/Nier sovyonok/backgrounds/evening/forest_clearing_evening.webp",
+      "loadable": true
+    },
+    {
+      "key": "ext_houses_day",
+      "target": "ext_houses_day",
+      "effective_path": "images/bg/ext_houses_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_house_of_mt_day",
+      "target": "ext_house_of_mt_day",
+      "effective_path": "images/bg/ext_house_of_mt_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_path2_day",
+      "target": "ext_path2_day",
+      "effective_path": "images/bg/ext_path2_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_path2_night",
+      "target": "ext_path2_night",
+      "effective_path": "images/bg/ext_path2_night.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_path_day",
+      "target": "ext_path_day",
+      "effective_path": "images/bg/ext_path_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_path_sunset",
+      "target": "ext_path_sunset",
+      "effective_path": "mods/Nier sovyonok/backgrounds/evening/forest_path_evening.webp",
+      "loadable": true
+    },
+    {
+      "key": "ext_playground_day",
+      "target": "ext_playground_day",
+      "effective_path": "images/bg/ext_playground_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_square_day",
+      "target": "ext_square_day",
+      "effective_path": "images/bg/ext_square_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_square_sunset",
+      "target": "ext_square_sunset",
+      "effective_path": "images/bg/ext_square_sunset.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_stage_normal_day",
+      "target": "ext_stage_normal_day",
+      "effective_path": "images/bg/ext_stage_normal_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_stage_normal_night",
+      "target": "ext_stage_normal_night",
+      "effective_path": "images/bg/ext_stage_normal_night.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_washstand_day",
+      "target": "ext_washstand_day",
+      "effective_path": "images/bg/ext_washstand_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "int_aidpost_day",
+      "target": "int_aidpost_day",
+      "effective_path": "images/bg/int_aidpost_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_house_of_mt_night",
+      "target": "ext_house_of_mt_night",
+      "effective_path": "images/bg/ext_house_of_mt_night.jpg",
+      "loadable": true
+    },
+    {
+      "key": "int_bus",
+      "target": "int_bus",
+      "effective_path": "images/bg/int_bus.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_house_of_un_day",
+      "target": "ext_house_of_un_day",
+      "effective_path": "images/bg/ext_house_of_un_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_library_day",
+      "target": "ext_library_day",
+      "effective_path": "images/bg/ext_library_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_house_of_mt_sunset",
+      "target": "ext_house_of_mt_sunset",
+      "effective_path": "images/bg/ext_house_of_mt_sunset.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_path_night",
+      "target": "ext_path_night",
+      "effective_path": "images/bg/ext_path_night.jpg",
+      "loadable": true
+    },
+    {
+      "key": "int_bus_people_day",
+      "target": "int_bus_people_day",
+      "effective_path": "images/bg/int_bus_people_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_bus",
+      "target": "ext_bus",
+      "effective_path": "images/bg/ext_bus.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_houses_sunset",
+      "target": "ext_houses_sunset",
+      "effective_path": "images/bg/ext_houses_sunset.jpg",
+      "loadable": true
+    },
+    {
+      "key": "int_clubs_day",
+      "target": "int_clubs_male_day",
+      "effective_path": "images/bg/int_clubs_male_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "int_dining_hall_day",
+      "target": "int_dining_hall_day",
+      "effective_path": "images/bg/int_dining_hall_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "int_dining_hall_people_day",
+      "target": "int_dining_hall_people_day",
+      "effective_path": "images/bg/int_dining_hall_people_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "int_house_of_mt_day",
+      "target": "int_house_of_mt_day",
+      "effective_path": "images/bg/int_house_of_mt_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "int_house_of_mt_night",
+      "target": "int_house_of_mt_night",
+      "effective_path": "images/bg/int_house_of_mt_night.jpg",
+      "loadable": true
+    },
+    {
+      "key": "int_house_of_mt_sunset",
+      "target": "int_house_of_mt_sunset",
+      "effective_path": "images/bg/int_house_of_mt_sunset.jpg",
+      "loadable": true
+    },
+    {
+      "key": "int_house_of_un_day",
+      "target": "int_house_of_un_day",
+      "effective_path": "images/bg/int_house_of_un_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "int_house_of_un_night",
+      "target": "int_house_of_un_night",
+      "effective_path": "images/bg/int_house_of_un_night.jpg",
+      "loadable": true
+    },
+    {
+      "key": "int_library_day",
+      "target": "int_library_day",
+      "effective_path": "images/bg/int_library_day.jpg",
+      "loadable": true
+    },
+    {
+      "key": "ext_bus_sunset",
+      "target": "ext_bus_sunset",
+      "effective_path": "mods/Nier sovyonok/backgrounds/evening/bus_evening.webp",
+      "loadable": true
+    },
+    {
+      "key": "int_bus_people_sunset",
+      "target": "int_bus_people_sunset",
+      "effective_path": "mods/Nier sovyonok/backgrounds/evening/bus_people_evening.webp",
+      "loadable": true
+    },
+    {
+      "key": "int_bus_window_sunset",
+      "target": "int_bus_window_sunset",
+      "effective_path": "mods/Nier sovyonok/backgrounds/evening/bus_window_evening.webp",
+      "loadable": true
+    },
+    {
+      "key": "int_cabin_sunset",
+      "target": "int_cabin_sunset",
+      "effective_path": "mods/Nier sovyonok/backgrounds/evening/cabin_evening.webp",
+      "loadable": true
+    },
+    {
+      "key": "int_aidpost_sunset",
+      "target": "int_aidpost_sunset",
+      "effective_path": "mods/Nier sovyonok/backgrounds/evening/infirmary_evening.webp",
+      "loadable": true
+    },
+    {
+      "key": "int_library_sunset",
+      "target": "int_library_sunset",
+      "effective_path": "mods/Nier sovyonok/backgrounds/evening/library_evening.webp",
+      "loadable": true
+    },
+    {
+      "key": "ext_fountain_sunset",
+      "target": "ext_fountain_sunset",
+      "effective_path": "mods/Nier sovyonok/backgrounds/evening/fountain_evening.webp",
+      "loadable": true
+    },
+    {
+      "key": "ext_washstand_sunset",
+      "target": "ext_washstand_sunset",
+      "effective_path": "mods/Nier sovyonok/backgrounds/evening/washstands_evening.webp",
+      "loadable": true
+    },
+    {
+      "key": "ext_forest_dense_sunset",
+      "target": "ext_forest_dense_sunset",
+      "effective_path": "mods/Nier sovyonok/backgrounds/evening/forest_dense_evening.webp",
+      "loadable": true
+    }
+  ],
+  "background_usage": [
+    {
+      "file": "days/day_01/001_v3p01.rpy",
+      "line": 22,
+      "key": "int_bus",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/001_v3p01.rpy",
+      "line": 77,
+      "key": "ext_bus",
+      "mode": "dissolve"
+    },
+    {
+      "file": "days/day_01/002_v3p02.rpy",
+      "line": 6,
+      "key": "ext_camp_entrance_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/003_v3p03a.rpy",
+      "line": 6,
+      "key": "ext_camp_entrance_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/003_v3p03a.rpy",
+      "line": 15,
+      "key": "ext_clubs_day",
+      "mode": "dissolve"
+    },
+    {
+      "file": "days/day_01/003_v3p03a.rpy",
+      "line": 63,
+      "key": "ext_square_day",
+      "mode": "dissolve"
+    },
+    {
+      "file": "days/day_01/003_v3p03a.rpy",
+      "line": 66,
+      "key": "ext_houses_day",
+      "mode": "dissolve"
+    },
+    {
+      "file": "days/day_01/004_v3p03b.rpy",
+      "line": 6,
+      "key": "ext_camp_entrance_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/004_v3p03b.rpy",
+      "line": 47,
+      "key": "ext_clubs_day",
+      "mode": "dissolve"
+    },
+    {
+      "file": "days/day_01/005_v3p04.rpy",
+      "line": 7,
+      "key": "ext_clubs_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/005_v3p04.rpy",
+      "line": 34,
+      "key": "ext_square_day",
+      "mode": "dissolve"
+    },
+    {
+      "file": "days/day_01/005_v3p04.rpy",
+      "line": 37,
+      "key": "ext_houses_day",
+      "mode": "dissolve"
+    },
+    {
+      "file": "days/day_01/005_v3p04.rpy",
+      "line": 57,
+      "key": "ext_house_of_mt_day",
+      "mode": "dissolve"
+    },
+    {
+      "file": "days/day_01/006_v3p05.rpy",
+      "line": 6,
+      "key": "int_house_of_mt_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/006_v3p05.rpy",
+      "line": 114,
+      "key": "ext_house_of_mt_day",
+      "mode": "dissolve"
+    },
+    {
+      "file": "days/day_01/007_v3p06.rpy",
+      "line": 6,
+      "key": "ext_houses_day",
+      "mode": "dissolve"
+    },
+    {
+      "file": "days/day_01/007_v3p06.rpy",
+      "line": 12,
+      "key": "ext_house_of_un_day",
+      "mode": "dissolve"
+    },
+    {
+      "file": "days/day_01/007_v3p06.rpy",
+      "line": 16,
+      "key": "int_house_of_un_day",
+      "mode": "dissolve"
+    },
+    {
+      "file": "days/day_01/008_v3d100.rpy",
+      "line": 6,
+      "key": "ext_dining_hall_near_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/008_v3d100.rpy",
+      "line": 18,
+      "key": "int_dining_hall_people_day",
+      "mode": "dissolve"
+    },
+    {
+      "file": "days/day_01/009_v3d101.rpy",
+      "line": 6,
+      "key": "ext_clubs_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/010_v3d102.rpy",
+      "line": 6,
+      "key": "int_library_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/011_v3d103.rpy",
+      "line": 6,
+      "key": "ext_aidpost_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/012_v2c021.rpy",
+      "line": 6,
+      "key": "ext_stage_normal_day",
+      "mode": "cut"
+    },
+    {
+      "file": "days/day_01/013_v3d104.rpy",
+      "line": 6,
+      "key": "int_dining_hall_people_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/014_v3d1b.rpy",
+      "line": 6,
+      "key": "int_dining_hall_people_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/015_v3d1b2.rpy",
+      "line": 6,
+      "key": "ext_square_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/015_v3d1b2.rpy",
+      "line": 152,
+      "key": "ext_washstand_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/016_v3d1a.rpy",
+      "line": 6,
+      "key": "int_dining_hall_people_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/017_v3d1aok.rpy",
+      "line": 7,
+      "key": "int_dining_hall_people_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/017_v3d1aok.rpy",
+      "line": 20,
+      "key": "ext_path_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/017_v3d1aok.rpy",
+      "line": 53,
+      "key": "ext_clubs_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/018_v3d1ano.rpy",
+      "line": 7,
+      "key": "int_dining_hall_people_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/018_v3d1ano.rpy",
+      "line": 27,
+      "key": "ext_dining_hall_near_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/018_v3d1ano.rpy",
+      "line": 32,
+      "key": "ext_square_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/019_v3d1n.rpy",
+      "line": 6,
+      "key": "int_dining_hall_people_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/019_v3d1n.rpy",
+      "line": 89,
+      "key": "ext_square_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/020_v3d1n2.rpy",
+      "line": 6,
+      "key": "ext_square_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/021_v3d1o.rpy",
+      "line": 6,
+      "key": "int_dining_hall_people_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/022_v3d1o2.rpy",
+      "line": 6,
+      "key": "ext_boathouse_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/023_v3d1l.rpy",
+      "line": 6,
+      "key": "int_dining_hall_people_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/023_v3d1l.rpy",
+      "line": 65,
+      "key": "int_library_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/024_v3d1l2.rpy",
+      "line": 6,
+      "key": "int_library_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/025_v3d1d.rpy",
+      "line": 6,
+      "key": "int_dining_hall_people_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/025_v3d1d.rpy",
+      "line": 54,
+      "key": "ext_square_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/025_v3d1d.rpy",
+      "line": 72,
+      "key": "ext_aidpost_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/026_v3d1dyes.rpy",
+      "line": 7,
+      "key": "int_aidpost_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/027_v3d1dno.rpy",
+      "line": 7,
+      "key": "ext_aidpost_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/028_v3d1white.rpy",
+      "line": 6,
+      "key": "int_dining_hall_people_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/028_v3d1white.rpy",
+      "line": 57,
+      "key": "ext_stage_normal_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/028_v3d1white.rpy",
+      "line": 68,
+      "key": "int_house_of_mt_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/028_v3d1white.rpy",
+      "line": 107,
+      "key": "ext_square_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/028_v3d1white.rpy",
+      "line": 141,
+      "key": "int_house_of_mt_day",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/029_v5d1see.rpy",
+      "line": 6,
+      "key": "ext_path2_sunset",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/029_v5d1see.rpy",
+      "line": 26,
+      "key": "bg_x_path_seam",
+      "mode": "cut"
+    },
+    {
+      "file": "days/day_01/029_v5d1see.rpy",
+      "line": 46,
+      "key": "ext_path2_sunset",
+      "mode": "cut"
+    },
+    {
+      "file": "days/day_01/030_v3c1s.rpy",
+      "line": 6,
+      "key": "ext_aidpost_sunset",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/031_v3d1dinner.rpy",
+      "line": 6,
+      "key": "int_dining_hall_people_sunset",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/032_v3d1w.rpy",
+      "line": 6,
+      "key": "ext_washstand_sunset",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/032_v3d1w.rpy",
+      "line": 166,
+      "key": "int_house_of_mt_sunset",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/033_v3d1wa.rpy",
+      "line": 6,
+      "key": "ext_clubs_sunset",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/034_v3d1wn.rpy",
+      "line": 6,
+      "key": "ext_houses_sunset",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/035_v3d1wo.rpy",
+      "line": 6,
+      "key": "ext_square_sunset",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/036_v3d1wl.rpy",
+      "line": 6,
+      "key": "ext_houses_sunset",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/036_v3d1wl.rpy",
+      "line": 34,
+      "key": "ext_houses_sunset",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/037_v3d1wd.rpy",
+      "line": 6,
+      "key": "ext_aidpost_sunset",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/038_v3d1ww.rpy",
+      "line": 6,
+      "key": "int_house_of_mt_sunset",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/038_v3d1ww.rpy",
+      "line": 41,
+      "key": "ext_houses_sunset",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/039_v3c1n.rpy",
+      "line": 6,
+      "key": "int_house_of_un_night",
+      "mode": "fade"
+    },
+    {
+      "file": "days/day_01/040_v5d1night.rpy",
+      "line": 6,
+      "key": "int_house_of_un_night",
+      "mode": "fade"
+    },
+    {
+      "file": "days/prologue/001_v3p00.rpy",
+      "line": 16,
+      "key": "ext_square_sunset",
+      "mode": "fade"
+    },
+    {
+      "file": "days/prologue/001_v3p00.rpy",
+      "line": 54,
+      "key": "ext_clubs_day",
+      "mode": "dissolve"
+    },
+    {
+      "file": "days/prologue/001_v3p00.rpy",
+      "line": 139,
+      "key": "ext_camp_entrance_day",
+      "mode": "dissolve"
+    },
+    {
+      "file": "days/prologue/001_v3p00.rpy",
+      "line": 141,
+      "key": "ext_bus_sunset",
+      "mode": "dissolve"
+    },
+    {
+      "file": "days/prologue/001_v3p00.rpy",
+      "line": 170,
+      "key": "int_bus_people_sunset",
+      "mode": "fade"
+    },
+    {
+      "file": "days/prologue/001_v3p00.rpy",
+      "line": 190,
+      "key": "int_bus_window_sunset",
+      "mode": "dissolve"
+    },
+    {
+      "file": "days/prologue/001_v3p00.rpy",
+      "line": 196,
+      "key": "int_bus_people_sunset",
+      "mode": "dissolve"
+    }
+  ],
+  "overwritten_tags": {
+    "ext_path_sunset": [
+      [
+        "original",
+        "images/bg/ext_path_sunset.jpg"
+      ],
+      [
+        "original",
+        "images/bg/ext_path_sunset.jpg"
+      ],
+      [
+        "evening",
+        "mods/Nier sovyonok/backgrounds/evening/forest_path_evening.webp"
+      ]
+    ],
+    "ext_boathouse_night": [
+      [
+        "original",
+        "images/bg/ext_boathouse_night.jpg"
+      ],
+      [
+        "original",
+        "images/bg/ext_boathouse_night.jpg"
+      ],
+      [
+        "evening",
+        "mods/Nier sovyonok/backgrounds/evening/pier_evening.webp"
+      ]
+    ],
+    "ext_polyana_sunset": [
+      [
+        "original",
+        "images/bg/ext_polyana_sunset.jpg"
+      ],
+      [
+        "evening",
+        "mods/Nier sovyonok/backgrounds/evening/forest_clearing_evening.webp"
+      ]
+    ]
+  },
+  "cg": [
+    {
+      "number": 1,
+      "images": 8,
+      "decoded_rgba_mib": 12.3,
+      "disk_mib": 0.64,
+      "missing": []
+    },
+    {
+      "number": 2,
+      "images": 14,
+      "decoded_rgba_mib": 15.73,
+      "disk_mib": 0.82,
+      "missing": []
+    },
+    {
+      "number": 3,
+      "images": 16,
+      "decoded_rgba_mib": 13.92,
+      "disk_mib": 0.56,
+      "missing": []
+    },
+    {
+      "number": 4,
+      "images": 13,
+      "decoded_rgba_mib": 10.12,
+      "disk_mib": 0.35,
+      "missing": []
+    },
+    {
+      "number": 5,
+      "images": 22,
+      "decoded_rgba_mib": 17.59,
+      "disk_mib": 0.53,
+      "missing": []
+    },
+    {
+      "number": 6,
+      "images": 14,
+      "decoded_rgba_mib": 14.36,
+      "disk_mib": 0.97,
+      "missing": []
+    },
+    {
+      "number": 7,
+      "images": 21,
+      "decoded_rgba_mib": 11.75,
+      "disk_mib": 0.89,
+      "missing": []
+    },
+    {
+      "number": 8,
+      "images": 22,
+      "decoded_rgba_mib": 18.73,
+      "disk_mib": 0.6,
+      "missing": []
+    },
+    {
+      "number": 9,
+      "images": 8,
+      "decoded_rgba_mib": 17.34,
+      "disk_mib": 0.83,
+      "missing": []
+    },
+    {
+      "number": 10,
+      "images": 16,
+      "decoded_rgba_mib": 12.85,
+      "disk_mib": 0.7,
+      "missing": []
+    },
+    {
+      "number": 45,
+      "images": 19,
+      "decoded_rgba_mib": 10.75,
+      "disk_mib": 0.55,
+      "missing": []
+    },
+    {
+      "number": 48,
+      "images": 8,
+      "decoded_rgba_mib": 23.32,
+      "disk_mib": 0.58,
+      "missing": []
+    },
+    {
+      "number": 53,
+      "images": 10,
+      "decoded_rgba_mib": 19.6,
+      "disk_mib": 0.7,
+      "missing": []
+    },
+    {
+      "number": 57,
+      "images": 25,
+      "decoded_rgba_mib": 13.35,
+      "disk_mib": 0.64,
+      "missing": []
+    },
+    {
+      "number": 59,
+      "images": 12,
+      "decoded_rgba_mib": 21.5,
+      "disk_mib": 0.77,
+      "missing": []
+    },
+    {
+      "number": 61,
+      "images": 12,
+      "decoded_rgba_mib": 18.03,
+      "disk_mib": 0.98,
+      "missing": []
+    },
+    {
+      "number": 67,
+      "images": 16,
+      "decoded_rgba_mib": 20.64,
+      "disk_mib": 0.87,
+      "missing": []
+    }
+  ],
+  "archive_files": 1906
+}

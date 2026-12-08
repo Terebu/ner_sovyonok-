@@ -233,10 +233,8 @@ def sound_design():
     peak=float(np.max(np.abs(mix)))
     if peak>0.89:
         mix*=0.89/peak
-    out=ROOT/'output'/'sound_design.wav'
-    with wave.open(str(out),'wb') as wav:
-        wav.setnchannels(2); wav.setsampwidth(2); wav.setframerate(sr)
-        wav.writeframes((mix*32767).astype('<i2').tobytes())
+    out=ROOT/'output'/'sound_design.ogg'
+    subprocess.run([FFMPEG, '-y', '-v', 'error', '-f', 'f32le', '-ar', str(sr), '-ac', '2', '-i', 'pipe:0', '-c:a', 'libvorbis', '-q:a', '7', str(out)], input=mix.astype('<f4').tobytes(), check=True)
     return out, dict(peak_before_limiter=peak, events=events, music=False, license='Kenney CC0 1.0; see original audio/ui licenses')
 
 def finalize_color(out):

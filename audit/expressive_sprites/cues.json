@@ -1,0 +1,4471 @@
+[
+  {
+    "file": "days/day_01/edition_00340.rpy",
+    "line": 49,
+    "anchor": "\"Услышав моё имя, девушка немного опустила руки, которые до этого держала скрещёнными на груди.\"",
+    "person": "twob",
+    "pose": "idle",
+    "emotion": "neutral",
+    "outfit": "pioneer",
+    "image": "ns_ed_twob pioneer_idle_neutral",
+    "tag": "ns_d1_twob",
+    "reason": "Услышав моё имя, девушка немного опустила руки, которые до этого держала скрещёнными на груди.",
+    "result_line": 52,
+    "expected_attributes": [
+      "pioneer_idle_neutral"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_00340.rpy",
+    "line": 129,
+    "anchor": "\"2B ненадолго задумалась.\"",
+    "person": "twob",
+    "pose": "arms_crossed",
+    "emotion": "thoughtful",
+    "outfit": "pioneer",
+    "image": "ns_ed_twob pioneer_arms_crossed_thoughtful",
+    "tag": "ns_d1_twob",
+    "reason": "2B ненадолго задумалась.",
+    "result_line": 135,
+    "expected_attributes": [
+      "pioneer_arms_crossed_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_00515.rpy",
+    "line": 182,
+    "anchor": "\"Белая немного задумалась.\"",
+    "person": "white",
+    "pose": "thoughtful",
+    "emotion": "thoughtful",
+    "outfit": "pioneer",
+    "image": "ns_ed_white pioneer_thoughtful_thoughtful",
+    "tag": "ns_d1_white",
+    "reason": "Белая немного задумалась.",
+    "result_line": 185,
+    "expected_attributes": [
+      "pioneer_thoughtful_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_00696.rpy",
+    "line": 33,
+    "anchor": "\"Он удивлённо приподнял брови.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "surprised",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_surprised",
+    "tag": "ns_d1_nines",
+    "reason": "Он удивлённо приподнял брови.",
+    "result_line": 36,
+    "expected_attributes": [
+      "pioneer_idle_surprised"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_00696.rpy",
+    "line": 37,
+    "anchor": "\"Затем снова посмотрел на меня.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "Затем снова посмотрел на меня.",
+    "result_line": 43,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_00696.rpy",
+    "line": 267,
+    "anchor": "\"9S на мгновение замер, а потом улыбнулся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "9S на мгновение замер, а потом улыбнулся.",
+    "result_line": 276,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_00814.rpy",
+    "line": 28,
+    "anchor": "\"9S задумался.\"",
+    "person": "nines",
+    "pose": "thinking",
+    "emotion": "thoughtful",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_thinking_thoughtful",
+    "tag": "ns_d1_nines",
+    "reason": "9S задумался.",
+    "result_line": 31,
+    "expected_attributes": [
+      "pioneer_thinking_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_00814.rpy",
+    "line": 37,
+    "anchor": "\"9S улыбнулся и прислонился к краю стола.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "9S улыбнулся и прислонился к краю стола.",
+    "result_line": 43,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_00814.rpy",
+    "line": 69,
+    "anchor": "\"9S рассмеялся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_happy",
+    "tag": "ns_d1_nines",
+    "reason": "9S рассмеялся.",
+    "result_line": 78,
+    "expected_attributes": [
+      "pioneer_idle_happy"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_00873.rpy",
+    "line": 146,
+    "anchor": "\"6O удивлённо посмотрела на меня.\"",
+    "person": "sixo",
+    "pose": "idle",
+    "emotion": "surprised",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_idle_surprised",
+    "tag": "ns_d1_sixo",
+    "reason": "6O удивлённо посмотрела на меня.",
+    "result_line": 149,
+    "expected_attributes": [
+      "pioneer_idle_surprised"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_00873.rpy",
+    "line": 272,
+    "anchor": "\"9S посмотрел на меня и усмехнулся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "9S посмотрел на меня и усмехнулся.",
+    "result_line": 278,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_00977.rpy",
+    "line": 265,
+    "anchor": "\"Попола улыбнулась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_gentle_smile",
+    "tag": "ns_d1_popola",
+    "reason": "Попола улыбнулась.",
+    "result_line": 268,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_00977.rpy",
+    "line": 276,
+    "anchor": "\"Девола рассмеялась.\"",
+    "person": "devola",
+    "pose": "laugh",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_laugh_laughing",
+    "tag": "ns_d1_devola",
+    "reason": "Девола рассмеялась.",
+    "result_line": 282,
+    "expected_attributes": [
+      "pioneer_laugh_laughing"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_00977.rpy",
+    "line": 282,
+    "anchor": "\"Даже 9S, до этого спокойно занимавшийся своим завтраком, не удержался от улыбки.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "Даже 9S, до этого спокойно занимавшийся своим завтраком, не удержался от улыбки.",
+    "result_line": 291,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01126.rpy",
+    "line": 79,
+    "anchor": "\"6O улыбнулась.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O улыбнулась.",
+    "result_line": 82,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01126.rpy",
+    "line": 139,
+    "anchor": "\"9S задумался.\"",
+    "person": "nines",
+    "pose": "thinking",
+    "emotion": "thoughtful",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_thinking_thoughtful",
+    "tag": "ns_d1_nines",
+    "reason": "9S задумался.",
+    "result_line": 145,
+    "expected_attributes": [
+      "pioneer_thinking_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01126.rpy",
+    "line": 155,
+    "anchor": "\"9S повернулся ко мне с улыбкой.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "9S повернулся ко мне с улыбкой.",
+    "result_line": 164,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01235.rpy",
+    "line": 135,
+    "anchor": "\"A2 слегка усмехнулась.\"",
+    "person": "a2",
+    "pose": "relaxed",
+    "emotion": "smirking",
+    "outfit": "pioneer",
+    "image": "ns_ed_a2 pioneer_relaxed_smirking",
+    "tag": "ns_d1_a2",
+    "reason": "A2 слегка усмехнулась.",
+    "result_line": 138,
+    "expected_attributes": [
+      "pioneer_relaxed_smirking"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01352.rpy",
+    "line": 74,
+    "anchor": "ns_edition_voice_0 \"Срок возврата — до окончания смены.\"",
+    "person": "twentyone",
+    "pose": "formal",
+    "emotion": "strict",
+    "outfit": "pioneer",
+    "image": "ns_ed_twentyone pioneer_formal_strict",
+    "tag": "ns_d1_twentyone",
+    "reason": "ns_edition_voice_0 \"Срок возврата — до окончания смены.\"",
+    "original": false,
+    "result_line": 77,
+    "expected_attributes": [
+      "pioneer_formal_strict"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01352.rpy",
+    "line": 122,
+    "anchor": "\"21O ненадолго задумалась.\"",
+    "person": "twentyone",
+    "pose": "reserved",
+    "emotion": "thoughtful",
+    "outfit": "pioneer",
+    "image": "ns_ed_twentyone pioneer_reserved_thoughtful",
+    "tag": "ns_d1_twentyone",
+    "reason": "21O ненадолго задумалась.",
+    "result_line": 128,
+    "expected_attributes": [
+      "pioneer_reserved_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01496.rpy",
+    "line": 31,
+    "anchor": "\"9S поднял голову и приветливо улыбнулся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "9S поднял голову и приветливо улыбнулся.",
+    "result_line": 34,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01496.rpy",
+    "line": 124,
+    "anchor": "\"9S довольно улыбнулся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "9S довольно улыбнулся.",
+    "result_line": 130,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01496.rpy",
+    "line": 130,
+    "anchor": "\"2B прислушалась к последним словам Белой и сделала пометку в своём листе.\"",
+    "person": "twob",
+    "pose": "clipboard",
+    "emotion": "neutral",
+    "outfit": "pioneer",
+    "image": "ns_ed_twob pioneer_clipboard_neutral",
+    "tag": "ns_d1_twob",
+    "reason": "2B прислушалась к последним словам Белой и сделала пометку в своём листе.",
+    "result_line": 139,
+    "expected_attributes": [
+      "pioneer_clipboard_neutral"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01496.rpy",
+    "line": 172,
+    "anchor": "\"2B ненадолго задумалась.\"",
+    "person": "twob",
+    "pose": "arms_crossed",
+    "emotion": "thoughtful",
+    "outfit": "pioneer",
+    "image": "ns_ed_twob pioneer_arms_crossed_thoughtful",
+    "tag": "ns_d1_twob",
+    "reason": "2B ненадолго задумалась.",
+    "result_line": 184,
+    "expected_attributes": [
+      "pioneer_arms_crossed_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01496.rpy",
+    "line": 261,
+    "anchor": "\"6O улыбнулась.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O улыбнулась.",
+    "result_line": 276,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01648.rpy",
+    "line": 223,
+    "anchor": "\"Девола рассмеялась и вернулась к белью.\"",
+    "person": "devola",
+    "pose": "laugh",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_laugh_laughing",
+    "tag": "ns_d1_devola",
+    "reason": "Девола рассмеялась и вернулась к белью.",
+    "result_line": 226,
+    "expected_attributes": [
+      "pioneer_laugh_laughing"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01648.rpy",
+    "line": 265,
+    "anchor": "\"Попола тихо рассмеялась и вернулась к записям.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_laughing",
+    "tag": "ns_d1_popola",
+    "reason": "Попола тихо рассмеялась и вернулась к записям.",
+    "result_line": 271,
+    "expected_attributes": [
+      "pioneer_idle_laughing"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01648.rpy",
+    "line": 392,
+    "anchor": "\"Девола повернулась ко мне и довольно улыбнулась.\"",
+    "person": "devola",
+    "pose": "idle",
+    "emotion": "cheerful",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_idle_cheerful",
+    "tag": "ns_d1_devola",
+    "reason": "Девола повернулась ко мне и довольно улыбнулась.",
+    "result_line": 401,
+    "expected_attributes": [
+      "pioneer_idle_cheerful"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01648.rpy",
+    "line": 477,
+    "anchor": "\"Девола усмехнулась.\"",
+    "person": "devola",
+    "pose": "teasing",
+    "emotion": "sly_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_teasing_sly_smile",
+    "tag": "ns_d1_devola",
+    "reason": "Девола усмехнулась.",
+    "result_line": 489,
+    "expected_attributes": [
+      "pioneer_teasing_sly_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01648.rpy",
+    "line": 482,
+    "anchor": "\"6O удивлённо посмотрела на меня.\"",
+    "person": "sixo",
+    "pose": "idle",
+    "emotion": "surprised",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_idle_surprised",
+    "tag": "ns_d1_sixo",
+    "reason": "6O удивлённо посмотрела на меня.",
+    "result_line": 497,
+    "expected_attributes": [
+      "pioneer_idle_surprised"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01648.rpy",
+    "line": 486,
+    "anchor": "\"Девола рассмеялась.\"",
+    "person": "devola",
+    "pose": "laugh",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_laugh_laughing",
+    "tag": "ns_d1_devola",
+    "reason": "Девола рассмеялась.",
+    "result_line": 504,
+    "expected_attributes": [
+      "pioneer_laugh_laughing"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01648.rpy",
+    "line": 540,
+    "anchor": "\"Попола улыбнулась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_gentle_smile",
+    "tag": "ns_d1_popola",
+    "reason": "Попола улыбнулась.",
+    "result_line": 561,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01648.rpy",
+    "line": 567,
+    "anchor": "\"Девола улыбнулась.\"",
+    "person": "devola",
+    "pose": "idle",
+    "emotion": "cheerful",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_idle_cheerful",
+    "tag": "ns_d1_devola",
+    "reason": "Девола улыбнулась.",
+    "result_line": 591,
+    "expected_attributes": [
+      "pioneer_idle_cheerful"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01919.rpy",
+    "line": 66,
+    "anchor": "\"9S улыбнулся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "9S улыбнулся.",
+    "result_line": 69,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01919.rpy",
+    "line": 101,
+    "anchor": "\"9S удивлённо посмотрел на меня.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "surprised",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_surprised",
+    "tag": "ns_d1_nines",
+    "reason": "9S удивлённо посмотрел на меня.",
+    "result_line": 107,
+    "expected_attributes": [
+      "pioneer_idle_surprised"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01919.rpy",
+    "line": 112,
+    "anchor": "\"9S рассмеялся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_happy",
+    "tag": "ns_d1_nines",
+    "reason": "9S рассмеялся.",
+    "result_line": 121,
+    "expected_attributes": [
+      "pioneer_idle_happy"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01919.rpy",
+    "line": 121,
+    "anchor": "\"9S улыбнулся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "9S улыбнулся.",
+    "result_line": 133,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01919.rpy",
+    "line": 146,
+    "anchor": "\"9S рассмеялся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_happy",
+    "tag": "ns_d1_nines",
+    "reason": "9S рассмеялся.",
+    "result_line": 161,
+    "expected_attributes": [
+      "pioneer_idle_happy"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01919.rpy",
+    "line": 155,
+    "anchor": "\"9S перестал улыбаться и задумался.\"",
+    "person": "nines",
+    "pose": "thinking",
+    "emotion": "thoughtful",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_thinking_thoughtful",
+    "tag": "ns_d1_nines",
+    "reason": "9S перестал улыбаться и задумался.",
+    "result_line": 173,
+    "expected_attributes": [
+      "pioneer_thinking_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01919.rpy",
+    "line": 167,
+    "anchor": "\"9S засмеялся ещё громче.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_happy",
+    "tag": "ns_d1_nines",
+    "reason": "9S засмеялся ещё громче.",
+    "result_line": 188,
+    "expected_attributes": [
+      "pioneer_idle_happy"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01919.rpy",
+    "line": 197,
+    "anchor": "\"Он осторожно взялся за ручку настройки и медленно повернул её.\"",
+    "person": "nines",
+    "pose": "thinking",
+    "emotion": "thoughtful",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_thinking_thoughtful",
+    "tag": "ns_d1_nines",
+    "reason": "\"Он осторожно взялся за ручку настройки и медленно повернул её.\"",
+    "original": false,
+    "result_line": 221,
+    "expected_attributes": [
+      "pioneer_thinking_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01919.rpy",
+    "line": 268,
+    "anchor": "\"9S отложил карандаш и довольно посмотрел на свои записи.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "\"9S отложил карандаш и довольно посмотрел на свои записи.\"",
+    "original": false,
+    "result_line": 295,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01919.rpy",
+    "line": 350,
+    "anchor": "\"9S немного смутился.\"",
+    "person": "nines",
+    "pose": "shy",
+    "emotion": "embarrassed",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_shy_embarrassed",
+    "tag": "ns_d1_nines",
+    "reason": "9S немного смутился.",
+    "result_line": 380,
+    "expected_attributes": [
+      "pioneer_shy_embarrassed"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01919.rpy",
+    "line": 395,
+    "anchor": "\"9S усмехнулся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "9S усмехнулся.",
+    "result_line": 428,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02098.rpy",
+    "line": 36,
+    "anchor": "\"9S улыбнулся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "9S улыбнулся.",
+    "result_line": 39,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02098.rpy",
+    "line": 100,
+    "anchor": "\"9S довольно улыбнулся и наконец приступил к супу.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "9S довольно улыбнулся и наконец приступил к супу.",
+    "result_line": 106,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02098.rpy",
+    "line": 138,
+    "anchor": "\"9S немного задумался.\"",
+    "person": "nines",
+    "pose": "thinking",
+    "emotion": "thoughtful",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_thinking_thoughtful",
+    "tag": "ns_d1_nines",
+    "reason": "9S немного задумался.",
+    "result_line": 147,
+    "expected_attributes": [
+      "pioneer_thinking_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02178.rpy",
+    "line": 133,
+    "anchor": "\"9S удивлённо взглянул на стакан.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "surprised",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_surprised",
+    "tag": "ns_d1_nines",
+    "reason": "9S удивлённо взглянул на стакан.",
+    "result_line": 136,
+    "expected_attributes": [
+      "pioneer_idle_surprised"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02178.rpy",
+    "line": 138,
+    "anchor": "\"9S рассмеялся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_happy",
+    "tag": "ns_d1_nines",
+    "reason": "9S рассмеялся.",
+    "result_line": 144,
+    "expected_attributes": [
+      "pioneer_idle_happy"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02252.rpy",
+    "line": 88,
+    "anchor": "\"2B задумалась.\"",
+    "person": "twob",
+    "pose": "arms_crossed",
+    "emotion": "thoughtful",
+    "outfit": "pioneer",
+    "image": "ns_ed_twob pioneer_arms_crossed_thoughtful",
+    "tag": "ns_d1_twob",
+    "reason": "2B задумалась.",
+    "result_line": 91,
+    "expected_attributes": [
+      "pioneer_arms_crossed_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02302.rpy",
+    "line": 142,
+    "anchor": "\"Когда я снова открыл глаза, 2B слегка улыбалась.\"",
+    "person": "twob",
+    "pose": "relaxed",
+    "emotion": "soft_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_twob pioneer_relaxed_soft_smile",
+    "tag": "ns_d1_twob",
+    "reason": "Когда я снова открыл глаза, 2B слегка улыбалась.",
+    "result_line": 145,
+    "expected_attributes": [
+      "pioneer_relaxed_soft_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02302.rpy",
+    "line": 311,
+    "anchor": "\"2B ненадолго задумалась.\"",
+    "person": "twob",
+    "pose": "arms_crossed",
+    "emotion": "thoughtful",
+    "outfit": "pioneer",
+    "image": "ns_ed_twob pioneer_arms_crossed_thoughtful",
+    "tag": "ns_d1_twob",
+    "reason": "2B ненадолго задумалась.",
+    "result_line": 317,
+    "expected_attributes": [
+      "pioneer_arms_crossed_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02302.rpy",
+    "line": 328,
+    "anchor": "\"2B слегка улыбнулась.\"",
+    "person": "twob",
+    "pose": "relaxed",
+    "emotion": "soft_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_twob pioneer_relaxed_soft_smile",
+    "tag": "ns_d1_twob",
+    "reason": "2B слегка улыбнулась.",
+    "result_line": 337,
+    "expected_attributes": [
+      "pioneer_relaxed_soft_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02494.rpy",
+    "line": 93,
+    "anchor": "\"6O рассмеялась и указала на горшок побольше.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O рассмеялась и указала на горшок побольше.",
+    "result_line": 96,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02552.rpy",
+    "line": 57,
+    "anchor": "\"6O улыбнулась и вернулась к остальным горшкам.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O улыбнулась и вернулась к остальным горшкам.",
+    "result_line": 60,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02552.rpy",
+    "line": 104,
+    "anchor": "\"6O забрала его и задумчиво посмотрела на изображение цветка.\"",
+    "person": "sixo",
+    "pose": "idle",
+    "emotion": "curious",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_idle_curious",
+    "tag": "ns_d1_sixo",
+    "reason": "6O забрала его и задумчиво посмотрела на изображение цветка.",
+    "result_line": 110,
+    "expected_attributes": [
+      "pioneer_idle_curious"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02552.rpy",
+    "line": 109,
+    "anchor": "\"6O улыбнулась.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O улыбнулась.",
+    "result_line": 118,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02629.rpy",
+    "line": 94,
+    "anchor": "\"6O улыбнулась.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O улыбнулась.",
+    "result_line": 97,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02629.rpy",
+    "line": 101,
+    "anchor": "\"6O рассмеялась.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O рассмеялась.",
+    "result_line": 107,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02672.rpy",
+    "line": 149,
+    "anchor": "\"21O немного задумалась.\"",
+    "person": "twentyone",
+    "pose": "reserved",
+    "emotion": "thoughtful",
+    "outfit": "pioneer",
+    "image": "ns_ed_twentyone pioneer_reserved_thoughtful",
+    "tag": "ns_d1_twentyone",
+    "reason": "21O немного задумалась.",
+    "result_line": 152,
+    "expected_attributes": [
+      "pioneer_reserved_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02672.rpy",
+    "line": 180,
+    "anchor": "\"21O ненадолго задумалась.\"",
+    "person": "twentyone",
+    "pose": "reserved",
+    "emotion": "thoughtful",
+    "outfit": "pioneer",
+    "image": "ns_ed_twentyone pioneer_reserved_thoughtful",
+    "tag": "ns_d1_twentyone",
+    "reason": "21O ненадолго задумалась.",
+    "result_line": 186,
+    "expected_attributes": [
+      "pioneer_reserved_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02672.rpy",
+    "line": 221,
+    "anchor": "\"6O посмотрела на рисунок и задумалась.\"",
+    "person": "sixo",
+    "pose": "idle",
+    "emotion": "curious",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_idle_curious",
+    "tag": "ns_d1_sixo",
+    "reason": "6O посмотрела на рисунок и задумалась.",
+    "result_line": 230,
+    "expected_attributes": [
+      "pioneer_idle_curious"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02785.rpy",
+    "line": 89,
+    "anchor": "\"21O слегка улыбнулась.\"",
+    "person": "twentyone",
+    "pose": "relaxed",
+    "emotion": "subtle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_twentyone pioneer_relaxed_subtle_smile",
+    "tag": "ns_d1_twentyone",
+    "reason": "21O слегка улыбнулась.",
+    "result_line": 92,
+    "expected_attributes": [
+      "pioneer_relaxed_subtle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02785.rpy",
+    "line": 117,
+    "anchor": "\"6O засмеялась.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O засмеялась.",
+    "result_line": 123,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02847.rpy",
+    "line": 57,
+    "anchor": "\"A2 усмехнулась.\"",
+    "person": "a2",
+    "pose": "relaxed",
+    "emotion": "smirking",
+    "outfit": "pioneer",
+    "image": "ns_ed_a2 pioneer_relaxed_smirking",
+    "tag": "ns_d1_a2",
+    "reason": "A2 усмехнулась.",
+    "result_line": 60,
+    "expected_attributes": [
+      "pioneer_relaxed_smirking"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02847.rpy",
+    "line": 105,
+    "anchor": "\"A2 коротко усмехнулась.\"",
+    "person": "a2",
+    "pose": "relaxed",
+    "emotion": "smirking",
+    "outfit": "pioneer",
+    "image": "ns_ed_a2 pioneer_relaxed_smirking",
+    "tag": "ns_d1_a2",
+    "reason": "A2 коротко усмехнулась.",
+    "result_line": 111,
+    "expected_attributes": [
+      "pioneer_relaxed_smirking"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02957.rpy",
+    "line": 74,
+    "anchor": "\"9S улыбнулся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "9S улыбнулся.",
+    "result_line": 77,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02957.rpy",
+    "line": 91,
+    "anchor": "\"9S рассмеялся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_happy",
+    "tag": "ns_d1_nines",
+    "reason": "9S рассмеялся.",
+    "result_line": 97,
+    "expected_attributes": [
+      "pioneer_idle_happy"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02957.rpy",
+    "line": 159,
+    "anchor": "\"9S улыбнулся и направился к столу.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "9S улыбнулся и направился к столу.",
+    "result_line": 168,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02957.rpy",
+    "line": 174,
+    "anchor": "\"9S улыбнулся и вышел из домика.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "9S улыбнулся и вышел из домика.",
+    "result_line": 186,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_03047.rpy",
+    "line": 123,
+    "anchor": "\"Белая слегка улыбнулась.\"",
+    "person": "white",
+    "pose": "idle",
+    "emotion": "slight_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_white pioneer_idle_slight_smile",
+    "tag": "ns_d1_white",
+    "reason": "Белая слегка улыбнулась.",
+    "result_line": 126,
+    "expected_attributes": [
+      "pioneer_idle_slight_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_03047.rpy",
+    "line": 172,
+    "anchor": "\"A2 коротко усмехнулась.\"",
+    "person": "a2",
+    "pose": "relaxed",
+    "emotion": "smirking",
+    "outfit": "pioneer",
+    "image": "ns_ed_a2 pioneer_relaxed_smirking",
+    "tag": "ns_d1_a2",
+    "reason": "A2 коротко усмехнулась.",
+    "result_line": 178,
+    "expected_attributes": [
+      "pioneer_relaxed_smirking"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_03133.rpy",
+    "line": 89,
+    "anchor": "\"Попола улыбнулась, глядя на сестру.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_gentle_smile",
+    "tag": "ns_d1_popola",
+    "reason": "Попола улыбнулась, глядя на сестру.",
+    "result_line": 92,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_03133.rpy",
+    "line": 125,
+    "anchor": "\"Попола улыбнулась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_gentle_smile",
+    "tag": "ns_d1_popola",
+    "reason": "Попола улыбнулась.",
+    "result_line": 131,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_03133.rpy",
+    "line": 134,
+    "anchor": "\"Девола рассмеялась.\"",
+    "person": "devola",
+    "pose": "laugh",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_laugh_laughing",
+    "tag": "ns_d1_devola",
+    "reason": "Девола рассмеялась.",
+    "result_line": 143,
+    "expected_attributes": [
+      "pioneer_laugh_laughing"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_03133.rpy",
+    "line": 147,
+    "anchor": "\"Она немного смутилась и посмотрела на сестру.\"",
+    "person": "popola",
+    "pose": "reserved",
+    "emotion": "embarrassed",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_reserved_embarrassed",
+    "tag": "ns_d1_popola",
+    "reason": "Она немного смутилась и посмотрела на сестру.",
+    "result_line": 159,
+    "expected_attributes": [
+      "pioneer_reserved_embarrassed"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_03133.rpy",
+    "line": 160,
+    "anchor": "\"Девола довольно улыбнулась.\"",
+    "person": "devola",
+    "pose": "idle",
+    "emotion": "cheerful",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_idle_cheerful",
+    "tag": "ns_d1_devola",
+    "reason": "Девола довольно улыбнулась.",
+    "result_line": 175,
+    "expected_attributes": [
+      "pioneer_idle_cheerful"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_03196.rpy",
+    "line": 100,
+    "anchor": "\"Попола тихонько рассмеялась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_laughing",
+    "tag": "ns_d1_popola",
+    "reason": "Попола тихонько рассмеялась.",
+    "result_line": 103,
+    "expected_attributes": [
+      "pioneer_idle_laughing"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_03196.rpy",
+    "line": 129,
+    "anchor": "\"Попола улыбнулась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_gentle_smile",
+    "tag": "ns_d1_popola",
+    "reason": "Попола улыбнулась.",
+    "result_line": 135,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_03196.rpy",
+    "line": 153,
+    "anchor": "\"Попола покачала головой, улыбаясь.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_gentle_smile",
+    "tag": "ns_d1_popola",
+    "reason": "Попола покачала головой, улыбаясь.",
+    "result_line": 162,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_03196.rpy",
+    "line": 165,
+    "anchor": "\"Девола снова рассмеялась и устроила гитару удобнее на коленях.\"",
+    "person": "devola",
+    "pose": "laugh",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_laugh_laughing",
+    "tag": "ns_d1_devola",
+    "reason": "Девола снова рассмеялась и устроила гитару удобнее на коленях.",
+    "result_line": 177,
+    "expected_attributes": [
+      "pioneer_laugh_laughing"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_03296.rpy",
+    "line": 98,
+    "anchor": "\"Попола тихонько рассмеялась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_laughing",
+    "tag": "ns_d1_popola",
+    "reason": "Попола тихонько рассмеялась.",
+    "result_line": 101,
+    "expected_attributes": [
+      "pioneer_idle_laughing"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_03296.rpy",
+    "line": 144,
+    "anchor": "\"Попола улыбнулась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_gentle_smile",
+    "tag": "ns_d1_popola",
+    "reason": "Попола улыбнулась.",
+    "result_line": 150,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_03342.rpy",
+    "line": 82,
+    "anchor": "\"9S немного задумался.\"",
+    "person": "nines",
+    "pose": "thinking",
+    "emotion": "thoughtful",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_thinking_thoughtful",
+    "tag": "ns_d1_nines",
+    "reason": "9S немного задумался.",
+    "result_line": 85,
+    "expected_attributes": [
+      "pioneer_thinking_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_03342.rpy",
+    "line": 101,
+    "anchor": "\"9S рассмеялся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_happy",
+    "tag": "ns_d1_nines",
+    "reason": "9S рассмеялся.",
+    "result_line": 107,
+    "expected_attributes": [
+      "pioneer_idle_happy"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00033.rpy",
+    "line": 82,
+    "anchor": "\"9S удивлённо посмотрел на меня.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "surprised",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_surprised",
+    "tag": "ns_d1_nines",
+    "reason": "9S удивлённо посмотрел на меня.",
+    "result_line": 85,
+    "expected_attributes": [
+      "pioneer_idle_surprised"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00033.rpy",
+    "line": 116,
+    "anchor": "\"9S улыбнулся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "9S улыбнулся.",
+    "result_line": 122,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00033.rpy",
+    "line": 127,
+    "anchor": "\"9S рассмеялся и вернулся к своей кровати.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_happy",
+    "tag": "ns_d1_nines",
+    "reason": "9S рассмеялся и вернулся к своей кровати.",
+    "result_line": 136,
+    "expected_attributes": [
+      "pioneer_idle_happy"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00033.rpy",
+    "line": 158,
+    "anchor": "\"9S улыбнулся и направился к своему стулу, возле которого стояла обувь.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "9S улыбнулся и направился к своему стулу, возле которого стояла обувь.",
+    "result_line": 170,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00033.rpy",
+    "line": 201,
+    "anchor": "\"9S недоумённо посмотрел на меня, но, заметив улыбку, рассмеялся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_happy",
+    "tag": "ns_d1_nines",
+    "reason": "9S недоумённо посмотрел на меня, но, заметив улыбку, рассмеялся.",
+    "result_line": 216,
+    "expected_attributes": [
+      "pioneer_idle_happy"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00033.rpy",
+    "line": 247,
+    "anchor": "\"9S рассмеялся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_happy",
+    "tag": "ns_d1_nines",
+    "reason": "9S рассмеялся.",
+    "result_line": 265,
+    "expected_attributes": [
+      "pioneer_idle_happy"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00155.rpy",
+    "line": 112,
+    "anchor": "\"9S улыбнулся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "9S улыбнулся.",
+    "result_line": 115,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00310.rpy",
+    "line": 157,
+    "anchor": "ns_a2 \"Даже не начинай.\"",
+    "person": "a2",
+    "pose": "arms_crossed",
+    "emotion": "skeptical",
+    "outfit": "pioneer",
+    "image": "ns_ed_a2 pioneer_arms_crossed_skeptical",
+    "tag": "ns_d1_a2",
+    "reason": "Даже не начинай.",
+    "result_line": 160,
+    "expected_attributes": [
+      "pioneer_arms_crossed_skeptical"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00310.rpy",
+    "line": 228,
+    "anchor": "ns_a2 \"Сам и выступишь.\"",
+    "person": "a2",
+    "pose": "annoyed",
+    "emotion": "annoyed",
+    "outfit": "pioneer",
+    "image": "ns_ed_a2 pioneer_annoyed_annoyed",
+    "tag": "ns_d1_a2",
+    "reason": "Сам и выступишь.",
+    "result_line": 234,
+    "expected_attributes": [
+      "pioneer_annoyed_annoyed"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00505.rpy",
+    "line": 100,
+    "anchor": "\"6O улыбнулась, но от работы не отвлеклась.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O улыбнулась, но от работы не отвлеклась.",
+    "result_line": 103,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00505.rpy",
+    "line": 122,
+    "anchor": "\"6O задумчиво посмотрела на цветок.\"",
+    "person": "sixo",
+    "pose": "idle",
+    "emotion": "curious",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_idle_curious",
+    "tag": "ns_d1_sixo",
+    "reason": "6O задумчиво посмотрела на цветок.",
+    "result_line": 128,
+    "expected_attributes": [
+      "pioneer_idle_curious"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00505.rpy",
+    "line": 197,
+    "anchor": "\"6O улыбнулась.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O улыбнулась.",
+    "result_line": 206,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00505.rpy",
+    "line": 206,
+    "anchor": "\"6O немного удивилась.\"",
+    "person": "sixo",
+    "pose": "idle",
+    "emotion": "surprised",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_idle_surprised",
+    "tag": "ns_d1_sixo",
+    "reason": "6O немного удивилась.",
+    "result_line": 218,
+    "expected_attributes": [
+      "pioneer_idle_surprised"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00505.rpy",
+    "line": 241,
+    "anchor": "\"6O рассмеялась.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O рассмеялась.",
+    "result_line": 256,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00505.rpy",
+    "line": 270,
+    "anchor": "\"6O с удивлением посмотрела на меня.\"",
+    "person": "sixo",
+    "pose": "idle",
+    "emotion": "surprised",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_idle_surprised",
+    "tag": "ns_d1_sixo",
+    "reason": "6O с удивлением посмотрела на меня.",
+    "result_line": 288,
+    "expected_attributes": [
+      "pioneer_idle_surprised"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "line": 61,
+    "anchor": "\"Попола улыбнулась и немного замедлила шаг, позволяя мне поравняться с ними.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_gentle_smile",
+    "tag": "ns_d1_popola",
+    "reason": "Попола улыбнулась и немного замедлила шаг, позволяя мне поравняться с ними.",
+    "result_line": 64,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "line": 73,
+    "anchor": "\"Попола тихо рассмеялась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_laughing",
+    "tag": "ns_d1_popola",
+    "reason": "Попола тихо рассмеялась.",
+    "result_line": 79,
+    "expected_attributes": [
+      "pioneer_idle_laughing"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "line": 149,
+    "anchor": "\"Девола довольно улыбнулась и снова пошла вперёд.\"",
+    "person": "devola",
+    "pose": "idle",
+    "emotion": "cheerful",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_idle_cheerful",
+    "tag": "ns_d1_devola",
+    "reason": "Девола довольно улыбнулась и снова пошла вперёд.",
+    "result_line": 158,
+    "expected_attributes": [
+      "pioneer_idle_cheerful"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "line": 170,
+    "anchor": "\"Попола рассмеялась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_laughing",
+    "tag": "ns_d1_popola",
+    "reason": "Попола рассмеялась.",
+    "result_line": 182,
+    "expected_attributes": [
+      "pioneer_idle_laughing"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "line": 218,
+    "anchor": "\"Девола ненадолго задумалась.\"",
+    "person": "devola",
+    "pose": "idle",
+    "emotion": "serious",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_idle_serious",
+    "tag": "ns_d1_devola",
+    "reason": "Девола ненадолго задумалась.",
+    "result_line": 233,
+    "expected_attributes": [
+      "pioneer_idle_serious"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "line": 245,
+    "anchor": "\"Девола рассмеялась.\"",
+    "person": "devola",
+    "pose": "laugh",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_laugh_laughing",
+    "tag": "ns_d1_devola",
+    "reason": "Девола рассмеялась.",
+    "result_line": 263,
+    "expected_attributes": [
+      "pioneer_laugh_laughing"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "line": 281,
+    "anchor": "\"Девола улыбнулась.\"",
+    "person": "devola",
+    "pose": "idle",
+    "emotion": "cheerful",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_idle_cheerful",
+    "tag": "ns_d1_devola",
+    "reason": "Девола улыбнулась.",
+    "result_line": 302,
+    "expected_attributes": [
+      "pioneer_idle_cheerful"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "line": 303,
+    "anchor": "\"Попола рассмеялась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_laughing",
+    "tag": "ns_d1_popola",
+    "reason": "Попола рассмеялась.",
+    "result_line": 327,
+    "expected_attributes": [
+      "pioneer_idle_laughing"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "line": 304,
+    "anchor": "\"Девола лишь довольно улыбнулась, словно моё замечание вполне соответствовало действительности.\"",
+    "person": "devola",
+    "pose": "idle",
+    "emotion": "cheerful",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_idle_cheerful",
+    "tag": "ns_d1_devola",
+    "reason": "Девола лишь довольно улыбнулась, словно моё замечание вполне соответствовало действительности.",
+    "result_line": 331,
+    "expected_attributes": [
+      "pioneer_idle_cheerful"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_01127.rpy",
+    "line": 174,
+    "anchor": "\"2B сверилась со своим листком.\"",
+    "person": "twob",
+    "pose": "clipboard",
+    "emotion": "thoughtful",
+    "outfit": "pioneer",
+    "image": "ns_ed_twob pioneer_clipboard_thoughtful",
+    "tag": "ns_d1_twob",
+    "reason": "2B сверилась со своим листком.",
+    "result_line": 177,
+    "expected_attributes": [
+      "pioneer_clipboard_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_01320.rpy",
+    "line": 144,
+    "anchor": "\"9S посмотрел на меня с довольной улыбкой.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "9S посмотрел на меня с довольной улыбкой.",
+    "result_line": 147,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_01320.rpy",
+    "line": 186,
+    "anchor": "\"9S рассмеялся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_happy",
+    "tag": "ns_d1_nines",
+    "reason": "9S рассмеялся.",
+    "result_line": 192,
+    "expected_attributes": [
+      "pioneer_idle_happy"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_01320.rpy",
+    "line": 238,
+    "anchor": "\"9S улыбнулся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "9S улыбнулся.",
+    "result_line": 247,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_01574.rpy",
+    "line": 170,
+    "anchor": "\"A2 усмехнулась и убрала остаток верёвки под натянутую петлю, чтобы свободный конец не волочился по земле.\"",
+    "person": "a2",
+    "pose": "relaxed",
+    "emotion": "smirking",
+    "outfit": "pioneer",
+    "image": "ns_ed_a2 pioneer_relaxed_smirking",
+    "tag": "ns_d1_a2",
+    "reason": "A2 усмехнулась и убрала остаток верёвки под натянутую петлю, чтобы свободный конец не волочился по земле.",
+    "result_line": 173,
+    "expected_attributes": [
+      "pioneer_relaxed_smirking"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_01574.rpy",
+    "line": 243,
+    "anchor": "\"A2 коротко рассмеялась и направилась к свободной скамейке возле ограды.\"",
+    "person": "a2",
+    "pose": "relaxed",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_a2 pioneer_relaxed_gentle_smile",
+    "tag": "ns_d1_a2",
+    "reason": "A2 коротко рассмеялась и направилась к свободной скамейке возле ограды.",
+    "result_line": 249,
+    "expected_attributes": [
+      "pioneer_relaxed_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_01574.rpy",
+    "line": 268,
+    "anchor": "\"A2 усмехнулась и снова посмотрела на площадку.\"",
+    "person": "a2",
+    "pose": "relaxed",
+    "emotion": "smirking",
+    "outfit": "pioneer",
+    "image": "ns_ed_a2 pioneer_relaxed_smirking",
+    "tag": "ns_d1_a2",
+    "reason": "A2 усмехнулась и снова посмотрела на площадку.",
+    "result_line": 277,
+    "expected_attributes": [
+      "pioneer_relaxed_smirking"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_01798.rpy",
+    "line": 98,
+    "anchor": "\"6O заметно оживилась.\"",
+    "person": "sixo",
+    "pose": "excited",
+    "emotion": "delighted",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_excited_delighted",
+    "tag": "ns_d1_sixo",
+    "reason": "6O заметно оживилась.",
+    "result_line": 101,
+    "expected_attributes": [
+      "pioneer_excited_delighted"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_01798.rpy",
+    "line": 109,
+    "anchor": "\"6O рассмеялась.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O рассмеялась.",
+    "result_line": 115,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_01798.rpy",
+    "line": 140,
+    "anchor": "\"6O рассмеялась.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O рассмеялась.",
+    "result_line": 149,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_01798.rpy",
+    "line": 233,
+    "anchor": "\"6O рассмеялась.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O рассмеялась.",
+    "result_line": 245,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_01798.rpy",
+    "line": 259,
+    "anchor": "\"6O улыбнулась и направилась обратно по дороге, которую мы только что проверили.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O улыбнулась и направилась обратно по дороге, которую мы только что проверили.",
+    "result_line": 274,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_01798.rpy",
+    "line": 359,
+    "anchor": "\"6O улыбнулась.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O улыбнулась.",
+    "result_line": 377,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02012.rpy",
+    "line": 146,
+    "anchor": "\"21O улыбнулась.\"",
+    "person": "twentyone",
+    "pose": "relaxed",
+    "emotion": "subtle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_twentyone pioneer_relaxed_subtle_smile",
+    "tag": "ns_d1_twentyone",
+    "reason": "21O улыбнулась.",
+    "result_line": 149,
+    "expected_attributes": [
+      "pioneer_relaxed_subtle_smile"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02012.rpy",
+    "line": 269,
+    "anchor": "\"21O ненадолго задумалась.\"",
+    "person": "twentyone",
+    "pose": "reserved",
+    "emotion": "thoughtful",
+    "outfit": "pioneer",
+    "image": "ns_ed_twentyone pioneer_reserved_thoughtful",
+    "tag": "ns_d1_twentyone",
+    "reason": "21O ненадолго задумалась.",
+    "result_line": 275,
+    "expected_attributes": [
+      "pioneer_reserved_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02012.rpy",
+    "line": 315,
+    "anchor": "\"21O слегка улыбнулась и снова взяла читательскую карточку.\"",
+    "person": "twentyone",
+    "pose": "relaxed",
+    "emotion": "subtle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_twentyone pioneer_relaxed_subtle_smile",
+    "tag": "ns_d1_twentyone",
+    "reason": "21O слегка улыбнулась и снова взяла читательскую карточку.",
+    "result_line": 324,
+    "expected_attributes": [
+      "pioneer_relaxed_subtle_smile"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02012.rpy",
+    "line": 335,
+    "anchor": "\"21O негромко рассмеялась и взяла следующую читательскую карточку.\"",
+    "person": "twentyone",
+    "pose": "relaxed",
+    "emotion": "subtle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_twentyone pioneer_relaxed_subtle_smile",
+    "tag": "ns_d1_twentyone",
+    "reason": "21O негромко рассмеялась и взяла следующую читательскую карточку.",
+    "result_line": 347,
+    "expected_attributes": [
+      "pioneer_relaxed_subtle_smile"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02209.rpy",
+    "line": 141,
+    "anchor": "\"Белая улыбнулась.\"",
+    "person": "white",
+    "pose": "idle",
+    "emotion": "slight_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_white pioneer_idle_slight_smile",
+    "tag": "ns_d1_white",
+    "reason": "Белая улыбнулась.",
+    "result_line": 144,
+    "expected_attributes": [
+      "pioneer_idle_slight_smile"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02209.rpy",
+    "line": 260,
+    "anchor": "\"Белая негромко рассмеялась.\"",
+    "person": "white",
+    "pose": "idle",
+    "emotion": "slight_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_white pioneer_idle_slight_smile",
+    "tag": "ns_d1_white",
+    "reason": "Белая негромко рассмеялась.",
+    "result_line": 266,
+    "expected_attributes": [
+      "pioneer_idle_slight_smile"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02209.rpy",
+    "line": 295,
+    "anchor": "\"Белая рассмеялась.\"",
+    "person": "white",
+    "pose": "idle",
+    "emotion": "slight_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_white pioneer_idle_slight_smile",
+    "tag": "ns_d1_white",
+    "reason": "Белая рассмеялась.",
+    "result_line": 304,
+    "expected_attributes": [
+      "pioneer_idle_slight_smile"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02430.rpy",
+    "line": 52,
+    "anchor": "\"Девола немного удивлённо посмотрела на меня, после чего наконец смогла освободить руку.\"",
+    "person": "devola",
+    "pose": "idle",
+    "emotion": "surprised",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_idle_surprised",
+    "tag": "ns_d1_devola",
+    "reason": "Девола немного удивлённо посмотрела на меня, после чего наконец смогла освободить руку.",
+    "result_line": 55,
+    "expected_attributes": [
+      "pioneer_idle_surprised"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02430.rpy",
+    "line": 89,
+    "anchor": "\"Девола улыбнулась, и мы направились по дорожке в сторону эстрады.\"",
+    "person": "devola",
+    "pose": "idle",
+    "emotion": "cheerful",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_idle_cheerful",
+    "tag": "ns_d1_devola",
+    "reason": "Девола улыбнулась, и мы направились по дорожке в сторону эстрады.",
+    "result_line": 95,
+    "expected_attributes": [
+      "pioneer_idle_cheerful"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02430.rpy",
+    "line": 117,
+    "anchor": "\"Девола негромко рассмеялась.\"",
+    "person": "devola",
+    "pose": "laugh",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_laugh_laughing",
+    "tag": "ns_d1_devola",
+    "reason": "Девола негромко рассмеялась.",
+    "result_line": 126,
+    "expected_attributes": [
+      "pioneer_laugh_laughing"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02430.rpy",
+    "line": 131,
+    "anchor": "\"Девола усмехнулась.\"",
+    "person": "devola",
+    "pose": "teasing",
+    "emotion": "sly_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_teasing_sly_smile",
+    "tag": "ns_d1_devola",
+    "reason": "Девола усмехнулась.",
+    "result_line": 143,
+    "expected_attributes": [
+      "pioneer_teasing_sly_smile"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02430.rpy",
+    "line": 152,
+    "anchor": "\"Девола рассмеялась.\"",
+    "person": "devola",
+    "pose": "laugh",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_laugh_laughing",
+    "tag": "ns_d1_devola",
+    "reason": "Девола рассмеялась.",
+    "result_line": 167,
+    "expected_attributes": [
+      "pioneer_laugh_laughing"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02430.rpy",
+    "line": 309,
+    "anchor": "\"Девола задумалась.\"",
+    "person": "devola",
+    "pose": "idle",
+    "emotion": "serious",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_idle_serious",
+    "tag": "ns_d1_devola",
+    "reason": "Девола задумалась.",
+    "result_line": 327,
+    "expected_attributes": [
+      "pioneer_idle_serious"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02430.rpy",
+    "line": 319,
+    "anchor": "\"Девола довольно улыбнулась.\"",
+    "person": "devola",
+    "pose": "idle",
+    "emotion": "cheerful",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_idle_cheerful",
+    "tag": "ns_d1_devola",
+    "reason": "Девола довольно улыбнулась.",
+    "result_line": 340,
+    "expected_attributes": [
+      "pioneer_idle_cheerful"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02630.rpy",
+    "line": 99,
+    "anchor": "\"Попола рассмеялась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_laughing",
+    "tag": "ns_d1_popola",
+    "reason": "Попола рассмеялась.",
+    "result_line": 102,
+    "expected_attributes": [
+      "pioneer_idle_laughing"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02630.rpy",
+    "line": 150,
+    "anchor": "\"Попола нахмурилась, посмотрела на линию, а затем снова повернулась ко мне.\"",
+    "person": "popola",
+    "pose": "thoughtful",
+    "emotion": "annoyed",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_thoughtful_annoyed",
+    "tag": "ns_d1_popola",
+    "reason": "Попола нахмурилась, посмотрела на линию, а затем снова повернулась ко мне.",
+    "result_line": 156,
+    "expected_attributes": [
+      "pioneer_thoughtful_annoyed"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02630.rpy",
+    "line": 175,
+    "anchor": "\"Попола рассмеялась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_laughing",
+    "tag": "ns_d1_popola",
+    "reason": "Попола рассмеялась.",
+    "result_line": 184,
+    "expected_attributes": [
+      "pioneer_idle_laughing"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02630.rpy",
+    "line": 264,
+    "anchor": "\"Попола посмотрела на площадку и улыбнулась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_gentle_smile",
+    "tag": "ns_d1_popola",
+    "reason": "Попола посмотрела на площадку и улыбнулась.",
+    "result_line": 276,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02630.rpy",
+    "line": 281,
+    "anchor": "\"Попола задумалась.\"",
+    "person": "popola",
+    "pose": "thoughtful",
+    "emotion": "thoughtful",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_thoughtful_thoughtful",
+    "tag": "ns_d1_popola",
+    "reason": "Попола задумалась.",
+    "result_line": 296,
+    "expected_attributes": [
+      "pioneer_thoughtful_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02630.rpy",
+    "line": 339,
+    "anchor": "\"Попола рассмеялась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_laughing",
+    "tag": "ns_d1_popola",
+    "reason": "Попола рассмеялась.",
+    "result_line": 357,
+    "expected_attributes": [
+      "pioneer_idle_laughing"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02859.rpy",
+    "line": 359,
+    "anchor": "\"6O улыбнулась.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O улыбнулась.",
+    "result_line": 362,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02859.rpy",
+    "line": 516,
+    "anchor": "\"A2 усмехнулась и направилась к выходу с площадки.\"",
+    "person": "a2",
+    "pose": "relaxed",
+    "emotion": "smirking",
+    "outfit": "pioneer",
+    "image": "ns_ed_a2 pioneer_relaxed_smirking",
+    "tag": "ns_d1_a2",
+    "reason": "A2 усмехнулась и направилась к выходу с площадки.",
+    "result_line": 522,
+    "expected_attributes": [
+      "pioneer_relaxed_smirking"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_03169.rpy",
+    "line": 285,
+    "anchor": "\"6O рассмеялась.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O рассмеялась.",
+    "result_line": 288,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_03169.rpy",
+    "line": 330,
+    "anchor": "\"6O довольно улыбнулась.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O довольно улыбнулась.",
+    "result_line": 336,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_03169.rpy",
+    "line": 548,
+    "anchor": "\"21O негромко рассмеялась.\"",
+    "person": "twentyone",
+    "pose": "relaxed",
+    "emotion": "subtle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_twentyone pioneer_relaxed_subtle_smile",
+    "tag": "ns_d1_twentyone",
+    "reason": "21O негромко рассмеялась.",
+    "result_line": 557,
+    "expected_attributes": [
+      "pioneer_relaxed_subtle_smile"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_03169.rpy",
+    "line": 551,
+    "anchor": "\"Белая улыбнулась и убрала окончательный список в свою папку.\"",
+    "person": "white",
+    "pose": "idle",
+    "emotion": "slight_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_white pioneer_idle_slight_smile",
+    "tag": "ns_d1_white",
+    "reason": "Белая улыбнулась и убрала окончательный список в свою папку.",
+    "result_line": 563,
+    "expected_attributes": [
+      "pioneer_idle_slight_smile"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_03169.rpy",
+    "line": 563,
+    "anchor": "\"Белая рассмеялась.\"",
+    "person": "white",
+    "pose": "idle",
+    "emotion": "slight_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_white pioneer_idle_slight_smile",
+    "tag": "ns_d1_white",
+    "reason": "Белая рассмеялась.",
+    "result_line": 578,
+    "expected_attributes": [
+      "pioneer_idle_slight_smile"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_03492.rpy",
+    "line": 36,
+    "anchor": "\"21O негромко рассмеялась.\"",
+    "person": "twentyone",
+    "pose": "relaxed",
+    "emotion": "subtle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_twentyone pioneer_relaxed_subtle_smile",
+    "tag": "ns_d1_twentyone",
+    "reason": "21O негромко рассмеялась.",
+    "result_line": 39,
+    "expected_attributes": [
+      "pioneer_relaxed_subtle_smile"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_03492.rpy",
+    "line": 180,
+    "anchor": "\"9S рассмеялся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_happy",
+    "tag": "ns_d1_nines",
+    "reason": "9S рассмеялся.",
+    "result_line": 186,
+    "expected_attributes": [
+      "pioneer_idle_happy"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_03492.rpy",
+    "line": 216,
+    "anchor": "\"6O задумалась.\"",
+    "person": "sixo",
+    "pose": "idle",
+    "emotion": "curious",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_idle_curious",
+    "tag": "ns_d1_sixo",
+    "reason": "6O задумалась.",
+    "result_line": 225,
+    "expected_attributes": [
+      "pioneer_idle_curious"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_03492.rpy",
+    "line": 222,
+    "anchor": "\"6O рассмеялась.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O рассмеялась.",
+    "result_line": 234,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_03866.rpy",
+    "line": 58,
+    "anchor": "\"Белая немного удивлённо посмотрела на нас.\"",
+    "person": "white",
+    "pose": "idle",
+    "emotion": "surprised",
+    "outfit": "pioneer",
+    "image": "ns_ed_white pioneer_idle_surprised",
+    "tag": "ns_d1_white",
+    "reason": "Белая немного удивлённо посмотрела на нас.",
+    "result_line": 61,
+    "expected_attributes": [
+      "pioneer_idle_surprised"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_04017.rpy",
+    "line": 48,
+    "anchor": "\"Девятка рассмеялся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_happy",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка рассмеялся.",
+    "result_line": 51,
+    "expected_attributes": [
+      "pioneer_idle_happy"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_04017.rpy",
+    "line": 110,
+    "anchor": "\"Устроившись на кровати, 9S открыл её примерно посередине и принялся читать.\"",
+    "person": "nines",
+    "pose": "reading",
+    "emotion": "neutral",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_reading_neutral",
+    "tag": "ns_d1_nines",
+    "reason": "Устроившись на кровати, 9S открыл её примерно посередине и принялся читать.",
+    "result_line": 116,
+    "expected_attributes": [
+      "pioneer_reading_neutral"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_04017.rpy",
+    "line": 124,
+    "anchor": "\"9S удивлённо поднял голову.\"",
+    "person": "nines",
+    "pose": "reading",
+    "emotion": "surprised",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_reading_surprised",
+    "tag": "ns_d1_nines",
+    "reason": "9S удивлённо поднял голову.",
+    "result_line": 133,
+    "expected_attributes": [
+      "pioneer_reading_surprised"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_04017.rpy",
+    "line": 188,
+    "anchor": "\"9S тоже рассмеялся.\"",
+    "person": "nines",
+    "pose": "reading",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_reading_happy",
+    "tag": "ns_d1_nines",
+    "reason": "9S тоже рассмеялся.",
+    "result_line": 200,
+    "expected_attributes": [
+      "pioneer_reading_happy"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_04017.rpy",
+    "line": 196,
+    "anchor": "\"9S снова рассмеялся.\"",
+    "person": "nines",
+    "pose": "reading",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_reading_happy",
+    "tag": "ns_d1_nines",
+    "reason": "9S снова рассмеялся.",
+    "result_line": 211,
+    "expected_attributes": [
+      "pioneer_reading_happy"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_04017.rpy",
+    "line": 199,
+    "anchor": "\"Девятка уже собирался продолжить чтение, однако, перелистнув несколько страниц, ненадолго задумался.\"",
+    "person": "nines",
+    "pose": "reading",
+    "emotion": "thoughtful",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_reading_thoughtful",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка уже собирался продолжить чтение, однако, перелистнув несколько страниц, ненадолго задумался.",
+    "result_line": 217,
+    "expected_attributes": [
+      "pioneer_reading_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_04017.rpy",
+    "line": 210,
+    "anchor": "\"Он вложил между страницами закладку и закрыл книгу.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "Он вложил между страницами закладку и закрыл книгу.",
+    "result_line": 231,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_04017.rpy",
+    "line": 290,
+    "anchor": "\"9S улыбнулся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "9S улыбнулся.",
+    "result_line": 314,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_04017.rpy",
+    "line": 301,
+    "anchor": "\"Девятка рассмеялся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_happy",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка рассмеялся.",
+    "result_line": 328,
+    "expected_attributes": [
+      "pioneer_idle_happy"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00063.rpy",
+    "line": 64,
+    "anchor": "\"Девятка улыбнулся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка улыбнулся.",
+    "result_line": 67,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00063.rpy",
+    "line": 166,
+    "anchor": "\"9S рассмеялся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_happy",
+    "tag": "ns_d1_nines",
+    "reason": "9S рассмеялся.",
+    "result_line": 172,
+    "expected_attributes": [
+      "pioneer_idle_happy"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00162.rpy",
+    "line": 134,
+    "anchor": "\"Девятка рассмеялся и принялся снимать оставшуюся скорлупу.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_happy",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка рассмеялся и принялся снимать оставшуюся скорлупу.",
+    "result_line": 137,
+    "expected_attributes": [
+      "pioneer_idle_happy"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00162.rpy",
+    "line": 161,
+    "anchor": "\"9S немного задумался.\"",
+    "person": "nines",
+    "pose": "thinking",
+    "emotion": "thoughtful",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_thinking_thoughtful",
+    "tag": "ns_d1_nines",
+    "reason": "9S немного задумался.",
+    "result_line": 167,
+    "expected_attributes": [
+      "pioneer_thinking_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00162.rpy",
+    "line": 208,
+    "anchor": "\"Девятка улыбнулся, закрыл блокнот и убрал его обратно в карман.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка улыбнулся, закрыл блокнот и убрал его обратно в карман.",
+    "result_line": 217,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00279.rpy",
+    "line": 59,
+    "anchor": "\"Белая улыбнулась, хотя смысл моего замечания, судя по всему, остался ей не совсем понятен.\"",
+    "person": "white",
+    "pose": "idle",
+    "emotion": "slight_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_white pioneer_idle_slight_smile",
+    "tag": "ns_d1_white",
+    "reason": "Белая улыбнулась, хотя смысл моего замечания, судя по всему, остался ей не совсем понятен.",
+    "result_line": 62,
+    "expected_attributes": [
+      "pioneer_idle_slight_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00279.rpy",
+    "line": 185,
+    "anchor": "\"Девятка улыбнулся и закончил запись.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка улыбнулся и закончил запись.",
+    "result_line": 191,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00459.rpy",
+    "line": 75,
+    "anchor": "\"Девятка рассмеялся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_happy",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка рассмеялся.",
+    "result_line": 78,
+    "expected_attributes": [
+      "pioneer_idle_happy"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00459.rpy",
+    "line": 82,
+    "anchor": "\"Белая улыбнулась.\"",
+    "person": "white",
+    "pose": "idle",
+    "emotion": "slight_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_white pioneer_idle_slight_smile",
+    "tag": "ns_d1_white",
+    "reason": "Белая улыбнулась.",
+    "result_line": 88,
+    "expected_attributes": [
+      "pioneer_idle_slight_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00459.rpy",
+    "line": 227,
+    "anchor": "\"Девятка задумался.\"",
+    "person": "nines",
+    "pose": "thinking",
+    "emotion": "thoughtful",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_thinking_thoughtful",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка задумался.",
+    "result_line": 236,
+    "expected_attributes": [
+      "pioneer_thinking_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00622.rpy",
+    "line": 187,
+    "anchor": "\"A2 удовлетворённо усмехнулась.\"",
+    "person": "a2",
+    "pose": "relaxed",
+    "emotion": "smirking",
+    "outfit": "pioneer",
+    "image": "ns_ed_a2 pioneer_relaxed_smirking",
+    "tag": "ns_d1_a2",
+    "reason": "A2 удовлетворённо усмехнулась.",
+    "result_line": 190,
+    "expected_attributes": [
+      "pioneer_relaxed_smirking"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00822.rpy",
+    "line": 200,
+    "anchor": "\"2B рассмеялась.\"",
+    "person": "twob",
+    "pose": "relaxed",
+    "emotion": "soft_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_twob pioneer_relaxed_soft_smile",
+    "tag": "ns_d1_twob",
+    "reason": "2B рассмеялась.",
+    "result_line": 203,
+    "expected_attributes": [
+      "pioneer_relaxed_soft_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01012.rpy",
+    "line": 81,
+    "anchor": "\"A2 рассмеялась.\"",
+    "person": "a2",
+    "pose": "relaxed",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_a2 pioneer_relaxed_gentle_smile",
+    "tag": "ns_d1_a2",
+    "reason": "A2 рассмеялась.",
+    "result_line": 84,
+    "expected_attributes": [
+      "pioneer_relaxed_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01012.rpy",
+    "line": 99,
+    "anchor": "\"A2 рассмеялась и снова убрала карты.\"",
+    "person": "a2",
+    "pose": "relaxed",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_a2 pioneer_relaxed_gentle_smile",
+    "tag": "ns_d1_a2",
+    "reason": "A2 рассмеялась и снова убрала карты.",
+    "result_line": 105,
+    "expected_attributes": [
+      "pioneer_relaxed_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01075.rpy",
+    "line": 71,
+    "anchor": "\"Он открыл книгу на отмеченной закладкой странице.\"",
+    "person": "nines",
+    "pose": "reading",
+    "emotion": "neutral",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_reading_neutral",
+    "tag": "ns_d1_nines",
+    "reason": "Он открыл книгу на отмеченной закладкой странице.",
+    "result_line": 74,
+    "expected_attributes": [
+      "pioneer_reading_neutral"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01075.rpy",
+    "line": 76,
+    "anchor": "\"Девятка улыбнулся.\"",
+    "person": "nines",
+    "pose": "reading",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_reading_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка улыбнулся.",
+    "result_line": 82,
+    "expected_attributes": [
+      "pioneer_reading_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01075.rpy",
+    "line": 83,
+    "anchor": "\"Он рассмеялся и закрыл книгу, оставив закладку на прежнем месте.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_happy",
+    "tag": "ns_d1_nines",
+    "reason": "Он рассмеялся и закрыл книгу, оставив закладку на прежнем месте.",
+    "result_line": 92,
+    "expected_attributes": [
+      "pioneer_idle_happy"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01124.rpy",
+    "line": 68,
+    "anchor": "\"Девятка посмотрел в книгу, немного наклонился к микрофону.\"",
+    "person": "nines",
+    "pose": "reading",
+    "emotion": "thoughtful",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_reading_thoughtful",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка посмотрел в книгу, немного наклонился к микрофону.",
+    "result_line": 71,
+    "expected_attributes": [
+      "pioneer_reading_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01124.rpy",
+    "line": 87,
+    "anchor": "\"Девятка поднял глаза от книги и улыбнулся, после чего продолжил чтение.\"",
+    "person": "nines",
+    "pose": "reading",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_reading_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка поднял глаза от книги и улыбнулся, после чего продолжил чтение.",
+    "result_line": 93,
+    "expected_attributes": [
+      "pioneer_reading_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01124.rpy",
+    "line": 129,
+    "anchor": "\"Он вложил закладку между страницами, закрыл книгу и спустился со сцены.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "Он вложил закладку между страницами, закрыл книгу и спустился со сцены.",
+    "result_line": 138,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01124.rpy",
+    "line": 137,
+    "anchor": "\"Девятка рассмеялся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_happy",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка рассмеялся.",
+    "result_line": 149,
+    "expected_attributes": [
+      "pioneer_idle_happy"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01124.rpy",
+    "line": 203,
+    "anchor": "\"Девятка улыбнулся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка улыбнулся.",
+    "result_line": 218,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01124.rpy",
+    "line": 217,
+    "anchor": "\"Девятка рассмеялся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_happy",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка рассмеялся.",
+    "result_line": 235,
+    "expected_attributes": [
+      "pioneer_idle_happy"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01124.rpy",
+    "line": 237,
+    "anchor": "\"Девятка улыбнулся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка улыбнулся.",
+    "result_line": 258,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01239.rpy",
+    "line": 53,
+    "anchor": "\"Девятка уже поднимался по ступенькам с книгой в руках.\"",
+    "person": "nines",
+    "pose": "reading",
+    "emotion": "neutral",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_reading_neutral",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка уже поднимался по ступенькам с книгой в руках.",
+    "result_line": 56,
+    "expected_attributes": [
+      "pioneer_reading_neutral"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01239.rpy",
+    "line": 100,
+    "anchor": "\"Девятка заметил меня среди зрителей и улыбнулся.\"",
+    "person": "nines",
+    "pose": "reading",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_reading_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка заметил меня среди зрителей и улыбнулся.",
+    "result_line": 106,
+    "expected_attributes": [
+      "pioneer_reading_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01239.rpy",
+    "line": 112,
+    "anchor": "\"Он вложил между страницами закладку, закрыл книгу и спустился со сцены.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "Он вложил между страницами закладку, закрыл книгу и спустился со сцены.",
+    "result_line": 121,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01239.rpy",
+    "line": 126,
+    "anchor": "\"Девятка рассмеялся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_happy",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка рассмеялся.",
+    "result_line": 138,
+    "expected_attributes": [
+      "pioneer_idle_happy"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01239.rpy",
+    "line": 148,
+    "anchor": "\"Девятка улыбнулся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка улыбнулся.",
+    "result_line": 163,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01329.rpy",
+    "line": 156,
+    "anchor": "\"A2 довольно улыбнулась.\"",
+    "person": "a2",
+    "pose": "relaxed",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_a2 pioneer_relaxed_gentle_smile",
+    "tag": "ns_d1_a2",
+    "reason": "A2 довольно улыбнулась.",
+    "result_line": 159,
+    "expected_attributes": [
+      "pioneer_relaxed_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01605.rpy",
+    "line": 136,
+    "anchor": "\"6O рассмеялась.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O рассмеялась.",
+    "result_line": 139,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01605.rpy",
+    "line": 164,
+    "anchor": "\"6O задумчиво раскрыла тетрадь.\"",
+    "person": "sixo",
+    "pose": "idle",
+    "emotion": "curious",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_idle_curious",
+    "tag": "ns_d1_sixo",
+    "reason": "6O задумчиво раскрыла тетрадь.",
+    "result_line": 170,
+    "expected_attributes": [
+      "pioneer_idle_curious"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01605.rpy",
+    "line": 185,
+    "anchor": "\"6O улыбнулась и принялась исправлять подсказку.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O улыбнулась и принялась исправлять подсказку.",
+    "result_line": 194,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01605.rpy",
+    "line": 264,
+    "anchor": "\"6O хитро улыбнулась.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O хитро улыбнулась.",
+    "result_line": 276,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01605.rpy",
+    "line": 297,
+    "anchor": "\"6O довольно улыбнулась.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O довольно улыбнулась.",
+    "result_line": 312,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01605.rpy",
+    "line": 372,
+    "anchor": "\"6O с удивлением посмотрела на него.\"",
+    "person": "sixo",
+    "pose": "idle",
+    "emotion": "surprised",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_idle_surprised",
+    "tag": "ns_d1_sixo",
+    "reason": "6O с удивлением посмотрела на него.",
+    "result_line": 390,
+    "expected_attributes": [
+      "pioneer_idle_surprised"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01834.rpy",
+    "line": 53,
+    "anchor": "\"6O рассмеялась.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O рассмеялась.",
+    "result_line": 56,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01902.rpy",
+    "line": 66,
+    "anchor": "\"6O засмеялась.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O засмеялась.",
+    "result_line": 69,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01959.rpy",
+    "line": 188,
+    "anchor": "\"21O усмехнулась.\"",
+    "person": "twentyone",
+    "pose": "relaxed",
+    "emotion": "subtle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_twentyone pioneer_relaxed_subtle_smile",
+    "tag": "ns_d1_twentyone",
+    "reason": "21O усмехнулась.",
+    "result_line": 191,
+    "expected_attributes": [
+      "pioneer_relaxed_subtle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01959.rpy",
+    "line": 201,
+    "anchor": "\"21O негромко рассмеялась.\"",
+    "person": "twentyone",
+    "pose": "relaxed",
+    "emotion": "subtle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_twentyone pioneer_relaxed_subtle_smile",
+    "tag": "ns_d1_twentyone",
+    "reason": "21O негромко рассмеялась.",
+    "result_line": 207,
+    "expected_attributes": [
+      "pioneer_relaxed_subtle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02083.rpy",
+    "line": 109,
+    "anchor": "\"21O улыбнулась.\"",
+    "person": "twentyone",
+    "pose": "relaxed",
+    "emotion": "subtle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_twentyone pioneer_relaxed_subtle_smile",
+    "tag": "ns_d1_twentyone",
+    "reason": "21O улыбнулась.",
+    "result_line": 112,
+    "expected_attributes": [
+      "pioneer_relaxed_subtle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02152.rpy",
+    "line": 95,
+    "anchor": "\"21O улыбнулась.\"",
+    "person": "twentyone",
+    "pose": "relaxed",
+    "emotion": "subtle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_twentyone pioneer_relaxed_subtle_smile",
+    "tag": "ns_d1_twentyone",
+    "reason": "21O улыбнулась.",
+    "result_line": 98,
+    "expected_attributes": [
+      "pioneer_relaxed_subtle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02199.rpy",
+    "line": 43,
+    "anchor": "\"21O улыбнулась и открыла передо мной дверь.\"",
+    "person": "twentyone",
+    "pose": "relaxed",
+    "emotion": "subtle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_twentyone pioneer_relaxed_subtle_smile",
+    "tag": "ns_d1_twentyone",
+    "reason": "21O улыбнулась и открыла передо мной дверь.",
+    "result_line": 46,
+    "expected_attributes": [
+      "pioneer_relaxed_subtle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02250.rpy",
+    "line": 58,
+    "anchor": "\"Белая улыбнулась.\"",
+    "person": "white",
+    "pose": "idle",
+    "emotion": "slight_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_white pioneer_idle_slight_smile",
+    "tag": "ns_d1_white",
+    "reason": "Белая улыбнулась.",
+    "result_line": 61,
+    "expected_attributes": [
+      "pioneer_idle_slight_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02250.rpy",
+    "line": 87,
+    "anchor": "\"Белая посмотрела на рисунок и усмехнулась.\"",
+    "person": "white",
+    "pose": "idle",
+    "emotion": "slight_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_white pioneer_idle_slight_smile",
+    "tag": "ns_d1_white",
+    "reason": "Белая посмотрела на рисунок и усмехнулась.",
+    "result_line": 93,
+    "expected_attributes": [
+      "pioneer_idle_slight_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02250.rpy",
+    "line": 123,
+    "anchor": "\"Белая рассмеялась.\"",
+    "person": "white",
+    "pose": "idle",
+    "emotion": "slight_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_white pioneer_idle_slight_smile",
+    "tag": "ns_d1_white",
+    "reason": "Белая рассмеялась.",
+    "result_line": 132,
+    "expected_attributes": [
+      "pioneer_idle_slight_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02250.rpy",
+    "line": 183,
+    "anchor": "\"Белая рассмеялась.\"",
+    "person": "white",
+    "pose": "idle",
+    "emotion": "slight_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_white pioneer_idle_slight_smile",
+    "tag": "ns_d1_white",
+    "reason": "Белая рассмеялась.",
+    "result_line": 195,
+    "expected_attributes": [
+      "pioneer_idle_slight_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02250.rpy",
+    "line": 234,
+    "anchor": "\"Белая рассмеялась.\"",
+    "person": "white",
+    "pose": "idle",
+    "emotion": "slight_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_white pioneer_idle_slight_smile",
+    "tag": "ns_d1_white",
+    "reason": "Белая рассмеялась.",
+    "result_line": 249,
+    "expected_attributes": [
+      "pioneer_idle_slight_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02405.rpy",
+    "line": 35,
+    "anchor": "\"Белая улыбнулась.\"",
+    "person": "white",
+    "pose": "idle",
+    "emotion": "slight_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_white pioneer_idle_slight_smile",
+    "tag": "ns_d1_white",
+    "reason": "Белая улыбнулась.",
+    "result_line": 38,
+    "expected_attributes": [
+      "pioneer_idle_slight_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02481.rpy",
+    "line": 76,
+    "anchor": "\"Заметив меня возле скамейки, Попола улыбнулась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_gentle_smile",
+    "tag": "ns_d1_popola",
+    "reason": "Заметив меня возле скамейки, Попола улыбнулась.",
+    "result_line": 79,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02481.rpy",
+    "line": 91,
+    "anchor": "\"Попола рассмеялась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_laughing",
+    "tag": "ns_d1_popola",
+    "reason": "Попола рассмеялась.",
+    "result_line": 97,
+    "expected_attributes": [
+      "pioneer_idle_laughing"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02481.rpy",
+    "line": 302,
+    "anchor": "\"Девола задумалась.\"",
+    "person": "devola",
+    "pose": "idle",
+    "emotion": "serious",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_idle_serious",
+    "tag": "ns_d1_devola",
+    "reason": "Девола задумалась.",
+    "result_line": 311,
+    "expected_attributes": [
+      "pioneer_idle_serious"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02723.rpy",
+    "line": 60,
+    "anchor": "\"Попола улыбнулась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_gentle_smile",
+    "tag": "ns_d1_popola",
+    "reason": "Попола улыбнулась.",
+    "result_line": 63,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02763.rpy",
+    "line": 21,
+    "anchor": "\"Попола улыбнулась и указала на свободное место ближе к задней линии.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_gentle_smile",
+    "tag": "ns_d1_popola",
+    "reason": "Попола улыбнулась и указала на свободное место ближе к задней линии.",
+    "result_line": 24,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02763.rpy",
+    "line": 76,
+    "anchor": "\"Попола прикрыла рот ладонью, однако скрыть улыбку ей не удалось.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_gentle_smile",
+    "tag": "ns_d1_popola",
+    "reason": "Попола прикрыла рот ладонью, однако скрыть улыбку ей не удалось.",
+    "result_line": 82,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02763.rpy",
+    "line": 105,
+    "anchor": "\"Попола улыбнулась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_gentle_smile",
+    "tag": "ns_d1_popola",
+    "reason": "Попола улыбнулась.",
+    "result_line": 114,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02814.rpy",
+    "line": 55,
+    "anchor": "\"Попола довольно улыбалась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_gentle_smile",
+    "tag": "ns_d1_popola",
+    "reason": "Попола довольно улыбалась.",
+    "result_line": 58,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02867.rpy",
+    "line": 84,
+    "anchor": "\"Попола улыбнулась и хлопнула по ладони стоявшей рядом девушки.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_gentle_smile",
+    "tag": "ns_d1_popola",
+    "reason": "Попола улыбнулась и хлопнула по ладони стоявшей рядом девушки.",
+    "result_line": 87,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02867.rpy",
+    "line": 127,
+    "anchor": "\"Попола рассмеялась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_laughing",
+    "tag": "ns_d1_popola",
+    "reason": "Попола рассмеялась.",
+    "result_line": 133,
+    "expected_attributes": [
+      "pioneer_idle_laughing"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02867.rpy",
+    "line": 262,
+    "anchor": "\"Попола рассмеялась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_laughing",
+    "tag": "ns_d1_popola",
+    "reason": "Попола рассмеялась.",
+    "result_line": 271,
+    "expected_attributes": [
+      "pioneer_idle_laughing"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02867.rpy",
+    "line": 277,
+    "anchor": "\"Попола улыбнулась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_gentle_smile",
+    "tag": "ns_d1_popola",
+    "reason": "Попола улыбнулась.",
+    "result_line": 289,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_03008.rpy",
+    "line": 179,
+    "anchor": "\"21O улыбнулась и дождалась, пока аплодисменты стихнут.\"",
+    "person": "twentyone",
+    "pose": "relaxed",
+    "emotion": "subtle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_twentyone pioneer_relaxed_subtle_smile",
+    "tag": "ns_d1_twentyone",
+    "reason": "21O улыбнулась и дождалась, пока аплодисменты стихнут.",
+    "result_line": 182,
+    "expected_attributes": [
+      "pioneer_relaxed_subtle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_03008.rpy",
+    "line": 198,
+    "anchor": "\"Даже 21O, наблюдавшая за выступлением сбоку от сцены, несколько раз улыбнулась.\"",
+    "person": "twentyone",
+    "pose": "relaxed",
+    "emotion": "subtle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_twentyone pioneer_relaxed_subtle_smile",
+    "tag": "ns_d1_twentyone",
+    "reason": "Даже 21O, наблюдавшая за выступлением сбоку от сцены, несколько раз улыбнулась.",
+    "result_line": 204,
+    "expected_attributes": [
+      "pioneer_relaxed_subtle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_03008.rpy",
+    "line": 273,
+    "anchor": "\"Девятка улыбнулся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_gentle_smile",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка улыбнулся.",
+    "result_line": 282,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_03008.rpy",
+    "line": 301,
+    "anchor": "\"21O улыбнулась.\"",
+    "person": "twentyone",
+    "pose": "relaxed",
+    "emotion": "subtle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_twentyone pioneer_relaxed_subtle_smile",
+    "tag": "ns_d1_twentyone",
+    "reason": "21O улыбнулась.",
+    "result_line": 313,
+    "expected_attributes": [
+      "pioneer_relaxed_subtle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_03008.rpy",
+    "line": 333,
+    "anchor": "\"Девола улыбнулась сестре.\"",
+    "person": "devola",
+    "pose": "idle",
+    "emotion": "cheerful",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_idle_cheerful",
+    "tag": "ns_d1_devola",
+    "reason": "Девола улыбнулась сестре.",
+    "result_line": 348,
+    "expected_attributes": [
+      "pioneer_idle_cheerful"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_03176.rpy",
+    "line": 81,
+    "anchor": "\"6O с улыбкой устроилась рядом с ней.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O с улыбкой устроилась рядом с ней.",
+    "result_line": 84,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_03176.rpy",
+    "line": 106,
+    "anchor": "\"Девола улыбнулась и немного придвинулась к микрофону.\"",
+    "person": "devola",
+    "pose": "idle",
+    "emotion": "cheerful",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_idle_cheerful",
+    "tag": "ns_d1_devola",
+    "reason": "Девола улыбнулась и немного придвинулась к микрофону.",
+    "result_line": 112,
+    "expected_attributes": [
+      "pioneer_idle_cheerful"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_03176.rpy",
+    "line": 114,
+    "anchor": "\"Заметив этот жест, Девола рассмеялась.\"",
+    "person": "devola",
+    "pose": "laugh",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_laugh_laughing",
+    "tag": "ns_d1_devola",
+    "reason": "Заметив этот жест, Девола рассмеялась.",
+    "result_line": 123,
+    "expected_attributes": [
+      "pioneer_laugh_laughing"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_03176.rpy",
+    "line": 239,
+    "anchor": "\"Девола услышала её и рассмеялась.\"",
+    "person": "devola",
+    "pose": "laugh",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_laugh_laughing",
+    "tag": "ns_d1_devola",
+    "reason": "Девола услышала её и рассмеялась.",
+    "result_line": 251,
+    "expected_attributes": [
+      "pioneer_laugh_laughing"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_03176.rpy",
+    "line": 278,
+    "anchor": "\"Попола рассмеялась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_laughing",
+    "tag": "ns_d1_popola",
+    "reason": "Попола рассмеялась.",
+    "result_line": 293,
+    "expected_attributes": [
+      "pioneer_idle_laughing"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_03176.rpy",
+    "line": 362,
+    "anchor": "\"Девола улыбнулась.\"",
+    "person": "devola",
+    "pose": "idle",
+    "emotion": "cheerful",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_idle_cheerful",
+    "tag": "ns_d1_devola",
+    "reason": "Девола улыбнулась.",
+    "result_line": 380,
+    "expected_attributes": [
+      "pioneer_idle_cheerful"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_03176.rpy",
+    "line": 367,
+    "anchor": "\"Девола рассмеялась.\"",
+    "person": "devola",
+    "pose": "laugh",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_devola pioneer_laugh_laughing",
+    "tag": "ns_d1_devola",
+    "reason": "Девола рассмеялась.",
+    "result_line": 388,
+    "expected_attributes": [
+      "pioneer_laugh_laughing"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_03176.rpy",
+    "line": 401,
+    "anchor": "\"6O что-то негромко сказала ей, после чего Девола улыбнулась и повернулась к сцене.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O что-то негромко сказала ей, после чего Девола улыбнулась и повернулась к сцене.",
+    "result_line": 425,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_03314.rpy",
+    "line": 86,
+    "anchor": "\"Попола рассмеялась и подставила свой стакан.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "laughing",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_laughing",
+    "tag": "ns_d1_popola",
+    "reason": "Попола рассмеялась и подставила свой стакан.",
+    "result_line": 89,
+    "expected_attributes": [
+      "pioneer_idle_laughing"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_03314.rpy",
+    "line": 157,
+    "anchor": "\"А 6O, наконец избавившись от кувшина и стаканов, сидела рядом с ними и улыбалась.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "А 6O, наконец избавившись от кувшина и стаканов, сидела рядом с ними и улыбалась.",
+    "result_line": 163,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_03314.rpy",
+    "line": 238,
+    "anchor": "\"Белая улыбнулась и продолжила.\"",
+    "person": "white",
+    "pose": "idle",
+    "emotion": "slight_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_white pioneer_idle_slight_smile",
+    "tag": "ns_d1_white",
+    "reason": "Белая улыбнулась и продолжила.",
+    "result_line": 247,
+    "expected_attributes": [
+      "pioneer_idle_slight_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_03925.rpy",
+    "line": 176,
+    "anchor": "\"6O попыталась улыбнуться.\"",
+    "person": "sixo",
+    "pose": "shy",
+    "emotion": "upset",
+    "outfit": "automata",
+    "image": "ns_ed_sixo automata_shy_upset",
+    "tag": "ns_d1_sixo",
+    "reason": "6O попыталась улыбнуться.",
+    "result_line": 179,
+    "expected_attributes": [
+      "automata_shy_upset"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04123.rpy",
+    "line": 143,
+    "anchor": "\"Белая нахмурилась.\"",
+    "person": "white",
+    "pose": "reserved",
+    "emotion": "strict",
+    "outfit": "automata",
+    "image": "ns_ed_white automata_reserved_strict",
+    "tag": "ns_d1_white",
+    "reason": "Белая нахмурилась.",
+    "result_line": 146,
+    "expected_attributes": [
+      "automata_reserved_strict"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04312.rpy",
+    "line": 188,
+    "anchor": "\"Попола перестала улыбаться и прислушалась.\"",
+    "person": "popola",
+    "pose": "thoughtful",
+    "emotion": "worried",
+    "outfit": "automata",
+    "image": "ns_ed_popola automata_thoughtful_worried",
+    "tag": "ns_d1_popola",
+    "reason": "Попола перестала улыбаться и прислушалась.",
+    "result_line": 191,
+    "expected_attributes": [
+      "automata_thoughtful_worried"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04407.rpy",
+    "line": 214,
+    "anchor": "\"Девятка стоял возле встроенного в стену металлического шкафа, на который я до этого даже не обратил внимания.\"",
+    "person": "nines",
+    "pose": "thinking",
+    "emotion": "thoughtful",
+    "outfit": "automata",
+    "image": "ns_ed_nines automata_thinking_thoughtful",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка стоял возле встроенного в стену металлического шкафа, на который я до этого даже не обратил внимания.",
+    "result_line": 217,
+    "expected_attributes": [
+      "automata_thinking_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04407.rpy",
+    "line": 284,
+    "anchor": "\"Наконец Девятка достал из внутреннего кармана куртки небольшой прибор с экраном и ремешком.\"",
+    "person": "nines",
+    "pose": "thinking",
+    "emotion": "thoughtful",
+    "outfit": "automata",
+    "image": "ns_ed_nines automata_thinking_thoughtful",
+    "tag": "ns_d1_nines",
+    "reason": "Наконец Девятка достал из внутреннего кармана куртки небольшой прибор с экраном и ремешком.",
+    "result_line": 290,
+    "expected_attributes": [
+      "automata_thinking_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04407.rpy",
+    "line": 339,
+    "anchor": "\"Девятка задумался, подбирая слова.\"",
+    "person": "nines",
+    "pose": "thinking",
+    "emotion": "thoughtful",
+    "outfit": "automata",
+    "image": "ns_ed_nines automata_thinking_thoughtful",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка задумался, подбирая слова.",
+    "result_line": 348,
+    "expected_attributes": [
+      "automata_thinking_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "line": 171,
+    "anchor": "ns_popola \"Положи руку на стол, пожалуйста.\"",
+    "person": "popola",
+    "pose": "thoughtful",
+    "emotion": "worried",
+    "outfit": "automata",
+    "image": "ns_ed_popola automata_thoughtful_worried",
+    "tag": "ns_d1_popola",
+    "reason": "Положи руку на стол, пожалуйста.",
+    "result_line": 174,
+    "expected_attributes": [
+      "automata_thoughtful_worried"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "line": 228,
+    "anchor": "ns_white \"Семён, мне нужно уточнить одну вещь.\"",
+    "person": "white",
+    "pose": "reserved",
+    "emotion": "strict",
+    "outfit": "automata",
+    "image": "ns_ed_white automata_reserved_strict",
+    "tag": "ns_d1_white",
+    "reason": "Семён, мне нужно уточнить одну вещь.",
+    "result_line": 234,
+    "expected_attributes": [
+      "automata_reserved_strict"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "line": 510,
+    "anchor": "\"Белая нахмурилась.\"",
+    "person": "white",
+    "pose": "reserved",
+    "emotion": "strict",
+    "outfit": "automata",
+    "image": "ns_ed_white automata_reserved_strict",
+    "tag": "ns_d1_white",
+    "reason": "Белая нахмурилась.",
+    "result_line": 519,
+    "expected_attributes": [
+      "automata_reserved_strict"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "line": 743,
+    "anchor": "\"Попола улыбнулась.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "automata",
+    "image": "ns_ed_popola automata_idle_gentle_smile",
+    "tag": "ns_d1_popola",
+    "reason": "Попола улыбнулась.",
+    "result_line": 755,
+    "expected_attributes": [
+      "automata_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_05186.rpy",
+    "line": 115,
+    "anchor": "\"2B удивлённо приподняла брови.\"",
+    "person": "twob",
+    "pose": "idle",
+    "emotion": "surprised",
+    "outfit": "pioneer",
+    "image": "ns_ed_twob pioneer_idle_surprised",
+    "tag": "ns_d1_twob",
+    "reason": "2B удивлённо приподняла брови.",
+    "result_line": 118,
+    "expected_attributes": [
+      "pioneer_idle_surprised"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_05371.rpy",
+    "line": 71,
+    "anchor": "\"6O улыбнулась и посмотрела на освободившееся место на скамейке.\"",
+    "person": "sixo",
+    "pose": "happy",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_happy_happy",
+    "tag": "ns_d1_sixo",
+    "reason": "6O улыбнулась и посмотрела на освободившееся место на скамейке.",
+    "result_line": 74,
+    "expected_attributes": [
+      "pioneer_happy_happy"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_05371.rpy",
+    "line": 108,
+    "anchor": "\"6O перестала улыбаться.\"",
+    "person": "sixo",
+    "pose": "shy",
+    "emotion": "upset",
+    "outfit": "pioneer",
+    "image": "ns_ed_sixo pioneer_shy_upset",
+    "tag": "ns_d1_sixo",
+    "reason": "6O перестала улыбаться.",
+    "result_line": 114,
+    "expected_attributes": [
+      "pioneer_shy_upset"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_05438.rpy",
+    "line": 98,
+    "anchor": "\"21O задумалась.\"",
+    "person": "twentyone",
+    "pose": "reserved",
+    "emotion": "thoughtful",
+    "outfit": "pioneer",
+    "image": "ns_ed_twentyone pioneer_reserved_thoughtful",
+    "tag": "ns_d1_twentyone",
+    "reason": "21O задумалась.",
+    "result_line": 101,
+    "expected_attributes": [
+      "pioneer_reserved_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_05438.rpy",
+    "line": 128,
+    "anchor": "\"21O улыбнулась.\"",
+    "person": "twentyone",
+    "pose": "relaxed",
+    "emotion": "subtle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_twentyone pioneer_relaxed_subtle_smile",
+    "tag": "ns_d1_twentyone",
+    "reason": "21O улыбнулась.",
+    "result_line": 134,
+    "expected_attributes": [
+      "pioneer_relaxed_subtle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_05508.rpy",
+    "line": 69,
+    "anchor": "\"Белая чуть улыбнулась.\"",
+    "person": "white",
+    "pose": "idle",
+    "emotion": "slight_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_white pioneer_idle_slight_smile",
+    "tag": "ns_d1_white",
+    "reason": "Белая чуть улыбнулась.",
+    "result_line": 72,
+    "expected_attributes": [
+      "pioneer_idle_slight_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_05630.rpy",
+    "line": 39,
+    "anchor": "\"Попола улыбнулась и первой спустилась с крыльца.\"",
+    "person": "popola",
+    "pose": "idle",
+    "emotion": "gentle_smile",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_idle_gentle_smile",
+    "tag": "ns_d1_popola",
+    "reason": "Попола улыбнулась и первой спустилась с крыльца.",
+    "result_line": 42,
+    "expected_attributes": [
+      "pioneer_idle_gentle_smile"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_05630.rpy",
+    "line": 94,
+    "anchor": "\"Попола задумалась.\"",
+    "person": "popola",
+    "pose": "thoughtful",
+    "emotion": "thoughtful",
+    "outfit": "pioneer",
+    "image": "ns_ed_popola pioneer_thoughtful_thoughtful",
+    "tag": "ns_d1_popola",
+    "reason": "Попола задумалась.",
+    "result_line": 100,
+    "expected_attributes": [
+      "pioneer_thoughtful_thoughtful"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_05693.rpy",
+    "line": 101,
+    "anchor": "\"Девятка негромко рассмеялся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_happy",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка негромко рассмеялся.",
+    "result_line": 104,
+    "expected_attributes": [
+      "pioneer_idle_happy"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_05693.rpy",
+    "line": 129,
+    "anchor": "\"Девятка негромко рассмеялся.\"",
+    "person": "nines",
+    "pose": "idle",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "ns_ed_nines pioneer_idle_happy",
+    "tag": "ns_d1_nines",
+    "reason": "Девятка негромко рассмеялся.",
+    "result_line": 135,
+    "expected_attributes": [
+      "pioneer_idle_happy"
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00018.rpy",
+    "line": 85,
+    "anchor": "\"Электроник улыбнулся, но ответить не успел.\"",
+    "person": "el",
+    "pose": "el",
+    "emotion": "smile",
+    "outfit": "pioneer",
+    "image": "el smile pioneer",
+    "tag": "ns_original_el",
+    "reason": "\"Электроник улыбнулся, но ответить не успел.\"",
+    "original": true,
+    "result_line": 88,
+    "expected_attributes": [
+      "smile",
+      "pioneer"
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00018.rpy",
+    "line": 119,
+    "anchor": "ns_edition_al \"Рыжая, стой!\"",
+    "person": "dv",
+    "pose": "dv",
+    "emotion": "angry",
+    "outfit": "pioneer2",
+    "image": "dv angry pioneer2",
+    "tag": "ns_original_dv",
+    "reason": "ns_edition_al \"Рыжая, стой!\"",
+    "original": true,
+    "result_line": 125,
+    "expected_attributes": [
+      "angry",
+      "pioneer2"
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00018.rpy",
+    "line": 121,
+    "anchor": "ns_edition_ul \"А ты догони!\"",
+    "person": "us",
+    "pose": "us",
+    "emotion": "grin",
+    "outfit": "pioneer",
+    "image": "us grin pioneer",
+    "tag": "ns_original_us",
+    "reason": "ns_edition_ul \"А ты догони!\"",
+    "original": true,
+    "result_line": 130,
+    "expected_attributes": [
+      "grin",
+      "pioneer"
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00018.rpy",
+    "line": 162,
+    "anchor": "ns_edition_al \"Математик хренов.\"",
+    "person": "dv",
+    "pose": "dv",
+    "emotion": "grin",
+    "outfit": "pioneer2",
+    "image": "dv grin pioneer2",
+    "tag": "ns_original_dv",
+    "reason": "ns_edition_al \"Математик хренов.\"",
+    "original": true,
+    "result_line": 174,
+    "expected_attributes": [
+      "grin",
+      "pioneer2"
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00018.rpy",
+    "line": 163,
+    "anchor": "\"Ульяна сделала самое невинное лицо, на какое только была способна.\"",
+    "person": "us",
+    "pose": "us",
+    "emotion": "normal",
+    "outfit": "pioneer",
+    "image": "us normal pioneer",
+    "tag": "ns_original_us",
+    "reason": "\"Ульяна сделала самое невинное лицо, на какое только была способна.\"",
+    "original": true,
+    "result_line": 178,
+    "expected_attributes": [
+      "normal",
+      "pioneer"
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00018.rpy",
+    "line": 173,
+    "anchor": "\"Ульяна довольно улыбнулась.\"",
+    "person": "us",
+    "pose": "us",
+    "emotion": "smile",
+    "outfit": "pioneer",
+    "image": "us smile pioneer",
+    "tag": "ns_original_us",
+    "reason": "\"Ульяна довольно улыбнулась.\"",
+    "original": true,
+    "result_line": 191,
+    "expected_attributes": [
+      "smile",
+      "pioneer"
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00018.rpy",
+    "line": 178,
+    "anchor": "\"Алиса только закатила глаза.\"",
+    "person": "dv",
+    "pose": "dv",
+    "emotion": "normal",
+    "outfit": "pioneer2",
+    "image": "dv normal pioneer2",
+    "tag": "ns_original_dv",
+    "reason": "\"Алиса только закатила глаза.\"",
+    "original": true,
+    "result_line": 199,
+    "expected_attributes": [
+      "normal",
+      "pioneer2"
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00018.rpy",
+    "line": 262,
+    "anchor": "\"Ольга Дмитриевна рассмеялась и свернула список.\"",
+    "person": "mt",
+    "pose": "mt",
+    "emotion": "laugh",
+    "outfit": "pioneer",
+    "image": "mt laugh pioneer",
+    "tag": "ns_original_mt",
+    "reason": "\"Ольга Дмитриевна рассмеялась и свернула список.\"",
+    "original": true,
+    "result_line": 286,
+    "expected_attributes": [
+      "laugh",
+      "pioneer"
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00018.rpy",
+    "line": 322,
+    "anchor": "ns_edition_ol \"Семён, ты сегодня нормально спал?\"",
+    "person": "mt",
+    "pose": "mt",
+    "emotion": "surprise",
+    "outfit": "pioneer",
+    "image": "mt surprise pioneer",
+    "tag": "ns_original_mt",
+    "reason": "ns_edition_ol \"Семён, ты сегодня нормально спал?\"",
+    "original": true,
+    "result_line": 349,
+    "expected_attributes": [
+      "surprise",
+      "pioneer"
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00018.rpy",
+    "line": 330,
+    "anchor": "ns_edition_ol \"Температуры вроде нет.\"",
+    "person": "mt",
+    "pose": "mt",
+    "emotion": "normal",
+    "outfit": "pioneer",
+    "image": "mt normal pioneer",
+    "tag": "ns_original_mt",
+    "reason": "ns_edition_ol \"Температуры вроде нет.\"",
+    "original": true,
+    "result_line": 360,
+    "expected_attributes": [
+      "normal",
+      "pioneer"
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00018.rpy",
+    "line": 347,
+    "anchor": "ns_edition_ol \"Ну так и попадёшь!\"",
+    "person": "mt",
+    "pose": "mt",
+    "emotion": "smile",
+    "outfit": "pioneer",
+    "image": "mt smile pioneer",
+    "tag": "ns_original_mt",
+    "reason": "ns_edition_ol \"Ну так и попадёшь!\"",
+    "original": true,
+    "result_line": 380,
+    "expected_attributes": [
+      "smile",
+      "pioneer"
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00145.rpy",
+    "line": 54,
+    "anchor": "ns_edition_sh \"Главное, чтобы на неё ничего тяжёлого не поставили.\"",
+    "person": "sh",
+    "pose": "sh",
+    "emotion": "serious",
+    "outfit": "pioneer",
+    "image": "sh serious pioneer",
+    "tag": "ns_original_sh",
+    "reason": "ns_edition_sh \"Главное, чтобы на неё ничего тяжёлого не поставили.\"",
+    "original": true,
+    "result_line": 57,
+    "expected_attributes": [
+      "serious",
+      "pioneer"
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00145.rpy",
+    "line": 104,
+    "anchor": "\"Славя улыбнулась в ответ.\"",
+    "person": "sl",
+    "pose": "sl",
+    "emotion": "smile",
+    "outfit": "pioneer",
+    "image": "sl smile pioneer",
+    "tag": "ns_original_sl",
+    "reason": "\"Славя улыбнулась в ответ.\"",
+    "original": true,
+    "result_line": 110,
+    "expected_attributes": [
+      "smile",
+      "pioneer"
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00179.rpy",
+    "line": 74,
+    "anchor": "ns_edition_al \"То, что я собираюсь спать.\"",
+    "person": "dv",
+    "pose": "dv",
+    "emotion": "normal",
+    "outfit": "pioneer2",
+    "image": "dv normal pioneer2",
+    "tag": "ns_original_dv",
+    "reason": "ns_edition_al \"То, что я собираюсь спать.\"",
+    "original": true,
+    "result_line": 77,
+    "expected_attributes": [
+      "normal",
+      "pioneer2"
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00179.rpy",
+    "line": 75,
+    "anchor": "ns_edition_ul \"Тогда разбудишь меня, когда захочешь играть.\"",
+    "person": "us",
+    "pose": "us",
+    "emotion": "grin",
+    "outfit": "pioneer",
+    "image": "us grin pioneer",
+    "tag": "ns_original_us",
+    "reason": "ns_edition_ul \"Тогда разбудишь меня, когда захочешь играть.\"",
+    "original": true,
+    "result_line": 81,
+    "expected_attributes": [
+      "grin",
+      "pioneer"
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00179.rpy",
+    "line": 144,
+    "anchor": "ns_edition_mi \"Ой, представляешь, я чуть ноты в музыкальном клубе не оставила!\"",
+    "person": "mi",
+    "pose": "mi",
+    "emotion": "happy",
+    "outfit": "pioneer",
+    "image": "mi happy pioneer",
+    "tag": "ns_original_mi",
+    "reason": "ns_edition_mi \"Ой, представляешь, я чуть ноты в музыкальном клубе не оставила!\"",
+    "original": true,
+    "result_line": 153,
+    "expected_attributes": [
+      "happy",
+      "pioneer"
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00179.rpy",
+    "line": 150,
+    "anchor": "ns_edition_le \"Хорошо, что вспомнила до отправления.\"",
+    "person": "un",
+    "pose": "un",
+    "emotion": "smile",
+    "outfit": "pioneer",
+    "image": "un smile pioneer",
+    "tag": "ns_original_un",
+    "reason": "ns_edition_le \"Хорошо, что вспомнила до отправления.\"",
+    "original": true,
+    "result_line": 162,
+    "expected_attributes": [
+      "smile",
+      "pioneer"
+    ]
+  }
+]

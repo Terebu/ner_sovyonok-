@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "errors": [],
+  "totals": [
+    {
+      "day": 1,
+      "actual": 5789,
+      "expected": 5789
+    },
+    {
+      "day": 2,
+      "actual": 5633,
+      "expected": 5633
+    },
+    {
+      "day": 3,
+      "actual": 8198,
+      "expected": 8198
+    }
+  ]
+}

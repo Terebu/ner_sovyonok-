@@ -1,0 +1,312 @@
+{
+  "markers": [
+    {
+      "paragraph": 73,
+      "file": "days/day_03/edition_00063.rpy",
+      "background": "int_ns_d3_bg05_cabin_day"
+    },
+    {
+      "paragraph": 323,
+      "file": "days/day_03/edition_00279.rpy",
+      "background": "ext_ns_d3_bg01_forest_clear"
+    },
+    {
+      "paragraph": 444,
+      "file": "days/day_03/edition_00279.rpy",
+      "background": "ext_ns_d3_bg01_forest_bypass_clear"
+    },
+    {
+      "paragraph": 462,
+      "file": "days/day_03/edition_00459.rpy",
+      "background": "ext_ns_d3_bg01_forest_bypass_clear"
+    },
+    {
+      "paragraph": 610,
+      "file": "days/day_03/edition_00459.rpy",
+      "background": "ext_ns_d3_bg03_stage_day"
+    },
+    {
+      "paragraph": 625,
+      "file": "days/day_03/edition_00622.rpy",
+      "background": "ext_ns_d3_bg03_stage_day"
+    },
+    {
+      "paragraph": 814,
+      "file": "days/day_03/edition_00622.rpy",
+      "background": "ext_ns_d3_bg03_stage_day"
+    },
+    {
+      "paragraph": 1078,
+      "file": "days/day_03/edition_01075.rpy",
+      "background": "ext_ns_d3_bg03_stage_day"
+    },
+    {
+      "paragraph": 1144,
+      "file": "days/day_03/edition_01124.rpy",
+      "background": "ext_ns_d3_bg03_stage_day"
+    },
+    {
+      "paragraph": 1273,
+      "file": "days/day_03/edition_01239.rpy",
+      "background": "ext_ns_d3_bg03_stage_day"
+    },
+    {
+      "paragraph": 1336,
+      "file": "days/day_03/edition_01329.rpy",
+      "background": "ext_ns_d3_bg04_workshop_awning_day"
+    },
+    {
+      "paragraph": 2221,
+      "file": "days/day_03/edition_02199.rpy",
+      "background": "ext_ns_d3_bg04_workshop_awning_day"
+    },
+    {
+      "paragraph": 3051,
+      "file": "days/day_03/edition_03008.rpy",
+      "background": "ext_ns_d3_bg03_stage_dusk"
+    },
+    {
+      "paragraph": 3144,
+      "file": "days/day_03/edition_03008.rpy",
+      "background": "ext_ns_d3_bg03_stage_dusk"
+    },
+    {
+      "paragraph": 3179,
+      "file": "days/day_03/edition_03176.rpy",
+      "background": "ext_ns_d3_bg03_stage_dusk"
+    },
+    {
+      "paragraph": 3317,
+      "file": "days/day_03/edition_03314.rpy",
+      "background": "ext_ns_d3_bg03_stage_dusk"
+    },
+    {
+      "paragraph": 3395,
+      "file": "days/day_03/edition_03314.rpy",
+      "background": "ext_ns_d3_bg03_stage_night"
+    },
+    {
+      "paragraph": 3442,
+      "file": "days/day_03/edition_03314.rpy",
+      "background": "ext_ns_d3_bg02_camp_alley_night"
+    },
+    {
+      "paragraph": 3464,
+      "file": "days/day_03/edition_03461.rpy",
+      "background": "ext_ns_d3_bg02_camp_alley_night"
+    },
+    {
+      "paragraph": 3519,
+      "file": "days/day_03/edition_03461.rpy",
+      "background": "ext_ns_d3_bg06_city_street_empty"
+    },
+    {
+      "paragraph": 3652,
+      "file": "days/day_03/edition_03649.rpy",
+      "background": "ext_ns_d3_city_machine"
+    },
+    {
+      "paragraph": 3711,
+      "file": "days/day_03/edition_03649.rpy",
+      "background": "ext_ns_d3_bg07_arch_cabinet_closed"
+    },
+    {
+      "paragraph": 3734,
+      "file": "days/day_03/edition_03731.rpy",
+      "background": "ext_ns_d3_city_machine"
+    },
+    {
+      "paragraph": 3804,
+      "file": "days/day_03/edition_03731.rpy",
+      "background": "ext_ns_d3_bg07_arch_cabinet_closed"
+    },
+    {
+      "paragraph": 3828,
+      "file": "days/day_03/edition_03825.rpy",
+      "background": "ext_ns_d3_city_machine"
+    },
+    {
+      "paragraph": 3873,
+      "file": "days/day_03/edition_03825.rpy",
+      "background": "ext_ns_d3_bg07_arch_cabinet_closed"
+    },
+    {
+      "paragraph": 3928,
+      "file": "days/day_03/edition_03925.rpy",
+      "background": "ext_ns_d3_city_machine"
+    },
+    {
+      "paragraph": 4005,
+      "file": "days/day_03/edition_03925.rpy",
+      "background": "ext_ns_d3_bg07_arch_cabinet_closed"
+    },
+    {
+      "paragraph": 4035,
+      "file": "days/day_03/edition_04032.rpy",
+      "background": "ext_ns_d3_city_machine"
+    },
+    {
+      "paragraph": 4094,
+      "file": "days/day_03/edition_04032.rpy",
+      "background": "ext_ns_d3_bg07_arch_cabinet_closed"
+    },
+    {
+      "paragraph": 4126,
+      "file": "days/day_03/edition_04123.rpy",
+      "background": "ext_ns_d3_city_machine"
+    },
+    {
+      "paragraph": 4171,
+      "file": "days/day_03/edition_04123.rpy",
+      "background": "ext_ns_d3_bg07_arch_cabinet_closed"
+    },
+    {
+      "paragraph": 4217,
+      "file": "days/day_03/edition_04214.rpy",
+      "background": "ext_ns_d3_city_machine"
+    },
+    {
+      "paragraph": 4281,
+      "file": "days/day_03/edition_04214.rpy",
+      "background": "ext_ns_d3_bg07_arch_cabinet_closed"
+    },
+    {
+      "paragraph": 4315,
+      "file": "days/day_03/edition_04312.rpy",
+      "background": "ext_ns_d3_city_machine"
+    },
+    {
+      "paragraph": 4363,
+      "file": "days/day_03/edition_04312.rpy",
+      "background": "ext_ns_d3_bg07_arch_cabinet_closed"
+    },
+    {
+      "paragraph": 4410,
+      "file": "days/day_03/edition_04407.rpy",
+      "background": "ext_ns_d3_bg07_arch_cabinet_closed"
+    },
+    {
+      "paragraph": 4681,
+      "file": "days/day_03/edition_04678.rpy",
+      "background": "ext_ns_d3_bg07_arch_cabinet_open"
+    },
+    {
+      "paragraph": 4785,
+      "file": "days/day_03/edition_04716.rpy",
+      "background": "ext_ns_d3_bg02_camp_alley_night"
+    },
+    {
+      "paragraph": 4866,
+      "file": "days/day_03/edition_04863.rpy",
+      "background": "ext_ns_d3_bg02_camp_alley_night"
+    },
+    {
+      "paragraph": 5196,
+      "file": "days/day_03/edition_05186.rpy",
+      "background": "ext_ns_d3_bg02_camp_alley_night"
+    },
+    {
+      "paragraph": 5267,
+      "file": "days/day_03/edition_05256.rpy",
+      "background": "ext_ns_d3_bg02_camp_alley_night"
+    },
+    {
+      "paragraph": 5318,
+      "file": "days/day_03/edition_05310.rpy",
+      "background": "ext_ns_d3_bg08_camp_alley_closed_night"
+    },
+    {
+      "paragraph": 5379,
+      "file": "days/day_03/edition_05371.rpy",
+      "background": "ext_ns_d3_bg02_camp_alley_night"
+    },
+    {
+      "paragraph": 5446,
+      "file": "days/day_03/edition_05438.rpy",
+      "background": "ext_ns_d3_bg02_camp_alley_night"
+    },
+    {
+      "paragraph": 5452,
+      "file": "days/day_03/edition_05438.rpy",
+      "background": "ext_ns_d3_bg04_workshop_awning_night"
+    },
+    {
+      "paragraph": 5504,
+      "file": "days/day_03/edition_05438.rpy",
+      "background": "ext_ns_d3_bg02_camp_alley_night"
+    },
+    {
+      "paragraph": 5559,
+      "file": "days/day_03/edition_05508.rpy",
+      "background": "ext_ns_d3_bg02_camp_alley_night"
+    },
+    {
+      "paragraph": 5573,
+      "file": "days/day_03/edition_05564.rpy",
+      "background": "ext_ns_d3_bg02_camp_alley_night"
+    },
+    {
+      "paragraph": 5624,
+      "file": "days/day_03/edition_05564.rpy",
+      "background": "ext_ns_d3_bg02_camp_alley_night"
+    },
+    {
+      "paragraph": 5644,
+      "file": "days/day_03/edition_05630.rpy",
+      "background": "ext_ns_d3_bg02_camp_alley_night"
+    },
+    {
+      "paragraph": 5688,
+      "file": "days/day_03/edition_05630.rpy",
+      "background": "ext_ns_d3_bg02_camp_alley_night"
+    },
+    {
+      "paragraph": 5702,
+      "file": "days/day_03/edition_05693.rpy",
+      "background": "int_ns_d3_bg05_cabin_ceiling_light"
+    },
+    {
+      "paragraph": 5770,
+      "file": "days/day_03/edition_05693.rpy",
+      "background": "int_ns_d3_bg05_cabin_desk_lamp"
+    }
+  ],
+  "changed_files": [
+    "days/day_03/edition_00063.rpy",
+    "days/day_03/edition_00279.rpy",
+    "days/day_03/edition_00459.rpy",
+    "days/day_03/edition_00622.rpy",
+    "days/day_03/edition_01075.rpy",
+    "days/day_03/edition_01124.rpy",
+    "days/day_03/edition_01239.rpy",
+    "days/day_03/edition_01329.rpy",
+    "days/day_03/edition_02199.rpy",
+    "days/day_03/edition_03008.rpy",
+    "days/day_03/edition_03176.rpy",
+    "days/day_03/edition_03314.rpy",
+    "days/day_03/edition_03461.rpy",
+    "days/day_03/edition_03649.rpy",
+    "days/day_03/edition_03731.rpy",
+    "days/day_03/edition_03825.rpy",
+    "days/day_03/edition_03925.rpy",
+    "days/day_03/edition_04032.rpy",
+    "days/day_03/edition_04123.rpy",
+    "days/day_03/edition_04214.rpy",
+    "days/day_03/edition_04312.rpy",
+    "days/day_03/edition_04407.rpy",
+    "days/day_03/edition_04678.rpy",
+    "days/day_03/edition_04716.rpy",
+    "days/day_03/edition_04863.rpy",
+    "days/day_03/edition_05186.rpy",
+    "days/day_03/edition_05256.rpy",
+    "days/day_03/edition_05310.rpy",
+    "days/day_03/edition_05371.rpy",
+    "days/day_03/edition_05438.rpy",
+    "days/day_03/edition_05508.rpy",
+    "days/day_03/edition_05564.rpy",
+    "days/day_03/edition_05630.rpy",
+    "days/day_03/edition_05693.rpy"
+  ],
+  "dialogue_unchanged": true,
+  "source_archive_sha256": "bf686343544fe9a4c5d9f09289d24064c90467eb0fe45cb07a80c9b0b061d3a3"
+}

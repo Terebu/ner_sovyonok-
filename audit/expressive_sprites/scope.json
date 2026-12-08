@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "baseline": "3cda55d",
+  "edition_files_checked": 144,
+  "changed_files": 97,
+  "new_guarded_cues": 277,
+  "unchanged_projection": "All non-show lines and existing show tags/transforms, excluding newly authored guarded reactions",
+  "errors": []
+}

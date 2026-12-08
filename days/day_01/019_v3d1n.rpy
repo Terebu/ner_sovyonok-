@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
 label ns611_V3D1N:
     $ ns_v611_scene = 'V3D1N'
-    $ save_name = "RC4 · Место для книги"
+    $ save_name = "RC6 · Место для книги"
     window auto
-    $ ns_v611_bg('int_dining_hall_people_day', 'fade')
-    $ ns_v611_amb('ambience_dining_hall_full')
-    $ ns_v611_music('lets_be_friends', 'fadein 2')
-    $ ns_v33_show('n9', 'idle_gentle_smile', 'center')
+    $ ns_background('int_dining_hall_people_day', transition=Dissolve(.75))
+    $ ns_play_ambience('ambience_dining_hall_full')
+    $ ns_play_music('lets_be_friends', 'fadein 2')
+    $ ns_show('n9', 'idle_gentle_smile', 'center')
     "Я опустил поднос на край стола рядом с 9S. Тот тут же подхватил со столешницы раскрытую книгу и спрятал её себе на колени, под край скатерти."
     ns_semyon "Не прячь, Девятка, я без обыска."
     ns_nines "Я не прячу."
@@ -86,9 +86,9 @@ label ns611_V3D1N:
     "На этот раз я остановился заранее, пропустил его и даже сумел не прокомментировать собственное достижение."
     "Когда вышли на улицу, новая закладка уже торчала из сборника."
     "Косой край было видно издалека."
-    $ ns_v611_bg('ext_square_day', 'fade')
-    $ ns_v611_amb('ambience_camp_center_day')
-    $ ns_v33_show('n9', 'idle_gentle_smile', 'center')
+    $ ns_background('ext_square_day', transition=Dissolve(.75))
+    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_show('n9', 'idle_gentle_smile', 'center')
     "После обеда мы вышли на центральную площадь и устроились на длинной скамейке под деревьями."
     "9S положил книгу между нами на тёплые доски, заложив палец на нужной странице."
     ns_semyon "Дочитай."
@@ -106,4 +106,3 @@ label ns611_V3D1N:
     "Уже через полминуты, дойдя до нижнего абзаца, 9S вопросительно покосился на меня; я ткнул пальцем в строчку, на которой застрял."
     "Он не стал расспрашивать про вчерашний отъезд — осторожно перевернул лист и развернул корешок чуть сильнее в мою сторону."
     jump ns611_V3D1N2
-    jump ns_rc4_continued

@@ -1,0 +1,368 @@
+[
+  {
+    "file": "days/day_01/edition_00515.rpy",
+    "anchor": "\"За ним действительно находилась женщина.\"",
+    "side": "after",
+    "code": "show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.72)\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_01/edition_00696.rpy",
+    "anchor": "\"На пороге появился невысокий паренёк в пионерской форме.\"",
+    "side": "after",
+    "code": "show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_01/edition_00873.rpy",
+    "anchor": "\"Девушка подняла голову.\"",
+    "side": "after",
+    "code": "show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.28)\nshow expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.72)\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_01/edition_00977.rpy",
+    "anchor": "\"За столом, к которому мы направлялись, сидели две девушки.\"",
+    "side": "after",
+    "code": "show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.16)\nshow expression 'ns_ed_devola pioneer_idle_neutral' as ns_d1_devola at ns_middle(0.5)\nshow expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.84)\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_01/edition_00977.rpy",
+    "anchor": "ns_edition_voice_0 \"Тебе тоже?\"",
+    "side": "before",
+    "code": "show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5)\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_01/edition_02629.rpy",
+    "anchor": "\"Девушка вытерла ладони и посмотрела на меня.\"",
+    "side": "after",
+    "code": "show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5)\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_01/edition_02785.rpy",
+    "anchor": "\"Мы ещё довольно долго просидели в библиотеке.\"",
+    "side": "before",
+    "code": "show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.28)\nshow expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.72)\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_01/edition_03296.rpy",
+    "anchor": "\"Вечер постепенно становился темнее.\"",
+    "side": "before",
+    "code": "show expression 'ns_ed_devola pioneer_idle_neutral' as ns_d1_devola at ns_middle(0.28)\nshow expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.72)\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_03/edition_00622.rpy",
+    "anchor": "\"За обедом я с особым удовольствием обнаружил, что никто не собирается просить меня что-нибудь перенести, проверить или переписать.\"",
+    "side": "before",
+    "code": "show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_03/edition_01239.rpy",
+    "anchor": "\"21O подошла к ступенькам.\"",
+    "side": "after",
+    "code": "show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.28)\nshow expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.72)\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_03/edition_03008.rpy",
+    "anchor": "\"Заметив меня, девушка улыбнулась и поспешила к скамейке.\"",
+    "side": "after",
+    "code": "show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5)\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_03/edition_03008.rpy",
+    "anchor": "if ns_edition_flags.get('day3_sixo_rest', -1) == 0:",
+    "side": "after",
+    "code": "    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5)\n    $ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_03/edition_04682.rpy",
+    "anchor": "\"Девятка кивнул и снова поднёс прибор к панели.\"",
+    "side": "after",
+    "code": "show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.5)\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_01/edition_00515.rpy",
+    "anchor": "\"2B коротко кивнула, вышла из домика и прикрыла за собой дверь.\"",
+    "side": "after",
+    "code": "hide ns_d1_twob\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_01/edition_00814.rpy",
+    "anchor": "\"Он открыл дверь и вышел на крыльцо.\"",
+    "side": "after",
+    "code": "hide ns_d1_nines\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_01/edition_00977.rpy",
+    "anchor": "\"Она направилась к своему столу.\"",
+    "side": "after",
+    "code": "hide ns_d1_a2\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_01/edition_01204.rpy",
+    "anchor": "\"Он помахал мне рукой и направился за вещами.\"",
+    "side": "after",
+    "code": "hide ns_d1_nines\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_01/edition_01496.rpy",
+    "anchor": "\"Он направился по дорожке в сторону технического клуба.\"",
+    "side": "after",
+    "code": "hide ns_d1_nines\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_01/edition_01496.rpy",
+    "anchor": "\"2B коротко кивнула и направилась в сторону спортивной площадки.\"",
+    "side": "after",
+    "code": "hide ns_d1_twob\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_01/edition_01648.rpy",
+    "anchor": "\"Она помахала нам рукой и вышла из медпункта.\"",
+    "side": "after",
+    "code": "hide ns_d1_sixo\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_01/edition_02178.rpy",
+    "anchor": "\"Он направился обратно к жилым домикам.\"",
+    "side": "after",
+    "code": "hide ns_d1_nines\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_01/edition_02454.rpy",
+    "anchor": "\"Она повернулась и направилась в сторону жилых домиков.\"",
+    "side": "after",
+    "code": "hide ns_d1_twob\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_01/edition_02785.rpy",
+    "anchor": "\"Она помахала мне рукой и направилась к домикам.\"",
+    "side": "after",
+    "code": "hide ns_d1_sixo\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_01/edition_02847.rpy",
+    "anchor": "\"Она кивнула и направилась дальше.\"",
+    "side": "after",
+    "code": "hide ns_d1_a2\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_01/edition_02957.rpy",
+    "anchor": "\"9S улыбнулся и вышел из домика.\"",
+    "side": "after",
+    "code": "hide ns_d1_nines\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_01/edition_03047.rpy",
+    "anchor": "\"Белая направилась к окну для сдачи посуды.\"",
+    "side": "after",
+    "code": "hide ns_d1_white\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_01/edition_03047.rpy",
+    "anchor": "\"Она немного подождала, пока я освобожу поднос, после чего направилась к выходу.\"",
+    "side": "after",
+    "code": "hide ns_d1_a2\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_02/edition_00155.rpy",
+    "anchor": "\"Сосед помахал мне рукой и направился по аллее к клубам.\"",
+    "side": "after",
+    "code": "hide ns_d1_nines\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_02/edition_00310.rpy",
+    "anchor": "\"С этими словами она направилась к спортивной площадке.\"",
+    "side": "after",
+    "code": "hide ns_d1_a2\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_02/edition_00310.rpy",
+    "anchor": "\"Белая попрощалась с нами и направилась в сторону столовой.\"",
+    "side": "after",
+    "code": "hide ns_d1_white\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_02/edition_00310.rpy",
+    "anchor": "\"Она направилась к эстраде, оставив нас с 21O возле доски.\"",
+    "side": "after",
+    "code": "hide ns_d1_twob\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_02/edition_00686.rpy",
+    "anchor": "\"Девушка направилась к выходу со спортивной площадки.\"",
+    "side": "after",
+    "code": "hide ns_d1_a2\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "anchor": "\"После этого она направилась к выходу.\"",
+    "side": "after",
+    "code": "hide ns_d1_twob\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "anchor": "\"Она направилась к библиотеке.\"",
+    "side": "after",
+    "code": "hide ns_d1_twentyone\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_02/edition_01127.rpy",
+    "anchor": "\"Она направилась по аллее в сторону лагерных построек.\"",
+    "side": "after",
+    "code": "hide ns_d1_twob\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_02/edition_03492.rpy",
+    "anchor": "\"Она направилась к выходу и оставила поднос вместе с остальной посудой.\"",
+    "side": "after",
+    "code": "hide ns_d1_sixo\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_02/edition_03492.rpy",
+    "anchor": "\"Он направился по аллее.\"",
+    "side": "after",
+    "code": "hide ns_d1_nines\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_03/edition_00622.rpy",
+    "anchor": "\"Он спустился по ступенькам и направился по аллее.\"",
+    "side": "after",
+    "code": "hide ns_d1_nines\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_03/edition_01432.rpy",
+    "anchor": "\"Она направилась по дорожке в сторону спортивной площадки.\"",
+    "side": "after",
+    "code": "hide ns_d1_a2\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_03/edition_01470.rpy",
+    "anchor": "\"Она улыбнулась и направилась к домикам.\"",
+    "side": "after",
+    "code": "hide ns_d1_a2\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_03/edition_01902.rpy",
+    "anchor": "\"6O направилась к своему домику, пообещав прийти на вечерние чтения, а я свернул в сторону эстрады.\"",
+    "side": "after",
+    "code": "hide ns_d1_sixo\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_03/edition_01959.rpy",
+    "anchor": "\"Она попрощалась с нами и направилась к выходу.\"",
+    "side": "after",
+    "code": "hide ns_d1_sixo\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_03/edition_02867.rpy",
+    "anchor": "\"Она помахала мне рукой и направилась к своему домику.\"",
+    "side": "after",
+    "code": "hide ns_d1_popola\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "anchor": "\"Тем временем 2B вышла из домика.\"",
+    "side": "after",
+    "code": "hide ns_d1_twob\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "anchor": "\"6O кивнула, попрощалась с остальными и вышла.\"",
+    "side": "after",
+    "code": "hide ns_d1_sixo\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "anchor": "\"Она попрощалась с остальными и направилась к выходу.\"",
+    "side": "after",
+    "code": "hide ns_d1_twentyone\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "anchor": "\"Девушка вышла, тихо прикрыв за собой дверь.\"",
+    "side": "after",
+    "code": "hide ns_d1_devola\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_03/edition_05186.rpy",
+    "anchor": "\"Она направилась по соседней аллее.\"",
+    "side": "after",
+    "code": "hide ns_d1_twob\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_03/edition_05508.rpy",
+    "anchor": "\"Она вернулась в домик и прикрыла за собой дверь.\"",
+    "side": "after",
+    "code": "hide ns_d1_white\n$ renpy.with_statement(Dissolve(.55), always=True)"
+  },
+  {
+    "file": "days/day_01/edition_01235.rpy",
+    "anchor": "    \"Она подошла, остановилась в нескольких шагах и посмотрела на мяч.\"\n",
+    "code": "    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5)\n    $ renpy.with_statement(Dissolve(.55), always=True)\n",
+    "before": false
+  },
+  {
+    "file": "days/day_01/edition_02178.rpy",
+    "anchor": "    \"9S поставил стакан на стол.\"\n",
+    "code": "    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.72)\n    $ renpy.with_statement(Dissolve(.55), always=True)\n",
+    "before": false
+  },
+  {
+    "file": "days/day_02/edition_03169.rpy",
+    "anchor": "    \"Возле информационной доски 21O остановилась и достала из кармана несколько кнопок.\"\n",
+    "code": "    show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.5)\n    $ renpy.with_statement(Dissolve(.55), always=True)\n",
+    "before": false
+  },
+  {
+    "file": "days/day_03/edition_00622.rpy",
+    "anchor": "    \"Девятка расправил провод вдоль стены и убрал лишнюю длину возле колонки.\"\n",
+    "code": "    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)\n    $ renpy.with_statement(Dissolve(.55), always=True)\n",
+    "before": false
+  },
+  {
+    "file": "days/day_03/edition_03314.rpy",
+    "anchor": "    \"Прижав книгу к боку, он посмотрел на оставшееся возле сцены оборудование.\"\n",
+    "code": "    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)\n    $ renpy.with_statement(Dissolve(.55), always=True)\n",
+    "before": false
+  },
+  {
+    "file": "days/day_03/edition_05310.rpy",
+    "anchor": "    \"Когда 2B закончила закреплять табличку, A2 отпустила её и повернулась к нам.\"\n",
+    "code": "    show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5)\n    $ renpy.with_statement(Dissolve(.55), always=True)\n",
+    "before": false
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "anchor": "    \"Девушка вышла из домика.\"\n",
+    "code": "    hide ns_d1_twob\n    $ renpy.with_statement(Dissolve(.55), always=True)\n",
+    "before": false
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "anchor": "    \"Вместе с 2B вошла Попола.\"\n",
+    "code": "    show expression 'ns_ed_twob automata_idle_neutral' as ns_d1_twob at ns_middle(0.28)\n    show expression 'ns_ed_popola automata_idle_neutral' as ns_d1_popola at ns_middle(0.72)\n    $ renpy.with_statement(Dissolve(.55), always=True)\n",
+    "before": false
+  },
+  {
+    "file": "days/day_03/edition_04407.rpy",
+    "anchor": "    \"Я стоял возле внутренней стены, стараясь окончательно отдышаться.\"\n",
+    "code": "    if ns_edition_route == 0:\n        show expression 'ns_ed_twob automata_idle_neutral' as ns_d1_twob at ns_middle(0.5)\n    elif ns_edition_route == 1:\n        show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.5)\n    elif ns_edition_route == 2:\n        show expression 'ns_ed_a2 automata_idle_neutral' as ns_d1_a2 at ns_middle(0.84)\n    elif ns_edition_route == 3:\n        show expression 'ns_ed_sixo automata_idle_neutral' as ns_d1_sixo at ns_middle(0.84)\n    elif ns_edition_route == 4:\n        show expression 'ns_ed_twentyone automata_idle_neutral' as ns_d1_twentyone at ns_middle(0.84)\n    elif ns_edition_route == 5:\n        show expression 'ns_ed_white automata_idle_neutral' as ns_d1_white at ns_middle(0.84)\n    elif ns_edition_route == 6:\n        show expression 'ns_ed_devola automata_idle_neutral' as ns_d1_devola at ns_middle(0.84)\n    elif ns_edition_route == 7:\n        show expression 'ns_ed_popola automata_idle_neutral' as ns_d1_popola at ns_middle(0.84)\n    $ renpy.with_statement(Dissolve(.55), always=True)\n",
+    "before": true
+  },
+  {
+    "file": "days/day_03/edition_04407.rpy",
+    "anchor": "    \"Из прохода вышла 2B.\"\n",
+    "code": "    show expression 'ns_ed_twob automata_idle_neutral' as ns_d1_twob at ns_middle(0.72)\n    $ renpy.with_statement(Dissolve(.55), always=True)\n",
+    "before": false
+  },
+  {
+    "file": "days/day_03/edition_04407.rpy",
+    "anchor": "    \"Из-за угла появилась 2B, а следом за ней — Девятка.\"\n",
+    "code": "    show expression 'ns_ed_twob automata_idle_neutral' as ns_d1_twob at ns_middle(0.16)\n    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.5)\n    $ renpy.with_statement(Dissolve(.55), always=True)\n",
+    "before": false
+  },
+  {
+    "file": "days/day_03/edition_04407.rpy",
+    "anchor": "    \"Я посмотрел на обоих.\"\n",
+    "code": "    show expression 'ns_ed_twob automata_idle_neutral' as ns_d1_twob at ns_middle(0.16)\n    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.5)\n    $ renpy.with_statement(Dissolve(.55), always=True)\n",
+    "before": true
+  }
+]

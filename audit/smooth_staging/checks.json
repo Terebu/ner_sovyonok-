@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "changed_scene_files": 149,
+  "story_and_audio_unchanged": true,
+  "expected_background_reference_repair": true,
+  "mod_lint_messages": 0,
+  "base_lint_messages": 66,
+  "temporary_qa": []
+}

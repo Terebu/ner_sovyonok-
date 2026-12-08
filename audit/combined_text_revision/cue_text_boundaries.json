@@ -1,0 +1,50 @@
+[
+  {
+    "file": "days/day_01/edition_00977.rpy",
+    "command": "$ ns_background('int_dining_hall_people_day', transition=Dissolve(.75))",
+    "target_document_paragraph": 3138,
+    "moved_text_windows": 4,
+    "reason": "cue_before_added_interior_description",
+    "native_commands_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_01352.rpy",
+    "command": "$ ns_background('int_library_day', transition=Dissolve(.75))",
+    "target_document_paragraph": 4124,
+    "moved_text_windows": 4,
+    "reason": "cue_before_added_interior_description",
+    "native_commands_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_01648.rpy",
+    "command": "$ ns_background('int_aidpost_day', transition=Dissolve(.75))",
+    "target_document_paragraph": 5044,
+    "moved_text_windows": 3,
+    "reason": "cue_before_added_interior_description",
+    "native_commands_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_02629.rpy",
+    "command": "$ ns_background('int_dining_hall_people_day', transition=Dissolve(.75))",
+    "target_document_paragraph": 7664,
+    "moved_text_windows": 3,
+    "reason": "cue_before_added_interior_description",
+    "native_commands_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_03342.rpy",
+    "command": "$ ns_background('int_house_of_un_night', transition=Dissolve(.75))",
+    "target_document_paragraph": 9766,
+    "moved_text_windows": 9,
+    "reason": "outside_description_before_interior_cue",
+    "native_commands_unchanged": true
+  },
+  {
+    "file": "days/day_01/edition_03416.rpy",
+    "command": "scene black",
+    "target_document_paragraph": 9952,
+    "moved_text_windows": 8,
+    "reason": "cue_before_added_interior_description",
+    "native_commands_unchanged": true
+  }
+]

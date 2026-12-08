@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "images": 362,
+  "source_bytes": 320906060,
+  "webp_bytes": 222872720,
+  "saved_bytes": 98033340,
+  "rgba_sources": 278,
+  "rgba_and_alpha_exact": true,
+  "all_sources_deleted": true,
+  "sprite_images": 2393,
+  "sprites_unchanged": true,
+  "non_sprite_originals_remaining": 0,
+  "native_images_checked": 303,
+  "native_alpha_and_pixels_identical": true
+}

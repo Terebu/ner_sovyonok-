@@ -3,6 +3,9 @@
 init python:
     # Title, author, license, source, category.
     ns_v33_credits = [
+        ("Bus door closing and bus leaving 10 (первые 3 секунды)", "drrumi", "CC0 1.0", "https://freesound.org/people/drrumi/sounds/837921/", "Дверь автобуса"),
+        ("bus_idle / bus_interior_moving / ikarus_open_doors", "Soviet Games / авторы звуков БЛ", "Ресурсы оригинальной игры", "https://store.steampowered.com/app/331470/Everlasting_Summer/", "Автобус оригинального БЛ"),
+        ("The Unremembered Hours", "ASNAM", "Предоставлено автором проекта", None, "Главная тема меню"),
         ("Page turned", "Beussa", "CC0 1.0", "https://freesound.org/people/Beussa/sounds/749880/", "Новый звук"),
         ("Shuffling Playing Cards.wav", "pwausc1", "CC0 1.0", "https://freesound.org/people/pwausc1/sounds/118265/", "Новый звук"),
         ("Interface Sounds", "Kenney", "CC0 1.0", "https://kenney.nl/assets/interface-sounds", "Звуки интерфейса"),
@@ -39,7 +42,7 @@ screen ns_v33_credits_screen():
         ypos 0.16
         xsize int(config.screen_width * 0.85)
         spacing 18
-        text "Сценарий — Lebedev Aleksey\nКод и постановка сборки — Codex\nГрафика, спрайты и логотип — ChatGPT / материалы автора\nВидео меню и Cold_Porcelain — Gemini":
+        text "Сценарий — Lebedev Aleksey\nКод и постановка сборки — Codex\nГрафика, спрайты и логотип — ChatGPT / материалы автора\nВидео меню — Gemini\nГлавная тема — The Unremembered Hours / ASNAM":
             style "nier_ui_text"
             size 22
         text "Источники и авторы":
@@ -57,12 +60,12 @@ screen ns_v33_credits_screen():
                 if source:
                     textbutton "Источник ↗":
                         id ("credits_source_%d" % index)
-                        action OpenURL(source)
+                        action (OpenURL(source) if source else NullAction())
                         style "nier_ui_button"
                         text_style "nier_ui_button_text"
                         text_size 20
                         padding (12, 6)
-                if kind == "Окружение":
+                if kind in ("Окружение", "Дверь автобуса"):
                     textbutton "Лицензия CC0 1.0 ↗":
                         action OpenURL("https://creativecommons.org/publicdomain/zero/1.0/")
                         style "nier_ui_button"
@@ -122,11 +125,11 @@ screen ns611_ost_credits_screen():
                     textbutton "Источник ↗":
                         style "nier_ui_button"
                         text_style "nier_ui_button_text"
-                        action OpenURL(link)
+                        action (OpenURL(link) if link else NullAction())
                     textbutton (license_name + " ↗"):
                         style "nier_ui_button"
                         text_style "nier_ui_button_text"
-                        action OpenURL(terms)
+                        action (OpenURL(terms) if terms and terms.startswith("http") else NullAction())
     hbox:
         xpos 0.075
         yalign 0.93

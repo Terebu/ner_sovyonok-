@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-default ns_v33_track = None
-default ns_v33_choice = ""
-default ns_v33_routes_seen = []
+default ns_v33_track = ns_state_copy.deepcopy(ns_story_defaults['ns_v33_track'])
+default ns_v33_choice = ns_state_copy.deepcopy(ns_story_defaults['ns_v33_choice'])
+default ns_v33_routes_seen = ns_state_copy.deepcopy(ns_story_defaults['ns_v33_routes_seen'])
 
 init python:
     ns_v33_cast_map = {"b2":"twob", "n9":"nines", "a2":"a2", "o6":"sixo",
@@ -10,20 +10,9 @@ init python:
         renpy.image("ns_d1_bg v33_" + ns33_bg, "images/bg/" + ns33_bg + ".jpg")
     for ns33_key, ns33_info in ns_v33_assets["sprites"].items():
         ns33_person, ns33_expression = ns33_key.split(" ", 1)
-        ns33_path = "mods/Nier sovyonok/sp/" + ns33_info["archive_entry"]
+        ns33_path = ns_asset_root + "sp/" + ns33_info["archive_entry"]
         renpy.image("ns_d1_" + ns_v33_cast_map[ns33_person] + " v33_" + ns33_expression,
                     im.Scale(ns33_path, 945, 1680))
-
-    def ns_v33_reset():
-        for variable in ns_v33_variables:
-            setattr(store, variable, "none")
-        store.ns_v33_day = 0
-        store.ns_v33_finished = False
-        store.ns_v33_cg = None
-        store.ns_v33_background = None
-        store.ns_v33_track = None
-        store.ns_v33_choice = ""
-        renpy.music.stop(channel="nier_crowd")
 
     def ns_v33_scene_music(ident):
         data = ns_v33_meta[ident]
@@ -85,29 +74,13 @@ init python:
         if "library" in bg and store.ns_v33_scene in ("V3L2", "V3D1L2"):
             ns_v33_effect("page_turn")
 
-    def ns_v33_show(person, mood, position):
-        person = ns_v33_cast_map[person]
-        x = {"left":0.25, "right":0.75, "center":0.5}[position]
-        if store.ns_v33_cg:
-            if person not in store.ns_d1_cast:
-                store.ns_d1_cast = list(store.ns_d1_cast) + [person]
-            store.ns_revision_moods = dict(store.ns_revision_moods, **{person: "v33_" + mood})
-            store.ns_revision_positions = dict(store.ns_revision_positions, **{person: x})
-        else:
-            ns_revision_stage([("show", person, "v33_" + mood, x)])
-
-    def ns_v33_hide(person):
-        person = ns_v33_cast_map[person]
-        if store.ns_v33_cg:
-            store.ns_d1_cast = [p for p in store.ns_d1_cast if p != person]
-        else:
-            ns_revision_stage([("hide", person)])
-
     def ns_v33_show_cg(cg):
         if cg == "OFF":
             store.ns_v33_cg = None
             if store.ns_v33_background:
-                ns_revision_stage([("bg", "v33_" + store.ns_v33_background)])
+                operations = [("bg", "v33_" + store.ns_v33_background, True)] + [("show", p, store.ns_revision_moods.get(p,"neutral"), store.ns_revision_positions.get(p,.5)) for p in store.ns_d1_cast]
+                renpy.scene()
+                ns_stage(operations)
         else:
             store.ns_v33_cg = cg
             renpy.scene()
@@ -160,7 +133,8 @@ label ns_v33_complete:
     stop ambience fadeout 1.5
     stop sound fadeout 0.5
     stop nier_crowd fadeout 0.5
-    scene black with Dissolve(0.8)
+    scene black
+    $ renpy.with_statement(Dissolve(0.8), always=True)
     call screen ns_v33_finished_screen
     jump nier_sovyonok_menu
 

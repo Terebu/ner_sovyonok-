@@ -28,3 +28,12 @@
 | Warm Horizon | Purrple Cat | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Альбом](https://archive.org/details/purrplecat-mellow-skies) | Поправка громкости и кодирование Ogg Vorbis | audio/ost/warm_horizon.ogg |
 | Lost Paradise | Purrple Cat | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Альбом](https://archive.org/details/purrplecat-mellow-skies) | Поправка громкости и кодирование Ogg Vorbis | audio/ost/lost_paradise.ogg |
 | Going With the Flow | Purrple Cat | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Альбом](https://archive.org/details/purrplecat-mellow-skies) | Поправка громкости и кодирование Ogg Vorbis | audio/ost/going_with_the_flow.ogg |
+
+
+## Подложка пролога — 07.12.2026
+
+Goodbye, I Hope We Meet Again — **Purrple Cat**, альбом Nostalgia and Moving On.
+[Официальная страница автора и условия использования](https://purrplecat.itch.io/nostalgia-and-moving-on), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Используется уже имеющийся `audio/ost/goodbye_i_hope_we_meet_again.ogg`, без новой обработки файла.
+Вечерняя площадь и салон автобуса: loop по запросу пользователя (OST.LOOP.1), fadein 3 секунды, сценарный volume .70 поверх прежней калибровки .56169428 (относительный множитель .393185996). По уточнению пользователя от 07.12.2026 в автобусе трек начинается уже при посадке. При отъезде текущая циклическая запись продолжается без перезапуска.
+На стоянке — музыкальная пауза; при закрывании глаз — fadeout 2.5 секунды. Звуки окружения и их уровни сохранены.

@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-07",
+  "external": {
+    "title": "Bus door closing and bus leaving 10",
+    "author": "drrumi",
+    "source": "https://freesound.org/people/drrumi/sounds/837921/",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "download": "https://cdn.freesound.org/previews/837/837921_18224597-hq.mp3",
+    "processing": "First 3 seconds of public HQ preview, 25ms fade in / 100ms fade out, Vorbis q6; departure tail excluded",
+    "path": "audio/sfx/bus_door_close_drrumi.ogg",
+    "sha256": "42d3bdc14dd4fc86bd9c1b45a5795f2a6ef9bb2c143a2b61cfc689639f6805ae"
+  },
+  "originals": [
+    "sound/sfx/bus_idle.ogg",
+    "sound/sfx/bus_interior_moving.ogg",
+    "sound/sfx/ikarus_open_doors.ogg"
+  ],
+  "original_source": "Installed Everlasting Summer game/archive.rpa; three bus-only linear-gain Vorbis q7 derivatives. No change to archive or global audio API.",
+  "reference": "https://eversoviet.blogspot.com/p/blog-page_96.html",
+  "original_variants": [
+    {
+      "source": "sound/sfx/bus_idle.ogg",
+      "source_sha256": "de22af6e966f8014ae043a6ae6bf774271b29272667d780b1293b7a2d8d7a6e7",
+      "output": "audio/sfx/bus_idle_outside.ogg",
+      "gain": 0.55,
+      "sha256": "49bee31de24fec8637ae72ee0cb8490d953b2b3bdfbc1283c39024cbc6a2fad2",
+      "bytes": 173169
+    },
+    {
+      "source": "sound/sfx/bus_idle.ogg",
+      "source_sha256": "de22af6e966f8014ae043a6ae6bf774271b29272667d780b1293b7a2d8d7a6e7",
+      "output": "audio/sfx/bus_idle_inside.ogg",
+      "gain": 0.26,
+      "sha256": "27a22b723cb52a000271cf932473429799f68f2ebe3e98056288017d81baf83a",
+      "bytes": 172037
+    },
+    {
+      "source": "sound/sfx/bus_interior_moving.ogg",
+      "source_sha256": "41c8e9b4b81962ea6cecb6ea8a8d8505fb70f6d10ec0fb6bb52e6660956f443b",
+      "output": "audio/sfx/bus_moving_inside.ogg",
+      "gain": 0.3,
+      "sha256": "2e13f22657e3f9186259f2969370579ac5a6c1d12cd90fe8acc6765f1ac82cba",
+      "bytes": 639373
+    }
+  ],
+  "rollback_reason": "RenPy 7.4.11 audio.interact re-enqueues restored loop without relative_volume, defaulting to 1.0. Bus levels are baked into these resources; native commands use relative volume 1.0."
+}

@@ -1,0 +1,240 @@
+﻿Ren'Py 7.4.11.2266 lint report, generated at: Mon Nov 30 17:25:01 2026
+
+game/mods/Nier sovyonok/ns_v33_story.rpy:14 default store.v3_a2_walk already defined at game/mods/Nier sovyonok/days/rc4_state.rpy:3
+
+game/mods/Nier sovyonok/ns_v33_story.rpy:15 default store.v3_d1 already defined at game/mods/Nier sovyonok/days/rc4_state.rpy:6
+
+game/mods/Nier sovyonok/ns_v33_story.rpy:23 default store.v3_sisters_help already defined at game/mods/Nier sovyonok/days/rc4_state.rpy:8
+
+game/resources.rpyc:141 Image cg d2_mt_undressed uses file 'images/cg/d2_mt_undressed.jpg', which is not loadable.
+
+game/resources.rpyc:142 Image cg d2_mt_undressed_2 uses file 'images/cg/d2_mt_undressed_2.jpg', which is not loadable.
+
+game/resources.rpyc:151 Image cg d3_sl_bathhouse uses file 'images/cg/d3_sl_bathhouse.jpg', which is not loadable.
+
+game/resources.rpyc:189 Image cg d5_dv_us_wash uses file 'images/cg/d5_dv_us_wash.jpg', which is not loadable.
+
+game/resources.rpyc:190 Image cg d5_dv_us_wash_2 uses file 'images/cg/d5_dv_us_wash_2.jpg', which is not loadable.
+
+game/resources.rpyc:191 Image cg d5_dv_us_wash_3 uses file 'images/cg/d5_dv_us_wash_3.jpg', which is not loadable.
+
+game/resources.rpyc:192 Image cg d5_dv_us_wash_4 uses file 'images/cg/d5_dv_us_wash_4.jpg', which is not loadable.
+
+game/resources.rpyc:209 Image cg d6_dv_hentai uses file 'images/cg/d6_dv_hentai.jpg', which is not loadable.
+
+game/resources.rpyc:210 Image cg d6_dv_hentai_2 uses file 'images/cg/d6_dv_hentai_2.jpg', which is not loadable.
+
+game/resources.rpyc:214 Image cg d6_sl_swim uses file 'images/cg/d6_sl_swim.jpg', which is not loadable.
+
+game/resources.rpyc:215 Image cg d2_sl_swim uses file 'images/cg/d2_sl_swim.jpg', which is not loadable.
+
+game/resources.rpyc:216 Image cg d6_sl_hentai_1 uses file 'images/cg/d6_sl_hentai_1.jpg', which is not loadable.
+
+game/resources.rpyc:217 Image cg d6_sl_hentai_2 uses file 'images/cg/d6_sl_hentai_2.jpg', which is not loadable.
+
+game/resources.rpyc:229 Image cg d7_sl_morning uses file 'images/cg/d7_sl_morning.jpg', which is not loadable.
+
+game/resources.rpyc:230 Image cg d7_sl_morning_2 uses file 'images/cg/d7_sl_morning_2.jpg', which is not loadable.
+
+game/resources.rpyc:231 Image cg d7_un_hentai uses file 'images/cg/d7_un_hentai.jpg', which is not loadable.
+
+game/resources.rpyc:232 Image cg d7_un_hentai_3 uses file 'images/cg/d7_un_hentai_3.jpg', which is not loadable.
+
+game/resources.rpyc:258 Image cg miku_h_1_cenz uses file 'images/cg/miku_h_1_cenz.jpg', which is not loadable.
+
+game/resources.rpyc:259 Image cg miku_h_2_cenz uses file 'images/cg/miku_h_2_cenz.jpg', which is not loadable.
+
+game/resources.rpyc:261 Image cg uvao_h_cenz uses file 'images/cg/uvao_h_cenz.jpg', which is not loadable.
+
+game/screens.rpyc:270 The screen help has not been given a parameter list.
+This can be fixed by writing 'screen help():' instead.
+
+game/screens.rpyc:294 The screen main_menu has not been given a parameter list.
+
+game/screens.rpyc:335 The screen game_menu_selector has not been given a parameter list.
+
+game/screens.rpyc:372 The screen save has not been given a parameter list.
+
+game/screens.rpyc:420 The screen load has not been given a parameter list.
+
+game/screens.rpyc:464 The screen hentai_ach has not been given a parameter list.
+
+game/screens.rpyc:471 The screen collector_ach has not been given a parameter list.
+
+game/screens.rpyc:494 The screen preferences has not been given a parameter list.
+
+game/screens.rpyc:638 The screen language_menu has not been given a parameter list.
+
+game/screens.rpyc:707 The screen mods has not been given a parameter list.
+
+game/screens.rpyc:760 The screen filters has not been given a parameter list.
+
+game/screens.rpyc:821 The screen history has not been given a parameter list.
+
+game/screens.rpyc:880 The screen choice has not been given a parameter list.
+
+game/screens.rpyc:930 The screen yesno_prompt has not been given a parameter list.
+
+game/screens.rpyc:940 The screen say has not been given a parameter list.
+
+game/screens.rpyc:987 The screen nvl has not been given a parameter list.
+
+game/screens.rpyc:1226 The screen gallery has not been given a parameter list.
+
+game/screens.rpyc:1297 The screen sprite_menu has not been given a parameter list.
+
+game/screens.rpyc:1371 The screen gallery_sp has not been given a parameter list.
+
+game/screens.rpyc:1506 The screen music_room has not been given a parameter list.
+
+game/screens.rpyc:1548 The screen quit has not been given a parameter list.
+
+game/screens.rpyc:1627 The screen text_history_screen has not been given a parameter list.
+
+game/screens.rpyc:1690 The screen license has not been given a parameter list.
+
+game/screens.rpyc:1726 The screen support has not been given a parameter list.
+
+game/script.rpyc:700 'achievement_android' is not an image.
+
+game/script.rpyc:709 'achievement_ios' is not an image.
+
+game/tl/english/scenario/day3.rpyc:4691 One or more text tags were left open at the end of the string: 'i', 'i' (in "Damn, get serious, we're not playing {i}bad cop / good cop{i} here!")
+
+game/tl/english/scenario/day6.rpyc:10319 One or more text tags were left open at the end of the string: 'i', 'i' (in "Though I've already started to think that it's not entirely {i}wrong{i}.")
+
+game/tl/english/scenario/epilogue_uv.rpyc:509 Close text tag '/ i' does not match open text tag 'i'. (in "I'm not even sure that {i}I{/ i} exist…")
+
+game/tl/english/scenario/zhenya.rpyc:10014 One or more text tags were left open at the end of the string: 'i', 'i' (in "Or {i}continued{i} - I don't care anymore!")
+
+game/tl/french/scenario/day3.rpyc:4691 One or more text tags were left open at the end of the string: 'i', 'i' (in "Merde quoi, un peu de sérieux, on ne joue pas au {i}bon flic et mauvais flic{i} ici !")
+
+game/tl/portuguese/scenario/day3.rpyc:4691 One or more text tags were left open at the end of the string: 'i', 'i' (in "Droga, leva isso a sério, não estamos bancando o{i}policial mau/policial bom{i}aqui!")
+
+game/tl/portuguese/scenario/day3.rpyc:4823 Text tag 'W' is not known. (in "Basta remover os livros das prateleiras e colocá-los no chão. {W} Vamos espaná-los e colocá-los de volta.")
+
+game/tl/portuguese/scenario/day3.rpyc:5255 Text tag 'W' is not known. (in "Vamos indo? {W} Ou você gostou do travesseiro novo?")
+
+game/tl/portuguese/scenario/day3.rpyc:5519 Text tag 'W' is not known. (in "Bem, vou me juntar às meninas, tínhamos horário marcado. {W} Se cuide!")
+
+game/tl/portuguese/scenario/day3.rpyc:8301 Text tag 'W' is not known. (in "Não há muito o que fazer. {W} A primeira etapa é a mais importante!")
+
+game/tl/portuguese/scenario/day3.rpyc:9927 Empty text tag in u'Ei. Tive uma ideia. {w} Que tal irmos para a cantina depois? {} Acho que o gravador foi levado para l\xe1.'. (in "Ei. Tive uma ideia. {w} Que tal irmos para a cantina depois? {} Acho que o gravador foi levado para lá.")
+
+game/tl/portuguese/scenario/day3.rpyc:10251 Text tag 'W' is not known. (in "Talvez porque você pudesse encontrar um pioneiro na praça, na área residencial, ou perto da cantina, mas não no cais. {W} Foi o que pensei, pelo menos.")
+
+game/tl/portuguese/scenario/day3.rpyc:10473 Text tag 'W' is not known. (in "Parecia outro mundo com a superfície da água sendo a porta para o País das Maravilhas. {W} Você poderia simplesmente pular e se encontrar do outro lado.")
+
+game/tl/portuguese/scenario/day3.rpyc:10803 Text tag 'W' is not known. (in "Pelo menos algo estava começando a funcionar.{W} Ou parece que começou...")
+
+game/tl/portuguese/scenario/day6.rpyc:10319 One or more text tags were left open at the end of the string: 'i', 'i' (in "Mesmo que eu já tivesse começado a pensar que não é inteiramente {i}errado{i}.")
+
+game/tl/portuguese/scenario/epilogue_uv.rpyc:509 Close text tag '/ i' does not match open text tag 'i'. (in "Nem tenho certeza disso {i}Eu{/ i} existo…")
+
+game/tl/portuguese/scenario/zhenya.rpyc:10014 One or more text tags were left open at the end of the string: 'i', 'i' (in "Ou {i}continuou{i} - Não importa!")
+
+game/tl/spanish/scenario/day3.rpyc:4691 One or more text tags were left open at the end of the string: 'i', 'i' (in "Maldita sea, compórtate en serio, ¡no estamos jugando aquí al {i}poli malo y al poli bueno{i}!")
+
+game/tl/spanish/scenario/day6.rpyc:10319 One or more text tags were left open at the end of the string: 'i', 'i' (in "A pesar de que ya comencé a creer que no era tan {i}malo{i}.")
+
+game/tl/spanish/scenario/zhenya.rpyc:10014 One or more text tags were left open at the end of the string: 'i', 'i' (in "O {i}continuó{i}... ¡Ya no me importa más!")
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/bin/ggml-base.dll contains non-ASCII characters in its filename.
+(ZIP file distributions can only reliably include ASCII filenames.)
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/bin/ggml-cpu-alderlake.dll contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/bin/ggml-cpu-cannonlake.dll contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/bin/ggml-cpu-cascadelake.dll contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/bin/ggml-cpu-cooperlake.dll contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/bin/ggml-cpu-haswell.dll contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/bin/ggml-cpu-icelake.dll contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/bin/ggml-cpu-ivybridge.dll contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/bin/ggml-cpu-piledriver.dll contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/bin/ggml-cpu-sandybridge.dll contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/bin/ggml-cpu-sapphirerapids.dll contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/bin/ggml-cpu-skylakex.dll contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/bin/ggml-cpu-sse42.dll contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/bin/ggml-cpu-x64.dll contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/bin/ggml-cpu-zen4.dll contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/bin/ggml.dll contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/bin/libomp.dll contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/bin/llama-common.dll contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/bin/llama-server-impl.dll contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/bin/llama-server.exe contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/bin/llama.dll contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/bin/mtmd.dll contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/manifest.json contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/models/Qwen3-0.6B-Q4_K_M.gguf contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/server.log contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/spai_bridge.py contains non-ASCII characters in its filename.
+
+mods/sovyonok_pseudo_ai/tests/package_probe/steamapps/workshop/content/331470/123456/Совёнок/llm/__pycache__/spai_bridge.cpython-310.pyc contains non-ASCII characters in its filename.
+
+cg/сп_ьфыл_oni.png contains non-ASCII characters in its filename.
+
+
+Statistics:
+
+The game contains 62,856 dialogue blocks, containing 402,917 words and
+2,485,651 characters, for an average of 6.4 words and 40 characters per block.
+
+The chinese translation contains 24,033 dialogue blocks, containing 24,334
+words and 394,066 characters, for an average of 1.0 words and 16 characters
+per block.
+
+The english translation contains 24,033 dialogue blocks, containing 242,815
+words and 1,294,631 characters, for an average of 10.1 words and 54 characters
+per block.
+
+The french translation contains 22,402 dialogue blocks, containing 244,370
+words and 1,358,880 characters, for an average of 10.9 words and 61 characters
+per block.
+
+The german translation contains 24,034 dialogue blocks, containing 0 words and
+0 characters, for an average of 0.0 words and 0 characters per block.
+
+The italian translation contains 24,033 dialogue blocks, containing 245,541
+words and 1,439,955 characters, for an average of 10.2 words and 60 characters
+per block.
+
+The portuguese translation contains 24,033 dialogue blocks, containing 229,315
+words and 1,304,015 characters, for an average of 9.5 words and 54 characters
+per block.
+
+The spanish translation contains 24,033 dialogue blocks, containing 244,024
+words and 1,413,598 characters, for an average of 10.2 words and 59 characters
+per block.
+
+The turkish translation contains 24,033 dialogue blocks, containing 177,307
+words and 1,233,834 characters, for an average of 7.4 words and 51 characters
+per block.
+
+The game contains 153 menus, 1,878 images, and 121 screens.
+
+
+Lint is not a substitute for thorough testing. Remember to update Ren'Py
+before releasing. New releases fix bugs and improve compatibility.

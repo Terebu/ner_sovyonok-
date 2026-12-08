@@ -1,0 +1,81 @@
+{
+  "device": "Динамики (2- USB Audio Device)",
+  "test_mixers": 0.75,
+  "recordings": [
+    {
+      "ok": true,
+      "name": "outside_full",
+      "seconds": 3.0,
+      "rms_db": -36.347366978224706,
+      "clipped_samples": 0,
+      "device": "Динамики (2- USB Audio Device)",
+      "peak_db": -22.43237248395325
+    },
+    {
+      "ok": true,
+      "name": "outside_without_engine",
+      "seconds": 3.0,
+      "rms_db": -38.83243032893914,
+      "clipped_samples": 0,
+      "device": "Динамики (2- USB Audio Device)",
+      "peak_db": -22.21089100738183
+    },
+    {
+      "ok": true,
+      "name": "outside_engine_only",
+      "seconds": 3.0,
+      "rms_db": -39.48912393114877,
+      "clipped_samples": 0,
+      "device": "Динамики (2- USB Audio Device)",
+      "peak_db": -24.0375434667628
+    },
+    {
+      "ok": true,
+      "name": "outside_silence",
+      "seconds": 3.0,
+      "rms_db": -240.0,
+      "clipped_samples": 0,
+      "device": "Динамики (2- USB Audio Device)",
+      "peak_db": -240.0
+    },
+    {
+      "ok": true,
+      "name": "inside_idle_full",
+      "seconds": 3.0,
+      "rms_db": -36.053073794762085,
+      "clipped_samples": 0,
+      "device": "Динамики (2- USB Audio Device)",
+      "peak_db": -17.887131128785853
+    },
+    {
+      "ok": true,
+      "name": "door_close_full",
+      "seconds": 2.0,
+      "rms_db": -31.560571595256093,
+      "clipped_samples": 0,
+      "device": "Динамики (2- USB Audio Device)",
+      "peak_db": -19.27858116528282
+    },
+    {
+      "ok": true,
+      "name": "moving_full",
+      "seconds": 3.0,
+      "rms_db": -32.91566818019185,
+      "clipped_samples": 0,
+      "device": "Динамики (2- USB Audio Device)",
+      "peak_db": -19.252683888182144
+    },
+    {
+      "ok": true,
+      "name": "moving_with_music_full",
+      "seconds": 3.0,
+      "rms_db": -32.857586703502314,
+      "clipped_samples": 0,
+      "device": "Динамики (2- USB Audio Device)",
+      "peak_db": -17.821054169661064
+    }
+  ],
+  "clipped_samples": 0,
+  "max_peak_db": -17.821054169661064,
+  "notes": "Eight short WASAPI recordings on this device. Controlled temporary mixer settings restored after QA. Not a subjective listening review or guarantee for all devices/settings."
+}

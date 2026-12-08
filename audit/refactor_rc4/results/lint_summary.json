@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "exit_code": 0,
+  "baseline_mod_diagnostics": 3,
+  "final_mod_diagnostics": 0,
+  "baseline_other_diagnostics": 66,
+  "final_other_diagnostics": 66,
+  "original_diagnostics_unchanged": true
+}

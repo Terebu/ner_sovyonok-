@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "files": {
+    "nier_interface.rpy": true,
+    "nier_signal.rpy": true,
+    "ns_animated_cg.rpy": true,
+    "ns_background_gallery.rpy": true,
+    "ns_day03_backgrounds.rpy": true,
+    "ns_day_intro.rpy": true,
+    "ns_edition_assets.rpy": true,
+    "ns_prologue.rpy": true,
+    "ns_sprite_integration.rpy": true,
+    "ns_studio_intro.rpy": true,
+    "days/continued.rpy": true,
+    "days/prologue/edition_00179.rpy": true
+  },
+  "only_paths_window_and_approved_migration": true,
+  "story_audio_sprites_and_transition_values_preserved": true
+}

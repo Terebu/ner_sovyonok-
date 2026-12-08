@@ -1,0 +1,16 @@
+# -*- coding: utf-8 -*-
+label ns_refactor_cleanup:
+    $ main_menu = False
+    $ nier_enter_interface()
+    $ ns_v33_routes_seen = ["retained_history"]
+    $ v3_d1 = "modified"
+    $ ns_reset_story()
+    python:
+        for name in ns_story_reset_fields:
+            expected = {} if name == "ns_audio_levels" else True if name == "ns_v611_first_bg" else ns_story_defaults[name]
+            rf_check(getattr(store,name)==expected,("reset",name,getattr(store,name),expected))
+        rf_check(ns_v33_routes_seen==["retained_history"],"cross-entry history retained")
+        rf_check(ns_reset_day1 is ns_reset_story and ns_v33_reset is ns_reset_story,"old reset names retained")
+        rf_check(__import__("__builtin__").all(not hasattr(store,name) for name in ("ns_d1_shot","ns_d1_expression","ns_d1_location","ns_d1_set_cast")),"unused helpers removed")
+        rf_report("cleanup",dict(ok=True,reset_fields=len(ns_story_reset_fields),initial_fields=len(ns_story_defaults),history_retained=True,unused_helpers_removed=4))
+    jump ns_rc4_qa

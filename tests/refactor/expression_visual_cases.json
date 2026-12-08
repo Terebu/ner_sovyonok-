@@ -1,0 +1,342 @@
+[
+  [
+    "ns_ed_1_00340",
+    0,
+    {
+      "day1_departure": 0
+    },
+    [
+      [
+        "Услышав моё имя, девушка немного опустила руки, которые до этого держала скрещёнными на груди.",
+        [
+          "ns_d1_twob"
+        ],
+        [],
+        "expression_00_twob",
+        {
+          "ns_d1_twob": [
+            "pioneer_idle_neutral"
+          ]
+        }
+      ]
+    ]
+  ],
+  [
+    "ns_ed_2_01127",
+    0,
+    {
+      "day1_departure": 0,
+      "day1_gate_question": 0,
+      "day1_basketball_response": 0,
+      "day1_book": 0,
+      "day1_stones": 0,
+      "day2_day2_meeting": 0,
+      "day1_radio_help": 0,
+      "day1_old_habits": 0,
+      "day1_linen_help": 0,
+      "day1_radio_tuning": 0,
+      "day2_draft_response": 0,
+      "day1_sugar_help": 0,
+      "day1_club_signup": 0,
+      "day1_flowers_response": 0,
+      "day1_evening_activity": 0
+    },
+    [
+      [
+        "2B сверилась со своим листком.",
+        [
+          "ns_d1_twob"
+        ],
+        [],
+        "expression_01_twob",
+        {
+          "ns_d1_twob": [
+            "pioneer_clipboard_thoughtful"
+          ]
+        }
+      ]
+    ]
+  ],
+  [
+    "ns_ed_1_00515",
+    0,
+    {
+      "day1_departure": 0,
+      "day1_gate_question": 0,
+      "day1_club_signup": 0
+    },
+    [
+      [
+        "Белая немного задумалась.",
+        [
+          "ns_d1_white"
+        ],
+        [],
+        "expression_02_white",
+        {
+          "ns_d1_white": [
+            "pioneer_thoughtful_thoughtful"
+          ]
+        }
+      ]
+    ]
+  ],
+  [
+    "ns_ed_2_04017",
+    1,
+    {
+      "day1_departure": 0,
+      "day1_gate_question": 0,
+      "day1_basketball_response": 0,
+      "day1_book": 0,
+      "day1_stones": 0,
+      "day2_day2_meeting": 1,
+      "day1_radio_help": 0,
+      "day1_old_habits": 0,
+      "day1_linen_help": 0,
+      "day1_radio_tuning": 0,
+      "day2_draft_response": 0,
+      "day1_sugar_help": 0,
+      "day1_club_signup": 0,
+      "day1_flowers_response": 0,
+      "day1_evening_activity": 0
+    },
+    [
+      [
+        "Устроившись на кровати, 9S открыл её примерно посередине и принялся читать.",
+        [
+          "ns_d1_nines"
+        ],
+        [],
+        "expression_03_nines",
+        {
+          "ns_d1_nines": [
+            "pioneer_reading_neutral"
+          ]
+        }
+      ]
+    ]
+  ],
+  [
+    "ns_ed_2_04017",
+    1,
+    {
+      "day1_departure": 0,
+      "day1_gate_question": 0,
+      "day1_basketball_response": 0,
+      "day1_book": 0,
+      "day1_stones": 0,
+      "day2_day2_meeting": 1,
+      "day1_radio_help": 0,
+      "day1_old_habits": 0,
+      "day1_linen_help": 0,
+      "day1_radio_tuning": 0,
+      "day2_draft_response": 0,
+      "day1_sugar_help": 0,
+      "day1_club_signup": 0,
+      "day1_flowers_response": 0,
+      "day1_evening_activity": 0
+    },
+    [
+      [
+        "Он вложил между страницами закладку и закрыл книгу.",
+        [
+          "ns_d1_nines"
+        ],
+        [],
+        "expression_04_nines",
+        {
+          "ns_d1_nines": [
+            "pioneer_idle_gentle_smile"
+          ]
+        }
+      ]
+    ]
+  ],
+  [
+    "ns_ed_2_01798",
+    3,
+    {
+      "day1_departure": 0,
+      "day1_gate_question": 0,
+      "day1_basketball_response": 0,
+      "day1_book": 0,
+      "day1_stones": 0,
+      "day2_day2_meeting": 3,
+      "day1_radio_help": 0,
+      "day1_old_habits": 0,
+      "day1_linen_help": 0,
+      "day1_radio_tuning": 0,
+      "day2_draft_response": 0,
+      "day1_sugar_help": 0,
+      "day1_club_signup": 0,
+      "day1_flowers_response": 0,
+      "day1_evening_activity": 0
+    },
+    [
+      [
+        "6O заметно оживилась.",
+        [
+          "ns_d1_sixo"
+        ],
+        [],
+        "expression_05_sixo",
+        {
+          "ns_d1_sixo": [
+            "pioneer_excited_delighted"
+          ]
+        }
+      ]
+    ]
+  ],
+  [
+    "ns_ed_1_01352",
+    0,
+    {
+      "day1_departure": 0,
+      "day1_radio_help": 0,
+      "day1_basketball_response": 0,
+      "day1_sugar_help": 0,
+      "day1_gate_question": 0,
+      "day1_club_signup": 0,
+      "day1_flowers_response": 0
+    },
+    [
+      [
+        "21O ненадолго задумалась.",
+        [
+          "ns_d1_twentyone"
+        ],
+        [],
+        "expression_06_twentyone",
+        {
+          "ns_d1_twentyone": [
+            "pioneer_reserved_thoughtful"
+          ]
+        }
+      ]
+    ]
+  ],
+  [
+    "ns_ed_2_00310",
+    0,
+    {
+      "day1_basketball_response": 0,
+      "day1_gate_question": 0,
+      "day1_book": 0,
+      "day1_stones": 0,
+      "day1_departure": 0,
+      "day1_radio_help": 0,
+      "day1_old_habits": 0,
+      "day1_linen_help": 0,
+      "day1_radio_tuning": 0,
+      "day2_draft_response": 0,
+      "day1_sugar_help": 0,
+      "day1_club_signup": 0,
+      "day1_flowers_response": 0,
+      "day1_evening_activity": 0
+    },
+    [
+      [
+        "Даже не начинай.",
+        [
+          "ns_d1_a2"
+        ],
+        [],
+        "expression_07_a2",
+        {
+          "ns_d1_a2": [
+            "pioneer_arms_crossed_skeptical"
+          ]
+        }
+      ]
+    ]
+  ],
+  [
+    "ns_ed_1_01648",
+    0,
+    {
+      "day1_basketball_response": 0,
+      "day1_gate_question": 0,
+      "day1_book": 0,
+      "day1_departure": 0,
+      "day1_radio_help": 0,
+      "day1_linen_help": 0,
+      "day1_sugar_help": 0,
+      "day1_club_signup": 0,
+      "day1_flowers_response": 0
+    },
+    [
+      [
+        "Девола рассмеялась и вернулась к белью.",
+        [
+          "ns_d1_devola"
+        ],
+        [],
+        "expression_08_devola",
+        {
+          "ns_d1_devola": [
+            "pioneer_laugh_laughing"
+          ]
+        }
+      ]
+    ]
+  ],
+  [
+    "ns_ed_1_03133",
+    0,
+    {
+      "day1_basketball_response": 0,
+      "day1_gate_question": 0,
+      "day1_book": 0,
+      "day1_stones": 0,
+      "day1_departure": 0,
+      "day1_radio_help": 0,
+      "day1_old_habits": 0,
+      "day1_linen_help": 0,
+      "day1_radio_tuning": 0,
+      "day1_sugar_help": 0,
+      "day1_club_signup": 0,
+      "day1_flowers_response": 0,
+      "day1_evening_activity": 0
+    },
+    [
+      [
+        "Она немного смутилась и посмотрела на сестру.",
+        [
+          "ns_d1_popola"
+        ],
+        [],
+        "expression_09_popola",
+        {
+          "ns_d1_popola": [
+            "pioneer_reserved_embarrassed"
+          ]
+        }
+      ]
+    ]
+  ],
+  [
+    "ns_ed_1_00018",
+    0,
+    {
+      "day1_departure": 0
+    },
+    [
+      [
+        "Ольга Дмитриевна рассмеялась и свернула список.",
+        [
+          "ns_original_mt"
+        ],
+        [],
+        "expression_10_mt",
+        {
+          "ns_original_mt": [
+            "laugh",
+            "pioneer"
+          ]
+        }
+      ]
+    ]
+  ]
+]

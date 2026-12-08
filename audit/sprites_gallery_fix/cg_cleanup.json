@@ -1,0 +1,29 @@
+{
+  "removed": [
+    {
+      "tag": "ed2_d2_10b_9s_serious",
+      "file": "edition_2026\\cg\\day_02\\d2_10b_9s_serious.png",
+      "sha256": "df88e2b21d94bd866320f75b41575c497af20c37fd38b0eba919653c85f67bbe"
+    },
+    {
+      "tag": "ed3_d3cg_01_morning_clear",
+      "file": "edition_2026\\cg\\day_03\\d3cg_01_morning_clear.png",
+      "sha256": "4f92ba33d1da85582d90a143b94085deada090d2cb3dd7ed6a6d226a8d78d964"
+    },
+    {
+      "tag": "ed3_d3cg12_cabinet_blank",
+      "file": "edition_2026\\cg\\day_03\\d3cg12_cabinet_blank.png",
+      "sha256": "cf084b0a05f5b2ba2021e5e43c456f880774d2686cf846d7a716128e11413d95"
+    },
+    {
+      "file": "cg/animated.zip",
+      "reason": "duplicate source archive, extracted layers retained"
+    }
+  ],
+  "retained_current_new": 41,
+  "retained_animated_current": [
+    6
+  ],
+  "legacy_layers_retained_for_old_scene_labels": true,
+  "backup": "C:\\Users\\Admin\\.codex\\visualizations\\2026\\11\\03\\01a1a0ee-ee5f-7060-b480-6d3f46cc1362\\unused_cg_backup.zip"
+}

@@ -16,7 +16,7 @@ screen ns_rc4_continued_card():
     modal True
     zorder 100
     add Solid("#1b1e19")
-    add "mods/Nier sovyonok/ui/signal_grid.png":
+    add "mods/Nier sovyonok/ui/signal_grid.webp":
         xysize (config.screen_width, config.screen_height)
         alpha .45
     for line_y in (.29, .71):
@@ -33,7 +33,8 @@ screen ns_rc4_continued_card():
         color "#eee7d3"
         align (.5, .45)
         at ns_continued_title_signal
-    text "ПЕРВЫЙ ДЕНЬ ЗАВЕРШЁН":
+    text ("ТРЕТИЙ ДЕНЬ ЗАВЕРШЁН" if ns_v611_scene.startswith("D3-") else "ПЕРВЫЙ ДЕНЬ ЗАВЕРШЁН"):
+        id "continued_day_caption"
         style "nier_ui_text"
         size 28
         kerning 3

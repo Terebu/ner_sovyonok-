@@ -1,0 +1,2828 @@
+[
+  {
+    "file": "days/day_01/edition_00515.rpy",
+    "start_line": 27,
+    "end_line": 28,
+    "last_transition": 28,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_white"
+    ],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_01/edition_00515.rpy",
+    "start_line": 50,
+    "end_line": 51,
+    "last_transition": 51,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_white"
+    ],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_01/edition_00515.rpy",
+    "start_line": 57,
+    "end_line": 58,
+    "last_transition": 58,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_white"
+    ],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_01/edition_00977.rpy",
+    "start_line": 27,
+    "end_line": 31,
+    "last_transition": 30,
+    "removed_transitions": [
+      28
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_sixo": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_01/edition_00977.rpy",
+    "start_line": 163,
+    "end_line": 168,
+    "last_transition": 168,
+    "removed_transitions": [
+      164,
+      166
+    ],
+    "centered": [],
+    "original_states": []
+  },
+  {
+    "file": "days/day_01/edition_00977.rpy",
+    "start_line": 215,
+    "end_line": 219,
+    "last_transition": 218,
+    "removed_transitions": [
+      216
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_devola": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01126.rpy",
+    "start_line": 26,
+    "end_line": 30,
+    "last_transition": 29,
+    "removed_transitions": [
+      27
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_devola": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01126.rpy",
+    "start_line": 48,
+    "end_line": 53,
+    "last_transition": 53,
+    "removed_transitions": [
+      49,
+      51
+    ],
+    "centered": [],
+    "original_states": []
+  },
+  {
+    "file": "days/day_01/edition_01126.rpy",
+    "start_line": 65,
+    "end_line": 69,
+    "last_transition": 68,
+    "removed_transitions": [
+      66
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_sixo": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01126.rpy",
+    "start_line": 190,
+    "end_line": 194,
+    "last_transition": 193,
+    "removed_transitions": [
+      191
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_sixo": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_nines": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01496.rpy",
+    "start_line": 46,
+    "end_line": 50,
+    "last_transition": 49,
+    "removed_transitions": [
+      47
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01496.rpy",
+    "start_line": 157,
+    "end_line": 162,
+    "last_transition": 162,
+    "removed_transitions": [
+      158,
+      160
+    ],
+    "centered": [],
+    "original_states": []
+  },
+  {
+    "file": "days/day_01/edition_01496.rpy",
+    "start_line": 185,
+    "end_line": 189,
+    "last_transition": 188,
+    "removed_transitions": [
+      186
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_sixo": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01496.rpy",
+    "start_line": 244,
+    "end_line": 245,
+    "last_transition": 245,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_sixo"
+    ],
+    "original_states": [
+      {
+        "ns_d1_sixo": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01496.rpy",
+    "start_line": 248,
+    "end_line": 251,
+    "last_transition": 251,
+    "removed_transitions": [
+      249
+    ],
+    "centered": [],
+    "original_states": []
+  },
+  {
+    "file": "days/day_01/edition_01648.rpy",
+    "start_line": 33,
+    "end_line": 37,
+    "last_transition": 36,
+    "removed_transitions": [
+      34
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_devola": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01648.rpy",
+    "start_line": 139,
+    "end_line": 143,
+    "last_transition": 142,
+    "removed_transitions": [
+      140
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_devola": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01648.rpy",
+    "start_line": 521,
+    "end_line": 525,
+    "last_transition": 524,
+    "removed_transitions": [
+      522
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_devola": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01648.rpy",
+    "start_line": 582,
+    "end_line": 585,
+    "last_transition": 585,
+    "removed_transitions": [
+      583
+    ],
+    "centered": [],
+    "original_states": []
+  },
+  {
+    "file": "days/day_01/edition_02098.rpy",
+    "start_line": 66,
+    "end_line": 70,
+    "last_transition": 69,
+    "removed_transitions": [
+      67
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02178.rpy",
+    "start_line": 92,
+    "end_line": 96,
+    "last_transition": 95,
+    "removed_transitions": [
+      93
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02178.rpy",
+    "start_line": 181,
+    "end_line": 182,
+    "last_transition": 182,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_nines"
+    ],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02252.rpy",
+    "start_line": 26,
+    "end_line": 33,
+    "last_transition": 33,
+    "removed_transitions": [
+      28,
+      31
+    ],
+    "centered": [],
+    "original_states": []
+  },
+  {
+    "file": "days/day_01/edition_02672.rpy",
+    "start_line": 50,
+    "end_line": 54,
+    "last_transition": 53,
+    "removed_transitions": [
+      51
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_sixo": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_twentyone": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_01/edition_03047.rpy",
+    "start_line": 160,
+    "end_line": 162,
+    "last_transition": 161,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_a2"
+    ],
+    "original_states": [
+      {
+        "ns_d1_a2": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_01/edition_03133.rpy",
+    "start_line": 71,
+    "end_line": 75,
+    "last_transition": 74,
+    "removed_transitions": [
+      72
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_popola": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_devola": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_01/edition_03196.rpy",
+    "start_line": 54,
+    "end_line": 58,
+    "last_transition": 57,
+    "removed_transitions": [
+      55
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_popola": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_devola": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_01/edition_03296.rpy",
+    "start_line": 135,
+    "end_line": 139,
+    "last_transition": 138,
+    "removed_transitions": [
+      136
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_devola": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00155.rpy",
+    "start_line": 131,
+    "end_line": 133,
+    "last_transition": 132,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_a2"
+    ],
+    "original_states": [
+      {
+        "ns_d1_a2": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00155.rpy",
+    "start_line": 153,
+    "end_line": 161,
+    "last_transition": 160,
+    "removed_transitions": [
+      154,
+      156,
+      158
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_twentyone": [
+          0.5,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00155.rpy",
+    "start_line": 165,
+    "end_line": 169,
+    "last_transition": 168,
+    "removed_transitions": [
+      166
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_a2": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_twentyone": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00310.rpy",
+    "start_line": 40,
+    "end_line": 44,
+    "last_transition": 43,
+    "removed_transitions": [
+      41
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_a2": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_twentyone": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00310.rpy",
+    "start_line": 243,
+    "end_line": 251,
+    "last_transition": 250,
+    "removed_transitions": [
+      244,
+      246,
+      248
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.5,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00310.rpy",
+    "start_line": 263,
+    "end_line": 267,
+    "last_transition": 266,
+    "removed_transitions": [
+      264
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twentyone": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "start_line": 39,
+    "end_line": 43,
+    "last_transition": 42,
+    "removed_transitions": [
+      40
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_popola": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_devola": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "start_line": 247,
+    "end_line": 253,
+    "last_transition": 252,
+    "removed_transitions": [
+      248,
+      250
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_popola": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_devola": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "start_line": 329,
+    "end_line": 333,
+    "last_transition": 332,
+    "removed_transitions": [
+      330
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_popola": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_devola": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "start_line": 358,
+    "end_line": 360,
+    "last_transition": 359,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_twentyone"
+    ],
+    "original_states": [
+      {
+        "ns_d1_twentyone": [
+          0.84,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "start_line": 447,
+    "end_line": 455,
+    "last_transition": 454,
+    "removed_transitions": [
+      448,
+      450,
+      452
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_twob": [
+          0.5,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "start_line": 458,
+    "end_line": 462,
+    "last_transition": 461,
+    "removed_transitions": [
+      459
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_twentyone": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "start_line": 489,
+    "end_line": 490,
+    "last_transition": 490,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_twentyone"
+    ],
+    "original_states": [
+      {
+        "ns_d1_twentyone": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02859.rpy",
+    "start_line": 46,
+    "end_line": 50,
+    "last_transition": 49,
+    "removed_transitions": [
+      47
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02859.rpy",
+    "start_line": 82,
+    "end_line": 88,
+    "last_transition": 87,
+    "removed_transitions": [
+      83,
+      85
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.16,
+          0.5
+        ],
+        "ns_d1_a2": [
+          0.84,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.5,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02859.rpy",
+    "start_line": 338,
+    "end_line": 346,
+    "last_transition": 345,
+    "removed_transitions": [
+      339,
+      341,
+      343
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_sixo": [
+          0.5,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02859.rpy",
+    "start_line": 375,
+    "end_line": 379,
+    "last_transition": 378,
+    "removed_transitions": [
+      376
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_sixo": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02859.rpy",
+    "start_line": 527,
+    "end_line": 528,
+    "last_transition": 528,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_sixo"
+    ],
+    "original_states": [
+      {
+        "ns_d1_sixo": [
+          0.16,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_02/edition_03169.rpy",
+    "start_line": 186,
+    "end_line": 192,
+    "last_transition": 191,
+    "removed_transitions": [
+      187,
+      189
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_sixo": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_twentyone": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_02/edition_03169.rpy",
+    "start_line": 517,
+    "end_line": 521,
+    "last_transition": 520,
+    "removed_transitions": [
+      518
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twentyone": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_02/edition_03492.rpy",
+    "start_line": 197,
+    "end_line": 201,
+    "last_transition": 200,
+    "removed_transitions": [
+      198
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_sixo": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_nines": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_02/edition_03492.rpy",
+    "start_line": 233,
+    "end_line": 234,
+    "last_transition": 234,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_nines"
+    ],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_02/edition_03866.rpy",
+    "start_line": 93,
+    "end_line": 97,
+    "last_transition": 96,
+    "removed_transitions": [
+      94
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00279.rpy",
+    "start_line": 52,
+    "end_line": 56,
+    "last_transition": 55,
+    "removed_transitions": [
+      53
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00279.rpy",
+    "start_line": 151,
+    "end_line": 155,
+    "last_transition": 154,
+    "removed_transitions": [
+      152
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_nines": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00279.rpy",
+    "start_line": 371,
+    "end_line": 375,
+    "last_transition": 374,
+    "removed_transitions": [
+      372
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00459.rpy",
+    "start_line": 76,
+    "end_line": 80,
+    "last_transition": 79,
+    "removed_transitions": [
+      77
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00459.rpy",
+    "start_line": 111,
+    "end_line": 115,
+    "last_transition": 114,
+    "removed_transitions": [
+      112
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00459.rpy",
+    "start_line": 230,
+    "end_line": 238,
+    "last_transition": 237,
+    "removed_transitions": [
+      231,
+      233,
+      235
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.5,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00459.rpy",
+    "start_line": 242,
+    "end_line": 246,
+    "last_transition": 245,
+    "removed_transitions": [
+      243
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twentyone": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00459.rpy",
+    "start_line": 297,
+    "end_line": 305,
+    "last_transition": 304,
+    "removed_transitions": [
+      298,
+      300,
+      302
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.5,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00459.rpy",
+    "start_line": 309,
+    "end_line": 313,
+    "last_transition": 312,
+    "removed_transitions": [
+      310
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00459.rpy",
+    "start_line": 367,
+    "end_line": 368,
+    "last_transition": 368,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_white"
+    ],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.16,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00622.rpy",
+    "start_line": 38,
+    "end_line": 42,
+    "last_transition": 41,
+    "removed_transitions": [
+      39
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_a2": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00622.rpy",
+    "start_line": 144,
+    "end_line": 152,
+    "last_transition": 151,
+    "removed_transitions": [
+      145,
+      147,
+      149
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_twentyone": [
+          0.5,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00622.rpy",
+    "start_line": 155,
+    "end_line": 159,
+    "last_transition": 158,
+    "removed_transitions": [
+      156
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_twentyone": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00622.rpy",
+    "start_line": 213,
+    "end_line": 221,
+    "last_transition": 220,
+    "removed_transitions": [
+      214,
+      216,
+      218
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.5,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00622.rpy",
+    "start_line": 224,
+    "end_line": 228,
+    "last_transition": 227,
+    "removed_transitions": [
+      225
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twentyone": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00622.rpy",
+    "start_line": 286,
+    "end_line": 294,
+    "last_transition": 293,
+    "removed_transitions": [
+      287,
+      289,
+      291
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_a2": [
+          0.5,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00622.rpy",
+    "start_line": 297,
+    "end_line": 301,
+    "last_transition": 300,
+    "removed_transitions": [
+      298
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_a2": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00622.rpy",
+    "start_line": 312,
+    "end_line": 313,
+    "last_transition": 313,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_twob"
+    ],
+    "original_states": [
+      {
+        "ns_d1_twob": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01012.rpy",
+    "start_line": 54,
+    "end_line": 58,
+    "last_transition": 57,
+    "removed_transitions": [
+      55
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_a2": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01075.rpy",
+    "start_line": 85,
+    "end_line": 89,
+    "last_transition": 88,
+    "removed_transitions": [
+      86
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twentyone": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01124.rpy",
+    "start_line": 69,
+    "end_line": 73,
+    "last_transition": 72,
+    "removed_transitions": [
+      70
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_twentyone": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01239.rpy",
+    "start_line": 47,
+    "end_line": 51,
+    "last_transition": 50,
+    "removed_transitions": [
+      48
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twentyone": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01959.rpy",
+    "start_line": 57,
+    "end_line": 61,
+    "last_transition": 60,
+    "removed_transitions": [
+      58
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_sixo": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_twentyone": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01959.rpy",
+    "start_line": 101,
+    "end_line": 102,
+    "last_transition": 102,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_twentyone"
+    ],
+    "original_states": [
+      {
+        "ns_d1_twentyone": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01959.rpy",
+    "start_line": 114,
+    "end_line": 115,
+    "last_transition": 115,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_twentyone"
+    ],
+    "original_states": [
+      {
+        "ns_d1_twentyone": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01959.rpy",
+    "start_line": 188,
+    "end_line": 190,
+    "last_transition": 189,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_twentyone"
+    ],
+    "original_states": [
+      {
+        "ns_d1_twentyone": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01959.rpy",
+    "start_line": 200,
+    "end_line": 202,
+    "last_transition": 201,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_twentyone"
+    ],
+    "original_states": [
+      {
+        "ns_d1_twentyone": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02481.rpy",
+    "start_line": 64,
+    "end_line": 68,
+    "last_transition": 67,
+    "removed_transitions": [
+      65
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_popola": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_devola": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02481.rpy",
+    "start_line": 103,
+    "end_line": 104,
+    "last_transition": 104,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_devola"
+    ],
+    "original_states": [
+      {
+        "ns_d1_devola": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02481.rpy",
+    "start_line": 188,
+    "end_line": 190,
+    "last_transition": 189,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_devola"
+    ],
+    "original_states": [
+      {
+        "ns_d1_devola": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02481.rpy",
+    "start_line": 241,
+    "end_line": 242,
+    "last_transition": 242,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_devola"
+    ],
+    "original_states": [
+      {
+        "ns_d1_devola": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02723.rpy",
+    "start_line": 46,
+    "end_line": 50,
+    "last_transition": 49,
+    "removed_transitions": [
+      47
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_sixo": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02814.rpy",
+    "start_line": 32,
+    "end_line": 36,
+    "last_transition": 35,
+    "removed_transitions": [
+      33
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_sixo": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02867.rpy",
+    "start_line": 35,
+    "end_line": 39,
+    "last_transition": 38,
+    "removed_transitions": [
+      36
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_sixo": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_03008.rpy",
+    "start_line": 172,
+    "end_line": 176,
+    "last_transition": 175,
+    "removed_transitions": [
+      173
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_twob": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twentyone": [
+          0.72,
+          0.5
+        ]
+      },
+      {
+        "ns_d1_sixo": [
+          0.5,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twentyone": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_03008.rpy",
+    "start_line": 325,
+    "end_line": 329,
+    "last_transition": 328,
+    "removed_transitions": [
+      326
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_devola": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_03176.rpy",
+    "start_line": 98,
+    "end_line": 104,
+    "last_transition": 103,
+    "removed_transitions": [
+      99,
+      101
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_sixo": [
+          0.16,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.5,
+          0.5
+        ],
+        "ns_d1_devola": [
+          0.84,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_03314.rpy",
+    "start_line": 66,
+    "end_line": 70,
+    "last_transition": 69,
+    "removed_transitions": [
+      67
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_sixo": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_devola": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_03314.rpy",
+    "start_line": 261,
+    "end_line": 265,
+    "last_transition": 264,
+    "removed_transitions": [
+      262
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_03314.rpy",
+    "start_line": 295,
+    "end_line": 301,
+    "last_transition": 300,
+    "removed_transitions": [
+      296,
+      298
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.16,
+          0.5
+        ],
+        "ns_d1_nines": [
+          0.84,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.5,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04407.rpy",
+    "start_line": 38,
+    "end_line": 38,
+    "last_transition": 38,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_a2",
+      "ns_d1_devola",
+      "ns_d1_popola",
+      "ns_d1_sixo",
+      "ns_d1_twentyone",
+      "ns_d1_white"
+    ],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "ns_d1_white": [
+          0.84,
+          0.5
+        ]
+      },
+      {
+        "ns_d1_twentyone": [
+          0.84,
+          0.5
+        ]
+      },
+      {
+        "ns_d1_sixo": [
+          0.84,
+          0.5
+        ]
+      },
+      {
+        "ns_d1_twob": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "ns_d1_popola": [
+          0.84,
+          0.5
+        ]
+      },
+      {
+        "ns_d1_devola": [
+          0.84,
+          0.5
+        ]
+      },
+      {
+        "ns_d1_a2": [
+          0.84,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04407.rpy",
+    "start_line": 453,
+    "end_line": 461,
+    "last_transition": 460,
+    "removed_transitions": [
+      454,
+      456,
+      458
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_popola": [
+          0.5,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04407.rpy",
+    "start_line": 474,
+    "end_line": 478,
+    "last_transition": 477,
+    "removed_transitions": [
+      475
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.84,
+          0.5
+        ],
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.16,
+          0.5
+        ]
+      },
+      {
+        "ns_d1_sixo": [
+          0.84,
+          0.5
+        ],
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.16,
+          0.5
+        ]
+      },
+      {
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_devola": [
+          0.84,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.16,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.28,
+          0.5
+        ]
+      },
+      {
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_a2": [
+          0.84,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.16,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.28,
+          0.5
+        ]
+      },
+      {
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_twentyone": [
+          0.84,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.16,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.28,
+          0.5
+        ]
+      },
+      {
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.16,
+          0.5
+        ]
+      },
+      {
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04407.rpy",
+    "start_line": 577,
+    "end_line": 585,
+    "last_transition": 584,
+    "removed_transitions": [
+      578,
+      580,
+      582
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.5,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04407.rpy",
+    "start_line": 595,
+    "end_line": 599,
+    "last_transition": 598,
+    "removed_transitions": [
+      596
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_devola": [
+          0.84,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.84,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.16,
+          0.5
+        ]
+      },
+      {
+        "ns_d1_white": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twentyone": [
+          0.84,
+          0.5
+        ],
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.16,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.84,
+          0.5
+        ]
+      },
+      {
+        "ns_d1_white": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ]
+      },
+      {
+        "ns_d1_white": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.16,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.84,
+          0.5
+        ],
+        "ns_d1_a2": [
+          0.84,
+          0.5
+        ]
+      },
+      {
+        "ns_d1_white": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.16,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.84,
+          0.5
+        ]
+      },
+      {
+        "ns_d1_white": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_sixo": [
+          0.84,
+          0.5
+        ],
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.16,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.84,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04682.rpy",
+    "start_line": 64,
+    "end_line": 68,
+    "last_transition": 67,
+    "removed_transitions": [
+      65
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04716.rpy",
+    "start_line": 37,
+    "end_line": 41,
+    "last_transition": 40,
+    "removed_transitions": [
+      38
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04716.rpy",
+    "start_line": 200,
+    "end_line": 204,
+    "last_transition": 203,
+    "removed_transitions": [
+      201
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "start_line": 60,
+    "end_line": 64,
+    "last_transition": 63,
+    "removed_transitions": [
+      61
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "start_line": 102,
+    "end_line": 106,
+    "last_transition": 105,
+    "removed_transitions": [
+      103
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "start_line": 149,
+    "end_line": 150,
+    "last_transition": 150,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_white"
+    ],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "start_line": 249,
+    "end_line": 257,
+    "last_transition": 256,
+    "removed_transitions": [
+      250,
+      252,
+      254
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.5,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "start_line": 261,
+    "end_line": 265,
+    "last_transition": 264,
+    "removed_transitions": [
+      262
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_nines": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "start_line": 700,
+    "end_line": 702,
+    "last_transition": 701,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_white"
+    ],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_nines": [
+          0.16,
+          0.5
+        ]
+      },
+      {
+        "ns_d1_white": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "start_line": 736,
+    "end_line": 744,
+    "last_transition": 743,
+    "removed_transitions": [
+      737,
+      739,
+      741
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_popola": [
+          0.5,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "start_line": 751,
+    "end_line": 755,
+    "last_transition": 754,
+    "removed_transitions": [
+      752
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_white": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_05186.rpy",
+    "start_line": 55,
+    "end_line": 59,
+    "last_transition": 58,
+    "removed_transitions": [
+      56
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_twob": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_05186.rpy",
+    "start_line": 141,
+    "end_line": 142,
+    "last_transition": 142,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_nines"
+    ],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_05310.rpy",
+    "start_line": 121,
+    "end_line": 125,
+    "last_transition": 124,
+    "removed_transitions": [
+      122
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_a2": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_05371.rpy",
+    "start_line": 76,
+    "end_line": 80,
+    "last_transition": 79,
+    "removed_transitions": [
+      77
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_sixo": [
+          0.28,
+          0.5
+        ],
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_05438.rpy",
+    "start_line": 64,
+    "end_line": 68,
+    "last_transition": 67,
+    "removed_transitions": [
+      65
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_twentyone": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_05508.rpy",
+    "start_line": 119,
+    "end_line": 121,
+    "last_transition": 120,
+    "removed_transitions": [],
+    "centered": [
+      "ns_d1_nines"
+    ],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_05564.rpy",
+    "start_line": 61,
+    "end_line": 65,
+    "last_transition": 64,
+    "removed_transitions": [
+      62
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_devola": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_05630.rpy",
+    "start_line": 34,
+    "end_line": 38,
+    "last_transition": 37,
+    "removed_transitions": [
+      35
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/day_03/edition_05630.rpy",
+    "start_line": 130,
+    "end_line": 134,
+    "last_transition": 133,
+    "removed_transitions": [
+      131
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_d1_nines": [
+          0.72,
+          0.5
+        ],
+        "ns_d1_popola": [
+          0.28,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00018.rpy",
+    "start_line": 66,
+    "end_line": 69,
+    "last_transition": 69,
+    "removed_transitions": [
+      67
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_original_el": [
+          0.28,
+          0.28
+        ],
+        "ns_original_sh": [
+          0.72,
+          0.72
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00018.rpy",
+    "start_line": 97,
+    "end_line": 100,
+    "last_transition": 100,
+    "removed_transitions": [
+      98
+    ],
+    "centered": [],
+    "original_states": []
+  },
+  {
+    "file": "days/prologue/edition_00018.rpy",
+    "start_line": 118,
+    "end_line": 121,
+    "last_transition": 121,
+    "removed_transitions": [
+      119
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_original_dv": [
+          0.28,
+          0.28
+        ],
+        "ns_original_us": [
+          0.72,
+          0.72
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00145.rpy",
+    "start_line": 69,
+    "end_line": 71,
+    "last_transition": 71,
+    "removed_transitions": [],
+    "centered": [
+      "ns_original_sl"
+    ],
+    "original_states": [
+      {
+        "ns_original_sl": [
+          0.16,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00145.rpy",
+    "start_line": 80,
+    "end_line": 81,
+    "last_transition": 81,
+    "removed_transitions": [],
+    "centered": [
+      "ns_original_sl"
+    ],
+    "original_states": [
+      {
+        "ns_original_sl": [
+          0.3,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00179.rpy",
+    "start_line": 97,
+    "end_line": 100,
+    "last_transition": 100,
+    "removed_transitions": [
+      98
+    ],
+    "centered": [],
+    "original_states": []
+  },
+  {
+    "file": "days/prologue/edition_00179.rpy",
+    "start_line": 102,
+    "end_line": 105,
+    "last_transition": 105,
+    "removed_transitions": [
+      103
+    ],
+    "centered": [],
+    "original_states": [
+      {
+        "ns_original_el": [
+          0.28,
+          0.28
+        ],
+        "ns_original_sh": [
+          0.72,
+          0.72
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00179.rpy",
+    "start_line": 125,
+    "end_line": 128,
+    "last_transition": 128,
+    "removed_transitions": [
+      126
+    ],
+    "centered": [],
+    "original_states": []
+  },
+  {
+    "file": "days/prologue/edition_00179.rpy",
+    "start_line": 131,
+    "end_line": 132,
+    "last_transition": 132,
+    "removed_transitions": [],
+    "centered": [
+      "ns_original_mi"
+    ],
+    "original_states": [
+      {
+        "ns_original_mi": [
+          0.28,
+          0.28
+        ]
+      }
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00179.rpy",
+    "start_line": 157,
+    "end_line": 160,
+    "last_transition": 160,
+    "removed_transitions": [
+      158
+    ],
+    "centered": [],
+    "original_states": []
+  }
+]

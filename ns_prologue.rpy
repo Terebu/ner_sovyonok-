@@ -56,7 +56,7 @@ screen ns_prologue_credits():
         xsize 520
         ysize 104
         padding (24, 16)
-        background Frame("mods/Nier sovyonok/ui/panel_hover.png", 10, 10)
+        background Frame("mods/Nier sovyonok/ui/panel_hover.webp", 10, 10)
         at ns_credit_band_in
         vbox:
             spacing 7
@@ -111,9 +111,11 @@ label ns_prologue:
     $ nier_enter_interface()
     window hide
     play nier_intro ns_ui_start
-    scene black with Dissolve(0.8)
+    scene black
+    $ renpy.with_statement(Dissolve(0.8), always=True)
     play music ns_music_memories fadein 2.0 volume ns_music_gain
-    scene ns_bg bus_stop_evening with Dissolve(1.0)
+    scene ns_bg bus_stop_evening
+    $ renpy.with_statement(Dissolve(1.0), always=True)
     show screen ns_prologue_credits
     play ambience "sound/ambiences/ext_road_evening.ogg" fadein 1.5 volume ns_ambience_gain
     play nier_crowd ns_pioneer_chatter fadein 2.0 volume 0.16
@@ -140,7 +142,8 @@ label ns_prologue:
     "Например, не считать."
     ns_olga_previous "Семён!"
     ns_olga_previous "Ты там уснул, что ли?"
-    show ns_olga previous at ns_olga_at_gate with Dissolve(0.4)
+    show ns_olga previous at ns_olga_at_gate
+    $ renpy.with_statement(Dissolve(0.4), always=True)
     "Ольга Дмитриевна стояла у калитки, уперев руки в бока."
     ns_semyon "Да нет, просто любуюсь автобусом."
     ns_olga_previous "Ты его уже полчаса разглядываешь!"
@@ -154,15 +157,19 @@ label ns_prologue:
     ns_semyon "Ольга Дмитриевна!"
     ns_olga_previous "Что ещё?!"
     ns_semyon "А если я опять вернусь?"
-    show ns_olga surprised at ns_olga_at_gate with Dissolve(0.25)
+    show ns_olga surprised at ns_olga_at_gate
+    $ renpy.with_statement(Dissolve(0.25), always=True)
     "Она посмотрела на меня так, словно услышала самый идиотский вопрос за всю педагогическую карьеру."
-    show ns_olga previous at ns_olga_at_gate with Dissolve(0.25)
+    show ns_olga previous at ns_olga_at_gate
+    $ renpy.with_statement(Dissolve(0.25), always=True)
     ns_olga_previous "Тогда будешь дежурить по столовой!"
     ns_semyon "Убедили."
     ns_semyon "Больше не вернусь."
-    hide ns_olga with Dissolve(0.3)
+    hide ns_olga
+    $ renpy.with_statement(Dissolve(0.3), always=True)
     play music ns_music_farewell fadeout 1.5 fadein 2.0 volume ns_music_gain
-    scene ns_bg bus_inside_evening with Dissolve(0.8)
+    scene ns_bg bus_inside_evening
+    $ renpy.with_statement(Dissolve(0.8), always=True)
     stop ambience fadeout 0.8
     play nier_crowd ns_pioneer_chatter fadeout 0.5 fadein 0.8 volume 0.22
     "Автобус встретил меня привычным запахом старой обивки, нагретого пластика и бензина."
@@ -176,6 +183,7 @@ label ns_prologue:
     "Никого не убил, хотя на третий день очень хотелось."
     play sound "sound/sfx/bus_out.ogg" volume ns_bus_effect_gain
     show ns_bg bus_inside_evening at ns_bus_departure
+    $ renpy.with_statement(Dissolve(.55), always=True)
     stop nier_crowd fadeout 3.0
     play ambience "sound/sfx/bus_loop.ogg" fadeout 1.0 fadein 1.5 volume ns_ambience_gain
     "Двигатель взревел."
@@ -191,7 +199,8 @@ label ns_prologue:
     stop nier_crowd fadeout 1.0
     stop music fadeout 3.0
     stop ambience fadeout 3.0
-    scene black with Dissolve(2.5)
+    scene black
+    $ renpy.with_statement(Dissolve(2.5), always=True)
     jump ns_prologue_after
 
 label ns_prologue_after:

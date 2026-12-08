@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "active_rpy_unchanged": 72,
+  "other_original_files_unchanged": 1739,
+  "audit_tools_reproduced": true,
+  "function_catalog_entries": 103,
+  "public_api_entries": 18,
+  "portable_runner_powershell_syntax": true,
+  "native_lint_exit": 0,
+  "native_lint_clean": false,
+  "native_lint_project_duplicate_defaults": 3,
+  "runtime_refactoring_implemented": false,
+  "approval_required_by_task": true
+}

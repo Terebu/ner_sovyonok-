@@ -6,7 +6,7 @@ init 10 python:
         stop_on_mute=False, movie=True)
 
 # Авторская тема главного меню. Сохранять при обновлениях OST.
-define nier_menu_music = "mods/Nier sovyonok/mm_filess/Cold_Porcelain.mp3"
+define nier_menu_music = "mods/Nier sovyonok/mm_filess/The_Unremembered_Hours.ogg"
 define nier_menu_movie = "mods/Nier sovyonok/mm_filess/menu_background.webm"
 
 # Separate movie channel: muting the video never mutes the menu music.
@@ -167,8 +167,8 @@ label nier_sovyonok_menu:
     if not ns_studio_intro_seen:
         call ns_studio_intro
     $ renpy.music.set_volume(0.0, channel="nier_menu_video")
-    $ ns_audio_volume("music", 1.0, delay=0)
-    play music nier_menu_music fadein 1.5 volume 0.6
+    $ ns_set_volume("music", 1.0, delay=0)
+    play music nier_menu_music fadein 1.5 volume ns_edition_menu_gain
     call screen nier_sovyonok_main_menu
     stop music fadeout 1.0
     $ renpy.music.stop(channel="nier_menu_video")

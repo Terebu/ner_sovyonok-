@@ -1,0 +1,10 @@
+{
+  "days/prologue/edition_00145.rpy": {
+    "text_backgrounds_actors_transitions_preserved": true,
+    "music_change_authorized": "Additional request: ambient music in bus from boarding; preserve current track at departure"
+  },
+  "days/prologue/edition_00179.rpy": {
+    "text_backgrounds_actors_transitions_preserved": true,
+    "music_change_authorized": "Additional request: ambient music in bus from boarding; preserve current track at departure"
+  }
+}

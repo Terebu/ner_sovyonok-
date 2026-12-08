@@ -5,7 +5,7 @@ screen ns_studio_card():
     modal True
     zorder 100
     add Solid("#171a16")
-    add "mods/Nier sovyonok/ui/signal_grid.png":
+    add "mods/Nier sovyonok/ui/signal_grid.webp":
         xysize (config.screen_width, config.screen_height)
         alpha 0.35
     add Solid("#d8d2bf"):
@@ -45,9 +45,11 @@ label ns_studio_intro:
     stop music fadeout 0.4
     stop ambience fadeout 0.4
     stop nier_crowd fadeout 0.4
-    scene black with Dissolve(0.3)
+    scene black
+    $ renpy.with_statement(Dissolve(0.3), always=True)
     play nier_intro ns_ui_start volume 0.5
     call screen ns_studio_card
     $ ns_studio_intro_seen = True
-    scene black with Dissolve(0.35)
+    scene black
+    $ renpy.with_statement(Dissolve(0.35), always=True)
     return

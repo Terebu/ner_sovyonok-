@@ -1,0 +1,448 @@
+{
+  "ok": true,
+  "changed_scenes": 49,
+  "scenes": [
+    {
+      "file": "days/day_01/edition_00515.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "3ca4cc65e7125e58ef00cc507bfe82200b5212c75b2f9a8b552e891b9d9e36a9",
+      "after_sha256": "5c7632d66e8b3be9850c1a52647501e590d8836a34f48116d33e1503cc3bbd2f"
+    },
+    {
+      "file": "days/day_01/edition_00696.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "3579be3af434d44de4c84be37b9416c74fe5df51aad54b0e23550420d9a447f8",
+      "after_sha256": "2042c95e79ef2f1982242dabfdddc1e3ec7856af34f77959a43988630489b0d1"
+    },
+    {
+      "file": "days/day_01/edition_00814.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "9b3422a3f26efe5c9b93c963af0b48b49baa27a0fdd2e22eace56797ac0ca566",
+      "after_sha256": "bfa2bd9b04c40ec1b32a63d2cf6882bc5a608caee0d3c4c6eeaee4f198b44047"
+    },
+    {
+      "file": "days/day_01/edition_00873.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "ec95e6893946c771c76c63c1f62cd4dab383234c09a13d8aea0d1462d288b9a9",
+      "after_sha256": "4a7dac873aece7b82b7e44420b8c3a7c5f1f3a2af6f075bc1e1121143b0cdf2f"
+    },
+    {
+      "file": "days/day_01/edition_00977.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "a71004b7ed7c5bb07ce3db1f672ed6ae6c64851e134c3be13c813a9f5884f29f",
+      "after_sha256": "fb598ac03c2d9b86aac46939154aad82f946d121877694826a658194e4c8bb44"
+    },
+    {
+      "file": "days/day_01/edition_01126.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "f6692b831a4992b1d77b167e421ffcb702f990260426d3b0dbd1b7bc69a42418",
+      "after_sha256": "773b17a1bc97e16b17b84307ffac76580b9178fc39d5bb2e7d5e32496f142e44"
+    },
+    {
+      "file": "days/day_01/edition_01204.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "2e3eb993103813c48eb5e8984f429614b0316ffe8683ab5fa17de8a19f466d7c",
+      "after_sha256": "85e1c5cb99aac74deb5585270a41da8563dabfc95bc61242f6c17c255bdf5bcc"
+    },
+    {
+      "file": "days/day_01/edition_01235.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "9297b4b76150689ec8001bd807f37ed1eaee8d990294b475c08c294ebca5132e",
+      "after_sha256": "41d1342c50d316da4250ca58ce54c74889284487e3594fd9d19304b1544b12ae"
+    },
+    {
+      "file": "days/day_01/edition_01352.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "d6dd3dcc1fd966ef3a109427fd935e035c7bc6a8c18053114fbd8aba3ab1c048",
+      "after_sha256": "a4ffedb8dfa256a1505bf5e92c56c24ac943ff74190c52b0fe2e781aa828bd4a"
+    },
+    {
+      "file": "days/day_01/edition_01496.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "95feb50c4ac6f66c2b21c1a178525c588d922f0063d14ec19e4e6b74b04b1bfc",
+      "after_sha256": "89f7bbc4d5dafbc78cde4263dca44004dc419bf72bcdc8778ba490e6d77dc8ff"
+    },
+    {
+      "file": "days/day_01/edition_01648.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "08a73791e448cd66ee6e97df351846015df8f383f4924d5d4fdd065388cd3bc2",
+      "after_sha256": "1b8d7f6bcc032fc3e68a1422e5df15e2edba367881758b8f4f9b7c9585ebd1b6"
+    },
+    {
+      "file": "days/day_01/edition_02178.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "853a39e78ae0300caccc00b8e4766c60e8a4ff5f138c43ecaa0db71923e2ce55",
+      "after_sha256": "28d4a4a2328c1d2035ce4a59fb9efd5bac3a022eb77bb4044b6edf98d8848b1d"
+    },
+    {
+      "file": "days/day_01/edition_02252.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "8f1ef6ff868512153e7370334d741d4874ba0b1d1cfc1b6968825e9c724de190",
+      "after_sha256": "41c7597621e3f26a1860f231ce0a96afa8ca3c0a88531fe33a7c3443b840233a"
+    },
+    {
+      "file": "days/day_01/edition_02454.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "b09803aa2ea7cc55360fa28f842cda9f29964bca6ffea6aff69db9068bbc0088",
+      "after_sha256": "8732c428753c777c3756bb7e67c32a5f21a03d1b87f4dd9ad4b48c2417deb2c6"
+    },
+    {
+      "file": "days/day_01/edition_02629.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "245e2c05e5bc1f740303ec10422a0484fa0b04361458db1867c1b17891dad24d",
+      "after_sha256": "38b62feab7cb9fff669e5575183b442a862a561e8c931f681f10c8b0eeabcbde"
+    },
+    {
+      "file": "days/day_01/edition_02785.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "1f4a6a5d346f9ef5e9241fe08a285dcd64945f9ea966b1434351440b3630b518",
+      "after_sha256": "e015c1a7e128facb31b499c34f2fb0ad7308811d37752cc8b7a7fd741a6e62d1"
+    },
+    {
+      "file": "days/day_01/edition_02847.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": false,
+      "before_sha256": "d75bb7c709e15a0f738fc52d69053e4acea27c080ed90e48bb45a3054da543c6",
+      "after_sha256": "427109fbcad718bc8b2d2797292458c5b887999651dbada099847c05c6e7b663"
+    },
+    {
+      "file": "days/day_01/edition_02957.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "56bb0006e905726ade2fd8e3cc1cbb8b88f38395b748208f451ed44f1059c981",
+      "after_sha256": "16a3a497f8248e8409e454a3bde4317e61d3d420e9d7d4088b39c5ef978e7ad2"
+    },
+    {
+      "file": "days/day_01/edition_03047.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "3f7545c5110d6336b534262017612f54e4d86f27436f8688d6f26ac387b53958",
+      "after_sha256": "2460e854b111da5b1c8e87fbec24d4e8f77622e2235de30999ed25de7570676f"
+    },
+    {
+      "file": "days/day_01/edition_03296.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "39deb7a3bd86bcdce04769bcd2eb012d97f972b2f2ce03e2a89781e00bf68800",
+      "after_sha256": "1d05b0bf598ab6687a17c4fbace9c5015f3ffef363b118fafe6905e7dff30b4c"
+    },
+    {
+      "file": "days/day_02/edition_00155.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "39a5beacfb1bc6b2a4f2ceff0d228b2977d0fb2d381bc947d3f8dfa7f35bc6b1",
+      "after_sha256": "a7d32fae2a380d74618366ccd106c615f4a617273fae64f41f9949b9622a393d"
+    },
+    {
+      "file": "days/day_02/edition_00310.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "54bc353d53a65199511ff8cf5f4cc32f015ada296dc6002d01fe7d0b9be2072e",
+      "after_sha256": "8a05c9a9028e7334dd879354bcc1b96705ac843d2aef3ad7fc0ce3017a02465b"
+    },
+    {
+      "file": "days/day_02/edition_00686.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "9f1ef4c3ee40002091f3d0f3854f83632dee6be961af7516caf6da4a2877b2e3",
+      "after_sha256": "f433ca1e19a15716a48b01ee8d1ed8558df026e6ed571e2fbb3f3b78858e2204"
+    },
+    {
+      "file": "days/day_02/edition_00820.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "67fd395d27d0d43fc6f3196d88ed3c1ac46c186235ed3d94073a6c6d38594acb",
+      "after_sha256": "6d39699030737bf123d03765d55309848cef59a06476f029beaec5750f3a8822"
+    },
+    {
+      "file": "days/day_02/edition_01127.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "52919b02f36064b914f35c16b6a28adf7e387d8a55bf67fd5254dcfb26328d86",
+      "after_sha256": "c110e80270855e20c9ed44c808467848404f65ba13a589be2c02cb997f59ef53"
+    },
+    {
+      "file": "days/day_02/edition_02859.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "83f43a03fce8abfe5047c3f9e13670d45174b58a3a7e3e6ce6fa02305b3ca30c",
+      "after_sha256": "c9bd514c1f7c3503342da77cb020942b6ee638211f0bc1b016c2a5a186aa5c4b"
+    },
+    {
+      "file": "days/day_02/edition_03169.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "0b3b87732ca60ec5d259a939789c08e32f86873658d1fdbcafbbdc6568d09e2b",
+      "after_sha256": "9f6016046354f92d3c2e4ddbfd4f95a2cc4e8d850163579a85af714da103c9a6"
+    },
+    {
+      "file": "days/day_02/edition_03492.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "d68a467e3db5bbc8ca8fd90ffa6d32c05f2a84bfab6ee08537456e54b95ea346",
+      "after_sha256": "ea4b61e9ca0b4a79ad9bb52f8a14455a6f249776d91141764b4e00caefc345df"
+    },
+    {
+      "file": "days/day_03/edition_00459.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "cd523315e75d0228bb43bd39bad0fb321aac800e0b6f081414a03408b7dbebd5",
+      "after_sha256": "806a77ce1c2f6daa8961d18da28ad70a4a94136c31613ffcca6f6c9c7186a054"
+    },
+    {
+      "file": "days/day_03/edition_00622.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "578cd31f75802084309ef2d6bccb182574c8ec1df032fc814a698e6f9009439b",
+      "after_sha256": "4c6c0a17bafd2603d5c902893bec0fc13af1eff232f31f68ee23c17e2ce4fcf4"
+    },
+    {
+      "file": "days/day_03/edition_00945.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "5bf0a3a88ae71cfba4b997663cc2c060088fd2bc19fbc0ba7929b5b168724a8a",
+      "after_sha256": "0f819e37c463639beba00cd9ee22ad8aa112fde83ac5b0c43228836ba45f27a4"
+    },
+    {
+      "file": "days/day_03/edition_01239.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "0504d9a99595314ad8eb8078d90c3f5bd382c63b26a1aab7a305ebfb30bda7ef",
+      "after_sha256": "7027ec89ee1def3620577b7ee25ee3ef89c888a780f3749e48ac5a30a92148e5"
+    },
+    {
+      "file": "days/day_03/edition_01432.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "0955f3cdf926c577ce8055bf93fcf2f9c7185dc11d4843606589875a1576ce4d",
+      "after_sha256": "9cbb80935a90e8b03b72a9d93e83ff80bc9c332342608e282ea9426797f3dd36"
+    },
+    {
+      "file": "days/day_03/edition_01470.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "fa1432e6d09648d58381f7ee24a515862f737e7f1f6ae895877018691c8d0ad7",
+      "after_sha256": "3a961d3d38bf3081679c063385ed0601c3aeeeaf0eda279a9eb7282601ca6fe4"
+    },
+    {
+      "file": "days/day_03/edition_01902.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "f1e05f707d2504a0b9705f77c24f22261fa85587e91a6efb6c742a9ff2533e5a",
+      "after_sha256": "ee911869ac9f69f8029e0d8d6ee42165822ca88bdd8868ca51c0ff208bfb5862"
+    },
+    {
+      "file": "days/day_03/edition_01959.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "e9d30fce56a888376f3d161e5d4acf31a6f78f8c82f0e4649f08b5edfb813af0",
+      "after_sha256": "0dd303d2e909572272d92ba427cfcc0551d88445f39bf1b1d32859858c91717f"
+    },
+    {
+      "file": "days/day_03/edition_02481.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "0f78ef5477d337359b0537935b1346aea9930bc23295ae39caecc8bb3edefbc8",
+      "after_sha256": "87263ec18b8c937dbd0fba01e93dc963870e7fab187d2dce0b01ae4aefba0810"
+    },
+    {
+      "file": "days/day_03/edition_02867.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "3e68e5b019cb4bd3a0705c46176b072d0e77ac6dc29b1d0697219747fb0e2f34",
+      "after_sha256": "830573992a0cebec52dd95e2a14467a11af07d3437f69b81e8bcd07e0abeec87"
+    },
+    {
+      "file": "days/day_03/edition_03008.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "484cc0509f741afd7cef2b90600ad9daedee56a86ce023ba2a94d422ce38c143",
+      "after_sha256": "cfe8b357331268890ec603c2c73a3c2011cce5fa9564336cf3b3399943cc04d7"
+    },
+    {
+      "file": "days/day_03/edition_03314.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "4f8cb61999ca4a94e66a486c51e83ad7d336588635188391a9ae138dd0668e64",
+      "after_sha256": "0b6d5f004d3e3f9690dda5a8513717c75c74917b9227e8f0162deafd3031c33d"
+    },
+    {
+      "file": "days/day_03/edition_04407.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "aa3c93bb5805461eaf9cf7e9daf4e7aa12651d4ecc340b3c6760e6f21438a45d",
+      "after_sha256": "79e0888df1f2900cb9500431fef9a6d5c77da06bb4506188d48dc39f3dace4a5"
+    },
+    {
+      "file": "days/day_03/edition_04682.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "7344e8a3a76b8ebe4b0099ef39e083876adaa1190bd27e552faf04c2641950c0",
+      "after_sha256": "3d056ddd2564213d9db40be298a51aab5ce8f69b934d053c6e7fc6a65b7bea5d"
+    },
+    {
+      "file": "days/day_03/edition_04863.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "6eeaf86b458f44fe6de3530a9035aaa2d06ac4e62b03f4ed30feab8d786077eb",
+      "after_sha256": "c1eed62777693ae552dc166b22f4662e3bbcce929be8f071e90a3a996c9a92ff"
+    },
+    {
+      "file": "days/day_03/edition_05186.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "2b8ac6f1b964e147f50e9a78215623b0980ced676726a21487c4960c679e5ba8",
+      "after_sha256": "d3bf48a2a19ae191ade88c9f011550d2bf3d346baa665fdc4ed04ac67eda9e24"
+    },
+    {
+      "file": "days/day_03/edition_05310.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "cb5ecc503ec6e9e0b3360e07aa6f3e16e00a6fe958b5506371029d8662810d0d",
+      "after_sha256": "992a01b12fab4f477f96d5f31b2ed7e142cfa2f8cf3f06f4dfd7eae19da6d56f"
+    },
+    {
+      "file": "days/day_03/edition_05508.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "611c9cc0fcd20208414cf1bea39d7a823511bd0e7ba35925fc352f0bb39c9b74",
+      "after_sha256": "495bb63c56fe2e5616c541287ef9eb3914d4e1e7f1a8bbf6d6e00f89ba516bd8"
+    },
+    {
+      "file": "days/prologue/edition_00018.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "6c33483da2abc560c608a1f17d5c4583a393605372b29daeda6e8fe5848d82b5",
+      "after_sha256": "7b9d62dc98f84ba7293e0707fb12bdc1aeec93479a4e2267222468ad0658d187"
+    },
+    {
+      "file": "days/prologue/edition_00145.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "bfd78e1cf7aea177a62f9ab588c9b12a01fff1ca50c436fb077938d43e11825f",
+      "after_sha256": "cebd7a112c4ec8ef4f1916eecacb16df4b9d02f62b564cd8d407d500f55e15e9"
+    },
+    {
+      "file": "days/prologue/edition_00179.rpy",
+      "text_unchanged": true,
+      "audio_unchanged": true,
+      "backgrounds_cg_unchanged": true,
+      "routes_unchanged": true,
+      "before_sha256": "dd2aff8e97439455095391f6dd0c3cf319527474ae414a48ec76662b4fd87f94",
+      "after_sha256": "67042acbb1ec9f2707b486bd316676d1561ca98acf845a3bf551ce0d2a733f08"
+    }
+  ],
+  "only_route_exception": "A2 -> ns_ed_1_03033, separately approved"
+}

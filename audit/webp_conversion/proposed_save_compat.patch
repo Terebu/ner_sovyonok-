@@ -1,0 +1,12 @@
+--- a/ns_animated_cg.rpy
++++ b/ns_animated_cg.rpy
+@@ -281,0 +282,9 @@
++        def after_setstate(self):
++            # Native RenPy hook: migrate serialized PNG layers to the WebP catalog.
++            for filename in getattr(self, "images", {}):
++                if filename.endswith(".png"):
++                    rebuilt = NsAnimatedCg(self.number, quality=getattr(self, "quality_override", None))
++                    for field in ("images", "base", "breath", "eyes", "effects"):
++                        setattr(self, field, getattr(rebuilt, field))
++                    break
++

@@ -1,0 +1,380 @@
+[
+  {
+    "file": "days/day_01/edition_00515.rpy",
+    "text": "2B коротко кивнула, вышла из домика и прикрыла за собой дверь.",
+    "people": [
+      "twob"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_00814.rpy",
+    "text": "Он открыл дверь и вышел на крыльцо.",
+    "people": [
+      "nines"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_00977.rpy",
+    "text": "Она направилась к своему столу.",
+    "people": [
+      "a2"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01204.rpy",
+    "text": "Он помахал мне рукой и направился за вещами.",
+    "people": [
+      "nines"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01496.rpy",
+    "text": "Он направился по дорожке в сторону технического клуба.",
+    "people": [
+      "nines"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01496.rpy",
+    "text": "2B коротко кивнула и направилась в сторону спортивной площадки.",
+    "people": [
+      "twob"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01648.rpy",
+    "text": "Она помахала нам рукой и вышла из медпункта.",
+    "people": [
+      "sixo"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02178.rpy",
+    "text": "Он направился обратно к жилым домикам.",
+    "people": [
+      "nines"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02454.rpy",
+    "text": "Она повернулась и направилась в сторону жилых домиков.",
+    "people": [
+      "twob"
+    ],
+    "until_file_end": [
+      "twob"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02785.rpy",
+    "text": "Она помахала мне рукой и направилась к домикам.",
+    "people": [
+      "sixo"
+    ],
+    "until_file_end": [
+      "sixo"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02847.rpy",
+    "text": "Она кивнула и направилась дальше.",
+    "people": [
+      "a2"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_02957.rpy",
+    "text": "9S улыбнулся и вышел из домика.",
+    "people": [
+      "nines"
+    ],
+    "until_file_end": [
+      "nines"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_03047.rpy",
+    "text": "Белая направилась к окну для сдачи посуды.",
+    "people": [
+      "white"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_03047.rpy",
+    "text": "Она немного подождала, пока я освобожу поднос, после чего направилась к выходу.",
+    "people": [
+      "a2"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00155.rpy",
+    "text": "Сосед помахал мне рукой и направился по аллее к клубам.",
+    "people": [
+      "nines"
+    ],
+    "until_file_end": [
+      "nines"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00310.rpy",
+    "text": "С этими словами она направилась к спортивной площадке.",
+    "people": [
+      "a2"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00310.rpy",
+    "text": "Белая попрощалась с нами и направилась в сторону столовой.",
+    "people": [
+      "white"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00310.rpy",
+    "text": "Она направилась к эстраде, оставив нас с 21O возле доски.",
+    "people": [
+      "twob"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00686.rpy",
+    "text": "Девушка направилась к выходу со спортивной площадки.",
+    "people": [
+      "a2"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "text": "После этого она направилась к выходу.",
+    "people": [
+      "twob"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "text": "Она направилась к библиотеке.",
+    "people": [
+      "twentyone"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_01127.rpy",
+    "text": "Она направилась по аллее в сторону лагерных построек.",
+    "people": [
+      "twob"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_03492.rpy",
+    "text": "Она направилась к выходу и оставила поднос вместе с остальной посудой.",
+    "people": [
+      "sixo"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_03492.rpy",
+    "text": "Он направился по аллее.",
+    "people": [
+      "nines"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00622.rpy",
+    "text": "Он спустился по ступенькам и направился по аллее.",
+    "people": [
+      "nines"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01432.rpy",
+    "text": "Она направилась по дорожке в сторону спортивной площадки.",
+    "people": [
+      "a2"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01470.rpy",
+    "text": "Она улыбнулась и направилась к домикам.",
+    "people": [
+      "a2"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01902.rpy",
+    "text": "6O направилась к своему домику, пообещав прийти на вечерние чтения, а я свернул в сторону эстрады.",
+    "people": [
+      "sixo"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_01959.rpy",
+    "text": "Она попрощалась с нами и направилась к выходу.",
+    "people": [
+      "sixo"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02867.rpy",
+    "text": "Она помахала мне рукой и направилась к своему домику.",
+    "people": [
+      "popola"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "text": "Тем временем 2B вышла из домика.",
+    "people": [
+      "twob"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "text": "6O кивнула, попрощалась с остальными и вышла.",
+    "people": [
+      "sixo"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "text": "Она попрощалась с остальными и направилась к выходу.",
+    "people": [
+      "twentyone"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "text": "Девушка вышла, тихо прикрыв за собой дверь.",
+    "people": [
+      "devola"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_05186.rpy",
+    "text": "Она направилась по соседней аллее.",
+    "people": [
+      "twob"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_05508.rpy",
+    "text": "Она вернулась в домик и прикрыла за собой дверь.",
+    "people": [
+      "white"
+    ],
+    "until_file_end": [
+      "white"
+    ]
+  },
+  {
+    "file": "days/prologue/edition_00018.rpy",
+    "text": "Она отправилась следом.",
+    "people": [
+      "ns_original_us",
+      "ns_original_dv"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "text": "Девушка открыла дверь и вышла первой.",
+    "people": [
+      "twob"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "text": "Она попрощалась с нами и направилась к выходу.",
+    "people": [
+      "a2"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01126.rpy",
+    "text": "Она кивнула и направилась к выходу.",
+    "people": [
+      "twob"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "text": "Девола с Пополой направились к выбранному столику, а я осторожно пробрался между пионерами к месту, где сидела 21O.",
+    "people": [
+      "devola",
+      "popola"
+    ],
+    "until_file_end": [
+      "devola",
+      "popola"
+    ]
+  },
+  {
+    "file": "days/day_02/edition_02859.rpy",
+    "text": "2B же вернулась к сцене, где её уже ожидали несколько пионеров.",
+    "people": [
+      "twob"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00459.rpy",
+    "text": "2B кивнула и отправилась в сторону спортивной площадки.",
+    "people": [
+      "twob"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00459.rpy",
+    "text": "Я проводил его взглядом.",
+    "people": [
+      "nines"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00459.rpy",
+    "text": "Я отошёл немного в сторону.",
+    "people": [
+      "white",
+      "twentyone"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00622.rpy",
+    "text": "Она ещё раз сверилась со своим листом, попрощалась с нами и направилась обратно в сторону библиотеки.",
+    "people": [
+      "twentyone"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00622.rpy",
+    "text": "Я проводил её взглядом и вернулся к боковой части сцены.",
+    "people": [
+      "a2"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_00945.rpy",
+    "text": "Она направилась к аллее, ведущей к спортивной площадке.",
+    "people": [
+      "twob"
+    ],
+    "until_file_end": [
+      "twob"
+    ]
+  },
+  {
+    "file": "days/day_03/edition_02481.rpy",
+    "text": "Она спустилась с крыльца и направилась по дорожке в сторону спортивной площадки.",
+    "people": [
+      "popola"
+    ],
+    "until_file_end": [
+      "popola"
+    ]
+  },
+  {
+    "file": "days/day_01/edition_01648.rpy",
+    "text": "Попола вышла на крыльцо.",
+    "people": [
+      "popola"
+    ]
+  }
+]

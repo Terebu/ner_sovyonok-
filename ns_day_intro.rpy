@@ -4,11 +4,10 @@ default ns_current_day = 1
 
 init python:
     def ns_day_silence():
-        store.ns_active_ambience_cue = "STOP"
         for channel in ("music", "ambience", "sound", "audio", "voice",
                         "nier_crowd", "nier_intro", "nier_menu_video"):
             if renpy.music.channel_defined(channel):
-                ns_audio_stop(channel, fadeout=.55)
+                ns_stop_audio(channel, fadeout=.55)
         store.ns_v611_last_underscore = None
 
     def ns_day_title(day):
@@ -48,7 +47,7 @@ screen ns_day_splash(day_number, subtitle="", duration=3.8):
     modal True
     zorder 100
     add Solid("#1b1e19")
-    add "mods/Nier sovyonok/ui/signal_grid.png":
+    add "mods/Nier sovyonok/ui/signal_grid.webp":
         xysize (config.screen_width, config.screen_height)
         alpha 0.45
 
@@ -95,7 +94,8 @@ label ns_day_intro(day_number, subtitle=""):
     hide screen ns_v33_clock
     hide screen ns_day1_clock
     $ ns_day_silence()
-    scene black with Dissolve(1.0)
+    scene black
+    $ renpy.with_statement(Dissolve(1.0), always=True)
     $ renpy.pause(.25, hard=True)
     play nier_intro ns_ui_start volume 0.5
     call screen ns_day_splash(day_number, subtitle)

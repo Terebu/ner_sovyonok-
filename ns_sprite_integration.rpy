@@ -42,12 +42,36 @@ init 20 python:
                     "ns_v33_background and ns_v33_background.startswith('ext_')", ns_anim_wind,
                     "True", ns_anim_calm, predict_all=False))
 
-screen ns_sprite_preview(character_index, pose_index, emotion_index, calm, close):
+    # Expose all supplied animated poses to the public stage API without
+    # replacing any existing, artist-approved story registration.
+    for ns_catalog_short, ns_catalog_who in ns_sprite_story_cast.items():
+        for ns_catalog_pose, ns_catalog_emotions in ns_sprite_catalog.get(ns_catalog_who, ()):
+            for ns_catalog_emotion in ns_catalog_emotions:
+                ns_catalog_image = "ns_d1_" + ns_v33_cast_map[ns_catalog_short] + " v33_" + ns_catalog_pose + "_" + ns_catalog_emotion
+                if not renpy.has_image(ns_catalog_image, exact=True):
+                    renpy.image(ns_catalog_image, ConditionSwitch(
+                        "ns_v33_background and ns_v33_background.startswith('ext_')", ns_sprite_tag(ns_catalog_who,ns_catalog_pose,ns_catalog_emotion),
+                        "True", ns_sprite_tag(ns_catalog_who,ns_catalog_pose,ns_catalog_emotion,True), predict_all=False))
+
+screen ns_sprite_preview(character_index, pose_index, emotion_index, calm, close, outfit_index=0):
     $ who, character_name = ns_sprite_characters[character_index]
-    $ poses = ns_sprite_catalog[who]
-    $ pose, emotions = poses[pose_index]
-    $ emotion = emotions[emotion_index]
-    $ sprite = ns_sprite_tag(who, pose, emotion, calm)
+    $ original = who.startswith("original_")
+    if original:
+        $ original_images = ns_gallery_original_images[who]
+        $ poses = (("Пионерская форма", tuple(entry[0] for entry in original_images)),)
+        $ pose, emotions = poses[pose_index]
+        $ emotion = emotions[emotion_index]
+        $ sprite = original_images[emotion_index][1]
+    else:
+        $ costume_key = ns_gallery_costume_keys[who]
+        $ outfit = ("pioneer", "automata", "legacy")[outfit_index]
+        $ poses = ns_sprite_catalog[who] if outfit == "legacy" else ns_gallery_costume_catalog[(costume_key, outfit)]
+        $ pose, emotions = poses[pose_index]
+        $ emotion = emotions[emotion_index]
+        $ sprite = ns_sprite_tag(who, pose, emotion, calm) if outfit == "legacy" else ns_edition_costumes[(costume_key, outfit, pose, emotion)]
+    $ sprite_h = 1080.0 if original else 1680.0
+    $ close_h = 600 if original else 770
+    $ close_w = 900 if original else 945
     $ preview_w = int(config.screen_width * .635)
     $ preview_h = int(config.screen_height * .635)
 
@@ -56,16 +80,16 @@ screen ns_sprite_preview(character_index, pose_index, emotion_index, calm, close
         ypos .215
         xysize (preview_w, preview_h)
         add Solid("#b6b1a1")
-        add "mods/Nier sovyonok/ui/signal_grid.png":
+        add "mods/Nier sovyonok/ui/signal_grid.webp":
             xysize (preview_w, preview_h)
             alpha .22
         if close:
-            add Transform(sprite, crop=(0, 0, 945, 770), zoom=(preview_h - 12) / 770.0):
+            add Transform(sprite, crop=(0, 0, close_w, close_h), zoom=(preview_h - 12) / float(close_h)):
                 xalign .5
                 yalign 1.0
         else:
             add sprite:
-                zoom (preview_h - 24) / 1680.0
+                zoom (preview_h - 24) / sprite_h
                 xalign .5
                 yalign .97
 
@@ -75,30 +99,34 @@ screen ns_sprite_preview(character_index, pose_index, emotion_index, calm, close
         spacing 12
         use ns_sprite_preview_selector("Персонаж", character_name, "sprite_character",
             character_index, len(ns_sprite_characters),
-            [SetScreenVariable("sprite_pose", 0), SetScreenVariable("sprite_emotion", 0)])
+            [SetScreenVariable("sprite_outfit", 0), SetScreenVariable("sprite_pose", 0), SetScreenVariable("sprite_emotion", 0)])
+        if not original:
+            use ns_sprite_preview_selector("Костюм", ("Пионерская форма", "Оригинальный костюм", "Прежний набор")[outfit_index], "sprite_outfit", outfit_index, 3,
+                [SetScreenVariable("sprite_pose", 0), SetScreenVariable("sprite_emotion", 0)])
         use ns_sprite_preview_selector("Поза", pose, "sprite_pose",
             pose_index, len(poses), [SetScreenVariable("sprite_emotion", 0)])
         use ns_sprite_preview_selector("Эмоция", emotion, "sprite_emotion",
             emotion_index, len(emotions), [])
 
-        textbutton ("Ветер: выкл." if calm else "Ветер: вкл."):
-            id "sprite_wind"
-            style "nier_ui_button"
-            text_style "nier_ui_button_text"
-            text_size 23
-            action SetScreenVariable("sprite_calm", not calm)
+        if not original and outfit_index == 2:
+            textbutton ("Ветер: выкл." if calm else "Ветер: вкл."):
+                id "sprite_wind"
+                style "nier_ui_button"
+                text_style "nier_ui_button_text"
+                text_size 23
+                action [Function(renpy.transition, Dissolve(.35), always=True), SetScreenVariable("sprite_calm", not calm)]
         textbutton ("Анимация: выкл." if persistent.ns_sprite_reduce_fx else "Анимация: вкл."):
             id "sprite_animation"
             style "nier_ui_button"
             text_style "nier_ui_button_text"
             text_size 23
-            action [ToggleField(persistent, "ns_sprite_reduce_fx"), Function(renpy.save_persistent)]
+            action [Function(renpy.transition, Dissolve(.35), always=True), ToggleField(persistent, "ns_sprite_reduce_fx"), Function(renpy.save_persistent)]
         textbutton ("Полный рост" if close else "Крупный план"):
             id "sprite_zoom"
             style "nier_ui_button"
             text_style "nier_ui_button_text"
             text_size 23
-            action SetScreenVariable("sprite_close", not close)
+            action [Function(renpy.transition, Dissolve(.35), always=True), SetScreenVariable("sprite_close", not close)]
 
 screen ns_sprite_preview_selector(label, value, field, index, count, reset):
     vbox:
@@ -112,7 +140,7 @@ screen ns_sprite_preview_selector(label, value, field, index, count, reset):
                 style "nier_ui_button"
                 text_style "nier_ui_button_text"
                 padding (14, 8)
-                action [SetScreenVariable(field, (index - 1) % count)] + reset
+                action [Function(renpy.transition, Dissolve(.35), always=True), [SetScreenVariable(field, (index - 1) % count)] + reset]
             text value:
                 style "nier_ui_text"
                 xminimum 225
@@ -124,4 +152,4 @@ screen ns_sprite_preview_selector(label, value, field, index, count, reset):
                 style "nier_ui_button"
                 text_style "nier_ui_button_text"
                 padding (14, 8)
-                action [SetScreenVariable(field, (index + 1) % count)] + reset
+                action [Function(renpy.transition, Dissolve(.35), always=True), [SetScreenVariable(field, (index + 1) % count)] + reset]
