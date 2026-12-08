@@ -19,7 +19,7 @@ label ns_ed_3_00459:
     hide ns_ed_frame
     $ ns_background('ext_ns_d3_bg01_forest_bypass_clear', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ambience_forest_day')
     "Белая подошла к началу тропинки и осмотрела деревья, росшие по обеим сторонам."
     show ns_ed_white pioneer_idle_neutral as ns_d1_white at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)

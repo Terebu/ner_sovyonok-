@@ -45,6 +45,7 @@ label ns_ed_2_03866:
     $ ns_background('ext_house_of_mt_night', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_night')
+    play sound "sound/sfx/knock_door7_polite.ogg" noloop volume 0.65000000
     "Я переложил свёрток в левую руку и постучал в дверь."
     "Изнутри послышался звук отодвигаемого стула."
     "Спустя несколько секунд дверь открылась."

@@ -177,7 +177,7 @@ label ns_ed_3_02932:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Я расстегнул верхнюю пуговицу рубашки и немного ослабил галстук."
     "Попола несколько раз поглядывала на колено, однако шла обычным шагом и замедляться не просила."
     ns_semyon "Не жалеешь, что за тем мячом побежала?"
@@ -252,7 +252,7 @@ label ns_ed_3_02932:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('popola')

@@ -21,7 +21,7 @@ label ns_ed_2_01127:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Я свернул на дорожку, ведущую к эстраде."
     show ns_ed_cg ed2_d2_01_2b_measure as ns_ed_frame zorder 100
     $ renpy.with_statement(Dissolve(.65), always=True)

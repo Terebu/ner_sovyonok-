@@ -21,7 +21,7 @@ label ns_ed_2_01798:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Я свернул на дорожку, ведущую к хозяйственным постройкам."
     show ns_ed_cg ed2_d2_04_6o_pot_test as ns_ed_frame zorder 100
     $ renpy.with_statement(Dissolve(.65), always=True)
@@ -156,7 +156,7 @@ label ns_ed_2_01798:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Поначалу дорога не вызывала никаких нареканий."
     "Дорожка была достаточно широкой, а небольшие неровности вряд ли могли помешать тележке."
     "Впрочем, мы ведь пока не везли ничего тяжёлого."
@@ -320,7 +320,7 @@ label ns_ed_2_01798:
     # Missing supplied background: хозяйственное помещение, снаружи, день | dissolve
     scene black
     $ renpy.with_statement(Dissolve(.75), always=True)
-    stop ambience fadeout 1.0
+    $ ns_play_ambience('ns_amb_park_birds')
     "Вернувшись к хозяйственной постройке, 6O открыла дверь и отнесла пустой горшок внутрь."
     "Пока она убирала его на место, я подошёл к приготовленным для перевозки растениям."
     "Теперь, когда я знал, сколько внимания требуется даже для обычной поездки, вся эта коллекция выглядела несколько внушительнее."
@@ -393,7 +393,7 @@ label ns_ed_2_01798:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Тележки не было."
     "Цветов тоже."
     "Зато маршрут мы проверили."

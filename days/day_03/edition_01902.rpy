@@ -29,7 +29,7 @@ label ns_ed_3_01902:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Возле первого дерева я взялся за узел, которым перед игрой закрепил указатель."
     "6O придерживала картон, пока я развязывал бечёвку."
     "Ребята тем временем сняли первую загадку и направились к клумбам."

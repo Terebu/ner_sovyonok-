@@ -1,0 +1,20 @@
+[
+  {
+    "file": "audio\\sfx\\water_sink_quiet.ogg",
+    "seconds": 12.861041666666667,
+    "peak_db": -20.9865914891143,
+    "rms_db": -45.661779849160524,
+    "first_100ms": -46.454804550578615,
+    "last_100ms": -46.304483066746656,
+    "codec": "Vorbis"
+  },
+  {
+    "file": "audio\\sfx\\cooling_engine_quiet.ogg",
+    "seconds": 18.2695,
+    "peak_db": -19.827624941568796,
+    "rms_db": -46.51443555480827,
+    "first_100ms": -47.01445686198477,
+    "last_100ms": -55.69285402793953,
+    "codec": "Vorbis"
+  }
+]

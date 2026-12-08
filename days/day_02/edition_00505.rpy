@@ -19,7 +19,7 @@ label ns_ed_2_00505:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Не успел я дойти до хозяйственных построек, как заметил на дорожке несколько тёмных пятен."
     "Кто-то недавно прошёл здесь с полной лейкой, расплескав по пути воду."
     "Небольшие лужицы уже успели впитаться в землю, но влажные следы всё ещё тянулись от хозяйственного помещения в сторону ближайшей клумбы."
@@ -300,7 +300,7 @@ label ns_ed_2_00505:
     # Missing supplied background: хозяйственное помещение, снаружи, день
     scene black
     $ renpy.with_statement(Dissolve(.75), always=True)
-    stop ambience fadeout 1.0
+    $ ns_play_ambience('ns_amb_park_birds')
     show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')

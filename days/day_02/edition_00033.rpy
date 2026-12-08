@@ -23,8 +23,10 @@ label ns_ed_2_00033:
     hide ns_ed_frame
     scene black
     $ renpy.with_statement(Dissolve(2.5), always=True)
+    play sound "sound/sfx/bed_squeak1.ogg" noloop volume .70
     "Сквозь сон я услышал какой-то шорох, за которым последовал негромкий скрип."
     "Я перевернулся на другой бок и натянул одеяло повыше, надеясь, что источник шума самостоятельно разберётся со своими проблемами."
+    play sound "sound/sfx/bed_squeak1.ogg" noloop volume .70
     "Но через несколько секунд скрип повторился."
     "Ну вот."
     "Кто-то явно решил, что спать по утрам — занятие необязательное."

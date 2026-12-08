@@ -373,7 +373,7 @@ label ns_ed_2_03251:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Мы направились к площади."
     "21O несла объявление, а я — папку с рабочими записями."
     "Пока шли, я ещё раз посмотрел на часы."
@@ -481,6 +481,7 @@ label ns_ed_2_03409:
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Добравшись до домика, мы поднялись на крыльцо."
+    play sound "sound/sfx/knock_door7_polite.ogg" noloop volume 0.65000000
     "Я остановился возле двери и постучал."
     "Через несколько секунд изнутри послышался голос Белой."
     show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5)

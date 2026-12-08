@@ -19,7 +19,7 @@ label ns_ed_3_02723:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Я направился к спортивной площадке."
     "Вчера Попола хотела продолжить работу над точностью подач."
     "Интересно, удалось ли ей сегодня повторить то, что получилось во время тренировки?"

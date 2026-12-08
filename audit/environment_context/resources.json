@@ -1,0 +1,274 @@
+[
+  {
+    "path": "sound/ambiences/boat_station_day.ogg",
+    "bytes": 1662847,
+    "sha256": "f5f845f2a8ee20ea0b492f3f9813f2521edaaede96247387ac7666f92ebf0bf6",
+    "lufs": -31.96,
+    "true_peak": -12.57,
+    "gain": 1.0
+  },
+  {
+    "path": "sound/ambiences/boat_station_night.ogg",
+    "bytes": 1635498,
+    "sha256": "d76dcaadc19d9d9bd1ef7e6cf2675e96d6a2d987953fc96346c093eb74a77832",
+    "lufs": -35.98,
+    "true_peak": -14.53,
+    "gain": 1.0
+  },
+  {
+    "path": "sound/ambiences/lake_shore_day.ogg",
+    "bytes": 2171212,
+    "sha256": "9c54399da5ac66c494d72a693a701b95a4fb8e262c33cc9d8dd84bd8394ab246",
+    "lufs": -35.36,
+    "true_peak": -15.48,
+    "gain": 1.0
+  },
+  {
+    "path": "sound/ambiences/lake_shore_evening.ogg",
+    "bytes": 2245658,
+    "sha256": "0fdd97f995394e61f7ee46539e21293be67cd021233cc39aae358e4cd259fdb9",
+    "lufs": -38.85,
+    "true_peak": -14.65,
+    "gain": 1.0
+  },
+  {
+    "path": "sound/ambiences/forest_day.ogg",
+    "bytes": 1252422,
+    "sha256": "414426836ada304f085f5ab3055b39e807769075f2487a2d99e871106e5f7421",
+    "lufs": -27.35,
+    "true_peak": -11.67,
+    "gain": 0.73705518
+  },
+  {
+    "path": "sound/ambiences/forest_evening.ogg",
+    "bytes": 2584413,
+    "sha256": "0449a16c32c87989b86e569ad5f6b03f28618448c9d3b823927998c92de2735d",
+    "lufs": -31.24,
+    "true_peak": -14.73,
+    "gain": 1.0
+  },
+  {
+    "path": "sound/ambiences/forest_night.ogg",
+    "bytes": 5241772,
+    "sha256": "8e0e4a2e3805d3f09af4ba01a9af12033480ae6ade9969bfb767b9c0fa395675",
+    "lufs": -38.07,
+    "true_peak": -20.81,
+    "gain": 1.0
+  },
+  {
+    "path": "sound/ambiences/clubs_inside_day.ogg",
+    "bytes": 3070429,
+    "sha256": "e1f08be1ebaba2187e5fd665674993f8cc1d806f416ffb61c6ffa7d2b1520cdc",
+    "lufs": -32.74,
+    "true_peak": -10.41,
+    "gain": 1.0
+  },
+  {
+    "path": "sound/ambiences/camp_entrance_day.ogg",
+    "bytes": 1585429,
+    "sha256": "153ba1ab8fea370343ae4ca339b673f8e24814e584f991ed7d6afec735a081bd",
+    "lufs": -37.65,
+    "true_peak": -18.09,
+    "gain": 1.0
+  },
+  {
+    "path": "sound/ambiences/grasshoper_clean.ogg",
+    "bytes": 892812,
+    "sha256": "29dc61409380297f351f6d18dc63cede9b82136fdbb546f4b4d31e4301f42b03",
+    "lufs": -28.04,
+    "true_peak": -7.7,
+    "gain": 0.79799469
+  },
+  {
+    "path": "sound/ambiences/camp_center_night.ogg",
+    "bytes": 1546838,
+    "sha256": "efa170d13fb1adc5325dc7e468668151dfa16a446a1e47dbbf60c941b93f9a02",
+    "lufs": -41.44,
+    "true_peak": -18.87,
+    "gain": 1.0
+  },
+  {
+    "path": "sound/sfx/bed_squeak1.ogg",
+    "bytes": 22059,
+    "sha256": "283405a39235e0f1b70a8d65cd1f5ad51ebed003e8fcf90a5b1be35f61ecf7a7",
+    "lufs": -30.67,
+    "true_peak": -18.36,
+    "gain": 1.0
+  },
+  {
+    "path": "sound/sfx/radio_squelch_1.ogg",
+    "bytes": 18853,
+    "sha256": "801917f412d3fa02e649e9ab3ede2be839cd588a1ff93b12433fa50f9f9c4ba1",
+    "lufs": -16.48,
+    "true_peak": 0.17,
+    "gain": 0.33419504
+  },
+  {
+    "path": "sound/sfx/radio_squelch_2.ogg",
+    "bytes": 27483,
+    "sha256": "840f00f2a3c9bb1daff1131c765eb1541bcd327dc95596fa1180091225f65f17",
+    "lufs": -18.14,
+    "true_peak": -0.34,
+    "gain": 0.40457589
+  },
+  {
+    "path": "sound/sfx/radio_tune.ogg",
+    "bytes": 63774,
+    "sha256": "a666fe4141b6dbbf13024c514f0e8c211921314497eece6ffd651da0929387f2",
+    "lufs": -29.62,
+    "true_peak": -10.2,
+    "gain": 1.0
+  },
+  {
+    "path": "sound/sfx/open_water_sink.ogg",
+    "bytes": 39344,
+    "sha256": "c8e4da57e54f61b03cb30fe3565278750d95377196586f71035bfb0ee2998161",
+    "lufs": -26.49,
+    "true_peak": -6.77,
+    "gain": 1.0
+  },
+  {
+    "path": "sound/sfx/water_sink_stream.ogg",
+    "bytes": 406920,
+    "sha256": "b8331c40041921de9066479bb469f5e92ae2780806b1bc7d250a22a8e698f340",
+    "lufs": -26.62,
+    "true_peak": -6.56,
+    "gain": 1.0
+  },
+  {
+    "path": "sound/sfx/close_water_sink.ogg",
+    "bytes": 31163,
+    "sha256": "0d4bca000212d2d46ebfcfe577bc3d4d3e6cb53969a91407c48ed699b3a603b9",
+    "lufs": -25.6,
+    "true_peak": -8.73,
+    "gain": 0.95499259
+  },
+  {
+    "path": "sound/sfx/water_splash.ogg",
+    "bytes": 25173,
+    "sha256": "8de295ee5730aa9584bd9ce5c1196fc225c3ccc622aa1cc2b5e226818faa02e6",
+    "lufs": -24.59,
+    "true_peak": -3.46,
+    "gain": 0.85015869
+  },
+  {
+    "path": "sound/sfx/open_journal.ogg",
+    "bytes": 105697,
+    "sha256": "63b724e1f89a1694d712af3653558f158e14098155f647ab16260a2f500f3943",
+    "lufs": -38.4,
+    "true_peak": -12.68,
+    "gain": 1.0
+  },
+  {
+    "path": "sound/sfx/paper_bag.ogg",
+    "bytes": 23809,
+    "sha256": "607c445052889ffb83f7aad4a4e4c939c39efe4bcba004c45613de0396c7a2a7",
+    "lufs": -38.67,
+    "true_peak": -19.44,
+    "gain": 1.0
+  },
+  {
+    "path": "sound/sfx/open_cupboard.ogg",
+    "bytes": 20370,
+    "sha256": "179cd6c74fa67a159eaad80c01003770f258e49967b3b34c21df87a0d5648e9e",
+    "lufs": -22.93,
+    "true_peak": -5.04,
+    "gain": 0.70226334
+  },
+  {
+    "path": "sound/sfx/close_cabinet.ogg",
+    "bytes": 13775,
+    "sha256": "14355b9054f56948b49d1004d67acc56501796d494505bc78efe999065ba41ed",
+    "lufs": -22.75,
+    "true_peak": 0.72,
+    "gain": 0.68785991
+  },
+  {
+    "path": "sound/sfx/knock_door7_polite.ogg",
+    "bytes": 19159,
+    "sha256": "4a1ee7aa8d28af7458aceb73fa3a0e188af4b5490ad221eba4cc039fe0f5869a",
+    "lufs": -26.85,
+    "true_peak": -4.45,
+    "gain": 1.0
+  },
+  {
+    "path": "sound/sfx/open_door_1.ogg",
+    "bytes": 20738,
+    "sha256": "0c222bb21289c83da56056533a85911a49eadea3c1046de4ee748f23f1aedfdb",
+    "lufs": -22.0,
+    "true_peak": -1.27,
+    "gain": 0.63095734
+  },
+  {
+    "path": "sound/sfx/close_door_campus_1.ogg",
+    "bytes": 26434,
+    "sha256": "e887f99ef45dbd9a268233bc7e7d67f8eff16101ec66f6fecb24558259e0ddf5",
+    "lufs": -20.86,
+    "true_peak": -4.97,
+    "gain": 0.55335011
+  },
+  {
+    "path": "sound/sfx/cooling_engine_loop.ogg",
+    "bytes": 219715,
+    "sha256": "af92fcfcdec2567fdd3c54130ba7e5b450ea46c4ab42d128127277015c7e1142",
+    "lufs": -32.1,
+    "true_peak": -8.24,
+    "gain": 1.0
+  },
+  {
+    "path": "sound/sfx/broom_sweep.ogg",
+    "bytes": 225004,
+    "sha256": "2147a830800cfaeb4561291ed547a474b047c603e9f571deeb51895802f4fe5d",
+    "lufs": -19.64,
+    "true_peak": -7.79,
+    "gain": 0.48083935
+  },
+  {
+    "path": "sound/sfx/concert_applause.ogg",
+    "bytes": 284351,
+    "sha256": "99a814265fcf562601af7a10036a2378163eac2b16654d7298586f6b0d0446b1",
+    "lufs": -17.78,
+    "true_peak": -3.89,
+    "gain": 0.38815037
+  },
+  {
+    "path": "sound/sfx/wood_friction.ogg",
+    "bytes": 108519,
+    "sha256": "3850bfc8f31a097729a556b2c4faac7bd04266877b2b0d9cf9d47f87a98055a7",
+    "lufs": -41.72,
+    "true_peak": -20.61,
+    "gain": 1.0
+  },
+  {
+    "path": "sound/sfx/tree_branches.ogg",
+    "bytes": 90086,
+    "sha256": "b579b7728bc81b3c68ae236116b842d586cb300fc643fc02b0cbeb8aff2b85b3",
+    "lufs": -31.6,
+    "true_peak": -17.87,
+    "gain": 1.0
+  },
+  {
+    "path": "sound/sfx/guitar/e.ogg",
+    "bytes": 40281,
+    "sha256": "ac8e293df66a46c35a774b7c4a772944b709124cd7d1ed7d928551abc8203c2a",
+    "lufs": -19.22,
+    "true_peak": -10.06,
+    "gain": 0.45814189
+  },
+  {
+    "path": "sound/sfx/guitar/d.ogg",
+    "bytes": 35803,
+    "sha256": "89eb929b0defcaf9cd24cb7922e223469ecb9d6a64daa0d2b9813631e5f04456",
+    "lufs": -17.27,
+    "true_peak": -6.81,
+    "gain": 0.36601594
+  },
+  {
+    "path": "sound/sfx/cardgame/choose_card_2.ogg",
+    "bytes": 8341,
+    "sha256": "a4faa2c849a0c24009b958485872855afd580749c326e8c6c5d44954aeac4ae2",
+    "lufs": null,
+    "true_peak": -23.26,
+    "gain": 1.0
+  }
+]

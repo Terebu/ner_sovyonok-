@@ -20,7 +20,7 @@ label ns_ed_3_04032:
     $ ns_background('ext_ns_d3_city_machine', transition=Dissolve(.75))
     stop ambience fadeout 1.0
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('STOP')
     "Машина продолжала приближаться."
     "Я приготовился отступить за бетонную плиту, когда из прохода между соседними зданиями донёсся женский голос."
     show ns_ed_twentyone automata_reserved_strict as ns_d1_twentyone at ns_middle(0.5)
@@ -142,7 +142,7 @@ label ns_ed_3_04032:
     $ ns_background('ext_ns_d3_bg07_arch_cabinet_closed', transition=Dissolve(.75))
     stop ambience fadeout 1.0
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('STOP')
     "Оказавшись внутри, я отошёл к стене и остановился."
     "21O вошла следом за мной."
     "Здесь свет с улицы почти не проникал за выступы стен, а воздух оказался заметно прохладнее."

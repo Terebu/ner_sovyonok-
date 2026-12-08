@@ -80,7 +80,7 @@ label ns_ed_3_01605:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Первый указатель мы разместили возле библиотеки."
     "6O выбрала дерево рядом с дорожкой и приложила картон к стволу."
     "Я отошёл на несколько шагов, чтобы посмотреть на него со стороны площади."
@@ -176,6 +176,7 @@ label ns_ed_3_01605:
     $ ns_reveal_name('sixo')
     ns_sixo "Но теперь нельзя."
     ns_semyon "Может, просто уберём эту точку?"
+    play sound "mods/Nier sovyonok/audio/stock/page_turn.ogg" noloop volume 0.55000000
     "Девушка перелистнула страницу с заданиями."
     "Некоторое время она сравнивала записанные загадки, после чего достала одну из карточек."
     $ ns_reveal_name('sixo')
@@ -357,7 +358,7 @@ label ns_ed_3_01605:
     hide ns_ed_frame
     $ ns_background('ext_boathouse_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ambience_boat_station_day')
     "6O остановила группу на сухом участке дорожки перед лодочной станцией."
     show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)

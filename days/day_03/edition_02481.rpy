@@ -19,7 +19,7 @@ label ns_ed_3_02481:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Я решил поискать Деволу."
     "Вчера она обещала как-нибудь сыграть мне песню, над которой работала самостоятельно."
     "Конечно, за один вечер она вряд ли успела закончить, но мне было интересно, насколько далеко продвинулась её работа."
@@ -61,6 +61,7 @@ label ns_ed_3_02481:
     $ ns_reveal_name('devola')
     ns_devola "Оно давно было."
     ns_devola "Вот с остальным сложнее."
+    play sound "sound/sfx/open_door_1.ogg" noloop volume 0.25000000
     "В этот момент дверь медпункта открылась."
     "На крыльцо вышла Попола с полотенцем и небольшой сумкой."
     show ns_ed_devola pioneer_idle_neutral as ns_d1_devola at ns_middle(0.28)

@@ -18,5 +18,5 @@ label ns_ed_3_04678:
     $ ns_background('ext_ns_d3_bg07_arch_cabinet_open', transition=Dissolve(.75))
     stop ambience fadeout 1.0
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('STOP')
     jump ns_ed_3_04682

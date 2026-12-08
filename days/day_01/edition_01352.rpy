@@ -20,7 +20,7 @@ label ns_ed_1_01352:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "После спортивной площадки я направился в сторону библиотеки."
     "С собой у меня, кроме вещей первой необходимости, ничего интересного не оказалось."
     "А проводить вечера в домике, наблюдая за тем, как 9S разбирает очередную железку, я не особенно хотел."
@@ -29,6 +29,7 @@ label ns_ed_1_01352:
     "Например, почитать."
     "Надеюсь, здесь ещё сохранились книги, а не только инструкции по эксплуатации радиоприёмников."
     "Библиотека находилась на своём привычном месте."
+    play sound "sound/sfx/open_door_1.ogg" noloop volume 0.25000000
     "Я поднялся на крыльцо и открыл дверь."
     hide ns_ed_frame
     $ ns_background('int_library_day', transition=Dissolve(.75))
@@ -223,6 +224,7 @@ label ns_ed_1_01441:
     ns_twentyone "Разумеется."
     ns_twentyone "Иначе читать будет не так интересно."
     "Я взял книгу и немного полистал первые страницы."
+    play sound "mods/Nier sovyonok/audio/stock/page_turn.ogg" noloop volume 0.55000000
     "Бумага приятно шелестела под пальцами."
     "Выглядело всё довольно привычно: плотная обложка, печатный текст, иллюстрации."
     "Ничего особенного, но именно этого мне сейчас и хотелось."
@@ -326,7 +328,7 @@ label ns_ed_1_01470:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Ну вот."
     "Теперь я ещё и в библиотеку записан."
     "Кажется, утро проходит не так уж плохо."

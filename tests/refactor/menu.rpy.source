@@ -3,6 +3,7 @@ init 100040 python:
     import time as rf_menu_time
     class RfMenu(object):
         preview_index=0
+        credit_page=0
         gallery_sprite_steps=0
         outfit_checked=False
         step=0
@@ -90,8 +91,20 @@ init 100040 python:
             rf_press("ns611_ost_credits_screen","ost_credits_close")
             RfMenu.step=12
         elif step==12:
-            rf_press("ns_v33_credits_screen","credits_close")
-            RfMenu.step=13
+            page=RfMenu.credit_page
+            for index in range(page*3,(page+1)*3 if (page+1)*3<len(ns_v33_credits) else len(ns_v33_credits)):
+                title,author,license_name,source,kind=ns_v33_credits[index]
+                if source:rf_check(rf_button("ns_v33_credits_screen","credits_source_%d"%index).clicked.url==source,("source URL",index))
+                if license_name=="CC0 1.0" or license_name.startswith("CC BY-NC-SA 4.0"):
+                    expected="https://creativecommons.org/publicdomain/zero/1.0/" if license_name=="CC0 1.0" else "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru"
+                    rf_check(rf_button("ns_v33_credits_screen","credits_license_%d"%index).clicked.url==expected,("license URL",index))
+            rf_capture("credits_page_%d"%page)
+            if (page+1)*3<len(ns_v33_credits):
+                rf_press("ns_v33_credits_screen","credits_next")
+                RfMenu.credit_page+=1
+            else:
+                rf_press("ns_v33_credits_screen","credits_close")
+                RfMenu.step=13
         elif step==13:
             rf_press("nier_sovyonok_main_menu","nier_start_button")
             RfMenu.step=14
@@ -104,7 +117,7 @@ init 100040 python:
             for key,value in RfMenu.preferences.items():
                 rf_check(_preferences.volumes.get(key)==value,("preference changed",key))
             rf_capture("original_main_menu")
-            rf_report("menu",dict(ok=True,studio=True,gallery_tabs=4,fullscreen_cg=True,ost_preview=True,credits=True,live_prologue=True,original_menu=True,preferences_restored=True,menu_theme=True,asnam_ogg_tracks=3,gallery_original_sprite=True,gallery_automata=True))
+            rf_report("menu",dict(ok=True,studio=True,gallery_tabs=4,fullscreen_cg=True,ost_preview=True,credits=True,credits_pages=RfMenu.credit_page+1,source_license_links=True,live_prologue=True,original_menu=True,preferences_restored=True,menu_theme=True,asnam_ogg_tracks=3,gallery_original_sprite=True,gallery_automata=True))
             renpy.quit()
     config.periodic_callbacks.append(rf_menu_tick)
 

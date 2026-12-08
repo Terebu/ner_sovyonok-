@@ -324,3 +324,22 @@ stop sound fadeout 2.5
 ## Контекстные вступления и паузы — 08.12.2026
 
 OST.CONTEXT.1 уточняет прежнее правило loop: трек повторяется внутри выбранного эпизода, а смысловая смена задаёт явный fadeout/другую композицию. Не подменять паузы случайным концом файла или таймером. Останавливать только music, сохраняя утверждённое окружение. Native-пример и правила — AGENTS.md, раздел «Музыкальная драматургия»; схема API и калибровка не изменены. Актуальная тема меню — The_Unremembered_Hours.ogg / ASNAM; прежние упоминания Cold_Porcelain в примерах не являются актуальным назначением меню.
+
+
+## Окружение по тексту — ENV.CONTEXT.1 (08.12.2026)
+
+Дополнены только данные каталога и явные команды сцен. Новые ключи: `ambience_lake_shore_day` — оригинальный берег; `ambience_int_clubs_day` — локальный внутренний радиоклуб с измеренной калибровкой до примерно −43 LUFS. Существующие `ambience_boat_station_day`, `ambience_forest_day` и `ns_amb_park_birds` назначены своим локациям. API/каналы/формат сохранения не менялись.
+
+```renpy
+$ ns_play_ambience("ambience_lake_shore_day")  # уже loop=True
+$ ns_play_ambience("ambience_int_clubs_day")  # локальная комната, без второго .08
+play sound "mods/Nier sovyonok/audio/stock/page_turn.ogg" noloop volume .55
+# Вода: короткий кран отдельно от петли и природы.
+play audio "sound/sfx/open_water_sink.ogg" volume .30
+play sound "mods/Nier sovyonok/audio/sfx/water_sink_quiet.ogg" loop fadein .3
+# ... фактическое умывание ...
+stop sound fadeout .25
+play audio "sound/sfx/close_water_sink.ogg" volume .28
+```
+
+Тихие цикличные файлы имеют калибровку внутри OGG и запускаются с единичным относительным volume, как ранее согласованный автобус; не возвращать поверх них множители .22/.25. У каждого начала есть явное окончание до следующей локации. Короткие эффекты — noloop. Никаких новых автоматических обработчиков реплик или диспетчеров нет. Подробные источники, авторы, лицензии и монтаж: [audit/environment_context/SOURCES.md](audit/environment_context/SOURCES.md).

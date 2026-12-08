@@ -21,7 +21,7 @@ label ns_ed_2_02012:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Я направился к библиотеке."
     "Раз уж до начала подготовки оставалось свободное время, можно было ещё немного поработать со списком."
     "Да и хотелось наконец избавиться от необходимости постоянно дописывать что-нибудь между уже существующими строками."
@@ -33,6 +33,7 @@ label ns_ed_2_02012:
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "Дверь была приоткрыта."
+    play sound "sound/sfx/knock_door7_polite.ogg" noloop volume 0.65000000
     "Я поднялся на крыльцо, постучал по дверному косяку и заглянул внутрь."
     ns_semyon "Можно?"
     show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.5)
@@ -55,6 +56,7 @@ label ns_ed_2_02012:
     $ renpy.with_statement(Dissolve(.65), always=True)
     "Рядом находилась раскрытая книга с заметно потрёпанной обложкой."
     "Девушка придерживала одной рукой переплёт, а другой осторожно разглаживала полоску бумаги вдоль внутреннего края обложки."
+    play sound "mods/Nier sovyonok/audio/stock/page_turn.ogg" noloop volume 0.55000000
     "Слышался тихий шелест бумаги."
     "Иногда щёлкали ножницы."
     "Я подошёл ближе."

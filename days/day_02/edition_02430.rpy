@@ -21,7 +21,7 @@ label ns_ed_2_02430:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "После обеда я решил прогуляться до домика сестёр."
     "Девола собиралась немного отдохнуть, а затем отправиться к эстраде."
     "Если она уже успела подняться с кровати, можно было составить ей компанию по дороге."
@@ -100,7 +100,7 @@ label ns_ed_2_02430:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Я немного придерживал чехол рукой, чтобы тот не раскачивался при ходьбе."
     "На солнце ткань успела нагреться, а металлические застёжки слегка поблёскивали."
     "Иногда при движении внутри едва слышно отзыва́лись струны."

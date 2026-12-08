@@ -20,7 +20,7 @@ label ns_ed_3_03649:
     $ ns_background('ext_ns_d3_city_machine', transition=Dissolve(.75))
     stop ambience fadeout 1.0
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('STOP')
     "Машина продолжала приближаться."
     show ns_ed_cg ed3_d3cg_15_2b_rescue as ns_ed_frame zorder 100
     $ renpy.with_statement(Dissolve(.65), always=True)
@@ -133,7 +133,7 @@ label ns_ed_3_03649:
     $ ns_background('ext_ns_d3_bg07_arch_cabinet_closed', transition=Dissolve(.75))
     stop ambience fadeout 1.0
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('STOP')
     "Я направился под арку."
     "..."
     "Внутри оказалось заметно прохладнее."

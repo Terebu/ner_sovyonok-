@@ -51,12 +51,14 @@ label ns_ed_3_04875:
     pass
     if not (True):
         jump ns_ed_3_04885
+    play sound "sound/sfx/knock_door7_polite.ogg" noloop volume 0.65000000
     "2B поднялась на крыльцо и постучала."
     # Голос Белой за закрытой дверью; спрайт появляется после открытия.
     "За дверью послышались шаги."
     $ ns_reveal_name('white')
     ns_white "2B?"
     ns_white "Что случилось?"
+    play sound "sound/sfx/open_door_1.ogg" noloop volume 0.25000000
     "Она открыла дверь шире и заметила стоявшего позади девушки меня."
     "Её взгляд почти сразу остановился на моём запястье."
     show ns_ed_white automata_idle_neutral as ns_d1_white at ns_middle(0.28)
@@ -153,6 +155,7 @@ label ns_ed_3_04909:
     "Пока мы ждали, я допил воду."
     "Девятка стоял неподалёку, время от времени поглядывая на меня."
     "Мне хотелось что-нибудь ему сказать, однако всякий раз, когда я поднимал голову и видел его незнакомую одежду, слова куда-то пропадали."
+    play sound "sound/sfx/open_door_1.ogg" noloop volume 0.25000000
     "Через несколько минут с крыльца донеслись голоса, после чего дверь открылась."
     "Вместе с 2B вошла Попола."
     show ns_ed_white as ns_d1_white at ns_middle(.5)
@@ -214,9 +217,11 @@ label ns_ed_3_04942:
     if not (ns_edition_route == 7):
         jump ns_ed_3_04944
     "С крыльца донеслись шаги."
+    play sound "sound/sfx/open_door_1.ogg" noloop volume 0.25000000
     "Дверь открылась, и в домик вернулась 2B."
     show ns_ed_twob automata_idle_neutral as ns_d1_twob at ns_middle(.16)
     $ renpy.with_statement(Dissolve(.55), always=True)
+    play sound "sound/sfx/close_door_campus_1.ogg" noloop volume 0.25000000
     "Она закрыла дверь и повернулась к Белой."
 label ns_ed_3_04944:
     pass

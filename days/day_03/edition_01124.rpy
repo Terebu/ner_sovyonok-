@@ -92,6 +92,7 @@ label ns_ed_3_01124:
         $ renpy.with_statement(Dissolve(.35), always=True)
     "Девятка поднял глаза от книги и улыбнулся, после чего продолжил чтение."
     "Постепенно голос его стал звучать свободнее."
+    play sound "mods/Nier sovyonok/audio/stock/page_turn.ogg" noloop volume 0.55000000
     "Дойдя до разговора смотрителя со слоном, он перевернул страницу."
     $ ns_reveal_name('nines')
     ns_nines "«Смотритель принёс из будки старое расписание. Он разложил его на скамейке и долго объяснял своему посетителю, что четверговый поезд больше не ходит»."
@@ -176,7 +177,7 @@ label ns_ed_3_01124:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     show ns_d1_bg v611_ext_ns_d3_bg01_forest_bypass_closed_day
     $ renpy.with_statement(Dissolve(.75), always=True)
     "До реки мы дошли по основной дорожке, не сворачивая на закрытый обход."
@@ -184,13 +185,14 @@ label ns_ed_3_01124:
     hide ns_ed_frame
     $ ns_background('ext_beach_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ambience_lake_shore_day')
     "Возле воды оказалось заметно прохладнее."
     "Лёгкий ветерок шевелил траву на берегу, а солнечные блики на поверхности реки то появлялись, то исчезали вместе с набегавшими волнами."
     "Мы устроились на свободной скамейке."
     "Девятка положил книгу себе на колени."
     "Некоторое время мы просто наблюдали за рекой."
     "Я подобрал с земли небольшой камешек, повертел его в пальцах и бросил в воду."
+    play sound "sound/sfx/water_splash.ogg" noloop volume 0.21253967
     "Раздался тихий всплеск."
     "По поверхности разошлись круги, которые вскоре слились с мелкой рябью."
     show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
@@ -261,7 +263,7 @@ label ns_ed_3_01124:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Мы направились обратно в лагерь."
     "Книга осталась у него в руках."
     "Относить её в домик не имело смысла — вечером она снова понадобится."

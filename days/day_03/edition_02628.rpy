@@ -127,7 +127,7 @@ label ns_ed_3_02628:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Направившись по аллее, я поймал себя на том, что напеваю только что услышанную мелодию."
     "Дойдя до знакомого перехода, невольно усмехнулся."
     "Главное, самому вечером не начать смеяться."

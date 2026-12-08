@@ -21,7 +21,7 @@ label ns_ed_2_01574:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Я направился к спортивной площадке."
     "Утром A2 говорила, что собирается помогать с переноской скамеек."
     "Возможно, до начала общей подготовки ей тоже требовалась помощь с чем-нибудь тяжёлым."
@@ -356,7 +356,7 @@ label ns_ed_2_01574:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Тележка негромко гремела колёсами по дорожке, однако закреплённые деревяшки никуда не девались."
     "A2 некоторое время наблюдала за ними, а затем посмотрела на меня."
     show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5)

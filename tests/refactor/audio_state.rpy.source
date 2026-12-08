@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+init 100050 python:
+    rf_state_idle="mods/Nier sovyonok/audio/sfx/water_sink_quiet.ogg" if rf_os.environ.get("NS_ENVIRONMENT_STATE") else "mods/Nier sovyonok/audio/sfx/bus_idle_inside.ogg"
+    rf_state_moving="mods/Nier sovyonok/audio/sfx/cooling_engine_quiet.ogg" if rf_os.environ.get("NS_ENVIRONMENT_STATE") else "mods/Nier sovyonok/audio/sfx/bus_moving_inside.ogg"
 label ns_refactor_audio_state:
     $ main_menu = False
     $ nier_enter_interface()
@@ -26,6 +29,11 @@ label ns_refactor_audio_state:
     $ rf_check(renpy.audio.audio.get_channel("ambience").context.secondary_volume == .08, "room multiplier applied after migration")
     $ rf_check(renpy.music.get_pos(channel="ambience") is not None, "migrated playback actually advances")
     $ rf_check(not ns_audio_channels, "old mirror cleared")
+    $ rf_repeat_position=renpy.music.get_pos(channel="ambience")
+    $ ns_play_ambience("ns_amb_bus",volume=.5,fadein=0)
+    $ renpy.ui.timer(.5,action=Return())
+    $ renpy.pause()
+    $ rf_check(renpy.music.get_pos(channel="ambience")>rf_repeat_position,"same recording continues without restart")
     $ renpy.unlink_save("__ns_refactor_migration")
     # A native STOP in a real save must never be resurrected by migration.
     $ renpy.music.stop(channel="ambience", fadeout=0)
@@ -53,7 +61,7 @@ label ns_refactor_audio_state:
         $ renpy.rollback(force=True, checkpoints=1)
     $ rf_check(ns_audio_levels["ambience"] == .4, "channel fader rollback")
     # Native bus engine loop and STOP survive real saves without a new dispatcher.
-    $ renpy.music.play("mods/Nier sovyonok/audio/sfx/bus_idle_inside.ogg",channel="sound",loop=True,fadeout=0,relative_volume=1.0)
+    $ renpy.music.play(rf_state_idle,channel="sound",loop=True,fadeout=0,relative_volume=1.0)
     $ renpy.ui.timer(.3,action=Return())
     $ renpy.pause()
     if not rf_os.path.exists(ns_launch_dir+"/bus_loop_loaded"):
@@ -64,7 +72,7 @@ label ns_refactor_audio_state:
         $ renpy.load("__ns_bus_loop")
     $ renpy.ui.timer(.5,action=Return())
     $ renpy.pause()
-    $ rf_check(renpy.music.get_playing(channel="sound")=="mods/Nier sovyonok/audio/sfx/bus_idle_inside.ogg","bus engine restored after load")
+    $ rf_check(renpy.music.get_playing(channel="sound")==rf_state_idle,"bus engine restored after load")
     $ rf_check(abs(renpy.audio.audio.get_channel("sound").context.tertiary_volume-1.0)<.00001,"bus gain restored")
     $ renpy.unlink_save("__ns_bus_loop")
     $ renpy.music.stop(channel="sound",fadeout=0)
@@ -74,23 +82,23 @@ label ns_refactor_audio_state:
         $ rf_check(not renpy.can_load("__ns_bus_stop"),"reserved bus stop slot unused")
         $ renpy.save("__ns_bus_stop")
         $ open(ns_launch_dir+"/bus_stop_loaded","w").write("1")
-        $ renpy.music.play("mods/Nier sovyonok/audio/sfx/bus_moving_inside.ogg",channel="sound",loop=True,relative_volume=1.0)
+        $ renpy.music.play(rf_state_moving,channel="sound",loop=True,relative_volume=1.0)
         $ renpy.load("__ns_bus_stop")
     $ renpy.ui.timer(.5,action=Return())
     $ renpy.pause()
     $ rf_check(renpy.music.get_playing(channel="sound") is None,"bus STOP survives load")
     $ renpy.unlink_save("__ns_bus_stop")
-    $ renpy.music.play("mods/Nier sovyonok/audio/sfx/bus_idle_inside.ogg",channel="sound",loop=True,fadeout=0,relative_volume=1.0)
+    $ renpy.music.play(rf_state_idle,channel="sound",loop=True,fadeout=0,relative_volume=1.0)
     $ renpy.ui.timer(.3,action=Return())
     $ renpy.pause()
     $ renpy.checkpoint()
     if not rf_os.path.exists(ns_launch_dir+"/bus_rolled_back"):
-        $ renpy.music.play("mods/Nier sovyonok/audio/sfx/bus_moving_inside.ogg",channel="sound",loop=True,fadeout=0,relative_volume=1.0)
+        $ renpy.music.play(rf_state_moving,channel="sound",loop=True,fadeout=0,relative_volume=1.0)
         $ open(ns_launch_dir+"/bus_rolled_back","w").write("1")
         $ renpy.rollback(force=True,checkpoints=1)
     $ renpy.ui.timer(.4,action=Return())
     $ renpy.pause()
-    $ rf_check(renpy.music.get_playing(channel="sound")=="mods/Nier sovyonok/audio/sfx/bus_idle_inside.ogg","bus sound rolls back to idle")
+    $ rf_check(renpy.music.get_playing(channel="sound")==rf_state_idle,"bus sound rolls back to idle")
     $ rf_check(abs(renpy.audio.audio.get_channel("sound").context.tertiary_volume-1.0)<.00001,"bus gain rolls back")
     $ ns_day_silence()
     show screen ns_v33_credits_screen
@@ -100,5 +108,5 @@ label ns_refactor_audio_state:
     $ rf_capture("bus_credits")
     hide screen ns_v33_credits_screen
     $ nier_leave_interface()
-    $ rf_report("audio_state", dict(ok=True,old_schema_save_load=True,native_stop_save_load=True,rollback=True,bus_loop_save_load=True,bus_stop_save_load=True,bus_loop_rollback=True))
+    $ rf_report("audio_state", dict(ok=True,old_schema_save_load=True,native_stop_save_load=True,rollback=True,bus_loop_save_load=True,bus_stop_save_load=True,bus_loop_rollback=True,repeat_without_restart=True,tested_loops=[rf_state_idle,rf_state_moving],quiet_loops=bool(rf_os.environ.get("NS_ENVIRONMENT_STATE"))))
     $ renpy.quit()

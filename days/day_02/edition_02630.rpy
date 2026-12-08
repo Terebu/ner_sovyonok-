@@ -21,7 +21,7 @@ label ns_ed_2_02630:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Я свернул на дорожку, ведущую к спортивной площадке."
     "Попола говорила, что собирается играть в волейбол после обеда."
     "Правда, вчера вечером, когда мы сидели возле эстрады, я бы вряд ли догадался, что она ещё и спортом увлекается."
@@ -372,7 +372,7 @@ label ns_ed_2_02630:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Возле развилки Попола остановилась."
     show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)

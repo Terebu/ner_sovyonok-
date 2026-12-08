@@ -23,6 +23,7 @@ label ns_ed_1_01919:
     "Возвращаясь к домику, я заметил, что из открытого окна доносится музыка."
     "Сначала она звучала совсем тихо, почти теряясь среди привычного шума лагеря."
     "Но чем ближе я подходил, тем отчётливее становилась мелодия."
+    play sound "sound/sfx/radio_squelch_1.ogg" noloop volume 0.03341950
     "Изредка её перебивало мягкое потрескивание, словно кто-то пытался настроить старый приёмник на нужную волну."
     hide ns_ed_frame
     $ ns_background('ext_house_of_un_day', transition=Dissolve(.75))
@@ -202,6 +203,7 @@ label ns_ed_1_01954:
     "Впрочем, обижаться было не на что."
     "Тем временем песня закончилась."
     "Из динамика послышался голос диктора."
+    play sound "sound/sfx/radio_squelch_1.ogg" noloop volume 0.06015511
     "Он произнёс несколько слов, после чего снова зазвучал лёгкий треск эфира."
     "9S протянул руку к ручке настройки."
     $ ns_reveal_name('nines')
@@ -482,7 +484,7 @@ label ns_ed_1_02059:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')

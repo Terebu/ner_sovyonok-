@@ -103,7 +103,7 @@ label ns_ed_3_02199:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Я направился по основной аллее в сторону площади."
     "Руки наконец были свободны."
     "Интересно, что всё-таки выберут для вечерних чтений?"

@@ -90,7 +90,7 @@ label ns_ed_3_03461:
     $ ns_background('ext_ns_d3_bg06_city_street_empty', transition=Dissolve(.75))
     stop ambience fadeout 1.0
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('STOP')
     "Первым, что я увидел, оказался асфальт."
     "Только теперь вместо аккуратной лагерной дорожки под ногами находилась широкая дорога, покрытая трещинами."
     hide ns_ed_frame

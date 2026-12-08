@@ -19,7 +19,7 @@ label ns_ed_1_02302:
     hide ns_ed_frame
     $ ns_background('ext_boathouse_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ambience_boat_station_day')
     show ns_ed_cg ed1_7 as ns_ed_frame zorder 100
     $ renpy.with_statement(Dissolve(.65), always=True)
     "Возле неё никого не оказалось."
@@ -82,6 +82,7 @@ label ns_ed_1_02302:
     "Затем встала боком к озеру."
     "Её рука немного отведена назад, взгляд направлен на выбранный участок поверхности."
     "Она бросила."
+    play sound "sound/sfx/water_splash.ogg" noloop volume 0.21253967
     "Камешек с небольшим всплеском сразу ушёл под воду."
     "2B несколько секунд смотрела на расходящиеся круги."
     $ ns_reveal_name('twob')
@@ -259,6 +260,7 @@ label ns_ed_1_02394:
     "На первый взгляд он казался вполне подходящим."
     "Я повертел его в руке, немного размахнулся и бросил привычным движением."
     "Однако камень оказался слишком тяжёлым."
+    play sound "sound/sfx/water_splash.ogg" noloop volume 0.38257141
     "Вместо нескольких аккуратных отскоков раздался громкий всплеск."
     "Вода поднялась небольшим фонтанчиком, после чего на поверхности остались только расходящиеся круги."
     "2B посмотрела на место падения."

@@ -21,6 +21,8 @@ init 100050 python:
         day2=set()
         day3=set()
     def edition_music_play(filenames,*args,**kwargs):
+        if os.environ.get("NS_ENVIRONMENT_QA") and kwargs.get("channel","music") in ("sound","audio"):
+            EnvironmentQa.plays.append(dict(path=filenames,channel=kwargs["channel"],volume=kwargs.get("relative_volume",1.),loop=kwargs.get("loop"),location=renpy.get_filename_line(),time=env_time.time()))
         if kwargs.get("channel","music")=="music":
             EditionQa.music_events.append(dict(kind="play",files=filenames,loop=kwargs.get("loop"),location=renpy.get_filename_line(),route=EditionQa.run))
         return edition_original_music_play(filenames,*args,**kwargs)
@@ -54,6 +56,7 @@ init 100050 python:
 
     def edition_say(who,what,*args,**kwargs):
         EditionQa.texts.add(what)
+        if os.environ.get('NS_ENVIRONMENT_QA'):environment_observe(what)
         if os.environ.get("NS_EXPRESSION_QA"):
             location=renpy.get_filename_line()
             relative=location[0].replace("game/mods/Nier sovyonok/","")
@@ -131,6 +134,9 @@ label ns_refactor_edition:
                 rf_check(bool(matches),("missing authored reaction anchor",cue))
                 for line in matches:
                     rf_expression_cues.setdefault((cue["file"],line),[]).append(cue)
+    if os.environ.get("NS_ENVIRONMENT_QA"):
+        $ environment_original_ambience=ns_play_ambience
+        $ ns_play_ambience=environment_ambience
     $ edition_original_music_play=renpy.music.play
     $ edition_original_music_stop=renpy.music.stop
     if os.environ.get("NS_MUSIC_CONTEXT_QA"):
@@ -149,6 +155,9 @@ label ns_refactor_edition:
     $ config.label_callback=edition_label
     $ config.label_overrides['ns_day_intro']='ns_launch_fast_day'
     $ config.label_overrides['ns_rc4_continued']='edition_route_end'
+    if os.environ.get('NS_ENVIRONMENT_QA'):
+        $ EnvironmentQa.legacy_mode=True
+        jump ns_environment_legacy
     jump ns_v611_start
 
 label edition_route_end:
@@ -191,6 +200,9 @@ label edition_route_end:
             renpy.music.play=edition_original_music_play
             renpy.music.stop=edition_original_music_stop
             rf_report("music_context",dict(ok=True,events=EditionQa.music_events))
+        if os.environ.get('NS_ENVIRONMENT_QA'):
+            environment_finish()
+            store.ns_play_ambience=environment_original_ambience
         rf_report('edition',dict(ok=True,routes=EditionQa.run,choices=EditionQa.choices,visited_labels=len(EditionQa.visited),one_rescue_per_route=True,third_night=True,new_conditional_text=True))
         nier_leave_interface()
         renpy.quit()

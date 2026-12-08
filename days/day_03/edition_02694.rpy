@@ -63,7 +63,7 @@ label ns_ed_3_02694:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     stop music fadeout 2
     "До вечернего мероприятия ещё оставалось время."
     "Интересно будет услышать, как прозвучит эта песня перед зрителями."

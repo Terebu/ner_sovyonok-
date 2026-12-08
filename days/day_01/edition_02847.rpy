@@ -289,7 +289,7 @@ label ns_ed_1_02874:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Возле развилки A2 свернула в сторону умывальников."
     show expression 'ns_ed_a2 pioneer_idle_neutral' as ns_d1_a2 at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)

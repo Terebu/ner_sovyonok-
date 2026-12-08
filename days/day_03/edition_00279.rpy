@@ -19,7 +19,7 @@ label ns_ed_3_00279:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Спустившись с крыльца столовой, мы направились к домику командующей."
     "После завтрака идти куда-либо хотелось гораздо меньше, чем до него."
     "Организм, получив наконец необходимое количество питательных веществ, настойчиво предлагал найти ближайшую скамейку и заняться их усвоением."
@@ -32,6 +32,7 @@ label ns_ed_3_00279:
     $ ns_background('ext_house_of_mt_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
+    play sound "sound/sfx/knock_door7_polite.ogg" noloop volume 0.65000000
     "Добравшись до домика Белой, я поднялся на крыльцо и постучал."
     show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
@@ -122,7 +123,7 @@ label ns_ed_3_00279:
     hide ns_ed_frame
     $ ns_background('ext_ns_d3_bg01_forest_clear', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ambience_forest_day')
     "Утром здесь было значительно приятнее, чем вчера перед обедом."
     "Солнце ещё не успело прогреть землю, а в тени сосен сохранялась прохлада."
     "Где-то высоко над нами перекликались птицы."
@@ -235,6 +236,7 @@ label ns_ed_3_00279:
     "Девятка шёл рядом, а Белая держалась чуть позади нас."
     "До поворота оставалось совсем немного."
     "Я невольно обратил внимание на то, насколько отчётливо теперь слышались наши собственные шаги."
+    play sound "sound/sfx/tree_branches.ogg" noloop volume 0.50000000
     "Под подошвами ломались мелкие сухие веточки, шуршала хвоя."
     "Ничего похожего на тот щелчок."
     "Хотя, возможно, я уже просто слишком старательно прислушивался."
@@ -351,7 +353,7 @@ label ns_ed_3_00279:
     hide ns_ed_frame
     $ ns_background('ext_ns_d3_bg01_forest_bypass_clear', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ambience_forest_day')
     "Девятка, шедший последним, вышел из-за деревьев и поравнялся с нами."
     "Белая посмотрела на начало короткой тропинки."
     show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5)

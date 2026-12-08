@@ -20,7 +20,7 @@ label ns_ed_3_04407:
     $ ns_background('ext_ns_d3_bg07_arch_cabinet_closed', transition=Dissolve(.75))
     stop ambience fadeout 1.0
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('STOP')
     if ns_edition_route == 0:
         show ns_ed_twob automata_idle_strict as ns_d1_twob at ns_middle(0.5)
     elif ns_edition_route == 1:

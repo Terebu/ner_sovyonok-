@@ -20,7 +20,7 @@ label ns_ed_3_03925:
     $ ns_background('ext_ns_d3_city_machine', transition=Dissolve(.75))
     stop ambience fadeout 1.0
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('STOP')
     "Машина продолжала приближаться."
     "Я уже собирался отступить за бетонную плиту, когда справа от меня раздался чей-то голос."
     show ns_ed_sixo automata_shy_upset as ns_d1_sixo at ns_middle(0.5)
@@ -154,7 +154,7 @@ label ns_ed_3_03925:
     $ ns_background('ext_ns_d3_bg07_arch_cabinet_closed', transition=Dissolve(.75))
     stop ambience fadeout 1.0
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('STOP')
     "Внутри оказалось заметно тише."
     "Я отпустил руку девушки и прислонился плечом к стене."
     "6O остановилась рядом."

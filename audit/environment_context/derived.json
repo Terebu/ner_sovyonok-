@@ -1,0 +1,14 @@
+[
+  {
+    "file": "audio\\sfx\\water_sink_quiet.ogg",
+    "source": "sound/sfx/water_sink_stream.ogg",
+    "gain": 0.22,
+    "sha256": "1ae951aec4390fa9452942b4151890bb2f3226c3c08c775bacaac22b2320fa4c"
+  },
+  {
+    "file": "audio\\sfx\\cooling_engine_quiet.ogg",
+    "source": "sound/sfx/cooling_engine_loop.ogg",
+    "gain": 0.25,
+    "sha256": "847c2c26ea87863679d85c0c457df033c7ca0ea6444bd67721bdc5bd28436852"
+  }
+]

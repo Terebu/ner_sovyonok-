@@ -19,7 +19,7 @@ label ns_ed_3_02250:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Я решил заглянуть к Белой."
     show ns_ed_cg ed3_d3cg_07_white_mug_plan as ns_ed_frame zorder 100
     $ renpy.with_statement(Dissolve(.65), always=True)
@@ -30,6 +30,7 @@ label ns_ed_3_02250:
     $ ns_background('ext_house_of_mt_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
+    play sound "sound/sfx/knock_door7_polite.ogg" noloop volume 0.65000000
     "Подойдя к домику командующей, я поднялся на крыльцо и постучал."
     show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)

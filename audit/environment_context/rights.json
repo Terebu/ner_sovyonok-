@@ -1,0 +1,186 @@
+[
+  {
+    "path": "mods/Nier sovyonok/audio/ambience/ns_amb_park_birds.ogg",
+    "author": "Thimras",
+    "license": "CC0 1.0",
+    "source_url": "https://opengameart.org/content/park-ambiences",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "license_evidence": "https://opengameart.org/content/park-ambiences"
+  },
+  {
+    "path": "mods/Nier sovyonok/audio/sfx/cooling_engine_quiet.ogg",
+    "author": "Soviet Games / авторы звуков БЛ",
+    "license": "CC BY-NC-SA 4.0",
+    "source_url": "https://store.steampowered.com/app/331470/Everlasting_Summer/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru",
+    "license_evidence": "https://github.com/sovue/es-doc-assets/blob/main/NOTICE.md"
+  },
+  {
+    "path": "mods/Nier sovyonok/audio/sfx/water_sink_quiet.ogg",
+    "author": "Soviet Games / авторы звуков БЛ",
+    "license": "CC BY-NC-SA 4.0",
+    "source_url": "https://store.steampowered.com/app/331470/Everlasting_Summer/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru",
+    "license_evidence": "https://github.com/sovue/es-doc-assets/blob/main/NOTICE.md"
+  },
+  {
+    "path": "mods/Nier sovyonok/audio/stock/cards.ogg",
+    "author": "pwausc1",
+    "license": "CC0 1.0",
+    "source_url": "https://freesound.org/people/pwausc1/sounds/118265/",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "license_evidence": "https://freesound.org/people/pwausc1/sounds/118265/"
+  },
+  {
+    "path": "mods/Nier sovyonok/audio/stock/page_turn.ogg",
+    "author": "Beussa",
+    "license": "CC0 1.0",
+    "source_url": "https://freesound.org/people/Beussa/sounds/749880/",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "license_evidence": "https://freesound.org/people/Beussa/sounds/749880/"
+  },
+  {
+    "path": "sound/ambiences/boat_station_day.ogg",
+    "author": "Soviet Games / авторы звуков БЛ",
+    "license": "CC BY-NC-SA 4.0",
+    "source_url": "https://store.steampowered.com/app/331470/Everlasting_Summer/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru",
+    "license_evidence": "https://github.com/sovue/es-doc-assets/blob/main/NOTICE.md"
+  },
+  {
+    "path": "sound/ambiences/clubs_inside_day.ogg",
+    "author": "Soviet Games / авторы звуков БЛ",
+    "license": "CC BY-NC-SA 4.0",
+    "source_url": "https://store.steampowered.com/app/331470/Everlasting_Summer/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru",
+    "license_evidence": "https://github.com/sovue/es-doc-assets/blob/main/NOTICE.md"
+  },
+  {
+    "path": "sound/ambiences/forest_day.ogg",
+    "author": "Soviet Games / авторы звуков БЛ",
+    "license": "CC BY-NC-SA 4.0",
+    "source_url": "https://store.steampowered.com/app/331470/Everlasting_Summer/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru",
+    "license_evidence": "https://github.com/sovue/es-doc-assets/blob/main/NOTICE.md"
+  },
+  {
+    "path": "sound/ambiences/lake_shore_day.ogg",
+    "author": "Soviet Games / авторы звуков БЛ",
+    "license": "CC BY-NC-SA 4.0",
+    "source_url": "https://store.steampowered.com/app/331470/Everlasting_Summer/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru",
+    "license_evidence": "https://github.com/sovue/es-doc-assets/blob/main/NOTICE.md"
+  },
+  {
+    "path": "sound/sfx/bed_squeak1.ogg",
+    "author": "Soviet Games / авторы звуков БЛ",
+    "license": "CC BY-NC-SA 4.0",
+    "source_url": "https://store.steampowered.com/app/331470/Everlasting_Summer/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru",
+    "license_evidence": "https://github.com/sovue/es-doc-assets/blob/main/NOTICE.md"
+  },
+  {
+    "path": "sound/sfx/close_cabinet.ogg",
+    "author": "Soviet Games / авторы звуков БЛ",
+    "license": "CC BY-NC-SA 4.0",
+    "source_url": "https://store.steampowered.com/app/331470/Everlasting_Summer/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru",
+    "license_evidence": "https://github.com/sovue/es-doc-assets/blob/main/NOTICE.md"
+  },
+  {
+    "path": "sound/sfx/close_door_campus_1.ogg",
+    "author": "Soviet Games / авторы звуков БЛ",
+    "license": "CC BY-NC-SA 4.0",
+    "source_url": "https://store.steampowered.com/app/331470/Everlasting_Summer/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru",
+    "license_evidence": "https://github.com/sovue/es-doc-assets/blob/main/NOTICE.md"
+  },
+  {
+    "path": "sound/sfx/close_water_sink.ogg",
+    "author": "Soviet Games / авторы звуков БЛ",
+    "license": "CC BY-NC-SA 4.0",
+    "source_url": "https://store.steampowered.com/app/331470/Everlasting_Summer/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru",
+    "license_evidence": "https://github.com/sovue/es-doc-assets/blob/main/NOTICE.md"
+  },
+  {
+    "path": "sound/sfx/guitar/e.ogg",
+    "author": "Soviet Games / авторы звуков БЛ",
+    "license": "CC BY-NC-SA 4.0",
+    "source_url": "https://store.steampowered.com/app/331470/Everlasting_Summer/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru",
+    "license_evidence": "https://github.com/sovue/es-doc-assets/blob/main/NOTICE.md"
+  },
+  {
+    "path": "sound/sfx/knock_door7_polite.ogg",
+    "author": "Soviet Games / авторы звуков БЛ",
+    "license": "CC BY-NC-SA 4.0",
+    "source_url": "https://store.steampowered.com/app/331470/Everlasting_Summer/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru",
+    "license_evidence": "https://github.com/sovue/es-doc-assets/blob/main/NOTICE.md"
+  },
+  {
+    "path": "sound/sfx/open_cupboard.ogg",
+    "author": "Soviet Games / авторы звуков БЛ",
+    "license": "CC BY-NC-SA 4.0",
+    "source_url": "https://store.steampowered.com/app/331470/Everlasting_Summer/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru",
+    "license_evidence": "https://github.com/sovue/es-doc-assets/blob/main/NOTICE.md"
+  },
+  {
+    "path": "sound/sfx/open_door_1.ogg",
+    "author": "Soviet Games / авторы звуков БЛ",
+    "license": "CC BY-NC-SA 4.0",
+    "source_url": "https://store.steampowered.com/app/331470/Everlasting_Summer/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru",
+    "license_evidence": "https://github.com/sovue/es-doc-assets/blob/main/NOTICE.md"
+  },
+  {
+    "path": "sound/sfx/open_water_sink.ogg",
+    "author": "Soviet Games / авторы звуков БЛ",
+    "license": "CC BY-NC-SA 4.0",
+    "source_url": "https://store.steampowered.com/app/331470/Everlasting_Summer/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru",
+    "license_evidence": "https://github.com/sovue/es-doc-assets/blob/main/NOTICE.md"
+  },
+  {
+    "path": "sound/sfx/radio_squelch_1.ogg",
+    "author": "Soviet Games / авторы звуков БЛ",
+    "license": "CC BY-NC-SA 4.0",
+    "source_url": "https://store.steampowered.com/app/331470/Everlasting_Summer/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru",
+    "license_evidence": "https://github.com/sovue/es-doc-assets/blob/main/NOTICE.md"
+  },
+  {
+    "path": "sound/sfx/radio_squelch_2.ogg",
+    "author": "Soviet Games / авторы звуков БЛ",
+    "license": "CC BY-NC-SA 4.0",
+    "source_url": "https://store.steampowered.com/app/331470/Everlasting_Summer/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru",
+    "license_evidence": "https://github.com/sovue/es-doc-assets/blob/main/NOTICE.md"
+  },
+  {
+    "path": "sound/sfx/radio_tune.ogg",
+    "author": "Soviet Games / авторы звуков БЛ",
+    "license": "CC BY-NC-SA 4.0",
+    "source_url": "https://store.steampowered.com/app/331470/Everlasting_Summer/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru",
+    "license_evidence": "https://github.com/sovue/es-doc-assets/blob/main/NOTICE.md"
+  },
+  {
+    "path": "sound/sfx/tree_branches.ogg",
+    "author": "Soviet Games / авторы звуков БЛ",
+    "license": "CC BY-NC-SA 4.0",
+    "source_url": "https://store.steampowered.com/app/331470/Everlasting_Summer/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru",
+    "license_evidence": "https://github.com/sovue/es-doc-assets/blob/main/NOTICE.md"
+  },
+  {
+    "path": "sound/sfx/water_splash.ogg",
+    "author": "Soviet Games / авторы звуков БЛ",
+    "license": "CC BY-NC-SA 4.0",
+    "source_url": "https://store.steampowered.com/app/331470/Everlasting_Summer/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru",
+    "license_evidence": "https://github.com/sovue/es-doc-assets/blob/main/NOTICE.md"
+  }
+]

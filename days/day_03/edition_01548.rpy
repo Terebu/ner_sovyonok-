@@ -78,7 +78,7 @@ label ns_ed_3_01548:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "По дороге девушка сказала, что собиралась ещё ненадолго заглянуть на спортивную площадку."
     "Я же задумался, чем заняться в оставшееся до вечерней программы время."
     ns_semyon "Если завтра опять понадобится что-нибудь перенести, зови."

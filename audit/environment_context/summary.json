@@ -1,0 +1,113 @@
+{
+  "version": "ENV.CONTEXT.1",
+  "date": "2026-12-08",
+  "ok": true,
+  "scenes_changed": 68,
+  "edition_files_audited": 144,
+  "authored_ambience_cues": 72,
+  "authored_effect_cues": 51,
+  "authored_loop_cues": 3,
+  "observed_states": 129,
+  "all_cues_seen": true,
+  "routes": {
+    "ok": true,
+    "third_night": true,
+    "routes": 24,
+    "one_rescue_per_route": true,
+    "new_conditional_text": true,
+    "visited_labels": 362,
+    "choices": 408
+  },
+  "cast_exit_checks": 11889,
+  "cast_missing": 0,
+  "centering": {
+    "frames": 1149,
+    "says": 17869,
+    "offcenter_frames": 0,
+    "offcenter_says": 0
+  },
+  "expressions": {
+    "seen": 269,
+    "conditional_skips": 10,
+    "errors": 0
+  },
+  "music": {
+    "ok": true,
+    "authored_cues": 83,
+    "observed_cues": 83,
+    "native_events": 1871,
+    "routes": 24,
+    "errors": [],
+    "missing": []
+  },
+  "output": [
+    {
+      "rms_db": -57.730976682374056,
+      "ok": true,
+      "name": "environment_lake",
+      "peak_db": -37.89406489374015
+    },
+    {
+      "rms_db": -68.86790740281872,
+      "ok": true,
+      "name": "environment_clubs",
+      "peak_db": -47.582176188615435
+    },
+    {
+      "rms_db": -51.75291039745825,
+      "ok": true,
+      "name": "environment_water",
+      "peak_db": -26.476780391196012
+    }
+  ],
+  "credits_pages": 6,
+  "save_load_rollback": {
+    "old_schema_save_load": true,
+    "rollback": true,
+    "bus_loop_rollback": true,
+    "bus_stop_save_load": true,
+    "bus_loop_save_load": true,
+    "quiet_loops": true,
+    "repeat_without_restart": true,
+    "ok": true,
+    "native_stop_save_load": true,
+    "tested_loops": [
+      "mods/Nier sovyonok/audio/sfx/water_sink_quiet.ogg",
+      "mods/Nier sovyonok/audio/sfx/cooling_engine_quiet.ogg"
+    ]
+  },
+  "menu": {
+    "original_menu": true,
+    "fullscreen_cg": true,
+    "credits_pages": 6,
+    "live_prologue": true,
+    "ok": true,
+    "gallery_tabs": 4,
+    "asnam_ogg_tracks": 3,
+    "ost_preview": true,
+    "gallery_automata": true,
+    "credits": true,
+    "gallery_original_sprite": true,
+    "studio": true,
+    "menu_theme": true,
+    "preferences_restored": true,
+    "source_license_links": true
+  },
+  "lint": {
+    "exit_code": 0,
+    "mod_diagnostics": 0,
+    "base_diagnostics": 66,
+    "unchanged_from_baseline": true
+  },
+  "new_ogg_bytes": 667913,
+  "sources": 23,
+  "semantic_listening": false,
+  "non_audio_unchanged": true,
+  "user_dirty_untouched": true,
+  "raw_outputs": [
+    "C:\\Users\\Admin\\.codex\\visualizations\\2026\\11\\03\\01a1a0ee-ee5f-7060-b480-6d3f46cc1362\\environment_routes_10",
+    "C:\\Users\\Admin\\.codex\\visualizations\\2026\\11\\03\\01a1a0ee-ee5f-7060-b480-6d3f46cc1362\\environment_state_01",
+    "C:\\Users\\Admin\\.codex\\visualizations\\2026\\11\\03\\01a1a0ee-ee5f-7060-b480-6d3f46cc1362\\environment_menu_01",
+    "C:\\Users\\Admin\\.codex\\visualizations\\2026\\11\\03\\01a1a0ee-ee5f-7060-b480-6d3f46cc1362\\environment_final_lint.txt"
+  ]
+}

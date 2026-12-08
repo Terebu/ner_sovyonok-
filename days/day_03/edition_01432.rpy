@@ -74,7 +74,7 @@ label ns_ed_3_01432:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "От мастерской я направился по основной аллее."
     "Добравшись до развилки, остановился и посмотрел в сторону эстрады."
     "Надеюсь, вечером мы ещё сможем нормально поговорить."

@@ -42,7 +42,7 @@ label ns_ed_3_01012:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "A2 удалось найти возле ограды."
     "Она сидела на скамейке и завязывала шнурок на кеде."
     "Заметив нас, девушка закончила с обувью и выпрямилась."
@@ -58,6 +58,7 @@ label ns_ed_3_01012:
     ns_twob "Да."
     ns_twob "Держи."
     "A2 протянула руку и приняла карты."
+    play sound "mods/Nier sovyonok/audio/stock/cards.ogg" noloop volume 0.60000000
     "Первым делом осмотрела их края, после чего быстро пролистнула колоду большим пальцем."
     $ ns_reveal_name('a2')
     ns_a2 "Ничего не потеряла?"

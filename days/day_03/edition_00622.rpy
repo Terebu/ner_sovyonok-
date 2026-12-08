@@ -424,7 +424,7 @@ label ns_ed_3_00772:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Я немного постоял на крыльце, после чего решил вернуться к эстраде."
     "По дороге оставалось достаточно времени подумать, чем заняться до следующего общего мероприятия."
 label ns_ed_3_00786:

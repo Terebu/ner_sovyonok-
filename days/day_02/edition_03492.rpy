@@ -19,7 +19,7 @@ label ns_ed_2_03492:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     # Один фактический сигнал горна; повторные описания не запускают его заново.
     play sound "sound/sfx/dinner_horn_processed.ogg" noloop volume 0.25
     "Мы с 21O успели дойти до столовой как раз к сигналу на ужин."

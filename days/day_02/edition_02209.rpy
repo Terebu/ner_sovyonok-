@@ -21,7 +21,7 @@ label ns_ed_2_02209:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Я направился к домику командующей."
     "Всё-таки прежде, чем окончательно переписывать список, стоило выяснить, в каком виде Белая вообще хотела его получить."
     "А то сейчас потрачу полчаса на оформление, а потом окажется, что половину написанного нужно перенести на совершенно другой лист."
@@ -34,6 +34,7 @@ label ns_ed_2_02209:
     $ ns_background('ext_house_of_mt_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
+    play sound "sound/sfx/knock_door7_polite.ogg" noloop volume 0.65000000
     "Поднявшись на крыльцо, я постучал в дверь."
     "Изнутри донёсся шорох бумаги, после чего послышался знакомый голос."
     show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5)

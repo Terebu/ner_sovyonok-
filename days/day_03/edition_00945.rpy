@@ -46,7 +46,7 @@ label ns_ed_3_00945:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Мы направились по основной аллее."
     "Поначалу я ожидал, что она выберет какую-нибудь конкретную дорогу и поведёт меня к определённому месту."
     "Однако возле первой развилки девушка остановилась."

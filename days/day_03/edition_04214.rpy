@@ -20,7 +20,7 @@ label ns_ed_3_04214:
     $ ns_background('ext_ns_d3_city_machine', transition=Dissolve(.75))
     stop ambience fadeout 1.0
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('STOP')
     "Машина продолжала приближаться."
     "Я приготовился отступить за бетонную плиту, когда справа послышался женский голос."
     show ns_ed_devola automata_idle_serious as ns_d1_devola at ns_middle(0.5)
@@ -139,7 +139,7 @@ label ns_ed_3_04214:
     $ ns_background('ext_ns_d3_bg07_arch_cabinet_closed', transition=Dissolve(.75))
     stop ambience fadeout 1.0
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('STOP')
     "Добравшись до арки, я отошёл к внутренней стене и остановился."
     "Девола поравнялась со мной."
     "Только теперь мне удалось немного отдышаться."

@@ -4,18 +4,21 @@ init python:
     # Title, author, license, source, category.
     ns_v33_credits = [
         ("Bus door closing and bus leaving 10 (первые 3 секунды)", "drrumi", "CC0 1.0", "https://freesound.org/people/drrumi/sounds/837921/", "Дверь автобуса"),
-        ("bus_idle / bus_interior_moving / ikarus_open_doors", "Soviet Games / авторы звуков БЛ", "Ресурсы оригинальной игры", "https://store.steampowered.com/app/331470/Everlasting_Summer/", "Автобус оригинального БЛ"),
+        ("bus_idle / bus_interior_moving / ikarus_open_doors", "Soviet Games / авторы звуков БЛ", "CC BY-NC-SA 4.0 (ресурсы БЛ)", "https://store.steampowered.com/app/331470/Everlasting_Summer/", "Автобус оригинального БЛ"),
         ("The Unremembered Hours", "ASNAM", "Предоставлено автором проекта", None, "Главная тема меню"),
         ("Page turned", "Beussa", "CC0 1.0", "https://freesound.org/people/Beussa/sounds/749880/", "Новый звук"),
         ("Shuffling Playing Cards.wav", "pwausc1", "CC0 1.0", "https://freesound.org/people/pwausc1/sounds/118265/", "Новый звук"),
         ("Interface Sounds", "Kenney", "CC0 1.0", "https://kenney.nl/assets/interface-sounds", "Звуки интерфейса"),
         ("Sci-fi Sounds", "Kenney", "CC0 1.0", "https://kenney.nl/assets/sci-fi-sounds", "Заставка"),
         ("A large crowd of people talking", "Selector", "CC0 1.0", "https://freesound.org/people/Selector/sounds/362865/", "Гул пионеров"),
-        ("Бесконечное лето", "Soviet Games / авторы оригинальных фонов и звуков", "Ресурсы установленной игры", "https://store.steampowered.com/app/331470/Everlasting_Summer/", "Оригинальные фоны и окружение"),
+        ("Бесконечное лето", "Soviet Games / авторы оригинальных фонов и звуков", "CC BY-NC-SA 4.0 (ресурсы БЛ)", "https://store.steampowered.com/app/331470/Everlasting_Summer/", "Оригинальные фоны и окружение"),
         ("DejaVu Sans", "DejaVu Fonts / Bitstream Vera", "Лицензии DejaVu и Bitstream Vera", "https://dejavu-fonts.github.io/", "Шрифт"),
         ("NieR:Automata", "PlatinumGames / Square Enix", "", "https://store.steampowered.com/app/524220/NieRAutomata/", "Персонажи и вселенная"),
         ("Анимированная пристань", "Материалы автора мода", "", None, "Графика и исходная анимация"),
         ("Park ambiences — Birds / River", "Thimras", "CC0 1.0", "https://opengameart.org/content/park-ambiences", "Окружение"),
+        ("Берег, пристань и лес", "Soviet Games / авторы звуков БЛ", "CC BY-NC-SA 4.0 (ресурсы БЛ)", "https://store.steampowered.com/app/331470/Everlasting_Summer/", "Окружение оригинальной игры"),
+        ("Радиоклуб, кран, радио, мебель и двери", "Soviet Games / авторы звуков БЛ", "CC BY-NC-SA 4.0 (ресурсы БЛ)", "https://store.steampowered.com/app/331470/Everlasting_Summer/", "Бытовые эффекты оригинальной игры"),
+        ("Струна гитары, всплеск, ветки, остывающий мотор", "Soviet Games / авторы звуков БЛ", "CC BY-NC-SA 4.0 (ресурсы БЛ)", "https://store.steampowered.com/app/331470/Everlasting_Summer/", "Эффекты; тихие петли адаптированы для мода"),
     ]
 
 screen ns_v33_credits_screen():
@@ -65,9 +68,18 @@ screen ns_v33_credits_screen():
                         text_style "nier_ui_button_text"
                         text_size 20
                         padding (12, 6)
-                if kind in ("Окружение", "Дверь автобуса"):
+                if license_name == "CC0 1.0":
                     textbutton "Лицензия CC0 1.0 ↗":
+                        id ("credits_license_%d" % index)
                         action OpenURL("https://creativecommons.org/publicdomain/zero/1.0/")
+                        style "nier_ui_button"
+                        text_style "nier_ui_button_text"
+                        text_size 20
+                        padding (12, 6)
+                elif license_name.startswith("CC BY-NC-SA 4.0"):
+                    textbutton "Лицензия CC BY-NC-SA 4.0 ↗":
+                        id ("credits_license_%d" % index)
+                        action OpenURL("https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru")
                         style "nier_ui_button"
                         text_style "nier_ui_button_text"
                         text_size 20

@@ -61,6 +61,8 @@ init 35 python:
         'int_library_day': 'int_library_day',
     }
     ns_v611_amb_gains = {
+        'ambience_lake_shore_day': 1.0,
+        'ambience_int_clubs_day': 0.30655068,
         'ns_amb_park_birds': 0.88,
         'ns_amb_river': 0.7943,
         'ns_amb_departure': 0.5495,
@@ -116,6 +118,8 @@ init 35 python:
         'going_with_the_flow': 0.3338,
     }
     ns_v611_ambience_files = {
+        'ambience_lake_shore_day': 'sound/ambiences/lake_shore_day.ogg',
+        'ambience_int_clubs_day': 'sound/ambiences/clubs_inside_day.ogg',
         'ns_amb_park_birds': 'mods/Nier sovyonok/audio/ambience/ns_amb_park_birds.ogg',
         'ns_amb_river': 'mods/Nier sovyonok/audio/ambience/ns_amb_river.ogg',
         'ns_amb_departure': 'mods/Nier sovyonok/audio/ambience/pioneer_chatter.ogg',

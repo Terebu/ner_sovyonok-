@@ -20,7 +20,7 @@ label ns_ed_3_04312:
     $ ns_background('ext_ns_d3_city_machine', transition=Dissolve(.75))
     stop ambience fadeout 1.0
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('STOP')
     "Машина продолжала приближаться."
     "Я приготовился отступить за бетонную плиту, когда из прохода между зданиями раздался знакомый голос."
     show ns_ed_popola automata_thoughtful_worried as ns_d1_popola at ns_middle(0.5)
@@ -116,7 +116,7 @@ label ns_ed_3_04312:
     $ ns_background('ext_ns_d3_bg07_arch_cabinet_closed', transition=Dissolve(.75))
     stop ambience fadeout 1.0
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('STOP')
     "Мы отошли за выступ внутренней стены."
     "Я прислонился плечом к бетону и попытался отдышаться."
     "Здесь было значительно тише."

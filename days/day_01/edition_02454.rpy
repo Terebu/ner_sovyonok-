@@ -41,7 +41,7 @@ label ns_ed_1_02454:
     hide ns_ed_frame
     $ ns_background('ext_path2_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "На обратном пути я заметил возле дорожки ещё несколько довольно плоских камней."
     "Один из них лежал прямо у края тропинки."
     "Я невольно замедлил шаг."

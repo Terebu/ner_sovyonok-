@@ -1,0 +1,1 @@
+{"old_schema_save_load": true, "rollback": true, "bus_loop_rollback": true, "bus_stop_save_load": true, "bus_loop_save_load": true, "quiet_loops": true, "repeat_without_restart": true, "ok": true, "native_stop_save_load": true, "tested_loops": ["mods/Nier sovyonok/audio/sfx/water_sink_quiet.ogg", "mods/Nier sovyonok/audio/sfx/cooling_engine_quiet.ogg"]}

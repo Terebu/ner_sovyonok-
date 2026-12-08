@@ -58,7 +58,7 @@ label ns_ed_1_02252:
     hide ns_ed_frame
     $ ns_background('ext_path2_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Поначалу шли молча."
     "Я уже успел немного познакомиться с 2B и понял, что она не из тех людей, которые будут разговаривать исключительно ради того, чтобы заполнить тишину."
     "Если ей нечего сказать, она спокойно продолжит идти, не испытывая необходимости придумывать очередную тему."

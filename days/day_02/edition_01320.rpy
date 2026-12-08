@@ -21,7 +21,7 @@ label ns_ed_2_01320:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "Я свернул на дорожку, ведущую к техническому клубу."
     "Если 9S ещё не закончил со своими утренними делами, можно было заодно узнать, как обстоят дела с оборудованием для эстрады."
     "Да и хотелось посмотреть, чем он занимается за пределами нашего домика."
@@ -41,7 +41,7 @@ label ns_ed_2_01320:
     hide ns_ed_frame
     $ ns_background('int_clubs_male_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_int_cabin_day')
+    $ ns_play_ambience('ambience_int_clubs_day')
     "За дальним столом двое пионеров разбирали какие-то металлические детали, складывая их в небольшие коробки."
     "На соседней рабочей поверхности лежали инструменты."
     "Напильники поблёскивали в падающем из окна свете, а рядом с ними виднелись отвёртки и несколько россыпей винтов."
@@ -209,6 +209,7 @@ label ns_ed_2_01320:
     "Он сделал небольшой рисунок крепления, после чего добавил возле него несколько обозначений."
     "Я некоторое время наблюдал за тем, как он рисует."
     ns_semyon "Слушай, а ты все свои проекты так записываешь?"
+    play sound "mods/Nier sovyonok/audio/stock/page_turn.ogg" noloop volume 0.55000000
     "9S отложил карандаш и перелистнул несколько страниц."
     $ ns_reveal_name('nines')
     ns_nines "Стараюсь."
@@ -461,7 +462,7 @@ label ns_ed_2_01320:
     hide ns_ed_frame
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_camp_center_day')
+    $ ns_play_ambience('ns_amb_park_birds')
     "По дороге 9S ещё раз посмотрел на металлическую стойку."
     show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
