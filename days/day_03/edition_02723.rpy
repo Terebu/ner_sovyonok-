@@ -57,6 +57,9 @@ label ns_ed_3_02723:
     ns_popola "До игры успела несколько раз подать."
     ns_popola "Вроде получается лучше, чем вчера."
     ns_semyon "Значит, мои услуги по наблюдению за падающими мячами больше не требуются?"
+    if renpy.showing('ns_d1_popola') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_popola') != ('pioneer_idle_gentle_smile',):
+        show ns_ed_popola pioneer_idle_gentle_smile as ns_d1_popola at renpy.get_at_list('ns_d1_popola')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Попола улыбнулась."
     show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.35), always=True)

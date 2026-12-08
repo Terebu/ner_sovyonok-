@@ -23,7 +23,7 @@ label ns_ed_3_04704:
     ns_semyon "Нет, Девятка."
     ns_semyon "Давай возвращаться."
     "Он убрал руку от панели."
-    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    show ns_ed_nines automata_idle_worried as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Хорошо."

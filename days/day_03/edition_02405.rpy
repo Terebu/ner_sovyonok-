@@ -32,6 +32,9 @@ label ns_ed_3_02405:
     hide ns_ed_frame
     $ renpy.with_statement(Dissolve(.65), always=True)
     ns_semyon "Предлагаю завтра обойтись исключительно чаем."
+    if renpy.showing('ns_d1_white') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_white') != ('pioneer_idle_slight_smile',):
+        show ns_ed_white pioneer_idle_slight_smile as ns_d1_white at renpy.get_at_list('ns_d1_white')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Белая улыбнулась."
     show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)

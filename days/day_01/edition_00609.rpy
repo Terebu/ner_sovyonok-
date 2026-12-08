@@ -17,7 +17,7 @@ label ns_ed_1_00609:
     # Ремарка сценария: Объединение веток.
     "Белая выдвинула ящик письменного стола и достала оттуда ключ с небольшой биркой."
     "Положив его перед собой, она посмотрела на меня."
-    show expression 'ns_ed_white pioneer_idle_neutral' as ns_d1_white at ns_middle(0.5)
+    show ns_ed_white pioneer_reserved_strict as ns_d1_white at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('white')
     ns_white "Теперь несколько организационных вопросов."

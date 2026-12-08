@@ -15,9 +15,18 @@ init 100060 python:
             ("ns_ed_1_00145",0,{},[(u"Да всё нормально будет!",["ns_original_el","ns_original_sh","ns_original_sl"],[],"original_pioneers_loading"),(u"Семён!",["ns_original_sl"],["ns_original_el","ns_original_sh"],"slavya_alone")]),
             ("ns_ed_1_00179",0,{},[(u"Алис, а давай в города играть?",["ns_original_dv","ns_original_us"],[],"original_girls_bus"),(u"Через несколько рядов от меня сидела Лена.",["ns_original_mi"],[],"miku_alone"),(u"Леночка, здесь свободно?",["ns_original_mi","ns_original_un"],[],"miku_and_lena")])]
 
+    def cast_visual_menu(items,*args,**kwargs):
+        return next(value for label,condition,value in items if value is not None and renpy.python.py_eval(condition))
+
     def cast_visual_say(who,what,*args,**kwargs):
+        if rf_os.environ.get("NS_EXPRESSION_VISUAL"):
+            rf_report("visual_progress",dict(index=CastVisualQa.index,text=what,location=renpy.get_filename_line()))
         case=CastVisualQa.cases[CastVisualQa.index]
-        text,present,absent,name=case[3][CastVisualQa.capture]
+        target=case[3][CastVisualQa.capture]
+        text,present,absent,name=target[:4]
+        if len(target)>4 and what==text:
+            for tag,attributes in target[4].items():
+                rf_check(list(renpy.get_attributes(tag) or ())==attributes,("authored expression",name,tag,renpy.get_attributes(tag),attributes))
         if what!=text:
             return
         visible=renpy.get_showing_tags()
@@ -44,7 +53,7 @@ init 100060 python:
         if name=="slavya_alone":
             rf_check(renpy.get_attributes("ns_original_sl")==("normal","pioneer"),("original Slavya image retained",renpy.get_attributes("ns_original_sl")))
         if name in ("white_alone_initial","escort_has_left"):
-            rf_check(renpy.get_attributes("ns_d1_white")==("pioneer_idle_neutral",),("White expression retained",name,renpy.get_attributes("ns_d1_white")))
+            rf_check(renpy.get_attributes("ns_d1_white")==("pioneer_reserved_neutral",),("White expression retained",name,renpy.get_attributes("ns_d1_white")))
         cv_original_say(who,what,interact=False)
         renpy.pause(.7,hard=True)
         rf_capture(name)
@@ -56,17 +65,23 @@ init 100060 python:
 label ns_cast_visual:
     if rf_os.environ.get("NS_CAST_VISUAL_ORIGINALS"):
         $ CastVisualQa.cases=CastVisualQa.cases[-2:]
+    if rf_os.environ.get("NS_EXPRESSION_VISUAL"):
+        $ CastVisualQa.cases=rf_json.load(renpy.file("mods/Nier sovyonok/tests/refactor/expression_visual_cases.json"))
     $ main_menu=False
     $ config.predict_statements=0
     $ nier_enter_interface()
     $ cv_original_say=renpy.exports.say
     $ renpy.exports.say=cast_visual_say
+    $ cv_original_menu=renpy.exports.menu
+    if rf_os.environ.get("NS_EXPRESSION_VISUAL"):
+        $ renpy.exports.menu=cast_visual_menu
     jump ns_cast_visual_next
 
 label ns_cast_visual_next:
     $ CastVisualQa.index+=1
     if CastVisualQa.index>=len(CastVisualQa.cases):
         $ renpy.exports.say=cv_original_say
+        $ renpy.exports.menu=cv_original_menu
         $ ns_day_silence()
         $ rf_report("cast_visual",dict(ok=True,actual_scenes=len(CastVisualQa.cases),actual_transitions=True,frames=CastVisualQa.results))
         $ nier_leave_interface()

@@ -40,7 +40,7 @@ label ns_ed_3_05186:
     "Ещё совсем недавно я видел её в чёрном платье посреди разрушенного города."
     "Теперь же она выглядела так, будто мы просто встретились после вечернего мероприятия."
     "Заметив нас, девушка направилась навстречу."
-    show ns_ed_twob pioneer_idle_neutral as ns_d1_twob at ns_middle(0.5)
+    show ns_ed_twob pioneer_relaxed_neutral as ns_d1_twob at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Семён, как рука?"
@@ -112,6 +112,9 @@ label ns_ed_3_05234:
         jump ns_ed_3_05243
     "Возле развилки я посмотрел на девушку."
     ns_semyon "А карточный реванш всё ещё в силе?"
+    if renpy.showing('ns_d1_twob') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twob') != ('pioneer_idle_surprised',):
+        show ns_ed_twob pioneer_idle_surprised as ns_d1_twob at renpy.get_at_list('ns_d1_twob')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "2B удивлённо приподняла брови."
     $ ns_reveal_name('twob')
     ns_twob "Конечно."

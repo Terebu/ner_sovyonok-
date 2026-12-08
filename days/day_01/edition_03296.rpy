@@ -95,6 +95,9 @@ label ns_ed_1_03296:
     ns_devola "Я этого не говорила."
     ns_popola "Но прозвучало именно так."
     ns_devola "Ну, тогда придётся тебе спеть что-нибудь ещё, чтобы я могла убедиться в обратном."
+    if renpy.showing('ns_d1_popola') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_popola') != ('pioneer_idle_laughing',):
+        show ns_ed_popola pioneer_idle_laughing as ns_d1_popola at renpy.get_at_list('ns_d1_popola')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Попола тихонько рассмеялась."
     ns_popola "Не сегодня."
     ns_devola "Жаль."
@@ -141,6 +144,9 @@ label ns_ed_1_03296:
     ns_semyon "Обязательно."
     ns_semyon "Теперь хотя бы знаю, где искать исполнителей."
     ns_devola "Вот и договорились."
+    if renpy.showing('ns_d1_popola') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_popola') != ('pioneer_idle_gentle_smile',):
+        show ns_ed_popola pioneer_idle_gentle_smile as ns_d1_popola at renpy.get_at_list('ns_d1_popola')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Попола улыбнулась."
     ns_popola "Только в следующий раз постарайся прийти немного раньше."
     ns_semyon "Чтобы успеть на все песни?"

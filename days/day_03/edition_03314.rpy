@@ -83,6 +83,9 @@ label ns_ed_3_03314:
     $ ns_reveal_name('popola')
     ns_popola "А зрителям?"
     ns_semyon "Зрителям тоже."
+    if renpy.showing('ns_d1_popola') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_popola') != ('pioneer_idle_laughing',):
+        show ns_ed_popola pioneer_idle_laughing as ns_d1_popola at renpy.get_at_list('ns_d1_popola')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Попола рассмеялась и подставила свой стакан."
     ns_devola "А я-то думала, у меня сегодня какие-нибудь особые привилегии."
     ns_semyon "Ну, можешь выпить первой."
@@ -154,6 +157,9 @@ label ns_ed_3_03314:
     "Я посмотрел на сидевших неподалёку девушек."
     "Девола слушала музыку, изредка поглядывая на сцену с таким вниманием, словно пыталась разобрать, каким образом гитаристка исполняет знакомую мелодию."
     "Попола тихонько подпевала."
+    if renpy.showing('ns_d1_sixo') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_sixo') != ('pioneer_happy_happy',):
+        show ns_ed_sixo pioneer_happy_happy as ns_d1_sixo at renpy.get_at_list('ns_d1_sixo')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "А 6O, наконец избавившись от кувшина и стаканов, сидела рядом с ними и улыбалась."
     "Я поставил пустой стакан возле ноги и снова откинулся на спинку скамейки."
     "Хорошо сидим."
@@ -235,6 +241,9 @@ label ns_ed_3_03386:
     ns_white "Надеюсь, вам понравилось не только выступать, но и слушать друг друга."
     "Зрители захлопали в ладоши."
     "Я присоединился к остальным."
+    if renpy.showing('ns_d1_white') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_white') != ('pioneer_idle_slight_smile',):
+        show ns_ed_white pioneer_idle_slight_smile as ns_d1_white at renpy.get_at_list('ns_d1_white')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Белая улыбнулась и продолжила."
     $ ns_reveal_name('white')
     ns_white "Кто брал книги для просмотра, не забудьте вернуть их 21O. Остальным — хорошего отдыха."

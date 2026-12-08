@@ -109,6 +109,9 @@ label ns_ed_2_00155:
     ns_nines "Иначе потом можно долго искать нужную деталь, а её уже кто-нибудь использовал."
     ns_semyon "Знакомая проблема."
     ns_semyon "Только у меня дома это обычно заканчивается тем, что нужная вещь находится совершенно случайно."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_gentle_smile',):
+        show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S улыбнулся."
     "Я собирался продолжить разговор, но моё внимание привлекли несколько человек возле информационной доски."
     "Там стояли 21O, 2B и A2."

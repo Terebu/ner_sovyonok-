@@ -21,7 +21,7 @@ label ns_ed_3_04214:
     $ ns_play_ambience('ambience_camp_center_day')
     "Машина продолжала приближаться."
     "Я приготовился отступить за бетонную плиту, когда справа послышался женский голос."
-    show expression 'ns_ed_devola automata_idle_neutral' as ns_d1_devola at ns_middle(0.5)
+    show ns_ed_devola automata_idle_serious as ns_d1_devola at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('devola')
     ns_devola "Семён!"
@@ -144,7 +144,7 @@ label ns_ed_3_04214:
     "Прислонившись плечом к бетону, я посмотрел на своё запястье."
     "От всей этой беготни царапина снова начала кровоточить."
     "Девола заметила это."
-    show expression 'ns_ed_devola automata_idle_neutral' as ns_d1_devola at ns_middle(0.5)
+    show ns_ed_devola automata_idle_serious as ns_d1_devola at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('devola')
     ns_devola "Дай посмотреть."

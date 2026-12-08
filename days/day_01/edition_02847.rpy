@@ -54,6 +54,9 @@ label ns_ed_1_02861:
     $ ns_reveal_name('a2')
     ns_a2 "Одно попадание из нескольких попыток — отличная статистика."
     ns_semyon "Вот поэтому её и не нужно пересчитывать."
+    if renpy.showing('ns_d1_a2') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_a2') != ('pioneer_relaxed_smirking',):
+        show ns_ed_a2 pioneer_relaxed_smirking as ns_d1_a2 at renpy.get_at_list('ns_d1_a2')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "A2 усмехнулась."
     "Главное — вовремя закончить выступление."
     show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5)
@@ -102,6 +105,9 @@ label ns_ed_1_02874:
     ns_semyon "Хотя, если подумать, у него есть все шансы стать тренером."
     ns_a2 "С такими результатами?"
     ns_semyon "Ну, если сам не умеешь попадать, остаётся объяснять другим, как правильно бросать."
+    if renpy.showing('ns_d1_a2') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_a2') != ('pioneer_relaxed_smirking',):
+        show ns_ed_a2 pioneer_relaxed_smirking as ns_d1_a2 at renpy.get_at_list('ns_d1_a2')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "A2 коротко усмехнулась."
     ns_a2 "Удобная работа."
     ns_semyon "Главное — ответственности никакой."

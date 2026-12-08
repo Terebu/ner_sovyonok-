@@ -54,6 +54,9 @@ label ns_ed_1_02552:
     "Она произнесла это с такой уверенностью, будто уже успела получить от растения соответствующие гарантии."
     "Я посмотрел на неё."
     ns_semyon "Ну, раз ты так говоришь…"
+    if renpy.showing('ns_d1_sixo') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_sixo') != ('pioneer_happy_happy',):
+        show ns_ed_sixo pioneer_happy_happy as ns_d1_sixo at renpy.get_at_list('ns_d1_sixo')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "6O улыбнулась и вернулась к остальным горшкам."
     "С двумя оставшимися растениями мы управились уже без особых затруднений."
     "Теперь я знал, сколько земли насыпать, как придерживать растение и почему не стоит торопиться, пытаясь вытащить его из старого горшка."
@@ -101,11 +104,17 @@ label ns_ed_1_02552:
     "А вот о том, сколько света требуется растению, ничего не говорилось."
     "Я вернул пакетик девушке."
     ns_semyon "Тогда остаётся либо экспериментировать, либо искать информацию."
+    if renpy.showing('ns_d1_sixo') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_sixo') != ('pioneer_idle_curious',):
+        show ns_ed_sixo pioneer_idle_curious as ns_d1_sixo at renpy.get_at_list('ns_d1_sixo')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "6O забрала его и задумчиво посмотрела на изображение цветка."
     $ ns_reveal_name('sixo')
     ns_sixo "Я поэтому и хотела сегодня к 21O сходить."
     ns_sixo "Может, у неё найдётся хорошая книга о садовых растениях."
     ns_semyon "А, то есть сначала теория, потом практика?"
+    if renpy.showing('ns_d1_sixo') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_sixo') != ('pioneer_happy_happy',):
+        show ns_ed_sixo pioneer_happy_happy as ns_d1_sixo at renpy.get_at_list('ns_d1_sixo')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "6O улыбнулась."
     ns_sixo "Ну да."
     $ ns_reveal_name('sixo')

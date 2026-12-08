@@ -171,6 +171,9 @@ label ns_ed_2_01127:
     "Я посмотрел на её положение."
     "Действительно, один край скамейки находился практически на пути, по которому мы собирались провозить тележку."
     ns_semyon "Её всё равно переносить собирались?"
+    if renpy.showing('ns_d1_twob') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twob') != ('pioneer_clipboard_thoughtful',):
+        show ns_ed_twob pioneer_clipboard_thoughtful as ns_d1_twob at renpy.get_at_list('ns_d1_twob')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "2B сверилась со своим листком."
     $ ns_reveal_name('twob')
     ns_twob "Да."

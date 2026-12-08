@@ -31,7 +31,7 @@ label ns_ed_1_00340:
     "Не так, как обычно стоят пионерки, ожидающие приезда очередной смены."
     "Скорее, как человек, привыкший выполнять поручения и не тратить время на лишние разговоры."
     $ ns_cg()
-    show expression 'ns_ed_twob pioneer_idle_neutral' as ns_d1_twob at ns_middle(.5)
+    show ns_ed_twob pioneer_arms_crossed_neutral as ns_d1_twob at ns_middle(.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     ns_edition_voice_0 "Ты только что прибыл?"
     "Я машинально оглянулся на автобус, хотя прекрасно понимал, о чём она спрашивала."
@@ -46,6 +46,9 @@ label ns_ed_1_00340:
     "Это у нас теперь так встречают новеньких?"
     ns_semyon "Семён."
     ns_semyon "Семён Персунов."
+    if renpy.showing('ns_d1_twob') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twob') != ('pioneer_idle_neutral',):
+        show ns_ed_twob pioneer_idle_neutral as ns_d1_twob at renpy.get_at_list('ns_d1_twob')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Услышав моё имя, девушка немного опустила руки, которые до этого держала скрещёнными на груди."
     ns_edition_voice_0 "Хорошо."
     ns_edition_voice_0 "Командующая поручила мне тебя встретить."
@@ -126,6 +129,9 @@ label ns_ed_1_00399:
     "Я сделал небольшую паузу."
     ns_semyon "Длинные светлые косы, постоянно всем помогает."
     ns_semyon "Не знаешь таких?"
+    if renpy.showing('ns_d1_twob') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twob') != ('pioneer_arms_crossed_thoughtful',):
+        show ns_ed_twob pioneer_arms_crossed_thoughtful as ns_d1_twob at renpy.get_at_list('ns_d1_twob')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "2B ненадолго задумалась."
     $ ns_reveal_name('twob')
     ns_twob "Нет."

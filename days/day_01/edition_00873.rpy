@@ -72,7 +72,7 @@ label ns_ed_1_00873:
     ns_nines "Доброе утро, 6O!"
     "Девушка подняла голову."
     show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.28)
-    show expression 'ns_ed_sixo pioneer_idle_neutral' as ns_d1_sixo at ns_middle(0.72)
+    show ns_ed_sixo pioneer_happy_happy as ns_d1_sixo at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     ns_sixo "Девять-Эс!"
     ns_sixo "Доброе утро!"
@@ -143,6 +143,9 @@ label ns_ed_1_00921:
     pass
     $ ns_edition_flags['day1_flowers_response'] = 0
     ns_semyon "У меня даже кактус не выжил."
+    if renpy.showing('ns_d1_sixo') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_sixo') != ('pioneer_idle_surprised',):
+        show ns_ed_sixo pioneer_idle_surprised as ns_d1_sixo at renpy.get_at_list('ns_d1_sixo')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "6O удивлённо посмотрела на меня."
     $ ns_reveal_name('sixo')
     ns_sixo "Кактус?"
@@ -269,6 +272,9 @@ label ns_ed_1_00953:
     "Строгий взгляд, спокойный голос, почти военная осанка и ни малейшего намёка на обычное приветствие новичка."
     ns_semyon "Да нет."
     ns_semyon "Просто у меня возникло ощущение, что я прибыл не в пионерский лагерь, а в воинскую часть."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_gentle_smile',):
+        show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S посмотрел на меня и усмехнулся."
     $ ns_reveal_name('nines')
     ns_nines "Это на неё похоже."

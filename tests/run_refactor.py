@@ -4,7 +4,7 @@ import argparse,json,os,shutil,subprocess,sys,tempfile,time,uuid
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument('--case',required=True,choices=('audio','audio-state','staging','cg','cleanup','platform','routes','menu','edition','edition-visual','day3-bg','scale-shadow','editorial','webp','cast','cast-visual','center'))
+    parser.add_argument('--case',required=True,choices=('audio','audio-state','staging','cg','cleanup','platform','routes','menu','edition','edition-visual','day3-bg','scale-shadow','editorial','webp','cast','cast-visual','center','expression-catalog','expression-visual','expressions'))
     parser.add_argument('--output',type=Path)
     args=parser.parse_args()
     root=Path(__file__).resolve().parent.parent
@@ -23,6 +23,9 @@ def main():
       'routes':(None,'ns_rc4_qa','rc4_result'),
       'edition-visual':('refactor/edition_visual.rpy.source','ns_refactor_edition_visual','edition_visual'),
       'cast-visual':('refactor/cast_visual.rpy.source','ns_cast_visual','cast_visual'),
+      'expressions':('refactor/edition.rpy.source','ns_refactor_edition','edition'),
+      'expression-catalog':('refactor/expression_catalog.rpy.source','ns_expression_catalog','expression_catalog'),
+      'expression-visual':('refactor/cast_visual.rpy.source','ns_cast_visual','cast_visual'),
       'center':('refactor/edition.rpy.source','ns_refactor_edition','edition'),
       'cast':('refactor/edition.rpy.source','ns_refactor_edition','edition'),
       'edition':('refactor/edition.rpy.source','ns_refactor_edition','edition'),
@@ -35,10 +38,12 @@ def main():
     if source:pairs.append((source,'ns_refactor_case_temp.rpy'))
     targets=[];recorder=None
     env=os.environ.copy()
-    for key in ('NS_AUDIO_API_QA','NS_AUDIO_MISC_QA','NS_REFACTOR_CASE','NS_RC4_QA','NS_SELFTEST','NS_WEBP_QA','NS_CAST_AUDIT','NS_CAST_REQUIRE_CLEAN','NS_CENTER_AUDIT'):
+    for key in ('NS_AUDIO_API_QA','NS_AUDIO_MISC_QA','NS_REFACTOR_CASE','NS_RC4_QA','NS_SELFTEST','NS_WEBP_QA','NS_CAST_AUDIT','NS_CAST_REQUIRE_CLEAN','NS_CENTER_AUDIT','NS_EXPRESSION_VISUAL','NS_EXPRESSION_QA'):
         env.pop(key,None)
     env.pop('PYTHONPATH',None)  # Keep Python 3 test dependencies out of RenPy's Python 2.
     env.update(NS_LAUNCH_SMOKE=str(output),RENPY_PERFORMANCE_TEST='0')
+    if args.case=='expressions':env.update(NS_CENTER_AUDIT='1',NS_CAST_AUDIT='1',NS_CAST_REQUIRE_CLEAN='1',NS_EXPRESSION_QA='1')
+    if args.case=='expression-visual':env['NS_EXPRESSION_VISUAL']='1'
     if args.case=='center':env.update(NS_CENTER_AUDIT='1',NS_CAST_AUDIT='1',NS_CAST_REQUIRE_CLEAN='1')
     if args.case=='cast':env.update(NS_CAST_AUDIT='1',NS_CAST_REQUIRE_CLEAN='1')
     if args.case=='webp':env['NS_WEBP_QA']='1'
@@ -62,9 +67,12 @@ def main():
         if result.returncode:raise RuntimeError('RenPy failed: '+str(output))
         data=json.loads((output/(report+'.json')).read_text(encoding='utf-8'))
         if data.get('ok') is not True:raise RuntimeError('QA reported failure: '+str(output))
-        if args.case=='center':
+        if args.case in ('center','expressions'):
             centering=json.loads((output/'center.json').read_text(encoding='utf-8'))
             if centering['offcenter_frames'] or centering['offcenter_says']:raise RuntimeError('Offcenter solo sprites; inspect center.json: '+str(output))
+        if args.case=='expressions':
+            expression_result=json.loads((output/'expressions.json').read_text(encoding='utf-8'))
+            if not expression_result['ok']:raise RuntimeError('Expression cue mismatch: '+str(output))
         if args.case in ('cg','webp','staging'):
             from verify_refactor_artifacts import verify_cg,verify_staging
             (verify_cg if args.case in ('cg','webp') else verify_staging)(output)

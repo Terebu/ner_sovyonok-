@@ -131,6 +131,9 @@ label ns_ed_3_00162:
     "Я довольно улыбнулся."
     ns_semyon "Вот."
     ns_semyon "Не только ты можешь делиться техническими знаниями."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_happy',):
+        show ns_ed_nines pioneer_idle_happy as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Девятка рассмеялся и принялся снимать оставшуюся скорлупу."
     $ ns_reveal_name('nines')
     ns_nines "А почему так лучше получается?"
@@ -158,6 +161,9 @@ label ns_ed_3_00162:
     "Удивительно действенный способ борьбы с недовольством качеством питания."
     "Я усмехнулся и потянулся к стакану с чаем."
     ns_semyon "Слушай, а ты вообще какую кашу больше любишь?"
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_thinking_thoughtful',):
+        show ns_ed_nines pioneer_thinking_thoughtful as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S немного задумался."
     $ ns_reveal_name('nines')
     ns_nines "Наверное, рисовую."
@@ -205,6 +211,9 @@ label ns_ed_3_00162:
     ns_nines "Завтрак?"
     ns_semyon "Именно."
     ns_semyon "Причём с гораздо большим успехом, чем вчера."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_gentle_smile',):
+        show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Девятка улыбнулся, закрыл блокнот и убрал его обратно в карман."
     $ ns_reveal_name('nines')
     ns_nines "Тогда сразу к командующей?"

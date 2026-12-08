@@ -96,6 +96,9 @@ label ns_ed_2_02630:
     "Затем на мяч, который держал в руках."
     "А."
     ns_semyon "А…"
+    if renpy.showing('ns_d1_popola') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_popola') != ('pioneer_idle_laughing',):
+        show ns_ed_popola pioneer_idle_laughing as ns_d1_popola at renpy.get_at_list('ns_d1_popola')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Попола рассмеялась."
     show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -147,6 +150,9 @@ label ns_ed_2_02630:
     "Она снова заняла исходное положение."
     "Я отошёл в сторону, внимательно наблюдая за её движениями."
     "На этот раз мяч перелетел через сетку, но опустился чуть ближе к середине площадки."
+    if renpy.showing('ns_d1_popola') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_popola') != ('pioneer_thoughtful_annoyed',):
+        show ns_ed_popola pioneer_thoughtful_annoyed as ns_d1_popola at renpy.get_at_list('ns_d1_popola')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Попола нахмурилась, посмотрела на линию, а затем снова повернулась ко мне."
     ns_popola "А сейчас?"
     ns_semyon "Уже лучше."
@@ -172,6 +178,9 @@ label ns_ed_2_02630:
     ns_popola "Значит, слишком сильно ударила."
     "Я забрал мяч возле ограды и направился обратно."
     ns_semyon "Зато если бы играли на площадке немного побольше, было бы идеально."
+    if renpy.showing('ns_d1_popola') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_popola') != ('pioneer_idle_laughing',):
+        show ns_ed_popola pioneer_idle_laughing as ns_d1_popola at renpy.get_at_list('ns_d1_popola')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Попола рассмеялась."
     show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -261,6 +270,9 @@ label ns_ed_2_02630:
     "Я немного подвинулся, освобождая ей место."
     "Она села рядом, взяла полотенце и вытерла лицо."
     ns_semyon "Ну что, подача пригодилась?"
+    if renpy.showing('ns_d1_popola') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_popola') != ('pioneer_idle_gentle_smile',):
+        show ns_ed_popola pioneer_idle_gentle_smile as ns_d1_popola at renpy.get_at_list('ns_d1_popola')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Попола посмотрела на площадку и улыбнулась."
     show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -278,6 +290,9 @@ label ns_ed_2_02630:
     ns_popola "Так интереснее."
     "Я посмотрел на пионеров, которые уже готовились к следующей игре."
     ns_semyon "Ты давно в волейбол играешь?"
+    if renpy.showing('ns_d1_popola') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_popola') != ('pioneer_thoughtful_thoughtful',):
+        show ns_ed_popola pioneer_thoughtful_thoughtful as ns_d1_popola at renpy.get_at_list('ns_d1_popola')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Попола задумалась."
     $ ns_reveal_name('popola')
     ns_popola "Не настолько давно, чтобы хорошо получалось."
@@ -336,6 +351,9 @@ label ns_ed_2_02630:
     ns_popola "Если случайно окажешься здесь, можешь опять помочь."
     ns_semyon "Конечно."
     ns_semyon "Теперь я даже знаю, что мяч ловить не нужно."
+    if renpy.showing('ns_d1_popola') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_popola') != ('pioneer_idle_laughing',):
+        show ns_ed_popola pioneer_idle_laughing as ns_d1_popola at renpy.get_at_list('ns_d1_popola')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Попола рассмеялась."
     show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)

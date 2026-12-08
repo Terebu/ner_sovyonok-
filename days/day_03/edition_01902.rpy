@@ -63,6 +63,9 @@ label ns_ed_3_01902:
     ns_sixo "Хотите?"
     ns_edition_voice_3 "Конечно!"
     ns_edition_voice_2 "Только про подсолнухи больше не надо."
+    if renpy.showing('ns_d1_sixo') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_sixo') != ('pioneer_happy_happy',):
+        show ns_ed_sixo pioneer_happy_happy as ns_d1_sixo at renpy.get_at_list('ns_d1_sixo')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "6O засмеялась."
     $ ns_reveal_name('sixo')
     ns_sixo "Хорошо."

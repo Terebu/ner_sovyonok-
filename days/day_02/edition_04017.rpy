@@ -45,6 +45,9 @@ label ns_ed_2_04017:
     $ ns_reveal_name('nines')
     ns_nines "Не очень питательно."
     ns_semyon "Вот и я о том же."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_happy',):
+        show ns_ed_nines pioneer_idle_happy as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Девятка рассмеялся."
     "Приятно было снова услышать его смех."
     "После того как мы развернули пластинку на письменном столе, он стал непривычно молчаливым."
@@ -107,6 +110,9 @@ label ns_ed_2_04051:
     "Девятка подошёл к своему шкафу, открыл дверцу и принялся искать что-то среди лежавших на полке вещей."
     "Я наблюдал за ним, ожидая появления какой-нибудь очередной технической литературы."
     "Однако вскоре он достал небольшую книгу в тёмной обложке."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_reading_neutral',):
+        show ns_ed_nines pioneer_reading_neutral as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Устроившись на кровати, 9S открыл её примерно посередине и принялся читать."
     "Я попытался разглядеть название, но с моего места были видны только несколько букв."
     ns_semyon "А это что у тебя?"
@@ -121,6 +127,9 @@ label ns_ed_2_04051:
     ns_nines "Здесь несколько небольших рассказов."
     ns_nines "Некоторые довольно необычные."
     ns_semyon "Вот уж не думал, что ты такое читаешь."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_reading_surprised',):
+        show ns_ed_nines pioneer_reading_surprised as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S удивлённо поднял голову."
     $ ns_reveal_name('nines')
     ns_nines "Почему?"
@@ -185,6 +194,9 @@ label ns_ed_2_04051:
     $ renpy.with_statement(Dissolve(.35), always=True)
     ns_semyon "Замечательный человек."
     ns_semyon "На станцию приходит слон, а он переживает из-за расписания."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_reading_happy',):
+        show ns_ed_nines pioneer_reading_happy as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S тоже рассмеялся."
     show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -193,9 +205,15 @@ label ns_ed_2_04051:
     ns_semyon "Хотя после сегодняшнего дня я его прекрасно понимаю."
     "Девятка вопросительно посмотрел на меня."
     ns_semyon "Если бы утром на площади появился слон, я бы первым делом спросил, подтверждал ли он своё участие в вечернем мероприятии."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_reading_happy',):
+        show ns_ed_nines pioneer_reading_happy as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S снова рассмеялся."
     "Я посмотрел на лежавший на тумбочке черновик."
     "Пожалуй, слон внёс бы в него меньше путаницы, чем некоторые вполне обычные пионеры."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_reading_thoughtful',):
+        show ns_ed_nines pioneer_reading_thoughtful as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Девятка уже собирался продолжить чтение, однако, перелистнув несколько страниц, ненадолго задумался."
     $ ns_reveal_name('nines')
     ns_nines "Хотя дальше довольно много."
@@ -207,6 +225,9 @@ label ns_ed_2_04051:
     ns_nines "Уже устал?"
     ns_semyon "Книга-то интересная."
     ns_semyon "Просто голова сегодня уже ничего воспринимать не хочет."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_gentle_smile',):
+        show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Он вложил между страницами закладку и закрыл книгу."
     $ ns_reveal_name('nines')
     ns_nines "Хорошо."
@@ -287,6 +308,9 @@ label ns_ed_2_04136:
     "Почему же дома мне постоянно не удавалось соблюдать даже такой элементарный порядок?"
     "Хотя дома у меня не было соседа, рядом с идеально заправленной кроватью которого собственная постель выглядела как место недавнего стихийного бедствия."
     ns_semyon "Кстати, если завтра проснёшься раньше меня, можешь разбудить?"
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_gentle_smile',):
+        show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S улыбнулся."
     show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -298,6 +322,9 @@ label ns_ed_2_04136:
     $ ns_reveal_name('nines')
     ns_nines "Даже если откроешь глаза?"
     ns_semyon "Особенно если открою глаза и скажу, что мне осталось поспать пять минут."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_happy',):
+        show ns_ed_nines pioneer_idle_happy as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Девятка рассмеялся."
     $ ns_reveal_name('nines')
     ns_nines "Хорошо."

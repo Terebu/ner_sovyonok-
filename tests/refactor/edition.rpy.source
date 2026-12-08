@@ -4,6 +4,9 @@ init 100050 python:
     edition_day3=set("ns_ed_3_%05d" % i for i in (3649,3731,3825,3925,4032,4123,4214,4312))
     class EditionQa(object):
         cast_missing={}
+        expression_seen={}
+        expression_skipped={}
+        expression_errors=[]
         center_frames={}
         center_says={}
         cast_checks=0
@@ -40,6 +43,19 @@ init 100050 python:
 
     def edition_say(who,what,*args,**kwargs):
         EditionQa.texts.add(what)
+        if os.environ.get("NS_EXPRESSION_QA"):
+            location=renpy.get_filename_line()
+            relative=location[0].replace("game/mods/Nier sovyonok/","")
+            for cue in rf_expression_cues.get((relative,location[1]),[]):
+                identifier=relative+":"+str(location[1])+":"+cue["tag"]
+                if renpy.showing(cue["tag"]) and not renpy.showing("ns_ed_frame") and not store.ns_v33_cg:
+                    actual=list(renpy.get_attributes(cue["tag"]) or ())
+                    if actual!=cue["expected_attributes"]:
+                        EditionQa.expression_errors.append(dict(cue=cue,actual=actual))
+                    EditionQa.expression_seen[identifier]=dict(cue=cue,actual=actual,route=store.ns_edition_route,flags=dict(store.ns_edition_flags))
+                else:
+                    EditionQa.expression_skipped[identifier]="CG" if renpy.showing("ns_ed_frame") or store.ns_v33_cg else "offscreen"
+
         if os.environ.get("NS_CENTER_AUDIT"):
             edition_center_record(EditionQa.center_says)
         if os.environ.get("NS_CAST_AUDIT"):
@@ -92,6 +108,11 @@ label ns_refactor_edition:
         rf_cast_exit_cues=[]
         if os.environ.get("NS_CAST_AUDIT"):
             rf_cast_exit_cues=rf_json.load(renpy.file("mods/Nier sovyonok/audit/cast_staging/exit_cues.json"))
+    python:
+        rf_expression_cues={}
+        if os.environ.get("NS_EXPRESSION_QA"):
+            for cue in rf_json.load(renpy.file("mods/Nier sovyonok/audit/expressive_sprites/cues.json")):
+                rf_expression_cues.setdefault((cue["file"],cue["result_line"]),[]).append(cue)
     $ main_menu=False
     $ config.predict_statements=0
     $ edition_original_say=renpy.exports.say
@@ -141,6 +162,8 @@ label edition_route_end:
                 rf_check(not EditionQa.cast_missing, ('visible dialogue without sprite',EditionQa.cast_missing.values()))
         if os.environ.get("NS_CENTER_AUDIT"):
             rf_report('center',dict(ok=True,frames=EditionQa.center_frames.values(),says=EditionQa.center_says.values(),offcenter_frames=[r for r in EditionQa.center_frames.values() if len(r['positions'])==1 and r['positions'].values()[0]!=[.5,.5]],offcenter_says=[r for r in EditionQa.center_says.values() if len(r['positions'])==1 and r['positions'].values()[0]!=[.5,.5]]))
+        if os.environ.get("NS_EXPRESSION_QA"):
+            rf_report('expressions',dict(ok=not EditionQa.expression_errors,seen=EditionQa.expression_seen.values(),skipped=EditionQa.expression_skipped,errors=EditionQa.expression_errors))
         rf_report('edition',dict(ok=True,routes=EditionQa.run,choices=EditionQa.choices,visited_labels=len(EditionQa.visited),one_rescue_per_route=True,third_night=True,new_conditional_text=True))
         nier_leave_interface()
         renpy.quit()

@@ -40,6 +40,9 @@ label ns_ed_3_02199:
     ns_twentyone "И это оставь рядом, пожалуйста."
     "Я придержал лист ладонью."
     ns_semyon "Доставим в лучшем виде."
+    if renpy.showing('ns_d1_twentyone') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twentyone') != ('pioneer_relaxed_subtle_smile',):
+        show ns_ed_twentyone pioneer_relaxed_subtle_smile as ns_d1_twentyone at renpy.get_at_list('ns_d1_twentyone')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "21O улыбнулась и открыла передо мной дверь."
     show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)

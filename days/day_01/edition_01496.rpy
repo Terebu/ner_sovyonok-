@@ -28,8 +28,11 @@ label ns_ed_1_01496:
     "Похоже, работа шла полным ходом."
     "Я подошёл ближе."
     ns_semyon "Ну что, нашли неисправность?"
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_gentle_smile',):
+        show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S поднял голову и приветливо улыбнулся."
-    show ns_ed_nines pioneer_idle_neutral as ns_d1_nines at ns_middle(0.5)
+    show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Похоже, да."
@@ -43,8 +46,8 @@ label ns_ed_1_01496:
     ns_nines "Сначала проверим, а там будет видно."
     "Он присел возле ящика, убрал отвёртку и закрыл крышку соединительной коробки."
     "2B посмотрела на него."
-    show ns_ed_nines pioneer_idle_neutral as ns_d1_nines at ns_middle(0.28)
-    show ns_ed_twob pioneer_idle_neutral as ns_d1_twob at ns_middle(0.72)
+    show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at ns_middle(0.28)
+    show ns_ed_twob pioneer_clipboard_neutral as ns_d1_twob at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Готов?"
@@ -121,12 +124,18 @@ label ns_ed_1_01532:
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('white')
     "Теперь голос Белой разносился по всей площади, но никаких посторонних тресков или неприятных помех я не услышал."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_gentle_smile',):
+        show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S довольно улыбнулся."
     show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at ns_middle(0.16)
     $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Вот теперь нормально!"
     "Он посмотрел на соединительную коробку, словно хотел убедиться, что проблема действительно устранена."
+    if renpy.showing('ns_d1_twob') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twob') != ('pioneer_clipboard_neutral',):
+        show ns_ed_twob pioneer_clipboard_neutral as ns_d1_twob at renpy.get_at_list('ns_d1_twob')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "2B прислушалась к последним словам Белой и сделала пометку в своём листе."
     $ ns_reveal_name('twob')
     ns_twob "Хорошо."
@@ -169,6 +178,9 @@ label ns_ed_1_01532:
     $ ns_reveal_name('twob')
     ns_twob "В зависимости от необходимости."
     ns_semyon "А когда отдыхаешь?"
+    if renpy.showing('ns_d1_twob') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twob') != ('pioneer_arms_crossed_thoughtful',):
+        show ns_ed_twob pioneer_arms_crossed_thoughtful as ns_d1_twob at renpy.get_at_list('ns_d1_twob')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "2B ненадолго задумалась."
     $ ns_reveal_name('twob')
     ns_twob "Когда заканчиваю работу."
@@ -179,7 +191,7 @@ label ns_ed_1_01532:
     "Там появилась 6O."
     "Она пыталась одновременно удерживать небольшую лейку и пакет, содержимое которого, судя по форме, было довольно хрупким."
     "Заметив нас, девушка остановилась и приветливо помахала рукой."
-    show ns_ed_twob pioneer_idle_neutral as ns_d1_twob at ns_middle(0.28)
+    show ns_ed_twob pioneer_arms_crossed_thoughtful as ns_d1_twob at ns_middle(0.28)
     show ns_ed_sixo pioneer_idle_neutral as ns_d1_sixo at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
@@ -258,6 +270,9 @@ label ns_ed_1_01532:
     ns_sixo "Хорошая идея!"
     ns_sixo "Я тоже хотела зайти к 21O. Мне нужна книга про садовые растения."
     ns_semyon "Решила расширить свои знания?"
+    if renpy.showing('ns_d1_sixo') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_sixo') != ('pioneer_happy_happy',):
+        show ns_ed_sixo pioneer_happy_happy as ns_d1_sixo at renpy.get_at_list('ns_d1_sixo')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "6O улыбнулась."
     ns_sixo "Ну, я же хочу, чтобы цветы хорошо росли."
     ns_sixo "А для этого нужно знать, как за ними ухаживать."

@@ -168,6 +168,9 @@ label ns_ed_3_04922:
     pass
     "Попола открыла аптечку и достала необходимые принадлежности."
     $ ns_reveal_name('popola')
+    if renpy.showing('ns_d1_popola') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_popola') != ('automata_thoughtful_worried',):
+        show ns_ed_popola automata_thoughtful_worried as ns_d1_popola at renpy.get_at_list('ns_d1_popola')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     ns_popola "Положи руку на стол, пожалуйста."
     "Я немного развернулся на стуле и положил левое предплечье на свободный участок столешницы."
 label ns_ed_3_04926:
@@ -225,6 +228,9 @@ label ns_ed_3_04944:
     "2B кивнула."
     "Белая придвинула второй стул и села напротив меня."
     $ ns_reveal_name('white')
+    if renpy.showing('ns_d1_white') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_white') != ('automata_reserved_strict',):
+        show ns_ed_white automata_reserved_strict as ns_d1_white at renpy.get_at_list('ns_d1_white')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     ns_white "Семён, мне нужно уточнить одну вещь."
     ns_white "Где именно ты оказался перед переходом?"
     ns_semyon "На асфальтовой аллее."
@@ -507,6 +513,9 @@ label ns_ed_3_04980:
     $ ns_reveal_name('nines')
     ns_nines "Там была старая запись."
     ns_nines "Название лагеря и имя Семёна."
+    if renpy.showing('ns_d1_white') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_white') != ('automata_reserved_strict',):
+        show ns_ed_white automata_reserved_strict as ns_d1_white at renpy.get_at_list('ns_d1_white')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Белая нахмурилась."
     $ ns_reveal_name('white')
     ns_white "Удалось сохранить?"
@@ -740,10 +749,13 @@ label ns_ed_3_05147:
     ns_popola "Если повязка испачкается или начнёт мешать, завтра приходи в медпункт."
     "Я приподнял левую руку."
     ns_semyon "Спасибо."
+    if renpy.showing('ns_d1_popola') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_popola') != ('automata_idle_gentle_smile',):
+        show ns_ed_popola automata_idle_gentle_smile as ns_d1_popola at renpy.get_at_list('ns_d1_popola')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Попола улыбнулась."
     "Я повернулся к Белой."
     ns_semyon "Тогда до утра."
-    show ns_ed_popola automata_idle_neutral as ns_d1_popola at ns_middle(0.28)
+    show ns_ed_popola automata_idle_gentle_smile as ns_d1_popola at ns_middle(0.28)
     show ns_ed_white automata_idle_neutral as ns_d1_white at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('white')
