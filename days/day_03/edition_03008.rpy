@@ -19,6 +19,8 @@ label ns_ed_3_03008:
     $ ns_background('ext_dining_hall_near_sunset', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_evening')
+    # Один фактический сигнал горна; повторные описания не запускают его заново.
+    play sound "sound/sfx/dinner_horn_processed.ogg" noloop volume 0.25
     "После дневных дел я ещё немного посидел в тени, а с сигналом горна отправился ужинать."
     "На этот раз в столовой я не задержался."
     "Закончив с едой, отнёс поднос и вышел на крыльцо."

@@ -71,6 +71,8 @@ label ns_ed_3_00162:
     $ ns_play_ambience('ambience_camp_center_day')
     play sound "sound/sfx/close_door_campus_1.ogg" noloop volume .25
     "Я последовал за ним, запер дверь и спустился по ступенькам."
+    # Один фактический сигнал горна; повторные описания не запускают его заново.
+    play sound "sound/sfx/dinner_horn_processed.ogg" noloop volume 0.25
     "Со стороны площади как раз донёсся сигнал к завтраку."
     ns_semyon "О!"
     ns_semyon "Как удачно."

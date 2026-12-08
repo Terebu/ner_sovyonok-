@@ -1,0 +1,82 @@
+[
+  {
+    "file": "days/day_01/edition_00814.rpy",
+    "label": "ns_ed_1_00814",
+    "text": "Внезапно со стороны площади донёсся протяжный звук горна.",
+    "volume": 0.02,
+    "reason": "В домике; внешний горн приглушён до .25 × .08.",
+    "path": "sound/sfx/dinner_horn_processed.ogg",
+    "replaced": "play sound \"sound/sfx/click_3.ogg\" noloop volume 0.250000",
+    "command": "play sound \"sound/sfx/dinner_horn_processed.ogg\" noloop volume 0.02"
+  },
+  {
+    "file": "days/day_01/edition_01919.rpy",
+    "label": "ns_ed_1_01919",
+    "text": "И тут со стороны площади раздался сигнал к обеду.",
+    "volume": 0.02,
+    "reason": "Сигнал слышен из комнаты с приёмником; повторное описание не повторяет запись.",
+    "path": "sound/sfx/dinner_horn_processed.ogg",
+    "replaced": "play sound \"sound/sfx/click_3.ogg\" noloop volume 0.250000",
+    "command": "play sound \"sound/sfx/dinner_horn_processed.ogg\" noloop volume 0.02"
+  },
+  {
+    "file": "days/day_01/edition_03047.rpy",
+    "label": "ns_ed_1_03047",
+    "text": "Из глубины лагеря донёсся протяжный сигнал, и стоявшие возле крыльца ребята постепенно потянулись к дверям столовой.",
+    "volume": 0.25,
+    "reason": "У столовой, фактическое начало ужина.",
+    "path": "sound/sfx/dinner_horn_processed.ogg",
+    "replaced": null,
+    "command": "play sound \"sound/sfx/dinner_horn_processed.ogg\" noloop volume 0.25"
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "label": "ns_ed_2_00820",
+    "text": "Со стороны площади раздался сигнал к обеду.",
+    "volume": 0.25,
+    "reason": "Снаружи; реакция Пополы относится к тому же сигналу.",
+    "path": "sound/sfx/dinner_horn_processed.ogg",
+    "replaced": null,
+    "command": "play sound \"sound/sfx/dinner_horn_processed.ogg\" noloop volume 0.25"
+  },
+  {
+    "file": "days/day_02/edition_03492.rpy",
+    "label": "ns_ed_2_03492",
+    "text": "Мы с 21O успели дойти до столовой как раз к сигналу на ужин.",
+    "volume": 0.25,
+    "reason": "Первое упоминание одного сигнала; последующая реакция пионеров без повтора.",
+    "path": "sound/sfx/dinner_horn_processed.ogg",
+    "replaced": null,
+    "command": "play sound \"sound/sfx/dinner_horn_processed.ogg\" noloop volume 0.25"
+  },
+  {
+    "file": "days/day_03/edition_00162.rpy",
+    "label": "ns_ed_3_00162",
+    "text": "Со стороны площади как раз донёсся сигнал к завтраку.",
+    "volume": 0.25,
+    "reason": "Снаружи после выхода из домика.",
+    "path": "sound/sfx/dinner_horn_processed.ogg",
+    "replaced": null,
+    "command": "play sound \"sound/sfx/dinner_horn_processed.ogg\" noloop volume 0.25"
+  },
+  {
+    "file": "days/day_03/edition_00622.rpy",
+    "label": "ns_ed_3_00622",
+    "text": "Со стороны площади донёсся горн.",
+    "volume": 0.25,
+    "reason": "Снаружи у эстрады, начало обеда.",
+    "path": "sound/sfx/dinner_horn_processed.ogg",
+    "replaced": null,
+    "command": "play sound \"sound/sfx/dinner_horn_processed.ogg\" noloop volume 0.25"
+  },
+  {
+    "file": "days/day_03/edition_03008.rpy",
+    "label": "ns_ed_3_03008",
+    "text": "После дневных дел я ещё немного посидел в тени, а с сигналом горна отправился ужинать.",
+    "volume": 0.25,
+    "reason": "Вступление вечернего эпизода с фактическим сигналом к ужину.",
+    "path": "sound/sfx/dinner_horn_processed.ogg",
+    "replaced": null,
+    "command": "play sound \"sound/sfx/dinner_horn_processed.ogg\" noloop volume 0.25"
+  }
+]

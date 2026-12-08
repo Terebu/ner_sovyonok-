@@ -1,0 +1,48 @@
+# -*- coding: utf-8 -*-
+init 100080 python:
+    class HornQa(object):
+        index=-1
+        results=[]
+    def horn_say(who,what,*args,**kwargs):
+        cue=HornQa.cues[HornQa.index]
+        if what!=cue['text']:return
+        horn_original_say(who,what,interact=False)
+        renpy.pause(.25,hard=True)
+        rf_check(renpy.music.get_playing(channel='sound')==cue['path'],('horn native path',cue,renpy.music.get_playing(channel='sound')))
+        rf_check(renpy.music.get_pos(channel='sound') is not None,('horn advances',cue))
+        rf_check(not renpy.music.get_loop(channel='sound'),('horn must not loop',cue))
+        volume=renpy.audio.audio.get_channel('sound').context.tertiary_volume
+        rf_check(abs(volume-cue['volume'])<.000001,('horn room level',cue,volume))
+        interior=store.ns_v33_background.startswith('int_')
+        rf_check(interior==(cue['volume']==.02),('horn indoor/outdoor context',cue,store.ns_v33_background))
+        HornQa.results.append(dict(file=cue['file'],path=renpy.music.get_playing(channel='sound'),volume=volume,interior=interior,position=renpy.music.get_pos(channel='sound'),noloop=True))
+        renpy.jump('ns_horn_next')
+    def horn_menu(items,*args,**kwargs):
+        return next(value for label,condition,value in items if value is not None and renpy.python.py_eval(condition))
+
+label ns_horn_context:
+    $ main_menu=False
+    $ config.predict_statements=0
+    $ nier_enter_interface()
+    $ HornQa.cues=rf_json.load(renpy.file('mods/Nier sovyonok/audit/horn_context/cues.json'))
+    $ horn_original_say=renpy.exports.say
+    $ horn_original_menu=renpy.exports.menu
+    $ renpy.exports.say=horn_say
+    $ renpy.exports.menu=horn_menu
+    jump ns_horn_next
+
+label ns_horn_next:
+    $ HornQa.index+=1
+    if HornQa.index>=len(HornQa.cues):
+        $ renpy.exports.say=horn_original_say
+        $ renpy.exports.menu=horn_original_menu
+        $ ns_day_silence()
+        $ rf_report('horn',dict(ok=True,actual_scenes=len(HornQa.cues),real_playback=True,results=HornQa.results))
+        $ nier_leave_interface()
+        $ renpy.quit()
+    $ ns_reset_story()
+    $ ns_v611_first_bg=False
+    $ ns_known_names=[]
+    $ ns_edition_route=0
+    $ ns_background('int_ns_d3_bg05_cabin_day',transition=None)
+    $ renpy.jump(HornQa.cues[HornQa.index]['label'])

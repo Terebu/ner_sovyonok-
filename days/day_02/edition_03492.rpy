@@ -20,6 +20,8 @@ label ns_ed_2_03492:
     $ ns_background('ext_path_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
+    # Один фактический сигнал горна; повторные описания не запускают его заново.
+    play sound "sound/sfx/dinner_horn_processed.ogg" noloop volume 0.25
     "Мы с 21O успели дойти до столовой как раз к сигналу на ужин."
     "Услышав горн, несколько пионеров, до этого неспешно прогуливавшихся по аллее, заметно прибавили шагу."
     "Я же продолжал идти в прежнем темпе."

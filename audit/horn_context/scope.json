@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "baseline": "6773948",
+  "changed_scenes": [
+    "days/day_01/edition_00814.rpy",
+    "days/day_01/edition_01919.rpy",
+    "days/day_01/edition_03047.rpy",
+    "days/day_02/edition_00820.rpy",
+    "days/day_02/edition_03492.rpy",
+    "days/day_03/edition_00162.rpy",
+    "days/day_03/edition_00622.rpy",
+    "days/day_03/edition_03008.rpy"
+  ],
+  "errors": [],
+  "unchanged": "All dialogue, choices/routes, backgrounds, CG, sprites, music, ambience, native transitions and non-horn effects",
+  "other_effect_commands_unchanged": true
+}

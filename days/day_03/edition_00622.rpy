@@ -383,6 +383,8 @@ label ns_ed_3_00772:
         show ns_ed_nines as ns_d1_nines at ns_middle(.28)
         show ns_ed_twob as ns_d1_twob at ns_middle(.72)
         $ renpy.with_statement(Dissolve(.55), always=True)
+    # Один фактический сигнал горна; повторные описания не запускают его заново.
+    play sound "sound/sfx/dinner_horn_processed.ogg" noloop volume 0.25
     "Со стороны площади донёсся горн."
     "Я поднял голову."
     ns_semyon "О, обед!"

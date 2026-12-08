@@ -4,7 +4,7 @@ import argparse,json,os,shutil,subprocess,sys,tempfile,time,uuid
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument('--case',required=True,choices=('audio','audio-state','staging','cg','cleanup','platform','routes','menu','edition','edition-visual','day3-bg','scale-shadow','editorial','webp','cast','cast-visual','center','expression-catalog','expression-visual','expressions','music-context','music-playback','cabin-visual'))
+    parser.add_argument('--case',required=True,choices=('audio','audio-state','staging','cg','cleanup','platform','routes','menu','edition','edition-visual','day3-bg','scale-shadow','editorial','webp','cast','cast-visual','center','expression-catalog','expression-visual','expressions','music-context','music-playback','cabin-visual','horn'))
     parser.add_argument('--output',type=Path)
     args=parser.parse_args()
     root=Path(__file__).resolve().parent.parent
@@ -23,6 +23,7 @@ def main():
       'routes':(None,'ns_rc4_qa','rc4_result'),
       'edition-visual':('refactor/edition_visual.rpy.source','ns_refactor_edition_visual','edition_visual'),
       'cast-visual':('refactor/cast_visual.rpy.source','ns_cast_visual','cast_visual'),
+      'horn':('refactor/horn.rpy.source','ns_horn_context','horn'),
       'cabin-visual':('refactor/cabin_visual.rpy.source','ns_cabin_visual','cabin_visual'),
       'music-playback':('refactor/music_context.rpy.source','ns_music_context_playback','music_playback'),
       'music-context':('refactor/edition.rpy.source','ns_refactor_edition','edition'),

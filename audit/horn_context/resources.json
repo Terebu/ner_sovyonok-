@@ -1,0 +1,23 @@
+{
+  "versions": [
+    {
+      "path": "sound/sfx/dinner_horn_processed.ogg",
+      "sha256": "090b92c3b7ffa1cf6dedc1565bed702263177a80ffafc1425bafd482bb0ffcbe",
+      "bytes": 132490,
+      "duration": 6.965458333333333,
+      "peak_db": -1.9780152044596166,
+      "rms_db": -18.755812497961692
+    },
+    {
+      "path": "sound/music/dinner_horn_processed.ogg",
+      "sha256": "32def2d861c472d5d05354429bb410e62a53f93b3a5b0970ff6f8422155e7bce",
+      "bytes": 132556,
+      "duration": 6.965458333333333,
+      "peak_db": -1.9780152044596166,
+      "rms_db": -18.755812497961692
+    }
+  ],
+  "decoded_pcm_identical": true,
+  "selected": "sound/sfx/dinner_horn_processed.ogg",
+  "audio_input_available": false
+}
