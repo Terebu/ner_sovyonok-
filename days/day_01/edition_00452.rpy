@@ -147,11 +147,12 @@ label ns_ed_1_00452:
     $ ns_reveal_name('twob')
     ns_twob "Да."
     ns_twob "Здесь же она работает."
+    play sound ns_sound_files["sfx_knock_door7_polite"] noloop volume (ns_sound_gains["sfx_knock_door7_polite"] * .65)
     "2B поднялась на крыльцо и постучала в дверь."
     "Несколько секунд мы ждали ответа."
-    play sound "sound/sfx/open_door_1.ogg" noloop volume 0.250000
     "Изнутри донёсся женский голос."
     ns_edition_voice_0 "Войдите."
+    play sound "sound/sfx/open_door_1.ogg" noloop volume .25
     "2B открыла дверь и повернулась ко мне."
     $ ns_reveal_name('twob')
     ns_twob "Проходи."

@@ -1,0 +1,51 @@
+[
+  {
+    "file": "close_door_1.ogg",
+    "duration": 0.937,
+    "peak_db": 1.39,
+    "rms_db": -20.78,
+    "impact_regions_seconds": [
+      0.03,
+      0.18,
+      0.32
+    ]
+  },
+  {
+    "file": "close_door_campus_1.ogg",
+    "duration": 1.046,
+    "peak_db": -2.3,
+    "rms_db": -22.55,
+    "impact_regions_seconds": [
+      0.04,
+      0.28
+    ]
+  },
+  {
+    "file": "knock_door7_polite.ogg",
+    "duration": 2.062,
+    "peak_db": -1.7,
+    "rms_db": -25.89,
+    "impact_regions_seconds": [
+      0.09,
+      0.21,
+      0.32,
+      0.48,
+      0.72,
+      0.84,
+      0.9500000000000001
+    ]
+  },
+  {
+    "file": "open_door_1.ogg",
+    "duration": 1.668,
+    "peak_db": 1.47,
+    "rms_db": -22.67,
+    "impact_regions_seconds": [
+      0.05,
+      0.23,
+      0.34,
+      0.51,
+      0.65
+    ]
+  }
+]

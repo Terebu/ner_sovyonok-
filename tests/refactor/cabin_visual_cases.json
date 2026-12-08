@@ -1,0 +1,190 @@
+[
+  {
+    "label": "ns_ed_1_00666",
+    "targets": [
+      {
+        "text": "Я постучал костяшками пальцев по деревянной двери.",
+        "bg": "ext_house_of_un_day",
+        "sound": "sound/sfx/knock_door7_polite.ogg",
+        "name": "first_knock"
+      },
+      {
+        "text": "Дверь открылась.",
+        "bg": "ext_house_of_un_day",
+        "sound": "sound/sfx/open_door_1.ogg",
+        "name": "first_open"
+      },
+      {
+        "text": "Ты, наверное, новенький?",
+        "bg": "ext_house_of_un_day",
+        "sound": null,
+        "name": "nines_on_porch"
+      },
+      {
+        "text": "Внутри оказалось довольно уютно.",
+        "bg": "int_ns_d3_bg05_cabin_day",
+        "sound": null,
+        "name": "first_room"
+      },
+      {
+        "text": "Кстати, я 9S. Будем знакомы!",
+        "bg": "int_ns_d3_bg05_cabin_day",
+        "sound": "sound/sfx/close_door_campus_1.ogg",
+        "name": "room_introduction"
+      }
+    ]
+  },
+  {
+    "label": "ns_ed_1_01919",
+    "targets": [
+      {
+        "text": "Я остановился возле крыльца.",
+        "bg": "ext_house_of_un_day",
+        "sound": null,
+        "name": "radio_porch"
+      },
+      {
+        "text": "Внутри было светло.",
+        "bg": "int_ns_d3_bg05_cabin_day",
+        "sound": null,
+        "name": "radio_inside"
+      }
+    ]
+  },
+  {
+    "label": "ns_ed_1_02957",
+    "targets": [
+      {
+        "text": "Поднявшись на крыльцо, я достал ключ.",
+        "bg": "ext_house_of_un_day",
+        "sound": null,
+        "name": "rest_porch"
+      },
+      {
+        "text": "9S сидел за столом и что-то записывал в своём блокноте.",
+        "bg": "int_ns_d3_bg05_cabin_day",
+        "sound": null,
+        "name": "rest_inside"
+      }
+    ]
+  },
+  {
+    "label": "ns_ed_1_03342",
+    "targets": [
+      {
+        "text": "В окне горел свет.",
+        "bg": "ext_house_of_un_night",
+        "sound": null,
+        "name": "day1_night_porch"
+      },
+      {
+        "text": "О, Семён!",
+        "bg": "int_ns_d3_bg05_cabin_desk_lamp",
+        "sound": null,
+        "name": "day1_lamp_room"
+      }
+    ]
+  },
+  {
+    "label": "ns_ed_1_03416",
+    "targets": [
+      {
+        "text": "Комната погрузилась в темноту.",
+        "bg": "int_house_of_un_night",
+        "sound": null,
+        "name": "day1_light_off"
+      }
+    ]
+  },
+  {
+    "label": "ns_ed_2_03492",
+    "targets": [
+      {
+        "text": "Когда я подошёл к нашему, в окне горел свет.",
+        "bg": "ext_house_of_un_night",
+        "sound": null,
+        "name": "day2_concert_return_porch"
+      },
+      {
+        "text": "9S сидел за письменным столом и перелистывал свой блокнот.",
+        "bg": "int_ns_d3_bg05_cabin_desk_lamp",
+        "sound": null,
+        "name": "day2_concert_return_room"
+      }
+    ]
+  },
+  {
+    "label": "ns_ed_2_03689",
+    "targets": [
+      {
+        "text": "В большинстве домиков ещё горел свет.",
+        "bg": "ext_house_of_un_night",
+        "sound": null,
+        "name": "day2_leave_room"
+      }
+    ]
+  },
+  {
+    "label": "ns_ed_2_04017",
+    "targets": [
+      {
+        "text": "Мы поднялись на крыльцо, и я немного отступил в сторону, пока 9S доставал ключ.",
+        "bg": "ext_house_of_un_night",
+        "sound": null,
+        "name": "day2_porch"
+      },
+      {
+        "text": "В комнате сохранилось тепло, накопившееся за день.",
+        "bg": "int_ns_d3_bg05_cabin_ceiling_light",
+        "sound": null,
+        "name": "day2_ceiling_room"
+      },
+      {
+        "text": "Я забрался под одеяло и повернулся на бок.",
+        "bg": "int_house_of_un_night",
+        "sound": null,
+        "name": "day2_lights_off"
+      }
+    ]
+  },
+  {
+    "label": "ns_ed_3_00162",
+    "targets": [
+      {
+        "text": "Отперев дверь, я оставил принадлежности на тумбочке, а влажное полотенце расправил на вешалке, чтобы оно успело просохнуть.",
+        "bg": "int_ns_d3_bg05_cabin_day",
+        "sound": null,
+        "name": "day3_towels_inside"
+      },
+      {
+        "text": "Я последовал за ним, запер дверь и спустился по ступенькам.",
+        "bg": "ext_house_of_un_day",
+        "sound": null,
+        "name": "day3_towels_exit"
+      }
+    ]
+  },
+  {
+    "label": "ns_ed_3_05693",
+    "targets": [
+      {
+        "text": "Добравшись до нашего домика, я остановился возле крыльца.",
+        "bg": "ext_house_of_un_night",
+        "sound": null,
+        "name": "day3_night_porch"
+      },
+      {
+        "text": "Щёлкнул выключатель.",
+        "bg": "int_ns_d3_bg05_cabin_ceiling_light",
+        "sound": null,
+        "name": "day3_ceiling_room"
+      },
+      {
+        "text": "Так лучше?",
+        "bg": "int_ns_d3_bg05_cabin_desk_lamp",
+        "sound": null,
+        "name": "day3_lamp_room"
+      }
+    ]
+  }
+]

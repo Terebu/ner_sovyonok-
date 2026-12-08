@@ -57,18 +57,21 @@ label ns_ed_1_00666:
     "По крайней мере, мне уже не нужно было заново искать дорогу к столовой."
     "Я продолжал идти, время от времени поглядывая на номера домиков."
     "Бирка в руке слегка постукивала о металлическую часть ключа."
+    hide ns_ed_frame
+    $ ns_background('ext_house_of_un_day', transition=Dissolve(.75))
+    window auto
     "Наконец я заметил на одной из дверей номер, совпадающий с тем, что был указан на бирке."
     ns_semyon "Ага."
     ns_semyon "Вот и приехали."
     "Я поднялся на крыльцо и поставил сумку возле ног."
     "Прежде чем воспользоваться ключом, решил постучать."
     "Всё-таки теперь я здесь не один."
+    play sound ns_sound_files["sfx_knock_door7_polite"] noloop volume (ns_sound_gains["sfx_knock_door7_polite"] * .65)
     "Я постучал костяшками пальцев по деревянной двери."
-    play sound "sound/sfx/open_door_1.ogg" noloop volume 0.250000
     "Изнутри послышался какой-то шорох."
     ns_edition_voice_0 "Одну секунду!"
     "За дверью раздались приближающиеся шаги."
     "Я убрал ключ обратно в карман и приготовился знакомиться."
+    play sound "sound/sfx/open_door_1.ogg" noloop volume .25
     "Дверь открылась."
-    play sound "sound/sfx/open_door_1.ogg" noloop volume 0.250000
     jump ns_ed_1_00694

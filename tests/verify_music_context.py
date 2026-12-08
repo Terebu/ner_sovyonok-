@@ -5,7 +5,18 @@ import json
 def verify(root, output):
     cues=json.loads((root/'audit/music_context/cues.json').read_text(encoding='utf-8'))
     trace=json.loads((output/'music_context.json').read_text(encoding='utf-8'))['events']
-    expected={(c['file'],c['result_line']):c for c in cues}
+    expected={}
+    for original in cues:
+        cue=dict(original)
+        lines=(root/cue['file']).read_text(encoding='utf-8').splitlines()
+        if cue['placement']=='entry':
+            index=next(i for i,line in enumerate(lines) if '$ ns_v611_scene =' in line)+2
+        else:
+            anchor=next(i for i,line in enumerate(lines) if line.strip()==cue['anchor'])
+            index=next(i for i in range(anchor-1,-1,-1) if lines[i].strip()==cue['command'])
+        if lines[index].strip()!=cue['command']:raise RuntimeError('Authored music command moved unexpectedly: '+cue['file'])
+        cue['result_line']=index+1
+        expected[(cue['file'],index+1)]=cue
     seen=set(); errors=[]
     for event in trace:
         filename,line=event['location']

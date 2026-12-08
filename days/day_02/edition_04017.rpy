@@ -65,19 +65,20 @@ label ns_ed_2_04017:
     "За два дня успел привыкнуть."
     "Впереди показался наш домик."
     hide ns_ed_frame
-    $ ns_background('int_house_of_un_night', transition=Dissolve(.75))
+    $ ns_background('ext_house_of_un_night', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_int_cabin_night')
+    $ ns_play_ambience('ambience_camp_center_night')
     "Мы поднялись на крыльцо, и я немного отступил в сторону, пока 9S доставал ключ."
     "Замок негромко щёлкнул."
+    play sound "sound/sfx/open_door_1.ogg" noloop volume .25
     "Девятка открыл дверь, вошёл первым и включил свет."
+    hide ns_ed_frame
+    $ ns_background('int_ns_d3_bg05_cabin_ceiling_light', transition=Dissolve(.75))
+    window auto
+    $ ns_play_ambience('ambience_int_cabin_night')
     "Я последовал за ним."
     "В комнате сохранилось тепло, накопившееся за день."
     "Из приоткрытого окна тянуло прохладным ночным воздухом, отчего особенно приятно было находиться возле кровати."
-    hide ns_ed_frame
-    $ ns_background('int_house_of_un_night', transition=Dissolve(.75))
-    window auto
-    $ ns_play_ambience('ambience_int_cabin_night')
     "На моей тумбочке по-прежнему лежали книга, карандаш и порядком потрёпанный черновик."
     "Я подошёл ближе и взял лист."
     "Сколько же всего сегодня удалось на нём написать."

@@ -24,16 +24,20 @@ label ns_ed_1_01919:
     "Сначала она звучала совсем тихо, почти теряясь среди привычного шума лагеря."
     "Но чем ближе я подходил, тем отчётливее становилась мелодия."
     "Изредка её перебивало мягкое потрескивание, словно кто-то пытался настроить старый приёмник на нужную волну."
+    hide ns_ed_frame
+    $ ns_background('ext_house_of_un_day', transition=Dissolve(.75))
+    window auto
     "Я остановился возле крыльца."
     "Девятка вернулся, что ли?"
     "Поднявшись по ступенькам, я потянул за дверную ручку."
     "Дверь оказалась открыта."
-    "Внутри было светло."
-    "Через окно падали солнечные лучи, в которых медленно кружились пылинки."
+    play sound "sound/sfx/open_door_1.ogg" noloop volume .25
     hide ns_ed_frame
-    $ ns_background('int_house_of_un_day', transition=Dissolve(.75))
+    $ ns_background('int_ns_d3_bg05_cabin_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_int_cabin_day')
+    "Внутри было светло."
+    "Через окно падали солнечные лучи, в которых медленно кружились пылинки."
     "На столе стоял уже собранный радиоприёмник, а рядом с ним сидел мой сосед."
     "9S заметил меня и тут же обернулся."
     show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
@@ -455,6 +459,7 @@ label ns_ed_1_02059:
     "Я ещё раз посмотрел на радиоприёмник."
     "Теперь он работал, а значит, в свободное время можно было включить музыку и просто посидеть здесь."
     "Неплохое приобретение для нашего домика."
+    play sound "sound/sfx/open_door_1.ogg" noloop volume .25
     "Мы направились к двери и вышли наружу."
     hide ns_ed_frame
     $ ns_background('ext_house_of_un_day', transition=Dissolve(.75))

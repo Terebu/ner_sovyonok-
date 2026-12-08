@@ -301,7 +301,7 @@ label ns_ed_1_01532:
     "Что ж, пожалуй, пора и мне найти себе занятие."
     "До домика я добрался довольно быстро."
     hide ns_ed_frame
-    $ ns_background('ext_houses_day', transition=Dissolve(.75))
+    $ ns_background('ext_house_of_un_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     jump ns_ed_1_01619

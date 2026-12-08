@@ -49,7 +49,7 @@ label ns_ed_1_03416:
     "Только где-то за одним из окон ещё слышались негромкие разговоры."
     "Вернувшись в домик, я закрыл дверь на ключ."
     hide ns_ed_frame
-    $ ns_background('int_house_of_un_night', transition=Dissolve(.75))
+    $ ns_background('int_ns_d3_bg05_cabin_desk_lamp', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_int_cabin_night')
     show ns_ed_cg ed1_8 as ns_ed_frame zorder 100
@@ -87,9 +87,9 @@ label ns_ed_1_03416:
     "Раздался негромкий щелчок выключателя."
     play sound "sound/sfx/click_2.ogg" noloop volume 0.250000
     hide ns_ed_frame
-    $ ns_background('int_house_of_un_day', transition=Dissolve(.75))
+    $ ns_background('int_house_of_un_night', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_int_cabin_day')
+    $ ns_play_ambience('ambience_int_cabin_night')
     "Комната погрузилась в темноту."
     hide ns_ed_frame
     $ renpy.with_statement(Dissolve(.65), always=True)

@@ -15,12 +15,13 @@ label ns_ed_1_01621:
     hide ns_d1_popola
     $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
-    $ ns_background('ext_houses_day', transition=Dissolve(.75))
+    $ ns_background('ext_house_of_un_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
+    play sound "sound/sfx/open_door_1.ogg" noloop volume .25
     "Достал ключ, открыл дверь и вошёл внутрь."
     hide ns_ed_frame
-    $ ns_background('int_house_of_un_day', transition=Dissolve(.75))
+    $ ns_background('int_ns_d3_bg05_cabin_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_int_cabin_day')
     "В комнате никого не оказалось."

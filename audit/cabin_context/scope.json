@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "baseline": "260ac1d",
+  "changed_scenes": [
+    "days/day_01/edition_00452.rpy",
+    "days/day_01/edition_00609.rpy",
+    "days/day_01/edition_00666.rpy",
+    "days/day_01/edition_00696.rpy",
+    "days/day_01/edition_00814.rpy",
+    "days/day_01/edition_01496.rpy",
+    "days/day_01/edition_01621.rpy",
+    "days/day_01/edition_01919.rpy",
+    "days/day_01/edition_02957.rpy",
+    "days/day_01/edition_03342.rpy",
+    "days/day_01/edition_03416.rpy",
+    "days/day_02/edition_00033.rpy",
+    "days/day_02/edition_03492.rpy",
+    "days/day_02/edition_03689.rpy",
+    "days/day_02/edition_04017.rpy",
+    "days/day_03/edition_00162.rpy",
+    "days/day_03/edition_05693.rpy"
+  ],
+  "errors": [],
+  "unchanged": "Dialogue, choices, routes, all sprite show/hide, CG images/timing, music, non-door sound effects"
+}

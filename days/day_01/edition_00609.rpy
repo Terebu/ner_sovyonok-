@@ -124,5 +124,5 @@ label ns_ed_1_00609:
     "Деревянная створка закрылась с негромким, но отчётливым стуком."
     hide ns_d1_white
     $ renpy.with_statement(Dissolve(.55), always=True)
-    play sound "sound/sfx/open_door_1.ogg" noloop volume 0.250000
+    play sound "sound/sfx/close_door_campus_1.ogg" noloop volume .25
     jump ns_ed_1_00666

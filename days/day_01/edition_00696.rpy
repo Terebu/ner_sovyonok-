@@ -17,10 +17,9 @@ label ns_ed_1_00696:
     hide ns_d1_popola
     $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
-    $ ns_background('ext_houses_day', transition=Dissolve(.75))
+    $ ns_background('ext_house_of_un_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
-    play sound "sound/sfx/open_door_1.ogg" noloop volume 0.250000
     "На пороге появился невысокий паренёк в пионерской форме."
     show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
@@ -51,7 +50,7 @@ label ns_ed_1_00696:
     ns_nines "Чего на пороге стоять?"
     "Я поднял сумку и переступил порог."
     hide ns_ed_frame
-    $ ns_background('int_house_of_un_day', transition=Dissolve(.75))
+    $ ns_background('int_ns_d3_bg05_cabin_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_int_cabin_day')
     "Внутри оказалось довольно уютно."
@@ -59,6 +58,7 @@ label ns_ed_1_00696:
     "Ничего необычного для лагерного домика."
     "От дерева исходил лёгкий запах, а через окно проникал солнечный свет, освещая часть комнаты."
     "Вагонка на стенах успела нагреться за утро, и внутри было заметно теплее, чем на улице."
+    play sound "sound/sfx/close_door_campus_1.ogg" noloop volume .25
     "9S закрыл за мной дверь и протянул руку."
     show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)

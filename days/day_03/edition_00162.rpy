@@ -58,8 +58,18 @@ label ns_ed_3_00162:
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "До домика добрались быстро."
+    play sound "sound/sfx/open_door_1.ogg" noloop volume .25
+    hide ns_ed_frame
+    $ ns_background('int_ns_d3_bg05_cabin_day', transition=Dissolve(.75))
+    window auto
+    $ ns_play_ambience('ambience_int_cabin_day')
     "Отперев дверь, я оставил принадлежности на тумбочке, а влажное полотенце расправил на вешалке, чтобы оно успело просохнуть."
     "Девятка тоже убрал свои вещи и вышел на крыльцо."
+    hide ns_ed_frame
+    $ ns_background('ext_house_of_un_day', transition=Dissolve(.75))
+    window auto
+    $ ns_play_ambience('ambience_camp_center_day')
+    play sound "sound/sfx/close_door_campus_1.ogg" noloop volume .25
     "Я последовал за ним, запер дверь и спустился по ступенькам."
     "Со стороны площади как раз донёсся сигнал к завтраку."
     ns_semyon "О!"

@@ -20,15 +20,16 @@ label ns_ed_1_03342:
     "Из нескольких открытых окон доносились голоса, иногда сопровождаемые смехом, но в целом лагерь постепенно затихал."
     "После вечернего концерта такая обстановка казалась особенно спокойной."
     "Я прошёл мимо соседних домиков, свернул на знакомую дорожку и вскоре оказался возле нашего крыльца."
+    hide ns_ed_frame
+    $ ns_background('ext_house_of_un_night', transition=Dissolve(.75))
+    window auto
+    $ ns_play_ambience('ambience_camp_center_night')
     "В окне горел свет."
     "Значит, Девятка ещё не спал."
+    play sound "sound/sfx/open_door_1.ogg" noloop volume .25
     "Я поднялся по ступенькам, открыл дверь и вошёл внутрь."
     hide ns_ed_frame
-    $ ns_background('int_house_of_un_night', transition=Dissolve(.75))
-    window auto
-    $ ns_play_ambience('ambience_int_cabin_night')
-    hide ns_ed_frame
-    $ ns_background('int_house_of_un_night', transition=Dissolve(.75))
+    $ ns_background('int_ns_d3_bg05_cabin_desk_lamp', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_int_cabin_night')
     show ns_ed_cg ed1_4 as ns_ed_frame zorder 100
@@ -44,6 +45,7 @@ label ns_ed_1_03342:
     $ ns_reveal_name('nines')
     ns_nines "О, Семён!"
     ns_nines "А я уже думал, куда ты пропал."
+    play sound "sound/sfx/close_door_campus_1.ogg" noloop volume .25
     "Я прикрыл за собой дверь и снял руку с дверной ручки."
     ns_semyon "У Деволы с Пополой был небольшой концерт."
     ns_semyon "Сидели возле эстрады, песни слушали."

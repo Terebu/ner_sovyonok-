@@ -42,3 +42,10 @@ init 54 python:
     ns_background_gallery_items["static"].append(('Городская арка · шкаф открыт', ns_day03_background_files['ext_ns_d3_bg07_arch_cabinet_open']))
     ns_background_gallery_items["static"].append(('Городская арка · слабый свет', ns_day03_background_files['ext_ns_d3_bg07_arch_faint_light']))
     ns_background_gallery_items["static"].append(('Лагерная аллея · перекрыта', ns_day03_background_files['ext_ns_d3_bg08_camp_alley_closed_night']))
+
+
+# Same Lena cabin as the daytime original; no native UN night exterior exists.
+# Night lighting is a standard Ren'Py image matrix, not a different building.
+init 54 python:
+    ns_v611_backgrounds['ext_house_of_un_night'] = 'ext_house_of_un_night'
+    renpy.image('ns_d1_bg v611_ext_house_of_un_night', im.MatrixColor('images/bg/ext_house_of_un_day.jpg', im.matrix.tint(.34, .43, .64)))

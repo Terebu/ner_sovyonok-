@@ -1,0 +1,12 @@
+{
+  "knock": "sound/sfx/knock_door7_polite.ogg",
+  "opening": "sound/sfx/open_door_1.ogg",
+  "closing": "sound/sfx/close_door_campus_1.ogg",
+  "original_archive": "game/archive.rpa",
+  "inspection": "Decoded actual OGG data and inspected duration, RMS/peaks and separated impact regions; audio input is unavailable in this session, no claim of listening.",
+  "levels": {
+    "knock": ".65 * existing ns_sound_gains",
+    "opening": 0.25,
+    "closing": 0.25
+  }
+}

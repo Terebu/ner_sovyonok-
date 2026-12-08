@@ -406,16 +406,17 @@ label ns_ed_2_03542:
     "Я поправил галстук и прибавил шаг."
     "Впереди между деревьями уже показались жилые домики."
     hide ns_ed_frame
-    $ ns_background('int_house_of_un_night', transition=Dissolve(.75))
+    $ ns_background('ext_house_of_un_night', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_int_cabin_night')
+    $ ns_play_ambience('ambience_camp_center_night')
     "Когда я подошёл к нашему, в окне горел свет."
     "Девятка вернулся."
     "Я достал ключ, но прежде чем вставить его в замочную скважину, проверил ручку."
     "Дверь оказалась открыта."
+    play sound "sound/sfx/open_door_1.ogg" noloop volume .25
     "Убрав ключ обратно, я вошёл внутрь."
     hide ns_ed_frame
-    $ ns_background('int_house_of_un_night', transition=Dissolve(.75))
+    $ ns_background('int_ns_d3_bg05_cabin_desk_lamp', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_int_cabin_night')
     "9S сидел за письменным столом и перелистывал свой блокнот."

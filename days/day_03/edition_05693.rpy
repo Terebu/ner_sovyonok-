@@ -17,11 +17,12 @@ label ns_ed_3_05693:
     hide ns_d1_popola
     $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
-    $ ns_background('ext_house_of_un_day', transition=Dissolve(.75))
+    $ ns_background('ext_house_of_un_night', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_night')
     "Добравшись до нашего домика, я остановился возле крыльца."
     "В окне было темно."
+    play sound "sound/sfx/open_door_1.ogg" noloop volume .25
     "Девятка поднялся по ступенькам, достал из кармана свой ключ и отпер дверь."
     show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
@@ -44,6 +45,7 @@ label ns_ed_3_05693:
     "Я подошёл к ней и сел."
     "Матрас привычно прогнулся под моим весом."
     "Вот теперь действительно дома."
+    play sound "sound/sfx/close_door_campus_1.ogg" noloop volume .25
     "Девятка закрыл дверь, запер её своим ключом и направился к шкафу."
     "Открыв дверцу, он достал одежду для сна."
     hide ns_ed_frame

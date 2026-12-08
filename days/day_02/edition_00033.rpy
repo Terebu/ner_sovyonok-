@@ -29,7 +29,7 @@ label ns_ed_2_00033:
     "Ну вот."
     "Кто-то явно решил, что спать по утрам — занятие необязательное."
     hide ns_ed_frame
-    $ ns_background('int_house_of_un_day', transition=Dissolve(.75))
+    $ ns_background('int_ns_d3_bg05_cabin_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_int_cabin_day')
     "Я недовольно пошевелился, пытаясь устроиться поудобнее, и наконец приоткрыл глаза."

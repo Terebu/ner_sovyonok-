@@ -125,7 +125,7 @@ label ns_ed_1_00814:
     "Я последовал за ним, придерживая створку, чтобы она не захлопнулась раньше времени."
     "Снаружи солнце уже успело прогреть дорожку между домиками."
     hide ns_ed_frame
-    $ ns_background('ext_houses_day', transition=Dissolve(.75))
+    $ ns_background('ext_house_of_un_day', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     "9S дождался, пока я выйду, после чего достал собственный ключ и запер дверь."

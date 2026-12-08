@@ -17,7 +17,7 @@ label ns_ed_2_03689:
     hide ns_d1_popola
     $ renpy.with_statement(Dissolve(.45), always=True)
     hide ns_ed_frame
-    $ ns_background('int_house_of_un_night', transition=Dissolve(.75))
+    $ ns_background('int_ns_d3_bg05_cabin_desk_lamp', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_int_cabin_night')
     "Я поднял свёрток с тумбочки и немного повертел его в руках."
@@ -308,9 +308,9 @@ label ns_ed_2_03719:
     "9S выключил верхний свет и вышел следом за мной."
     "Снаружи уже окончательно наступила ночь."
     hide ns_ed_frame
-    $ ns_background('int_house_of_un_night', transition=Dissolve(.75))
+    $ ns_background('ext_house_of_un_night', transition=Dissolve(.75))
     window auto
-    $ ns_play_ambience('ambience_int_cabin_night')
+    $ ns_play_ambience('ambience_camp_center_night')
     "В большинстве домиков ещё горел свет."
     "Из одного доносился чей-то смех, а где-то неподалёку хлопнула дверь."
     "Вполне обычный лагерный вечер."

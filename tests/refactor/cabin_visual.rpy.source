@@ -1,0 +1,46 @@
+# -*- coding: utf-8 -*-
+init 100070 python:
+    class CabinQa(object):
+        index=-1
+        capture=0
+        frames=[]
+    def cabin_say(who,what,*args,**kwargs):
+        case=CabinQa.cases[CabinQa.index]
+        target=case['targets'][CabinQa.capture]
+        if what!=target['text']:return
+        rf_check(renpy.get_attributes('ns_d1_bg')==('v611_'+target['bg'],),('cabin location',target,renpy.get_attributes('ns_d1_bg')))
+        rf_check(ns_v33_background==target['bg'],('cabin acoustics location',target,ns_v33_background))
+        cabin_original_say(who,what,interact=False)
+        renpy.pause(.12,hard=True)
+        if target['sound']:
+            rf_check(renpy.music.get_playing(channel='sound')==target['sound'],('door action sound',target,renpy.music.get_playing(channel='sound')))
+        renpy.pause(.45,hard=True)
+        rf_capture(target['name'])
+        CabinQa.frames.append(target)
+        CabinQa.capture+=1
+        if CabinQa.capture==len(case['targets']):renpy.jump('ns_cabin_visual_next')
+
+label ns_cabin_visual:
+    $ main_menu=False
+    $ config.predict_statements=0
+    $ nier_enter_interface()
+    $ CabinQa.cases=rf_json.load(renpy.file('mods/Nier sovyonok/tests/refactor/cabin_visual_cases.json'))
+    $ cabin_original_say=renpy.exports.say
+    $ renpy.exports.say=cabin_say
+    jump ns_cabin_visual_next
+
+label ns_cabin_visual_next:
+    $ CabinQa.index+=1
+    if CabinQa.index>=len(CabinQa.cases):
+        $ renpy.exports.say=cabin_original_say
+        $ ns_day_silence()
+        $ rf_report('cabin_visual',dict(ok=True,actual_scenes=len(CabinQa.cases),actual_transitions=True,frames=CabinQa.frames))
+        $ nier_leave_interface()
+        $ renpy.quit()
+    $ ns_reset_story()
+    $ ns_v611_first_bg=False
+    $ ns_known_names=[]
+    $ ns_edition_route=0
+    $ CabinQa.capture=0
+    $ ns_background('int_ns_d3_bg05_cabin_desk_lamp',transition=None)
+    $ renpy.jump(CabinQa.cases[CabinQa.index]['label'])
