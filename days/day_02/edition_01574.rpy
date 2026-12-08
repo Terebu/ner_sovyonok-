@@ -4,6 +4,8 @@ label ns_ed_2_01574:
     $ save_name = "D2R2-03C — За другой конец"
     $ ns_d1_scene_name = "D2R2-03C — За другой конец"
     $ ns_v611_scene = "D2R2-03C"
+    # Музыкальный акцент: Активная помощь A2.
+    play music "mods/Nier sovyonok/audio/ost/summer_crush.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["summer_crush"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

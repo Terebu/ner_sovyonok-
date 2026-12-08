@@ -4,6 +4,8 @@ label ns_ed_3_02481:
     $ save_name = "D3-03G — Весной или с веслом"
     $ ns_d1_scene_name = "D3-03G — Весной или с веслом"
     $ ns_v611_scene = "D3-03G"
+    # Музыкальный акцент: Подготовка гитары: сценическая песня ASNAM сохраняет свою точку начала.
+    stop music fadeout 2.0
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

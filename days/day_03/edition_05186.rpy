@@ -4,6 +4,8 @@ label ns_ed_3_05186:
     $ save_name = "D3-07A — Просьба вместо приказа"
     $ ns_d1_scene_name = "D3-07A — Просьба вместо приказа"
     $ ns_v611_scene = "D3-07A"
+    # Музыкальный акцент: Личный разговор после пережитой опасности.
+    play music "mods/Nier sovyonok/audio/ost/this_feeling.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["this_feeling"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

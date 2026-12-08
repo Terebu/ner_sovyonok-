@@ -4,6 +4,8 @@ label ns_ed_2_02430:
     $ save_name = "D2R2-03G — Пока свободны руки"
     $ ns_d1_scene_name = "D2R2-03G — Пока свободны руки"
     $ ns_v611_scene = "D2R2-03G"
+    # Музыкальный акцент: Личная встреча с Деволой до вечернего исполнения.
+    play music "mods/Nier sovyonok/audio/ost/forget_me_not.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["forget_me_not"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

@@ -4,6 +4,8 @@ label ns_ed_3_01959:
     $ save_name = "D3-03E — Первый или второй том"
     $ ns_d1_scene_name = "D3-03E — Первый или второй том"
     $ ns_v611_scene = "D3-03E"
+    # Музыкальный акцент: Выбор книг с 21O.
+    play music "mods/Nier sovyonok/audio/ost/green_tea.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["green_tea"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

@@ -4,6 +4,8 @@ label ns_ed_1_01648:
     $ save_name = "Сцена 2. Медпункт"
     $ ns_d1_scene_name = "Сцена 2. Медпункт"
     $ ns_v611_scene = "Сцена 2. Медпункт"
+    # Музыкальный акцент: Неспешная совместная помощь в медпункте.
+    play music "mods/Nier sovyonok/audio/ost/green_tea.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["green_tea"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines
@@ -291,6 +293,8 @@ label ns_ed_1_01727:
     ns_popola "До следующей поставки."
     $ ns_reveal_name('devola')
     ns_devola "Вот умеешь же ты испортить момент."
+    # Музыкальный акцент: Совместная работа завершена; оставить передышку и разговор без бесконечной темы.
+    stop music fadeout 2.0
     "Я откинулся на спинку стула."
     "Пожалуй, впервые в этом лагере общественно полезная деятельность началась без прямого указания вожатой."
     "И ведь никто даже не заставлял."

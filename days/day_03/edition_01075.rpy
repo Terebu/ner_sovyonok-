@@ -4,6 +4,8 @@ label ns_ed_3_01075:
     $ save_name = "D3-03B — Он всё равно прочитал"
     $ ns_d1_scene_name = "D3-03B — Он всё равно прочитал"
     $ ns_v611_scene = "D3-03B"
+    # Музыкальный акцент: Публичное чтение 9S: музыка не заслоняет рассказ.
+    stop music fadeout 2.0
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

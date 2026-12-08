@@ -4,6 +4,8 @@ label ns_ed_3_02083:
     $ save_name = "D3-03E-1 — На отмеченной странице"
     $ ns_d1_scene_name = "D3-03E-1 — На отмеченной странице"
     $ ns_v611_scene = "D3-03E-1"
+    # Музыкальный акцент: Чтение отмеченной страницы — музыкальная пауза.
+    stop music fadeout 2.0
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

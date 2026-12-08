@@ -4,6 +4,8 @@ label ns_ed_2_02630:
     $ save_name = "D2R2-03H — До первого отскока"
     $ ns_d1_scene_name = "D2R2-03H — До первого отскока"
     $ ns_v611_scene = "D2R2-03H"
+    # Музыкальный акцент: Неспешный эпизод с Пополой.
+    play music "mods/Nier sovyonok/audio/ost/calm_waters.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["calm_waters"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

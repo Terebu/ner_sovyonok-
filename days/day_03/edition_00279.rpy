@@ -4,6 +4,8 @@ label ns_ed_3_00279:
     $ save_name = "D3-01C — За спортивной площадкой"
     $ ns_d1_scene_name = "D3-01C — За спортивной площадкой"
     $ ns_v611_scene = "D3-01C"
+    # Музыкальный акцент: Осмотр места за спортивной площадкой.
+    play music "mods/Nier sovyonok/audio/ost/secret_of_the_forest.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["secret_of_the_forest"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

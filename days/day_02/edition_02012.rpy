@@ -4,6 +4,8 @@ label ns_ed_2_02012:
     $ save_name = "D2R2-03E — Между страницами"
     $ ns_d1_scene_name = "D2R2-03E — Между страницами"
     $ ns_v611_scene = "D2R2-03E"
+    # Музыкальный акцент: Книжный разговор с 21O.
+    play music "mods/Nier sovyonok/audio/ost/green_tea.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["green_tea"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

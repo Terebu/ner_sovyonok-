@@ -4,6 +4,8 @@ label ns_ed_3_03176:
     $ save_name = "D3-04B — У реки"
     $ ns_d1_scene_name = "D3-04B — У реки"
     $ ns_v611_scene = "D3-04B"
+    # Музыкальный акцент: Настройка гитары и выход Деволы: тишина перед авторской песней.
+    stop music fadeout 2.0
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

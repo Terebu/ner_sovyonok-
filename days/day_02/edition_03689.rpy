@@ -4,6 +4,8 @@ label ns_ed_2_03689:
     $ save_name = "D2R2-05A — Когда 9S перестал улыбаться"
     $ ns_d1_scene_name = "D2R2-05A — Когда 9S перестал улыбаться"
     $ ns_v611_scene = "D2R2-05A"
+    # Музыкальный акцент: Неожиданная находка вечером.
+    play music "mods/Nier sovyonok/audio/ost/secret_of_the_forest.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["secret_of_the_forest"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

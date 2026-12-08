@@ -4,6 +4,8 @@ label ns_ed_3_02250:
     $ save_name = "D3-03F — Летний чай"
     $ ns_d1_scene_name = "D3-03F — Летний чай"
     $ ns_v611_scene = "D3-03F"
+    # Музыкальный акцент: Летний чай с Белой.
+    play music "mods/Nier sovyonok/audio/ost/warm_horizon.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["warm_horizon"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

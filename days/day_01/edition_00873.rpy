@@ -4,6 +4,8 @@ label ns_ed_1_00873:
     $ save_name = "Сцена 1. По дороге в столовую"
     $ ns_d1_scene_name = "Сцена 1. По дороге в столовую"
     $ ns_v611_scene = "Сцена 1. По дороге в столовую"
+    # Музыкальный акцент: Живое знакомство по дороге на завтрак.
+    play music "mods/Nier sovyonok/audio/ost/bloom.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["bloom"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

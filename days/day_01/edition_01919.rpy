@@ -4,6 +4,8 @@ label ns_ed_1_01919:
     $ save_name = "Сцена 3. Музыка из старой коробки"
     $ ns_d1_scene_name = "Сцена 3. Музыка из старой коробки"
     $ ns_v611_scene = "Сцена 3. Музыка из старой коробки"
+    # Музыкальный акцент: Старый приёмник и увлечённый технический разговор с 9S.
+    play music "mods/Nier sovyonok/audio/ost/coffee_jelly.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["coffee_jelly"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines
@@ -257,6 +259,8 @@ label ns_ed_1_01990:
     "Из динамика наконец послышался разборчивый голос диктора."
     ns_semyon "Кажется, поймали."
     ns_nines "Да!"
+    # Музыкальный акцент: После настройки приёмника убрать длительную техническую подложку.
+    stop music fadeout 2.0
     "Он записал положение указателя в блокнот."
     "Я осторожно отпустил антенну."
     ns_semyon "И что дальше?"

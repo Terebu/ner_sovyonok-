@@ -4,6 +4,8 @@ label ns_ed_3_05371:
     $ save_name = "D3-07D — Снова косички"
     $ ns_d1_scene_name = "D3-07D — Снова косички"
     $ ns_v611_scene = "D3-07D"
+    # Музыкальный акцент: Возвращение к привычному облику 6O.
+    play music "mods/Nier sovyonok/audio/ost/bloom.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["bloom"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

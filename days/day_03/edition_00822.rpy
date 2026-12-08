@@ -4,6 +4,8 @@ label ns_ed_3_00822:
     $ save_name = "D3-03A — Бубновая десятка"
     $ ns_d1_scene_name = "D3-03A — Бубновая десятка"
     $ ns_v611_scene = "D3-03A"
+    # Музыкальный акцент: Дневная игра с 2B.
+    play music "mods/Nier sovyonok/audio/ost/frolic.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["frolic"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

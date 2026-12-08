@@ -4,6 +4,8 @@ label ns_ed_1_02957:
     $ save_name = "Сцена 6Б. Никуда не спешить"
     $ ns_d1_scene_name = "Сцена 6Б. Никуда не спешить"
     $ ns_v611_scene = "Сцена 6Б. Никуда не спешить"
+    # Музыкальный акцент: Отдых с 9S без музыки из альтернативной ветви.
+    stop music fadeout 2.0
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

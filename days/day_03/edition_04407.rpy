@@ -4,6 +4,8 @@ label ns_ed_3_04407:
     $ save_name = "D3-06A — Кому нужен человек"
     $ ns_d1_scene_name = "D3-06A — Кому нужен человек"
     $ ns_v611_scene = "D3-06A"
+    # Музыкальный акцент: Укрытие после спасения: напряжённый разговор и осмотр выхода без подложки боя.
+    stop music fadeout 2.0
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

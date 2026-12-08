@@ -279,6 +279,8 @@ label ns_ed_1_00081:
     "Она приподняла бровь."
     ns_edition_ol "А то ты у нас всю смену работал не покладая рук!"
     ns_semyon "Морально я очень уставал."
+    # Музыкальный акцент: Пауза перед личным вопросом вожатой; тему прощания вернёт посадка в автобус.
+    stop music fadeout 2.0
     "На несколько секунд повисла тишина."
     if renpy.showing('ns_original_mt') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_original_mt') != ('laugh', 'pioneer'):
         show mt laugh pioneer as ns_original_mt at renpy.get_at_list('ns_original_mt')[0]

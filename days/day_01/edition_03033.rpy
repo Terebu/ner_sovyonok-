@@ -4,6 +4,8 @@ label ns_ed_1_03033:
     $ save_name = "Сцена 7. Перед ужином"
     $ ns_d1_scene_name = "Сцена 7. Перед ужином"
     $ ns_v611_scene = "Сцена 7. Перед ужином"
+    # Музыкальный акцент: Объединение ветвей перед ужином: закончить музыку личной прогулки.
+    stop music fadeout 2.0
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

@@ -4,6 +4,8 @@ label ns_ed_2_03866:
     $ save_name = "D2R2-05B — До завтра ничего не включаем"
     $ ns_d1_scene_name = "D2R2-05B — До завтра ничего не включаем"
     $ ns_v611_scene = "D2R2-05B"
+    # Музыкальный акцент: Технический осмотр и предупреждение ничего не включать — оставить сосредоточенную тишину.
+    stop music fadeout 2.0
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

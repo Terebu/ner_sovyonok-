@@ -1,0 +1,39 @@
+# -*- coding: utf-8 -*-
+label ns_music_context_playback:
+    $ main_menu=False
+    $ nier_enter_interface()
+    $ ns_reset_story()
+    $ ns_background("ext_square_day", transition=None)
+    $ ns_play_ambience("ambience_camp_center_day", fadein=0)
+    play music "mods/Nier sovyonok/audio/ost/green_tea.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["green_tea"])
+    $ renpy.ui.timer(2.3,action=Return())
+    $ renpy.pause()
+    $ rf_check(renpy.music.get_playing()=="mods/Nier sovyonok/audio/ost/green_tea.ogg","context opening plays")
+    $ rf_check(renpy.music.get_pos() is not None,"music playback advances")
+    $ rf_ambience_path=renpy.music.get_playing(channel="ambience")
+    stop music fadeout 2.0
+    $ renpy.ui.timer(2.3,action=Return())
+    $ renpy.pause()
+    # Load returns through this checkpoint before a fresh audio interaction.
+    if not rf_os.path.exists(ns_launch_dir+"/silence_loaded"):
+        $ rf_check(renpy.music.get_playing() is None,"music fades to silence")
+        $ rf_check(renpy.music.get_playing(channel="ambience")==rf_ambience_path and renpy.music.get_pos(channel="ambience") is not None,"ambience continues through music pause")
+    if not rf_os.path.exists(ns_launch_dir+"/silence_loaded"):
+        $ rf_check(not renpy.can_load("__ns_music_context_silence"),"reserved music context slot unused")
+        $ renpy.save("__ns_music_context_silence")
+        $ open(ns_launch_dir+"/silence_loaded","w").write("1")
+        play music "mods/Nier sovyonok/audio/ost/lost_paradise.ogg" loop volume (ns_v611_music_gains["lost_paradise"])
+        $ renpy.load("__ns_music_context_silence")
+    $ renpy.ui.timer(.5,action=Return())
+    $ renpy.pause()
+    $ rf_check(renpy.music.get_playing() is None,"silent saved episode stays silent after actual load")
+    $ rf_check(renpy.music.get_playing(channel="ambience")==rf_ambience_path and renpy.music.get_pos(channel="ambience") is not None,"ambience retained after actual load")
+    $ renpy.unlink_save("__ns_music_context_silence")
+    play music "mods/Nier sovyonok/audio/ost/calm_waters.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["calm_waters"])
+    $ renpy.ui.timer(2.3,action=Return())
+    $ renpy.pause()
+    $ rf_check(renpy.music.get_playing()=="mods/Nier sovyonok/audio/ost/calm_waters.ogg" and renpy.music.get_pos() is not None,"new context starts music after silence")
+    $ ns_day_silence()
+    $ nier_leave_interface()
+    $ rf_report("music_playback",dict(ok=True,opening=True,music_pause=True,ambience_preserved=True,silent_save_load=True,context_resume=True,native_fades=True))
+    $ renpy.quit()

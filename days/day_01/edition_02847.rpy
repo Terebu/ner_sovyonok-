@@ -4,6 +4,8 @@ label ns_ed_1_02847:
     $ save_name = "Сцена 6А. Когда никто не мешает"
     $ ns_d1_scene_name = "Сцена 6А. Когда никто не мешает"
     $ ns_v611_scene = "Сцена 6А. Когда никто не мешает"
+    # Музыкальный акцент: Личная прогулка с A2.
+    play music "mods/Nier sovyonok/audio/ost/this_feeling.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["this_feeling"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

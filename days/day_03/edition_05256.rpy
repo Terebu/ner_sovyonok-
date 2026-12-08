@@ -4,6 +4,8 @@ label ns_ed_3_05256:
     $ save_name = "D3-07B — Мне всё ещё страшно"
     $ ns_d1_scene_name = "D3-07B — Мне всё ещё страшно"
     $ ns_v611_scene = "D3-07B"
+    # Музыкальный акцент: 9S признаётся в страхе; сдержанная подложка.
+    play music "mods/Nier sovyonok/audio/ost/indigo_dreams.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["indigo_dreams"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

@@ -4,6 +4,8 @@ label ns_ed_1_00977:
     $ save_name = "Сцена 2. За одним столом"
     $ ns_d1_scene_name = "Сцена 2. За одним столом"
     $ ns_v611_scene = "Сцена 2. За одним столом"
+    # Музыкальный акцент: Завтрак: оставить разговоры и столовую.
+    stop music fadeout 2.0
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

@@ -4,6 +4,8 @@ label ns_ed_1_02454:
     $ save_name = "Сцена 5. Обратно в лагерь"
     $ ns_d1_scene_name = "Сцена 5. Обратно в лагерь"
     $ ns_v611_scene = "Сцена 5. Обратно в лагерь"
+    # Музыкальный акцент: Возврат с озера завершает подложку прогулки.
+    stop music fadeout 2.0
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

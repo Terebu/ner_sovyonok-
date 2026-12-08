@@ -4,6 +4,8 @@ label ns_ed_1_01352:
     $ save_name = "Сцена 3. Что-нибудь почитать"
     $ ns_d1_scene_name = "Сцена 3. Что-нибудь почитать"
     $ ns_v611_scene = "Сцена 3. Что-нибудь почитать"
+    # Музыкальный акцент: Тихая библиотека; спортивная тема закончилась.
+    stop music fadeout 2.0
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

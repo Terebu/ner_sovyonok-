@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "baseline": "12a390c",
+  "changed_cues": 83,
+  "new_audio_files": 0,
+  "unchanged": "All executable non-native-music lines, dialogue, choices, sprite placement, BG/CG, ambience/SFX and gains",
+  "errors": []
+}

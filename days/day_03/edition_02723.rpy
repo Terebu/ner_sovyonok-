@@ -4,6 +4,8 @@ label ns_ed_3_02723:
     $ save_name = "D3-03H — Счёт помнят все"
     $ ns_d1_scene_name = "D3-03H — Счёт помнят все"
     $ ns_v611_scene = "D3-03H"
+    # Музыкальный акцент: Отдельная встреча с Пополой.
+    play music "mods/Nier sovyonok/audio/ost/calm_waters.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["calm_waters"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

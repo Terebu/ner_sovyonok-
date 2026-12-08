@@ -145,6 +145,8 @@ label ns_ed_3_04736:
     "На мгновение замешкался."
     "По одну сторону находились бетонные стены и разрушенная улица."
     "По другую — обыкновенная лагерная аллея."
+    # Музыкальный акцент: Возвращение из города в лагерь; завершение темы опасности.
+    play music "mods/Nier sovyonok/audio/ost/manifestations_of_the_heart.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["manifestations_of_the_heart"])
     "Я сделал шаг."
     "Освещение резко изменилось."
     "..."

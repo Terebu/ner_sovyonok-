@@ -4,6 +4,8 @@ label ns_ed_2_01798:
     $ save_name = "D2R2-03D — Цветы отправляются в путешествие"
     $ ns_d1_scene_name = "D2R2-03D — Цветы отправляются в путешествие"
     $ ns_v611_scene = "D2R2-03D"
+    # Музыкальный акцент: Переселение цветов с 6O.
+    play music "mods/Nier sovyonok/audio/ost/bloom.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["bloom"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

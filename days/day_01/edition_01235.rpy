@@ -4,6 +4,8 @@ label ns_ed_1_01235:
     $ save_name = "Сцена 2. Спортивная площадка"
     $ ns_d1_scene_name = "Сцена 2. Спортивная площадка"
     $ ns_v611_scene = "Сцена 2. Спортивная площадка"
+    # Музыкальный акцент: Спортивный эпизод с A2.
+    play music "mods/Nier sovyonok/audio/ost/summer_crush.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["summer_crush"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

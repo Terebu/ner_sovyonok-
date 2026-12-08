@@ -4,6 +4,8 @@ label ns_ed_1_03047:
     $ save_name = "Сцена 1. Ужин"
     $ ns_d1_scene_name = "Сцена 1. Ужин"
     $ ns_v611_scene = "Сцена 1. Ужин"
+    # Музыкальный акцент: Спокойный вечерний ужин.
+    play music "mods/Nier sovyonok/audio/ost/day_s_end.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["day_s_end"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

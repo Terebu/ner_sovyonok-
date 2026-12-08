@@ -3,6 +3,7 @@ init 100050 python:
     edition_day2=set("ns_ed_2_%05d" % i for i in (1127,1320,1574,1798,2012,2209,2430,2630))
     edition_day3=set("ns_ed_3_%05d" % i for i in (3649,3731,3825,3925,4032,4123,4214,4312))
     class EditionQa(object):
+        music_events=[]
         cast_missing={}
         expression_seen={}
         expression_skipped={}
@@ -19,6 +20,16 @@ init 100050 python:
         run_visited=set()
         day2=set()
         day3=set()
+    def edition_music_play(filenames,*args,**kwargs):
+        if kwargs.get("channel","music")=="music":
+            EditionQa.music_events.append(dict(kind="play",files=filenames,loop=kwargs.get("loop"),location=renpy.get_filename_line(),route=EditionQa.run))
+        return edition_original_music_play(filenames,*args,**kwargs)
+
+    def edition_music_stop(*args,**kwargs):
+        if kwargs.get("channel",args[0] if args else "music")=="music":
+            EditionQa.music_events.append(dict(kind="stop",location=renpy.get_filename_line(),route=EditionQa.run))
+        return edition_original_music_stop(*args,**kwargs)
+
     def edition_center_record(target):
         tags=[tag for tag in renpy.get_showing_tags() if tag.startswith("ns_original_") or (tag.startswith("ns_d1_") and tag!="ns_d1_bg")]
         if "ns_ed_frame" in renpy.get_showing_tags() or store.ns_v33_cg or not tags:
@@ -111,8 +122,20 @@ label ns_refactor_edition:
     python:
         rf_expression_cues={}
         if os.environ.get("NS_EXPRESSION_QA"):
+            rf_expression_sources={}
             for cue in rf_json.load(renpy.file("mods/Nier sovyonok/audit/expressive_sprites/cues.json")):
-                rf_expression_cues.setdefault((cue["file"],cue["result_line"]),[]).append(cue)
+                if cue["file"] not in rf_expression_sources:
+                    rf_expression_sources[cue["file"]]=renpy.file("mods/Nier sovyonok/"+cue["file"]).read().decode("utf-8").lstrip(u"\ufeff").splitlines()
+                source=rf_expression_sources[cue["file"]]
+                matches=[index+1 for index,line in enumerate(source) if line.strip()==cue["anchor"] and next((prior.strip() for prior in reversed(source[max(0,index-12):index]) if prior.lstrip().startswith("show ")), "").startswith("show "+cue["image"]+" as "+cue["tag"])]
+                rf_check(bool(matches),("missing authored reaction anchor",cue))
+                for line in matches:
+                    rf_expression_cues.setdefault((cue["file"],line),[]).append(cue)
+    $ edition_original_music_play=renpy.music.play
+    $ edition_original_music_stop=renpy.music.stop
+    if os.environ.get("NS_MUSIC_CONTEXT_QA"):
+        $ renpy.music.play=edition_music_play
+        $ renpy.music.stop=edition_music_stop
     $ main_menu=False
     $ config.predict_statements=0
     $ edition_original_say=renpy.exports.say
@@ -164,6 +187,10 @@ label edition_route_end:
             rf_report('center',dict(ok=True,frames=EditionQa.center_frames.values(),says=EditionQa.center_says.values(),offcenter_frames=[r for r in EditionQa.center_frames.values() if len(r['positions'])==1 and r['positions'].values()[0]!=[.5,.5]],offcenter_says=[r for r in EditionQa.center_says.values() if len(r['positions'])==1 and r['positions'].values()[0]!=[.5,.5]]))
         if os.environ.get("NS_EXPRESSION_QA"):
             rf_report('expressions',dict(ok=not EditionQa.expression_errors,seen=EditionQa.expression_seen.values(),skipped=EditionQa.expression_skipped,errors=EditionQa.expression_errors))
+        if os.environ.get("NS_MUSIC_CONTEXT_QA"):
+            renpy.music.play=edition_original_music_play
+            renpy.music.stop=edition_original_music_stop
+            rf_report("music_context",dict(ok=True,events=EditionQa.music_events))
         rf_report('edition',dict(ok=True,routes=EditionQa.run,choices=EditionQa.choices,visited_labels=len(EditionQa.visited),one_rescue_per_route=True,third_night=True,new_conditional_text=True))
         nier_leave_interface()
         renpy.quit()

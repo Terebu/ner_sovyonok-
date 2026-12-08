@@ -4,6 +4,8 @@ label ns_ed_3_05564:
     $ save_name = "D3-07G — Это всё ещё была её песня"
     $ ns_d1_scene_name = "D3-07G — Это всё ещё была её песня"
     $ ns_v611_scene = "D3-07G"
+    # Музыкальный акцент: Девола и её песня после событий: оставить паузу, не повторять выступление автоматически.
+    stop music fadeout 2.0
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

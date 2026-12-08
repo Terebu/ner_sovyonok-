@@ -4,6 +4,8 @@ label ns_ed_2_01087:
     $ save_name = "D2R2-02B — Одна встреча"
     $ ns_d1_scene_name = "D2R2-02B — Одна встреча"
     $ ns_v611_scene = "D2R2-02B"
+    # Музыкальный акцент: Выбор личной встречи после общего обеда — музыкальная пауза.
+    stop music fadeout 2.0
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

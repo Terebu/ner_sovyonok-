@@ -4,6 +4,8 @@ label ns_ed_2_04017:
     $ save_name = "D2R2-05C — Вторая ночь"
     $ ns_d1_scene_name = "D2R2-05C — Вторая ночь"
     $ ns_v611_scene = "D2R2-05C"
+    # Музыкальный акцент: Возвращение в домик, тихое чтение перед второй ночью.
+    play music "mods/Nier sovyonok/audio/ost/lullaby.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["lullaby"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines
@@ -228,6 +230,8 @@ label ns_ed_2_04051:
     if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_gentle_smile',):
         show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
         $ renpy.with_statement(Dissolve(.35), always=True)
+    # Музыкальный акцент: Книга закрыта, переход к ночному разговору и сну.
+    stop music fadeout 2.0
     "Он вложил между страницами закладку и закрыл книгу."
     $ ns_reveal_name('nines')
     ns_nines "Хорошо."

@@ -4,6 +4,8 @@ label ns_ed_2_00155:
     $ save_name = "D2R2-01B — Не по списку"
     $ ns_d1_scene_name = "D2R2-01B — Не по списку"
     $ ns_v611_scene = "D2R2-01B"
+    # Музыкальный акцент: Утренние поручения и порядок дня после музыки пробуждения.
+    stop music fadeout 2.0
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

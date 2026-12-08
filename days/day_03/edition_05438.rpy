@@ -4,6 +4,8 @@ label ns_ed_3_05438:
     $ save_name = "D3-07E — Нет готового ответа"
     $ ns_d1_scene_name = "D3-07E — Нет готового ответа"
     $ ns_v611_scene = "D3-07E"
+    # Музыкальный акцент: Неготовый ответ 21O.
+    play music "mods/Nier sovyonok/audio/ost/green_tea.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["green_tea"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

@@ -4,6 +4,8 @@ label ns_ed_3_02867:
     $ save_name = "Слияние веток"
     $ ns_d1_scene_name = "Слияние веток"
     $ ns_v611_scene = "Слияние веток"
+    # Музыкальный акцент: Возврат из дневных ветвей и подготовка общего вечера.
+    stop music fadeout 2.0
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

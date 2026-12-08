@@ -4,6 +4,8 @@ label ns_ed_1_02552:
     $ save_name = "Сцена 2. Цветы и их будущие соседи"
     $ ns_d1_scene_name = "Сцена 2. Цветы и их будущие соседи"
     $ ns_v611_scene = "Сцена 2. Цветы и их будущие соседи"
+    # Музыкальный акцент: Разговор 6O о цветах.
+    play music "mods/Nier sovyonok/audio/ost/bloom.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["bloom"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

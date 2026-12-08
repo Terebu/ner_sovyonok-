@@ -1,0 +1,676 @@
+[
+  {
+    "file": "days/day_01/edition_00452.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Прогулка и ориентирование: дать звучать лагерю перед официальным разговором.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_01/edition_00696.rpy",
+    "placement": "entry",
+    "track": "green_tea",
+    "reason": "Тёплое знакомство с соседом вместо наследуемой темы встречи у ворот.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/green_tea.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"green_tea\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_01/edition_00814.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Практический разговор о совместном проживании — без непрерывной подложки.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_01/edition_00873.rpy",
+    "placement": "entry",
+    "track": "bloom",
+    "reason": "Живое знакомство по дороге на завтрак.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/bloom.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"bloom\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_01/edition_00977.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Завтрак: оставить разговоры и столовую.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_01/edition_01126.rpy",
+    "placement": "entry",
+    "track": "frolic",
+    "reason": "Лёгкое обсуждение утренних планов.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/frolic.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"frolic\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_01/edition_01235.rpy",
+    "placement": "entry",
+    "track": "summer_crush",
+    "reason": "Спортивный эпизод с A2.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/summer_crush.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"summer_crush\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_01/edition_01352.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Тихая библиотека; спортивная тема закончилась.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_01/edition_01496.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Проверка громкоговорителя: слушаем происходящее, а не музыку.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_01/edition_01648.rpy",
+    "placement": "entry",
+    "track": "green_tea",
+    "reason": "Неспешная совместная помощь в медпункте.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/green_tea.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"green_tea\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_01/edition_01919.rpy",
+    "placement": "entry",
+    "track": "coffee_jelly",
+    "reason": "Старый приёмник и увлечённый технический разговор с 9S.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/coffee_jelly.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"coffee_jelly\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_01/edition_02178.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "После обеда — пауза для разговора о привычках.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_01/edition_02302.rpy",
+    "placement": "entry",
+    "track": "calm_waters",
+    "reason": "Камешки у воды: отдельный спокойный музыкальный эпизод.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/calm_waters.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"calm_waters\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_01/edition_02454.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Возврат с озера завершает подложку прогулки.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_01/edition_02552.rpy",
+    "placement": "entry",
+    "track": "bloom",
+    "reason": "Разговор 6O о цветах.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/bloom.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"bloom\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_01/edition_02672.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Книга и библиотечный поиск — музыка уступает тишине.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_01/edition_02847.rpy",
+    "placement": "entry",
+    "track": "this_feeling",
+    "reason": "Личная прогулка с A2.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/this_feeling.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"this_feeling\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_01/edition_02957.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Отдых с 9S без музыки из альтернативной ветви.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_01/edition_03033.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Объединение ветвей перед ужином: закончить музыку личной прогулки.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_01/edition_03047.rpy",
+    "placement": "entry",
+    "track": "day_s_end",
+    "reason": "Спокойный вечерний ужин.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/day_s_end.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"day_s_end\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_01/edition_03133.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Перед живым исполнением убрать фоновую музыку; ASNAM начинает по прежней реплике.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_02/edition_00155.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Утренние поручения и порядок дня после музыки пробуждения.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_02/edition_00505.rpy",
+    "placement": "entry",
+    "track": "bloom",
+    "reason": "Цветы и совместное дело.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/bloom.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"bloom\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_02/edition_00686.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Холодная пластинка: смена настроения, внимание к находке.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_02/edition_01087.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Выбор личной встречи после общего обеда — музыкальная пауза.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_02/edition_01127.rpy",
+    "placement": "entry",
+    "track": "going_with_the_flow",
+    "reason": "Работа вместе с 2B.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/going_with_the_flow.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"going_with_the_flow\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_02/edition_01320.rpy",
+    "placement": "entry",
+    "track": "coffee_jelly",
+    "reason": "Техническое занятие с 9S.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/coffee_jelly.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"coffee_jelly\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_02/edition_01574.rpy",
+    "placement": "entry",
+    "track": "summer_crush",
+    "reason": "Активная помощь A2.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/summer_crush.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"summer_crush\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_02/edition_01798.rpy",
+    "placement": "entry",
+    "track": "bloom",
+    "reason": "Переселение цветов с 6O.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/bloom.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"bloom\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_02/edition_02012.rpy",
+    "placement": "entry",
+    "track": "green_tea",
+    "reason": "Книжный разговор с 21O.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/green_tea.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"green_tea\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_02/edition_02209.rpy",
+    "placement": "entry",
+    "track": "warm_horizon",
+    "reason": "Спокойная совместная работа с Белой.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/warm_horizon.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"warm_horizon\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_02/edition_02430.rpy",
+    "placement": "entry",
+    "track": "forget_me_not",
+    "reason": "Личная встреча с Деволой до вечернего исполнения.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/forget_me_not.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"forget_me_not\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_02/edition_02630.rpy",
+    "placement": "entry",
+    "track": "calm_waters",
+    "reason": "Неспешный эпизод с Пополой.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/calm_waters.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"calm_waters\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_02/edition_03169.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Рабочие записи и сверка двух колонок: слышно окружение, а не прежнюю тему подготовки.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_02/edition_03492.rpy",
+    "placement": "entry",
+    "track": "day_s_end",
+    "reason": "Общие дела закончены; вечерняя передышка до песни.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/day_s_end.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"day_s_end\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_02/edition_03689.rpy",
+    "placement": "entry",
+    "track": "secret_of_the_forest",
+    "reason": "Неожиданная находка вечером.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/secret_of_the_forest.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"secret_of_the_forest\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_02/edition_03866.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Технический осмотр и предупреждение ничего не включать — оставить сосредоточенную тишину.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_02/edition_04017.rpy",
+    "placement": "entry",
+    "track": "lullaby",
+    "reason": "Возвращение в домик, тихое чтение перед второй ночью.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/lullaby.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"lullaby\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_00162.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Завтрак: конец утренней музыкальной подложки.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_00279.rpy",
+    "placement": "entry",
+    "track": "secret_of_the_forest",
+    "reason": "Осмотр места за спортивной площадкой.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/secret_of_the_forest.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"secret_of_the_forest\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_00459.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Обсуждение безопасной дороги и ограждения — без музыки.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_00822.rpy",
+    "placement": "entry",
+    "track": "frolic",
+    "reason": "Дневная игра с 2B.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/frolic.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"frolic\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_01075.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Публичное чтение 9S: музыка не заслоняет рассказ.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_01329.rpy",
+    "placement": "entry",
+    "track": "summer_crush",
+    "reason": "Дневная встреча с A2.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/summer_crush.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"summer_crush\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_01470.rpy",
+    "placement": "entry",
+    "track": "this_feeling",
+    "reason": "Разговор с A2 становится личным.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/this_feeling.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"this_feeling\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_01605.rpy",
+    "placement": "entry",
+    "track": "bloom",
+    "reason": "Карточки и планы 6O.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/bloom.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"bloom\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_01959.rpy",
+    "placement": "entry",
+    "track": "green_tea",
+    "reason": "Выбор книг с 21O.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/green_tea.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"green_tea\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_02083.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Чтение отмеченной страницы — музыкальная пауза.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_02250.rpy",
+    "placement": "entry",
+    "track": "warm_horizon",
+    "reason": "Летний чай с Белой.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/warm_horizon.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"warm_horizon\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_02481.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Подготовка гитары: сценическая песня ASNAM сохраняет свою точку начала.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_02723.rpy",
+    "placement": "entry",
+    "track": "calm_waters",
+    "reason": "Отдельная встреча с Пополой.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/calm_waters.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"calm_waters\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_02867.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Возврат из дневных ветвей и подготовка общего вечера.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_03176.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Настройка гитары и выход Деволы: тишина перед авторской песней.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_03461.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Нарушение привычной обстановки: подчеркнуть исчезновение лагерного звука музыкой не следует.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_04407.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Укрытие после спасения: напряжённый разговор и осмотр выхода без подложки боя.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Медицинская помощь и серьёзные ответы Белой: закончить тему возвращения.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_05186.rpy",
+    "placement": "entry",
+    "track": "this_feeling",
+    "reason": "Личный разговор после пережитой опасности.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/this_feeling.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"this_feeling\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_05256.rpy",
+    "placement": "entry",
+    "track": "indigo_dreams",
+    "reason": "9S признаётся в страхе; сдержанная подложка.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/indigo_dreams.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"indigo_dreams\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_05310.rpy",
+    "placement": "entry",
+    "track": "forget_me_not",
+    "reason": "Тихий разговор с A2.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/forget_me_not.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"forget_me_not\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_05371.rpy",
+    "placement": "entry",
+    "track": "bloom",
+    "reason": "Возвращение к привычному облику 6O.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/bloom.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"bloom\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_05438.rpy",
+    "placement": "entry",
+    "track": "green_tea",
+    "reason": "Неготовый ответ 21O.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/green_tea.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"green_tea\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_05508.rpy",
+    "placement": "entry",
+    "track": "warm_horizon",
+    "reason": "Белая сохраняет приглашение на чай.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/warm_horizon.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"warm_horizon\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_05564.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Девола и её песня после событий: оставить паузу, не повторять выступление автоматически.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_05630.rpy",
+    "placement": "entry",
+    "track": "calm_waters",
+    "reason": "Спокойное доверие Пополе.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/calm_waters.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"calm_waters\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_05693.rpy",
+    "placement": "entry",
+    "track": null,
+    "reason": "Отбой: закончить любую тему личной ветви и оставить звуки домика.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_03649.rpy",
+    "placement": "entry",
+    "track": "lost_paradise",
+    "reason": "Опасность города и спасение; единая тема для альтернатив, без перезапуска при том же файле.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/lost_paradise.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"lost_paradise\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_03731.rpy",
+    "placement": "entry",
+    "track": "lost_paradise",
+    "reason": "Опасность города и спасение; единая тема для альтернатив, без перезапуска при том же файле.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/lost_paradise.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"lost_paradise\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_03825.rpy",
+    "placement": "entry",
+    "track": "lost_paradise",
+    "reason": "Опасность города и спасение; единая тема для альтернатив, без перезапуска при том же файле.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/lost_paradise.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"lost_paradise\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_03925.rpy",
+    "placement": "entry",
+    "track": "lost_paradise",
+    "reason": "Опасность города и спасение; единая тема для альтернатив, без перезапуска при том же файле.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/lost_paradise.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"lost_paradise\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_04032.rpy",
+    "placement": "entry",
+    "track": "lost_paradise",
+    "reason": "Опасность города и спасение; единая тема для альтернатив, без перезапуска при том же файле.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/lost_paradise.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"lost_paradise\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_04123.rpy",
+    "placement": "entry",
+    "track": "lost_paradise",
+    "reason": "Опасность города и спасение; единая тема для альтернатив, без перезапуска при том же файле.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/lost_paradise.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"lost_paradise\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_04214.rpy",
+    "placement": "entry",
+    "track": "lost_paradise",
+    "reason": "Опасность города и спасение; единая тема для альтернатив, без перезапуска при том же файле.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/lost_paradise.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"lost_paradise\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/day_03/edition_04312.rpy",
+    "placement": "entry",
+    "track": "lost_paradise",
+    "reason": "Опасность города и спасение; единая тема для альтернатив, без перезапуска при том же файле.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/lost_paradise.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"lost_paradise\"])",
+    "result_line": 8
+  },
+  {
+    "file": "days/prologue/edition_00018.rpy",
+    "placement": "before",
+    "anchor": "\"На несколько секунд повисла тишина.\"",
+    "track": null,
+    "reason": "Пауза перед личным вопросом вожатой; тему прощания вернёт посадка в автобус.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 283
+  },
+  {
+    "file": "days/day_01/edition_00696.rpy",
+    "placement": "before",
+    "anchor": "\"Он выключил приёмник и повернул его разобранной стороной ко мне.\"",
+    "track": null,
+    "reason": "Приёмник выключен, начинается сосредоточенный разговор о поломке.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 162
+  },
+  {
+    "file": "days/day_01/edition_01648.rpy",
+    "placement": "before",
+    "anchor": "\"Я откинулся на спинку стула.\"",
+    "track": null,
+    "reason": "Совместная работа завершена; оставить передышку и разговор без бесконечной темы.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 297
+  },
+  {
+    "file": "days/day_01/edition_01919.rpy",
+    "placement": "before",
+    "anchor": "\"Он записал положение указателя в блокнот.\"",
+    "track": null,
+    "reason": "После настройки приёмника убрать длительную техническую подложку.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 263
+  },
+  {
+    "file": "days/day_01/edition_02302.rpy",
+    "placement": "before",
+    "anchor": "\"Некоторое время мы ещё постояли в тени.\"",
+    "track": null,
+    "reason": "От камешков к тихому созерцанию озера.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 346
+  },
+  {
+    "file": "days/day_02/edition_04017.rpy",
+    "placement": "before",
+    "anchor": "\"Он вложил между страницами закладку и закрыл книгу.\"",
+    "track": null,
+    "reason": "Книга закрыта, переход к ночному разговору и сну.",
+    "command": "stop music fadeout 2.0",
+    "result_line": 234
+  },
+  {
+    "file": "days/day_03/edition_03461.rpy",
+    "placement": "before",
+    "anchor": "\"В воздухе чувствовался запах пыли и сырого бетона.\"",
+    "track": "another_dimension",
+    "reason": "Появление разрушенного города после исходной звуковой пустоты.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/another_dimension.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"another_dimension\"])",
+    "result_line": 166
+  },
+  {
+    "file": "days/day_03/edition_04716.rpy",
+    "placement": "before",
+    "anchor": "\"Я сделал шаг.\"",
+    "track": "manifestations_of_the_heart",
+    "reason": "Возвращение из города в лагерь; завершение темы опасности.",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/manifestations_of_the_heart.ogg\" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains[\"manifestations_of_the_heart\"])",
+    "result_line": 149
+  },
+  {
+    "file": "days/prologue/edition_00179.rpy",
+    "placement": "before",
+    "anchor": "\"Вскоре со стороны передней двери послышались шаги.\"",
+    "track": null,
+    "command": "stop music fadeout 2.0",
+    "reason": "Перекличка — музыкальная пауза перед существующим возобновлением темы при отъезде.",
+    "result_line": 200
+  },
+  {
+    "file": "days/day_02/edition_03492.rpy",
+    "placement": "moved_before",
+    "anchor": "\"Её пальцы коснулись их, и первые звуки разошлись по вечерней площадке.\"",
+    "track": "asnam_the_porch_duet",
+    "command": "play music \"mods/Nier sovyonok/audio/ost/asnam_the_porch_duet.ogg\" noloop fadeout 1.0 fadein 1.5 volume .65",
+    "reason": "Перенести прежний старт дуэта из разговора за ужином к первым звукам гитары; файл/уровень/одноразовое исполнение прежние.",
+    "result_line": 333
+  }
+]

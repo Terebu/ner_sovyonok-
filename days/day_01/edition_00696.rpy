@@ -4,6 +4,8 @@ label ns_ed_1_00696:
     $ save_name = "Сцена 1. Знакомство с 9S"
     $ ns_d1_scene_name = "Сцена 1. Знакомство с 9S"
     $ ns_v611_scene = "Сцена 1. Знакомство с 9S"
+    # Музыкальный акцент: Тёплое знакомство с соседом вместо наследуемой темы встречи у ворот.
+    play music "mods/Nier sovyonok/audio/ost/green_tea.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["green_tea"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines
@@ -156,6 +158,8 @@ label ns_ed_1_00755:
     $ ns_reveal_name('nines')
     ns_nines "Сопротивление меняется нормально."
     ns_nines "Но я ещё не проверял контакты под нагрузкой."
+    # Музыкальный акцент: Приёмник выключен, начинается сосредоточенный разговор о поломке.
+    stop music fadeout 2.0
     "Он выключил приёмник и повернул его разобранной стороной ко мне."
     $ ns_reveal_name('nines')
     ns_nines "Ты тоже разбираешься в электронике?"

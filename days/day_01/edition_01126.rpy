@@ -4,6 +4,8 @@ label ns_ed_1_01126:
     $ save_name = "Сцена 3. Планы на утро"
     $ ns_d1_scene_name = "Сцена 3. Планы на утро"
     $ ns_v611_scene = "Сцена 3. Планы на утро"
+    # Музыкальный акцент: Лёгкое обсуждение утренних планов.
+    play music "mods/Nier sovyonok/audio/ost/frolic.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["frolic"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

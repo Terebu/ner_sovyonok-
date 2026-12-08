@@ -4,6 +4,8 @@ label ns_ed_3_03825:
     $ save_name = "D3-05D — Не смотреть сквозь неё"
     $ ns_d1_scene_name = "D3-05D — Не смотреть сквозь неё"
     $ ns_v611_scene = "D3-05D"
+    # Музыкальный акцент: Опасность города и спасение; единая тема для альтернатив, без перезапуска при том же файле.
+    play music "mods/Nier sovyonok/audio/ost/lost_paradise.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["lost_paradise"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

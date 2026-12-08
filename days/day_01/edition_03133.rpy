@@ -4,6 +4,8 @@ label ns_ed_1_03133:
     $ save_name = "Сцена 2. Знакомая мелодия"
     $ ns_d1_scene_name = "Сцена 2. Знакомая мелодия"
     $ ns_v611_scene = "Сцена 2. Знакомая мелодия"
+    # Музыкальный акцент: Перед живым исполнением убрать фоновую музыку; ASNAM начинает по прежней реплике.
+    stop music fadeout 2.0
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

@@ -4,6 +4,8 @@ label ns_ed_1_02178:
     $ save_name = "Сцена 2. Старые привычки"
     $ ns_d1_scene_name = "Сцена 2. Старые привычки"
     $ ns_v611_scene = "Сцена 2. Старые привычки"
+    # Музыкальный акцент: После обеда — пауза для разговора о привычках.
+    stop music fadeout 2.0
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

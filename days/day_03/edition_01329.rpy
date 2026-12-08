@@ -4,6 +4,8 @@ label ns_ed_3_01329:
     $ save_name = "D3-03C — Кислое яблоко"
     $ ns_d1_scene_name = "D3-03C — Кислое яблоко"
     $ ns_v611_scene = "D3-03C"
+    # Музыкальный акцент: Дневная встреча с A2.
+    play music "mods/Nier sovyonok/audio/ost/summer_crush.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["summer_crush"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

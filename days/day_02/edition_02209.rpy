@@ -4,6 +4,8 @@ label ns_ed_2_02209:
     $ save_name = "D2R2-03F — Два листа"
     $ ns_d1_scene_name = "D2R2-03F — Два листа"
     $ ns_v611_scene = "D2R2-03F"
+    # Музыкальный акцент: Спокойная совместная работа с Белой.
+    play music "mods/Nier sovyonok/audio/ost/warm_horizon.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["warm_horizon"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

@@ -4,6 +4,8 @@ label ns_ed_3_05693:
     $ save_name = "D3-08A — Пока не гаси свет"
     $ ns_d1_scene_name = "D3-08A — Пока не гаси свет"
     $ ns_v611_scene = "D3-08A"
+    # Музыкальный акцент: Отбой: закончить любую тему личной ветви и оставить звуки домика.
+    stop music fadeout 2.0
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

@@ -4,6 +4,8 @@ label ns_ed_3_05310:
     $ save_name = "D3-07C — Расстояние между нами"
     $ ns_d1_scene_name = "D3-07C — Расстояние между нами"
     $ ns_v611_scene = "D3-07C"
+    # Музыкальный акцент: Тихий разговор с A2.
+    play music "mods/Nier sovyonok/audio/ost/forget_me_not.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["forget_me_not"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

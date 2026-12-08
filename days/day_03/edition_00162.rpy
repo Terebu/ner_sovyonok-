@@ -4,6 +4,8 @@ label ns_ed_3_00162:
     $ save_name = "D3-01B — Завтрак всё-таки будет"
     $ ns_d1_scene_name = "D3-01B — Завтрак всё-таки будет"
     $ ns_v611_scene = "D3-01B"
+    # Музыкальный акцент: Завтрак: конец утренней музыкальной подложки.
+    stop music fadeout 2.0
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

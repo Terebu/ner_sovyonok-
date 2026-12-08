@@ -4,6 +4,8 @@ label ns_ed_2_01320:
     $ save_name = "D2R2-03B — Чтобы ничего не осталось"
     $ ns_d1_scene_name = "D2R2-03B — Чтобы ничего не осталось"
     $ ns_v611_scene = "D2R2-03B"
+    # Музыкальный акцент: Техническое занятие с 9S.
+    play music "mods/Nier sovyonok/audio/ost/coffee_jelly.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["coffee_jelly"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

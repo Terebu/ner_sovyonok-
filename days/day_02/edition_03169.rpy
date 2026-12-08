@@ -4,6 +4,8 @@ label ns_ed_2_03169:
     $ save_name = "D2R2-04B — Две колонки"
     $ ns_d1_scene_name = "D2R2-04B — Две колонки"
     $ ns_v611_scene = "D2R2-04B"
+    # Музыкальный акцент: Рабочие записи и сверка двух колонок: слышно окружение, а не прежнюю тему подготовки.
+    stop music fadeout 2.0
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

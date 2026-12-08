@@ -4,6 +4,8 @@ label ns_ed_2_01127:
     $ save_name = "D2R2-03A — Немного свободного места"
     $ ns_d1_scene_name = "D2R2-03A — Немного свободного места"
     $ ns_v611_scene = "D2R2-03A"
+    # Музыкальный акцент: Работа вместе с 2B.
+    play music "mods/Nier sovyonok/audio/ost/going_with_the_flow.ogg" loop fadeout 1.5 fadein 2.0 volume (ns_v611_music_gains["going_with_the_flow"])
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

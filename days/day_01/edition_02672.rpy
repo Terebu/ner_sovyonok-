@@ -4,6 +4,8 @@ label ns_ed_1_02672:
     $ save_name = "Сцена 4. Книга для цветовода"
     $ ns_d1_scene_name = "Сцена 4. Книга для цветовода"
     $ ns_v611_scene = "Сцена 4. Книга для цветовода"
+    # Музыкальный акцент: Книга и библиотечный поиск — музыка уступает тишине.
+    stop music fadeout 2.0
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines

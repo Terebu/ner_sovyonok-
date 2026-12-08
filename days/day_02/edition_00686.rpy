@@ -4,6 +4,8 @@ label ns_ed_2_00686:
     $ save_name = "D2R2-01E — Холодная пластинка"
     $ ns_d1_scene_name = "D2R2-01E — Холодная пластинка"
     $ ns_v611_scene = "D2R2-01E"
+    # Музыкальный акцент: Холодная пластинка: смена настроения, внимание к находке.
+    stop music fadeout 2.0
     hide ns_ed_frame
     hide ns_d1_twob
     hide ns_d1_nines
