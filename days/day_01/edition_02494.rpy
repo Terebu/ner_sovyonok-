@@ -90,6 +90,9 @@ label ns_ed_1_02494:
     "Я поставил опустевший горшок обратно на полотенце."
     ns_semyon "Пациент извлечён."
     ns_semyon "Дальнейшие действия, доктор?"
+    if renpy.showing('ns_d1_sixo') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_sixo') != ('pioneer_happy_happy',):
+        show ns_ed_sixo pioneer_happy_happy as ns_d1_sixo at renpy.get_at_list('ns_d1_sixo')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "6O рассмеялась и указала на горшок побольше."
     show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)

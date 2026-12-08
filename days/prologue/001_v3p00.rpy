@@ -139,7 +139,7 @@ label ns611_V3P00:
     $ ns_background('ext_camp_entrance_day', transition=Dissolve(.75), keep_cast=True)
     "Перехватив сумку поудобнее, я пошёл к воротам."
     $ ns_background('ext_bus_sunset', transition=Dissolve(.75), keep_cast=True)
-    $ ns_play_ambience('ns_amb_departure')
+    #$ ns_play_ambience('ns_amb_departure') not changes without apply 
     "Ближе к стоянке воздух снова наполнился гамом."
     "Пионеры толкались у открытых люков багажника, перекрикивались, искали потерянные панамки и спорили, чей рюкзак лежит сверху."
     "Кто-то опять обнимался, хотя через пять минут им предстояло сидеть через проход друг от друга."

@@ -1,0 +1,4 @@
+# -*- coding: utf-8 -*-
+label ns_expression_catalog:
+    $ rf_report("expression_catalog",dict(ok=True,originals=ns_gallery_original_images,costumes=[list(key)+[value] for key,value in ns_edition_costumes.items()]))
+    $ renpy.quit()

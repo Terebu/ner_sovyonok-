@@ -95,6 +95,9 @@ label ns_ed_3_05438:
     "Я опустил взгляд на свои ботинки."
     "На подошвах ещё оставалась светлая бетонная пыль."
     ns_semyon "Вот бы завтра с остальным так же получилось."
+    if renpy.showing('ns_d1_twentyone') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twentyone') != ('pioneer_reserved_thoughtful',):
+        show ns_ed_twentyone pioneer_reserved_thoughtful as ns_d1_twentyone at renpy.get_at_list('ns_d1_twentyone')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "21O задумалась."
     $ ns_reveal_name('twentyone')
     ns_twentyone "Завтра мы сможем сравнить ваши наблюдения со схемой лагеря."
@@ -125,6 +128,9 @@ label ns_ed_3_05438:
     ns_semyon "Ладно."
     ns_semyon "Пора домой."
     ns_semyon "Спасибо, что позволила просто посидеть."
+    if renpy.showing('ns_d1_twentyone') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twentyone') != ('pioneer_relaxed_subtle_smile',):
+        show ns_ed_twentyone pioneer_relaxed_subtle_smile as ns_d1_twentyone at renpy.get_at_list('ns_d1_twentyone')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "21O улыбнулась."
     show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.28)
     $ renpy.with_statement(Dissolve(.35), always=True)

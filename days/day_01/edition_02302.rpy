@@ -139,6 +139,9 @@ label ns_ed_1_02349:
     "Вот ведь."
     "Я на мгновение закрыл глаза."
     ns_semyon "Вот именно этого повторять не нужно."
+    if renpy.showing('ns_d1_twob') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twob') != ('pioneer_relaxed_soft_smile',):
+        show ns_ed_twob pioneer_relaxed_soft_smile as ns_d1_twob at renpy.get_at_list('ns_d1_twob')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Когда я снова открыл глаза, 2B слегка улыбалась."
     "Она заняла моё место, выбрала подходящий участок воды и бросила свой камень."
     "Тот отскочил трижды."
@@ -308,6 +311,9 @@ label ns_ed_1_02430:
     ns_semyon "Да, я понимаю."
     "Я перевёл взгляд на озеро."
     ns_semyon "Просто сейчас с тобой гораздо легче разговаривать."
+    if renpy.showing('ns_d1_twob') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twob') != ('pioneer_arms_crossed_thoughtful',):
+        show ns_ed_twob pioneer_arms_crossed_thoughtful as ns_d1_twob at renpy.get_at_list('ns_d1_twob')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "2B ненадолго задумалась."
     "Она посмотрела на дорожку, ведущую обратно к лагерю, затем снова повернулась ко мне."
     $ ns_reveal_name('twob')
@@ -325,6 +331,9 @@ label ns_ed_1_02430:
     "Да и она обо мне практически ничего не знала."
     "Теперь же мы успели немного поговорить, вместе прогуляться и даже устроить небольшое соревнование, в котором я, к собственному сожалению, оказался не самым успешным участником."
     ns_semyon "Ну, тогда приятно познакомиться ещё раз."
+    if renpy.showing('ns_d1_twob') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twob') != ('pioneer_relaxed_soft_smile',):
+        show ns_ed_twob pioneer_relaxed_soft_smile as ns_d1_twob at renpy.get_at_list('ns_d1_twob')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "2B слегка улыбнулась."
     $ ns_reveal_name('twob')
     ns_twob "Взаимно, Семён."

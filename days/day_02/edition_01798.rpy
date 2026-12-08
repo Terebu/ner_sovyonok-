@@ -95,6 +95,9 @@ label ns_ed_2_01798:
     "Я проследил за её взглядом."
     ns_semyon "Можем сейчас пройтись и посмотреть."
     ns_semyon "Чтобы потом с полной тележкой не разворачиваться."
+    if renpy.showing('ns_d1_sixo') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_sixo') != ('pioneer_excited_delighted',):
+        show ns_ed_sixo pioneer_excited_delighted as ns_d1_sixo at renpy.get_at_list('ns_d1_sixo')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "6O заметно оживилась."
     $ ns_reveal_name('sixo')
     ns_sixo "Давай!"
@@ -106,6 +109,9 @@ label ns_ed_2_01798:
     "Я посмотрел на горшок в её руках."
     ns_semyon "Так."
     ns_semyon "Тележку нам пока не дали, цветок мы тоже не взяли."
+    if renpy.showing('ns_d1_sixo') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_sixo') != ('pioneer_happy_happy',):
+        show ns_ed_sixo pioneer_happy_happy as ns_d1_sixo at renpy.get_at_list('ns_d1_sixo')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "6O рассмеялась."
     show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -137,6 +143,9 @@ label ns_ed_2_01798:
     "Я представил, сколько таких горшков придётся перевезти."
     ns_semyon "Красота требует жертв."
     ns_semyon "Преимущественно от тех, кто её переносит."
+    if renpy.showing('ns_d1_sixo') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_sixo') != ('pioneer_happy_happy',):
+        show ns_ed_sixo pioneer_happy_happy as ns_d1_sixo at renpy.get_at_list('ns_d1_sixo')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "6O рассмеялась."
     show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -230,6 +239,9 @@ label ns_ed_2_01798:
     $ ns_reveal_name('sixo')
     ns_sixo "Главное, не пытаться всё сразу увезти."
     ns_semyon "Лучше два раза спокойно пройти, чем один раз очень быстро, а потом полчаса собирать землю."
+    if renpy.showing('ns_d1_sixo') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_sixo') != ('pioneer_happy_happy',):
+        show ns_ed_sixo pioneer_happy_happy as ns_d1_sixo at renpy.get_at_list('ns_d1_sixo')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "6O рассмеялась."
     show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -256,6 +268,9 @@ label ns_ed_2_01798:
     "Я посмотрел на часы."
     "До начала подготовки оставалось достаточно времени, чтобы вернуться к хозяйственному помещению."
     ns_semyon "Пойдём."
+    if renpy.showing('ns_d1_sixo') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_sixo') != ('pioneer_happy_happy',):
+        show ns_ed_sixo pioneer_happy_happy as ns_d1_sixo at renpy.get_at_list('ns_d1_sixo')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "6O улыбнулась и направилась обратно по дороге, которую мы только что проверили."
     show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -356,6 +371,9 @@ label ns_ed_2_01798:
     $ ns_reveal_name('sixo')
     $ ns_reveal_name('sixo')
     ns_semyon "Главное, не забудь про наш испытательный маршрут."
+    if renpy.showing('ns_d1_sixo') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_sixo') != ('pioneer_happy_happy',):
+        show ns_ed_sixo pioneer_happy_happy as ns_d1_sixo at renpy.get_at_list('ns_d1_sixo')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "6O улыбнулась."
     ns_sixo "Не забуду!"
     ns_sixo "Теперь я его хорошо знаю."

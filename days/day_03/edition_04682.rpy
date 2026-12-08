@@ -20,12 +20,12 @@ label ns_ed_3_04682:
     ns_semyon "Попробуй."
     ns_semyon "Только один раз."
     "Девятка кивнул и снова поднёс прибор к панели."
-    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    show ns_ed_nines automata_idle_worried as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     ns_nines "Сейчас…"
     "Я продолжал удерживать створку, пока он занимался светящейся панелью."
     "На экране прибора появилось несколько строк."
-    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    show ns_ed_nines automata_idle_worried as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     "Девятка нажал кнопку сбоку, после чего под ними возникла тонкая полоска, которая начала постепенно заполняться."
@@ -61,8 +61,8 @@ label ns_ed_3_04682:
     ns_nines "Да."
     ns_nines "Сейчас не будем."
     "2B повернулась к нам."
-    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.28)
-    show expression 'ns_ed_twob automata_idle_neutral' as ns_d1_twob at ns_middle(0.72)
+    show ns_ed_nines automata_idle_worried as ns_d1_nines at ns_middle(0.28)
+    show ns_ed_twob automata_idle_strict as ns_d1_twob at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Закончили?"

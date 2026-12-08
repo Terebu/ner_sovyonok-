@@ -98,6 +98,9 @@ label ns_ed_3_05721:
     "Только сегодня читать уже совершенно не хотелось."
     ns_semyon "Пусть пока идут."
     ns_semyon "Семь километров всё-таки."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_happy',):
+        show ns_ed_nines pioneer_idle_happy as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Девятка негромко рассмеялся."
     ns_nines "У них ещё достаточно времени."
     "Я улыбнулся."
@@ -126,6 +129,9 @@ label ns_ed_3_05733:
     "Он осторожно закрыл дверцу."
     "Та снова скрипнула."
     ns_semyon "Напоминает о себе."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_happy',):
+        show ns_ed_nines pioneer_idle_happy as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Девятка негромко рассмеялся."
     "Я тоже улыбнулся."
     "На секунду удалось пошутить и не думать о том, что происходило в городе."

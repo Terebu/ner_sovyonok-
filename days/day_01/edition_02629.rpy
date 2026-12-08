@@ -91,6 +91,9 @@ label ns_ed_1_02629:
     ns_semyon "Если не слишком сложное."
     ns_semyon "Яичницу, макароны."
     ns_semyon "Иногда даже получается что-нибудь съедобное."
+    if renpy.showing('ns_d1_sixo') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_sixo') != ('pioneer_happy_happy',):
+        show ns_ed_sixo pioneer_happy_happy as ns_d1_sixo at renpy.get_at_list('ns_d1_sixo')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "6O улыбнулась."
     show expression 'ns_ed_sixo pioneer_idle_happy' as ns_d1_sixo at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -98,6 +101,9 @@ label ns_ed_1_02629:
     ns_sixo "А выпечку пробовал делать?"
     ns_semyon "Нет."
     ns_semyon "С ней у меня отношения исключительно потребительские."
+    if renpy.showing('ns_d1_sixo') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_sixo') != ('pioneer_happy_happy',):
+        show ns_ed_sixo pioneer_happy_happy as ns_d1_sixo at renpy.get_at_list('ns_d1_sixo')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "6O рассмеялась."
     "Она посмотрела на оставшуюся половину булочки, словно пыталась понять, насколько сложным может быть её приготовление."
     $ ns_reveal_name('sixo')

@@ -220,6 +220,9 @@ label ns_ed_1_01727:
     ns_devola "Поздравляю, Семён."
     ns_devola "Ты только что модернизировал нашу систему здравоохранения."
     ns_semyon "Главное, чтобы пациенты не пострадали."
+    if renpy.showing('ns_d1_devola') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_devola') != ('pioneer_laugh_laughing',):
+        show ns_ed_devola pioneer_laugh_laughing as ns_d1_devola at renpy.get_at_list('ns_d1_devola')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Девола рассмеялась и вернулась к белью."
     show expression 'ns_ed_devola pioneer_idle_cheerful' as ns_d1_devola at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -262,6 +265,9 @@ label ns_ed_1_01727:
     $ ns_reveal_name('popola')
     ns_popola "Тогда ты мог бы предупредить заранее."
     ns_semyon "Но тогда проверка потеряла бы смысл."
+    if renpy.showing('ns_d1_popola') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_popola') != ('pioneer_idle_laughing',):
+        show ns_ed_popola pioneer_idle_laughing as ns_d1_popola at renpy.get_at_list('ns_d1_popola')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Попола тихо рассмеялась и вернулась к записям."
     "Мы продолжили работу."
     show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.28)
@@ -389,6 +395,9 @@ label ns_ed_1_01781:
     ns_devola "Всё?"
     $ ns_reveal_name('popola')
     ns_popola "Всё."
+    if renpy.showing('ns_d1_devola') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_devola') != ('pioneer_idle_cheerful',):
+        show ns_ed_devola pioneer_idle_cheerful as ns_d1_devola at renpy.get_at_list('ns_d1_devola')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Девола повернулась ко мне и довольно улыбнулась."
     show expression 'ns_ed_devola pioneer_idle_cheerful' as ns_d1_devola at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -474,15 +483,24 @@ label ns_ed_1_01840:
     ns_sixo "Семён!"
     ns_sixo "А ты чего здесь?"
     ns_semyon "Руки пришёл помыть."
+    if renpy.showing('ns_d1_devola') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_devola') != ('pioneer_teasing_sly_smile',):
+        show ns_ed_devola pioneer_teasing_sly_smile as ns_d1_devola at renpy.get_at_list('ns_d1_devola')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Девола усмехнулась."
     show expression 'ns_ed_devola pioneer_idle_cheerful' as ns_d1_devola at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
     $ ns_reveal_name('devola')
     ns_devola "И совершенно случайно помог нам с бельём."
+    if renpy.showing('ns_d1_sixo') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_sixo') != ('pioneer_idle_surprised',):
+        show ns_ed_sixo pioneer_idle_surprised as ns_d1_sixo at renpy.get_at_list('ns_d1_sixo')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "6O удивлённо посмотрела на меня."
     $ ns_reveal_name('sixo')
     ns_sixo "Правда?"
     ns_semyon "Сам не заметил, как это произошло."
+    if renpy.showing('ns_d1_devola') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_devola') != ('pioneer_laugh_laughing',):
+        show ns_ed_devola pioneer_laugh_laughing as ns_d1_devola at renpy.get_at_list('ns_d1_devola')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Девола рассмеялась."
     show expression 'ns_ed_devola pioneer_idle_cheerful' as ns_d1_devola at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -537,6 +555,9 @@ label ns_ed_1_01840:
     ns_devola "На гитаре."
     ns_semyon "А-а."
     ns_semyon "Понятно."
+    if renpy.showing('ns_d1_popola') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_popola') != ('pioneer_idle_gentle_smile',):
+        show ns_ed_popola pioneer_idle_gentle_smile as ns_d1_popola at renpy.get_at_list('ns_d1_popola')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Попола улыбнулась."
     show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -564,6 +585,9 @@ label ns_ed_1_01840:
     ns_devola "Если услышишь вечером музыку, приходи."
     ns_devola "Только концертных билетов у нас нет."
     ns_semyon "Как-нибудь переживу."
+    if renpy.showing('ns_d1_devola') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_devola') != ('pioneer_idle_cheerful',):
+        show ns_ed_devola pioneer_idle_cheerful as ns_d1_devola at renpy.get_at_list('ns_d1_devola')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Девола улыбнулась."
     "Я перекинул полотенце через плечо."
     ns_semyon "Ладно, не буду больше отвлекать."

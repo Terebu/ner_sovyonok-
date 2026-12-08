@@ -185,6 +185,9 @@ label ns_ed_3_01959:
     "Потом ещё одну."
     "Незнакомец по-прежнему оставался незнакомцем."
     ns_semyon "Здесь он вообще когда-нибудь с ним заговорит?"
+    if renpy.showing('ns_d1_twentyone') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twentyone') != ('pioneer_relaxed_subtle_smile',):
+        show ns_ed_twentyone pioneer_relaxed_subtle_smile as ns_d1_twentyone at renpy.get_at_list('ns_d1_twentyone')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "21O усмехнулась."
     show ns_ed_twentyone pioneer_idle_subtle_smile as ns_d1_twentyone at ns_middle(0.28)
     show ns_ed_twentyone as ns_d1_twentyone at ns_middle(.5)
@@ -198,6 +201,9 @@ label ns_ed_3_01959:
     "Я посмотрел на количество уже перелистнутых страниц."
     ns_semyon "М-да."
     ns_semyon "Если начнём читать вечером, к отбою они, возможно, даже познакомятся."
+    if renpy.showing('ns_d1_twentyone') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twentyone') != ('pioneer_relaxed_subtle_smile',):
+        show ns_ed_twentyone pioneer_relaxed_subtle_smile as ns_d1_twentyone at renpy.get_at_list('ns_d1_twentyone')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "21O негромко рассмеялась."
     show ns_ed_twentyone pioneer_idle_subtle_smile as ns_d1_twentyone at ns_middle(0.28)
     show ns_ed_twentyone as ns_d1_twentyone at ns_middle(.5)

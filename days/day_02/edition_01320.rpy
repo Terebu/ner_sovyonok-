@@ -141,6 +141,9 @@ label ns_ed_2_01320:
     "Основание осталось неподвижным."
     "Затем он освободил крепление и потянул стойку вверх."
     "На этот раз металлическая часть вышла без особых усилий."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_gentle_smile',):
+        show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S посмотрел на меня с довольной улыбкой."
     $ ns_reveal_name('nines')
     ns_nines "Получилось!"
@@ -183,6 +186,9 @@ label ns_ed_2_01320:
     ns_nines "О, тогда нужно будет посмотреть, чтобы мы друг другу не мешали."
     ns_semyon "Вот именно."
     ns_semyon "А то построите там ботанический сад с выставкой технических достижений."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_happy',):
+        show ns_ed_nines pioneer_idle_happy as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S рассмеялся."
     show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -235,6 +241,9 @@ label ns_ed_2_01320:
     ns_nines "Хочу сделать так, чтобы можно было поставить его на стол или взять с собой, если вечером куда-нибудь идёшь."
     ns_semyon "Вполне полезная штука."
     ns_semyon "Особенно если ночью опять отправят куда-нибудь за тридевять земель."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_gentle_smile',):
+        show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S улыбнулся."
     show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)

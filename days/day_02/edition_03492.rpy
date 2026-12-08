@@ -33,6 +33,9 @@ label ns_ed_2_03492:
     $ ns_reveal_name('twentyone')
     ns_twentyone "Завтра можешь попробовать ничего не планировать."
     ns_semyon "Я сегодня именно так и сделал."
+    if renpy.showing('ns_d1_twentyone') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twentyone') != ('pioneer_relaxed_subtle_smile',):
+        show ns_ed_twentyone pioneer_relaxed_subtle_smile as ns_d1_twentyone at renpy.get_at_list('ns_d1_twentyone')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "21O негромко рассмеялась."
     "Кажется, у нас с ней несколько разные представления о спокойном дне."
     "Впрочем, спорить не хотелось."
@@ -177,6 +180,9 @@ label ns_ed_2_03542:
     "Я придвинул тарелку немного ближе к себе."
     ns_semyon "Нет уж."
     ns_semyon "Сегодня своё никому не отдам."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_happy',):
+        show ns_ed_nines pioneer_idle_happy as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S рассмеялся."
     show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -194,7 +200,7 @@ label ns_ed_2_03542:
     play music "mods/Nier sovyonok/audio/ost/asnam_the_porch_duet.ogg" noloop fadeout 1.0 fadein 1.5 volume .65
     "Когда мы уже собирались уходить, мимо нашего столика прошла 6O с пустым подносом в руках."
     "Заметив меня, девушка остановилась."
-    show ns_ed_nines pioneer_idle_neutral as ns_d1_nines at ns_middle(0.28)
+    show ns_ed_nines pioneer_idle_happy as ns_d1_nines at ns_middle(0.28)
     show ns_ed_sixo pioneer_idle_neutral as ns_d1_sixo at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
@@ -213,12 +219,18 @@ label ns_ed_2_03542:
     ns_sixo "Больше не наклоняется."
     ns_semyon "Отлично."
     ns_semyon "Значит, завтра опять ничего делать не придётся?"
+    if renpy.showing('ns_d1_sixo') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_sixo') != ('pioneer_idle_curious',):
+        show ns_ed_sixo pioneer_idle_curious as ns_d1_sixo at renpy.get_at_list('ns_d1_sixo')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "6O задумалась."
     $ ns_reveal_name('sixo')
     ns_sixo "Ну…"
     ns_sixo "Полить, наверное."
     "Я посмотрел на неё."
     ns_semyon "Кажется, наш выходной опять отменяется."
+    if renpy.showing('ns_d1_sixo') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_sixo') != ('pioneer_happy_happy',):
+        show ns_ed_sixo pioneer_happy_happy as ns_d1_sixo at renpy.get_at_list('ns_d1_sixo')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "6O рассмеялась."
     $ ns_reveal_name('sixo')
     ns_sixo "Да там совсем немного!"

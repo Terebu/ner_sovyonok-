@@ -120,6 +120,9 @@ label ns_ed_1_03047:
     ns_semyon "Днём было довольно тепло."
     ns_white "Вечером в лагере обычно приятнее."
     ns_semyon "Особенно после целого дня на ногах."
+    if renpy.showing('ns_d1_white') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_white') != ('pioneer_idle_slight_smile',):
+        show ns_ed_white pioneer_idle_slight_smile as ns_d1_white at renpy.get_at_list('ns_d1_white')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Белая слегка улыбнулась."
     ns_white "Успел уже устать?"
     ns_semyon "Пока не настолько, чтобы отказаться от ужина."
@@ -169,6 +172,9 @@ label ns_ed_1_03101:
     "Я остановился, чтобы не задеть мокрое место подносом."
     ns_semyon "Спасибо."
     ns_semyon "А то ещё пришлось бы знакомиться с особенностями местной уборки."
+    if renpy.showing('ns_d1_a2') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_a2') != ('pioneer_relaxed_smirking',):
+        show ns_ed_a2 pioneer_relaxed_smirking as ns_d1_a2 at renpy.get_at_list('ns_d1_a2')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "A2 коротко усмехнулась."
     "Она немного подождала, пока я освобожу поднос, после чего направилась к выходу."
     hide ns_d1_a2

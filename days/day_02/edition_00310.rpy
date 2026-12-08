@@ -154,6 +154,9 @@ label ns_ed_2_00352:
     ns_semyon "А то к вечеру у нас половина лагеря окажется артистами."
     "A2 покосилась на меня."
     $ ns_reveal_name('a2')
+    if renpy.showing('ns_d1_a2') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_a2') != ('pioneer_arms_crossed_skeptical',):
+        show ns_ed_a2 pioneer_arms_crossed_skeptical as ns_d1_a2 at renpy.get_at_list('ns_d1_a2')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     ns_a2 "Даже не начинай."
     "Я невинно пожал плечами."
     "В конце концов, я всего лишь предложил рассмотреть такую возможность."
@@ -225,6 +228,9 @@ label ns_ed_2_00413:
     ns_a2 "И ты там смотри, ничего лишнего за меня не обещай."
     ns_semyon "А я как раз хотел предложить тебе сольный номер."
     $ ns_reveal_name('a2')
+    if renpy.showing('ns_d1_a2') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_a2') != ('pioneer_annoyed_annoyed',):
+        show ns_ed_a2 pioneer_annoyed_annoyed as ns_d1_a2 at renpy.get_at_list('ns_d1_a2')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     ns_a2 "Сам и выступишь."
     "С этими словами она направилась к спортивной площадке."
     hide ns_d1_a2

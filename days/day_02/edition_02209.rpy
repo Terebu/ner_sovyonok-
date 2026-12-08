@@ -138,6 +138,9 @@ label ns_ed_2_02209:
     ns_white "А нужно ли ему знать, кто переносил скамейки?"
     ns_semyon "Вряд ли."
     ns_semyon "Хотя A2 наверняка оценила бы отдельное упоминание её вклада в развитие лагерной культуры."
+    if renpy.showing('ns_d1_white') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_white') != ('pioneer_idle_slight_smile',):
+        show ns_ed_white pioneer_idle_slight_smile as ns_d1_white at renpy.get_at_list('ns_d1_white')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Белая улыбнулась."
     show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -257,6 +260,9 @@ label ns_ed_2_02209:
     $ ns_reveal_name('white')
     ns_white "Именно поэтому полезно разговаривать с людьми до того, как начнёшь составлять расписание."
     ns_semyon "А я утром думал, что достаточно красиво всё переписать."
+    if renpy.showing('ns_d1_white') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_white') != ('pioneer_idle_slight_smile',):
+        show ns_ed_white pioneer_idle_slight_smile as ns_d1_white at renpy.get_at_list('ns_d1_white')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Белая негромко рассмеялась."
     show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -292,6 +298,9 @@ label ns_ed_2_02209:
     "Я сделал небольшой глоток."
     ns_semyon "Не знаю."
     ns_semyon "Вроде бы собирался сегодня просто гулять по лагерю, а теперь сижу у командующей и составляю график перевозки цветочных горшков."
+    if renpy.showing('ns_d1_white') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_white') != ('pioneer_idle_slight_smile',):
+        show ns_ed_white pioneer_idle_slight_smile as ns_d1_white at renpy.get_at_list('ns_d1_white')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Белая рассмеялась."
     show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)

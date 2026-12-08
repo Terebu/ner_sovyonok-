@@ -55,6 +55,9 @@ label ns_ed_2_03866:
     ns_white "Вы вдвоём?"
     ns_semyon "Добрый вечер."
     ns_semyon "Извините, что так поздно."
+    if renpy.showing('ns_d1_white') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_white') != ('pioneer_idle_surprised',):
+        show ns_ed_white pioneer_idle_surprised as ns_d1_white at renpy.get_at_list('ns_d1_white')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Белая немного удивлённо посмотрела на нас."
     $ ns_reveal_name('white')
     ns_white "Я думала, на сегодня вы уже закончили со всеми делами."

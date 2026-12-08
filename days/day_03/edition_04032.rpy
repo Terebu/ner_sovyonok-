@@ -21,7 +21,7 @@ label ns_ed_3_04032:
     $ ns_play_ambience('ambience_camp_center_day')
     "Машина продолжала приближаться."
     "Я приготовился отступить за бетонную плиту, когда из прохода между соседними зданиями донёсся женский голос."
-    show expression 'ns_ed_twentyone automata_idle_neutral' as ns_d1_twentyone at ns_middle(0.5)
+    show ns_ed_twentyone automata_reserved_strict as ns_d1_twentyone at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twentyone')
     ns_twentyone "Семён!"
@@ -146,7 +146,7 @@ label ns_ed_3_04032:
     "Здесь свет с улицы почти не проникал за выступы стен, а воздух оказался заметно прохладнее."
     "Я прислонился плечом к бетону и попытался отдышаться."
     "Девушка заметила, что я продолжаю придерживать левую руку."
-    show expression 'ns_ed_twentyone automata_idle_neutral' as ns_d1_twentyone at ns_middle(0.5)
+    show ns_ed_twentyone automata_reserved_strict as ns_d1_twentyone at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twentyone')
     ns_twentyone "Запястье повреждено?"

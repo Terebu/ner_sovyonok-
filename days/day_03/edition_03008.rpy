@@ -176,6 +176,9 @@ label ns_ed_3_03076:
     ns_twentyone "Добрый вечер."
     ns_twentyone "Сегодня мы начнём с небольших литературных чтений, после которых перейдём к музыкальной части."
     "Кто-то из зрителей захлопал в ладоши, и остальные тут же присоединились."
+    if renpy.showing('ns_d1_twentyone') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twentyone') != ('pioneer_relaxed_subtle_smile',):
+        show ns_ed_twentyone pioneer_relaxed_subtle_smile as ns_d1_twentyone at renpy.get_at_list('ns_d1_twentyone')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "21O улыбнулась и дождалась, пока аплодисменты стихнут."
     show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -195,6 +198,9 @@ label ns_ed_3_03076:
     "Следом выступил парень с коротким юмористическим рассказом."
     "Особенно удачно ему получилось изобразить разговор двух соседей, которые никак не могли договориться, кому принадлежит яблоня, выросшая между их участками."
     "Читая за одного из них, он немного понижал голос, а за другого говорил с таким возмущением, что уже через несколько реплик зрители начали смеяться."
+    if renpy.showing('ns_d1_twentyone') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twentyone') != ('pioneer_relaxed_subtle_smile',):
+        show ns_ed_twentyone pioneer_relaxed_subtle_smile as ns_d1_twentyone at renpy.get_at_list('ns_d1_twentyone')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Даже 21O, наблюдавшая за выступлением сбоку от сцены, несколько раз улыбнулась."
     show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -270,6 +276,9 @@ label ns_ed_3_03121:
     ns_nines "Учёл замечание 21O."
     "Он сел рядом и положил книгу себе на колени."
     ns_semyon "А ведь народ готов был слушать дальше."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_gentle_smile',):
+        show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Девятка улыбнулся."
     ns_nines "Хорошо, что им понравилось."
     ns_nines "Но целиком я сегодня читать не буду."
@@ -298,6 +307,9 @@ label ns_ed_3_03135:
     ns_twentyone "На этом литературную часть завершаем."
     ns_twentyone "Спасибо всем, кто сегодня выступал и слушал."
     "Раздались аплодисменты."
+    if renpy.showing('ns_d1_twentyone') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twentyone') != ('pioneer_relaxed_subtle_smile',):
+        show ns_ed_twentyone pioneer_relaxed_subtle_smile as ns_d1_twentyone at renpy.get_at_list('ns_d1_twentyone')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "21O улыбнулась."
     $ ns_reveal_name('twentyone')
     ns_twentyone "Сейчас сделаем небольшой перерыв, а затем начнётся музыкальная часть."
@@ -330,6 +342,9 @@ label ns_ed_3_03135:
     ns_popola "Тогда удачи."
     ns_popola "Я отсюда послушаю."
     "Она указала на свободное место среди зрителей."
+    if renpy.showing('ns_d1_devola') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_devola') != ('pioneer_idle_cheerful',):
+        show ns_ed_devola pioneer_idle_cheerful as ns_d1_devola at renpy.get_at_list('ns_d1_devola')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Девола улыбнулась сестре."
     show expression 'ns_ed_devola pioneer_idle_cheerful' as ns_d1_devola at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.35), always=True)

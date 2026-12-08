@@ -184,6 +184,9 @@ label ns_ed_3_00622:
     ns_a2 "Я скамейки пришла двигать."
     $ ns_reveal_name('twentyone')
     ns_twentyone "Тогда и записывать тебя некуда."
+    if renpy.showing('ns_d1_a2') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_a2') != ('pioneer_relaxed_smirking',):
+        show ns_ed_a2 pioneer_relaxed_smirking as ns_d1_a2 at renpy.get_at_list('ns_d1_a2')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "A2 удовлетворённо усмехнулась."
     show ns_ed_a2 pioneer_idle_gentle_smile as ns_d1_a2 at ns_middle(0.84)
     $ renpy.with_statement(Dissolve(.35), always=True)

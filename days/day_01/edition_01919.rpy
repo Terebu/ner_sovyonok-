@@ -63,6 +63,9 @@ label ns_ed_1_01939:
     ns_nines "Хорошо, что мы утром туда посмотрели."
     ns_nines "Я бы опять начал проверять всю схему."
     ns_semyon "Зато теперь знаешь, куда смотреть в следующий раз."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_gentle_smile',):
+        show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S улыбнулся."
     show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -98,6 +101,9 @@ label ns_ed_1_01954:
     ns_nines "Ну как прогулка?"
     "Я придвинул к себе свободный стул и сел напротив него."
     ns_semyon "Побывал на спортплощадке, сходил в библиотеку, помог в медпункте."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_surprised',):
+        show ns_ed_nines pioneer_idle_surprised as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S удивлённо посмотрел на меня."
     $ ns_reveal_name('nines')
     ns_nines "В медпункте?"
@@ -109,6 +115,9 @@ label ns_ed_1_01954:
     ns_nines "А, понятно."
     ns_nines "Они утром собирались провести инвентаризацию."
     ns_semyon "Вот и попал под раздачу."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_happy',):
+        show ns_ed_nines pioneer_idle_happy as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S рассмеялся."
     ns_nines "Как это получилось?"
     ns_semyon "Зашёл руки помыть."
@@ -118,6 +127,9 @@ label ns_ed_1_01954:
     ns_nines "Получилось?"
     ns_semyon "Вроде бы да."
     ns_semyon "По крайней мере, после этого меня перестали рассматривать как потенциального помощника и начали использовать как полноценного работника."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_gentle_smile',):
+        show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S улыбнулся."
     ns_nines "Значит, ты уже успел познакомиться с Деволой и Пополой поближе."
     ns_semyon "Можно и так сказать."
@@ -143,6 +155,9 @@ label ns_ed_1_01954:
     "Наверное, это даже немного облегчало дело."
     ns_semyon "Пока нравится."
     ns_semyon "Правда, привыкаю к вашим именам."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_happy',):
+        show ns_ed_nines pioneer_idle_happy as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S рассмеялся."
     show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -152,6 +167,9 @@ label ns_ed_1_01954:
     ns_semyon "Просто немного необычные."
     ns_nines "А мне казалось, вполне обычные."
     ns_semyon "Ну, представь, если бы вместо моего имени тебе пришлось запоминать какой-нибудь дробный индекс."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_thinking_thoughtful',):
+        show ns_ed_nines pioneer_thinking_thoughtful as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S перестал улыбаться и задумался."
     $ ns_reveal_name('nines')
     ns_nines "Дробный?"
@@ -164,6 +182,9 @@ label ns_ed_1_01954:
     ns_nines "Хорошо."
     ns_nines "Буду звать тебя семь целых две десятых."
     ns_semyon "Даже не вздумай."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_happy',):
+        show ns_ed_nines pioneer_idle_happy as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S засмеялся ещё громче."
     "Я невольно улыбнулся."
     "Вот же зараза."
@@ -194,6 +215,9 @@ label ns_ed_1_01990:
     $ ns_edition_flags['day1_radio_tuning'] = 0
     ns_semyon "Давай покрутим."
     ns_nines "Хорошо."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_thinking_thoughtful',):
+        show ns_ed_nines pioneer_thinking_thoughtful as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Он осторожно взялся за ручку настройки и медленно повернул её."
     "Голос диктора постепенно утонул в шипении."
     "Сначала из динамика доносились только отдельные обрывки слов, которые невозможно было разобрать."
@@ -265,6 +289,9 @@ label ns_ed_1_01990:
     "Вместо песни со словами из динамика полилась инструментальная музыка."
     "Я немного прислушался."
     "Мелодия звучала спокойно, без голоса диктора и посторонних разговоров."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_gentle_smile',):
+        show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S отложил карандаш и довольно посмотрел на свои записи."
     $ ns_reveal_name('nines')
     ns_nines "Четыре станции."
@@ -347,6 +374,9 @@ label ns_ed_1_02027:
     $ ns_reveal_name('nines')
     ns_nines "Это же не танец!"
     ns_semyon "Начинается всё именно так."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_shy_embarrassed',):
+        show ns_ed_nines pioneer_shy_embarrassed as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S немного смутился."
     "На его лице появилась неловкая улыбка."
     $ ns_reveal_name('nines')
@@ -392,6 +422,9 @@ label ns_ed_1_02059:
     ns_nines "Теперь он общий."
     "Я посмотрел на него."
     ns_semyon "А если опять сломается?"
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_gentle_smile',):
+        show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S усмехнулся."
     show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)

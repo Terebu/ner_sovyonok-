@@ -143,6 +143,9 @@ label ns_ed_2_02012:
     "Я посмотрел на лежавшие друг на друге книги."
     ns_semyon "Удобно."
     ns_semyon "Наконец-то нашлось занятие, в котором моё любимое бездействие приносит пользу."
+    if renpy.showing('ns_d1_twentyone') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twentyone') != ('pioneer_relaxed_subtle_smile',):
+        show ns_ed_twentyone pioneer_relaxed_subtle_smile as ns_d1_twentyone at renpy.get_at_list('ns_d1_twentyone')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "21O улыбнулась."
     show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -266,6 +269,9 @@ label ns_ed_2_02012:
     $ ns_reveal_name('twentyone')
     ns_twentyone "А потом, возможно, почитаю."
     ns_semyon "Помочь?"
+    if renpy.showing('ns_d1_twentyone') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twentyone') != ('pioneer_reserved_thoughtful',):
+        show ns_ed_twentyone pioneer_reserved_thoughtful as ns_d1_twentyone at renpy.get_at_list('ns_d1_twentyone')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "21O ненадолго задумалась."
     $ ns_reveal_name('twentyone')
     ns_twentyone "Нет, спасибо."
@@ -312,6 +318,9 @@ label ns_ed_2_02012:
     "Подклеенная книга так и лежала под грузом."
     ns_semyon "Ну, уже неплохо."
     ns_semyon "Буду знать, если вдруг решу сменить род деятельности."
+    if renpy.showing('ns_d1_twentyone') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twentyone') != ('pioneer_relaxed_subtle_smile',):
+        show ns_ed_twentyone pioneer_relaxed_subtle_smile as ns_d1_twentyone at renpy.get_at_list('ns_d1_twentyone')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "21O слегка улыбнулась и снова взяла читательскую карточку."
     "Я посмотрел на часы."
     "До начала подготовки оставалось около десяти минут."
@@ -332,6 +341,9 @@ label ns_ed_2_02012:
     $ ns_reveal_name('twentyone')
     ns_twentyone "Для сверки, Семён."
     ns_semyon "Ну, это менее торжественно звучит."
+    if renpy.showing('ns_d1_twentyone') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twentyone') != ('pioneer_relaxed_subtle_smile',):
+        show ns_ed_twentyone pioneer_relaxed_subtle_smile as ns_d1_twentyone at renpy.get_at_list('ns_d1_twentyone')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "21O негромко рассмеялась и взяла следующую читательскую карточку."
     show expression 'ns_ed_twentyone pioneer_idle_subtle_smile' as ns_d1_twentyone at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)

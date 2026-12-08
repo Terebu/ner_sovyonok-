@@ -21,7 +21,7 @@ label ns_ed_3_04312:
     $ ns_play_ambience('ambience_camp_center_day')
     "Машина продолжала приближаться."
     "Я приготовился отступить за бетонную плиту, когда из прохода между зданиями раздался знакомый голос."
-    show expression 'ns_ed_popola automata_idle_neutral' as ns_d1_popola at ns_middle(0.5)
+    show ns_ed_popola automata_thoughtful_worried as ns_d1_popola at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('popola')
     ns_popola "Семён!"
@@ -122,7 +122,7 @@ label ns_ed_3_04312:
     "Хотя до лагерного домика ему, конечно, было далеко."
     "Попола остановилась рядом."
     "Её взгляд задержался на моём левом запястье."
-    show expression 'ns_ed_popola automata_idle_neutral' as ns_d1_popola at ns_middle(0.5)
+    show ns_ed_popola automata_thoughtful_worried as ns_d1_popola at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('popola')
     ns_popola "Семён, можно посмотреть твою руку?"
@@ -185,6 +185,9 @@ label ns_ed_3_04312:
     $ renpy.with_statement(Dissolve(.35), always=True)
     play sound "sound/sfx/fall_metal_door.ogg" noloop volume 0.172385
     "Мы оба повернулись в сторону входа."
+    if renpy.showing('ns_d1_popola') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_popola') != ('automata_thoughtful_worried',):
+        show ns_ed_popola automata_thoughtful_worried as ns_d1_popola at renpy.get_at_list('ns_d1_popola')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Попола перестала улыбаться и прислушалась."
     "Я поправил ткань на запястье, стараясь больше не задевать повреждённую руку."
     "Несколько секунд мы стояли неподвижно."

@@ -20,7 +20,7 @@ label ns_ed_1_00696:
     $ ns_play_ambience('ambience_camp_center_day')
     play sound "sound/sfx/open_door_1.ogg" noloop volume 0.250000
     "На пороге появился невысокий паренёк в пионерской форме."
-    show expression 'ns_ed_nines pioneer_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     "Короткие белые волосы, голубые глаза, довольно миловидное лицо."
     "Если бы не шорты вместо юбки, я, наверное, принял бы его за девушку."
@@ -30,10 +30,16 @@ label ns_ed_1_00696:
     ns_edition_voice_0 "Ты, наверное, новенький?"
     ns_semyon "Да."
     ns_semyon "Командующая сказала, что я теперь здесь живу."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_surprised',):
+        show ns_ed_nines pioneer_idle_surprised as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Он удивлённо приподнял брови."
     ns_edition_voice_0 "О!"
     ns_edition_voice_0 "Так мне всё-таки решили кого-то подселить?"
     "Паренёк обернулся через плечо, заглянув внутрь комнаты, словно проверяя, действительно ли освободившееся место ещё не занято моими вещами."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_gentle_smile',):
+        show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Затем снова посмотрел на меня."
     ns_nines "Ой, точно!"
     ns_nines "Ты же с дороги."
@@ -264,6 +270,9 @@ label ns_ed_1_00790:
     "Я пожал плечами."
     ns_semyon "Нет."
     ns_semyon "Просто хотелось бы однажды не проснуться рядом с работающим двигателем."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_gentle_smile',):
+        show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S на мгновение замер, а потом улыбнулся."
     $ ns_reveal_name('nines')
     ns_nines "Не переживай."

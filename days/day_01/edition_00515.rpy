@@ -24,7 +24,7 @@ label ns_ed_1_00515:
     "Я переступил порог и снял сумку с плеча, поставив её возле двери."
     "Первым делом посмотрел на письменный стол, за которым обычно сидела прежняя вожатая."
     "За ним действительно находилась женщина."
-    show ns_ed_white pioneer_idle_neutral as ns_d1_white at ns_middle(0.72)
+    show ns_ed_white pioneer_reserved_neutral as ns_d1_white at ns_middle(0.72)
     show ns_ed_white as ns_d1_white at ns_middle(.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     "На вид ей было лет двадцать пять."
@@ -179,6 +179,9 @@ label ns_ed_1_00580:
     ns_white "Программирование?"
     ns_semyon "Да."
     ns_semyon "Хотя с вашим оборудованием я, скорее всего, не знаком."
+    if renpy.showing('ns_d1_white') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_white') != ('pioneer_thoughtful_thoughtful',):
+        show ns_ed_white pioneer_thoughtful_thoughtful as ns_d1_white at renpy.get_at_list('ns_d1_white')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Белая немного задумалась."
     $ ns_reveal_name('white')
     ns_white "В таком случае тебе будет о чём поговорить с 9S."

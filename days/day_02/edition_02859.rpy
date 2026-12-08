@@ -356,6 +356,9 @@ label ns_ed_2_02984:
     "На нём оказалось несколько небольших рисунков, изображавших цветочные горшки разного размера."
     "Рядом с некоторыми были сделаны карандашные пометки."
     ns_semyon "Ты даже схему нарисовала?"
+    if renpy.showing('ns_d1_sixo') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_sixo') != ('pioneer_happy_happy',):
+        show ns_ed_sixo pioneer_happy_happy as ns_d1_sixo at renpy.get_at_list('ns_d1_sixo')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "6O улыбнулась."
     show ns_ed_sixo pioneer_idle_happy as ns_d1_sixo at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -366,7 +369,7 @@ label ns_ed_2_02984:
     $ ns_reveal_name('sixo')
     ns_sixo "А здесь можно несколько горшков поставить?"
     "2B подошла к ней и посмотрела на указанный участок."
-    show ns_ed_sixo pioneer_idle_neutral as ns_d1_sixo at ns_middle(0.28)
+    show ns_ed_sixo pioneer_happy_happy as ns_d1_sixo at ns_middle(0.28)
     show ns_ed_twob pioneer_idle_neutral as ns_d1_twob at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
@@ -401,7 +404,7 @@ label ns_ed_2_02984:
     "6O кивнула и отошла в сторону, освобождая дорогу."
     "Я подошёл к A2."
     ns_semyon "Последняя?"
-    show ns_ed_sixo pioneer_idle_neutral as ns_d1_sixo at ns_middle(0.16)
+    show ns_ed_sixo pioneer_happy_happy as ns_d1_sixo at ns_middle(0.16)
     $ renpy.with_statement(Dissolve(.55), always=True)
     show ns_ed_twob pioneer_idle_neutral as ns_d1_twob at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
@@ -513,6 +516,9 @@ label ns_ed_2_02984:
     "А теперь ещё и скамейки перетаскали."
     "Пожалуй, если собрать всё, что успело налипнуть за это время, мы с ним вполне могли бы открыть собственную клумбу."
     ns_semyon "Главное — осталось только решить, что там выращивать."
+    if renpy.showing('ns_d1_a2') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_a2') != ('pioneer_relaxed_smirking',):
+        show ns_ed_a2 pioneer_relaxed_smirking as ns_d1_a2 at renpy.get_at_list('ns_d1_a2')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "A2 усмехнулась и направилась к выходу с площадки."
     hide ns_d1_a2
     $ renpy.with_statement(Dissolve(.55), always=True)

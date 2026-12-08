@@ -48,7 +48,7 @@ label ns_ed_1_01352:
     "Выглядела она довольно аккуратно: одежда сидела ровно, волосы не выбивались из причёски, а сама книга лежала в руках так, словно её владелица привыкла обращаться с подобными вещами бережно."
     "Я сделал ещё несколько шагов."
     "Девушка услышала меня и подняла голову."
-    show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(.5)
+    show ns_ed_twentyone pioneer_formal_neutral as ns_d1_twentyone at ns_middle(.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     ns_edition_voice_0 "Тебе что-нибудь нужно?"
     ns_semyon "Доброе утро."
@@ -71,13 +71,16 @@ label ns_ed_1_01352:
     "Девушка внесла номер в карточку, проверила запись и отложила ручку."
     ns_edition_voice_0 "Хорошо."
     ns_edition_voice_0 "Теперь можешь брать книги."
+    if renpy.showing('ns_d1_twentyone') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twentyone') != ('pioneer_formal_strict',):
+        show ns_ed_twentyone pioneer_formal_strict as ns_d1_twentyone at renpy.get_at_list('ns_d1_twentyone')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     ns_edition_voice_0 "Срок возврата — до окончания смены."
     "Она положила карточку в небольшую коробку к остальным."
     ns_semyon "Спасибо."
     "Я посмотрел на неё."
     ns_semyon "А тебя как зовут?"
     "Девушка отложила карточки."
-    show expression 'ns_ed_twentyone pioneer_idle_neutral' as ns_d1_twentyone at ns_middle(0.5)
+    show ns_ed_twentyone pioneer_formal_strict as ns_d1_twentyone at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twentyone')
     ns_twentyone "21O."
@@ -119,6 +122,9 @@ label ns_ed_1_01352:
     "С другой — путешествия во времени."
     "Последняя тема почему-то привлекала меня несколько сильнее обычного."
     ns_semyon "А ты сама какую бы выбрала?"
+    if renpy.showing('ns_d1_twentyone') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twentyone') != ('pioneer_reserved_thoughtful',):
+        show ns_ed_twentyone pioneer_reserved_thoughtful as ns_d1_twentyone at renpy.get_at_list('ns_d1_twentyone')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "21O ненадолго задумалась."
     ns_twentyone "Зависит от того, что именно тебе интересно."
     ns_semyon "Справедливо."

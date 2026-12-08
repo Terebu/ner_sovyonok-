@@ -82,6 +82,9 @@ label ns_ed_1_00018:
     ns_edition_el "А ты чего ещё здесь?"
     "Я посмотрел сначала на него, потом на коробку."
     ns_semyon "Да вот, любуюсь местной архитектурой."
+    if renpy.showing('ns_original_el') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_original_el') != ('smile', 'pioneer'):
+        show el smile pioneer as ns_original_el at renpy.get_at_list('ns_original_el')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Электроник улыбнулся, но ответить не успел."
     ns_edition_sh "Серёж, либо ставим, либо несём."
     ns_edition_sh "У меня руки уже устали."
@@ -116,8 +119,14 @@ label ns_ed_1_00018:
     show us normal pioneer as ns_original_us at Transform(xalign=0.72, yalign=1.0)
     show dv normal pioneer2 as ns_original_dv at Transform(xalign=0.28, yalign=1.0)
     $ renpy.with_statement(Dissolve(.55), always=True)
+    if renpy.showing('ns_original_dv') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_original_dv') != ('angry', 'pioneer2'):
+        show dv angry pioneer2 as ns_original_dv at renpy.get_at_list('ns_original_dv')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     ns_edition_al "Рыжая, стой!"
     ns_edition_al "Половина моя!"
+    if renpy.showing('ns_original_us') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_original_us') != ('grin', 'pioneer'):
+        show us grin pioneer as ns_original_us at renpy.get_at_list('ns_original_us')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     ns_edition_ul "А ты догони!"
     "Я едва успел остановиться."
     "Ульяна обогнула меня и спряталась за моей спиной, крепко прижимая к себе пакет с конфетами."
@@ -159,7 +168,13 @@ label ns_ed_1_00018:
     "Потом на пакет."
     "Он всё ещё выглядел подозрительно полным."
     "Алиса тоже заметила эту маленькую математическую особенность."
+    if renpy.showing('ns_original_dv') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_original_dv') != ('grin', 'pioneer2'):
+        show dv grin pioneer2 as ns_original_dv at renpy.get_at_list('ns_original_dv')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     ns_edition_al "Математик хренов."
+    if renpy.showing('ns_original_us') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_original_us') != ('normal', 'pioneer'):
+        show us normal pioneer as ns_original_us at renpy.get_at_list('ns_original_us')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Ульяна сделала самое невинное лицо, на какое только была способна."
     ns_edition_ul "А что?"
     ns_edition_ul "Я же поделилась!"
@@ -170,11 +185,17 @@ label ns_ed_1_00018:
     "Я повертел свою в пальцах."
     ns_semyon "Спасибо."
     ns_semyon "Пожалуй, впервые за вечер получил что-то без необходимости собирать вещи."
+    if renpy.showing('ns_original_us') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_original_us') != ('smile', 'pioneer'):
+        show us smile pioneer as ns_original_us at renpy.get_at_list('ns_original_us')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Ульяна довольно улыбнулась."
     ns_edition_ul "Вот видишь!"
     ns_edition_ul "А ты говорила!"
     ns_edition_al "Я вообще-то ничего такого не говорила."
     ns_edition_ul "Но собиралась!"
+    if renpy.showing('ns_original_dv') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_original_dv') != ('normal', 'pioneer2'):
+        show dv normal pioneer2 as ns_original_dv at renpy.get_at_list('ns_original_dv')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Алиса только закатила глаза."
     "Я невольно улыбнулся."
     ns_semyon "Ладно, девочки."
@@ -259,6 +280,9 @@ label ns_ed_1_00081:
     ns_edition_ol "А то ты у нас всю смену работал не покладая рук!"
     ns_semyon "Морально я очень уставал."
     "На несколько секунд повисла тишина."
+    if renpy.showing('ns_original_mt') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_original_mt') != ('laugh', 'pioneer'):
+        show mt laugh pioneer as ns_original_mt at renpy.get_at_list('ns_original_mt')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Ольга Дмитриевна рассмеялась и свернула список."
     show mt smile pioneer as ns_original_mt at Transform(xalign=0.5, yalign=1.0)
     $ renpy.with_statement(Dissolve(.55), always=True)
@@ -319,6 +343,9 @@ label ns_ed_1_00105:
     "Она посмотрела на меня с выражением, которое я уже успел хорошо изучить."
     "Так обычно смотрят на человека, который вроде бы говорит совершенно осмысленные вещи, но при этом вызывает некоторые сомнения в своём самочувствии."
     "Ольга Дмитриевна сложила список пополам и убрала его в карман рубашки."
+    if renpy.showing('ns_original_mt') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_original_mt') != ('surprise', 'pioneer'):
+        show mt surprise pioneer as ns_original_mt at renpy.get_at_list('ns_original_mt')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     ns_edition_ol "Семён, ты сегодня нормально спал?"
     ns_semyon "Часов восемь, наверное."
     ns_edition_ol "А обедал?"
@@ -327,6 +354,9 @@ label ns_ed_1_00105:
     "Я невольно отстранился."
     ns_semyon "Ольга Дмитриевна, я не заболел."
     "Она убрала руку и некоторое время внимательно смотрела на меня."
+    if renpy.showing('ns_original_mt') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_original_mt') != ('normal', 'pioneer'):
+        show mt normal pioneer as ns_original_mt at renpy.get_at_list('ns_original_mt')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     ns_edition_ol "Температуры вроде нет."
     ns_edition_ol "Просто ты сегодня какой-то рассеянный."
     ns_edition_ol "Даже на линейке стоял и смотрел неизвестно куда."
@@ -344,6 +374,9 @@ label ns_ed_1_00105:
     ns_edition_ol "Семён, ты же не боишься домой возвращаться?"
     ns_semyon "Нет."
     ns_semyon "Наоборот, очень хочу туда попасть."
+    if renpy.showing('ns_original_mt') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_original_mt') != ('smile', 'pioneer'):
+        show mt smile pioneer as ns_original_mt at renpy.get_at_list('ns_original_mt')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     ns_edition_ol "Ну так и попадёшь!"
     ns_edition_ol "Автобус стоит, водитель на месте."
     ns_edition_ol "Никто тебя здесь насильно держать не собирается."

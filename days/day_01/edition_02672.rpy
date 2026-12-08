@@ -146,6 +146,9 @@ label ns_ed_1_02733:
     ns_twentyone "А я думала, мы сможем продолжить утренний разговор."
     "Я посмотрел на неё."
     ns_semyon "Тебе самой интересна эта тема?"
+    if renpy.showing('ns_d1_twentyone') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twentyone') != ('pioneer_reserved_thoughtful',):
+        show ns_ed_twentyone pioneer_reserved_thoughtful as ns_d1_twentyone at renpy.get_at_list('ns_d1_twentyone')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "21O немного задумалась."
     $ ns_reveal_name('twentyone')
     ns_twentyone "В определённой степени."
@@ -177,6 +180,9 @@ label ns_ed_1_02744:
     ns_semyon "А ещё 9S заинтересовался книгой, которую я взял."
     ns_semyon "Попросил дать ему почитать после меня."
     $ ns_reveal_name('twentyone')
+    if renpy.showing('ns_d1_twentyone') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twentyone') != ('pioneer_reserved_thoughtful',):
+        show ns_ed_twentyone pioneer_reserved_thoughtful as ns_d1_twentyone at renpy.get_at_list('ns_d1_twentyone')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "21O ненадолго задумалась."
     $ ns_reveal_name('twentyone')
     ns_twentyone "Если он захочет взять её после тебя, пусть зайдёт."
@@ -218,6 +224,9 @@ label ns_ed_1_02755:
     "Правда, пока растения на бумаге располагались довольно тесно."
     ns_semyon "Только оставь им побольше места."
     ns_semyon "А то потом самим цветам будет негде развернуться."
+    if renpy.showing('ns_d1_sixo') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_sixo') != ('pioneer_idle_curious',):
+        show ns_ed_sixo pioneer_idle_curious as ns_d1_sixo at renpy.get_at_list('ns_d1_sixo')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "6O посмотрела на рисунок и задумалась."
     "21O указала карандашом на строчку в книге."
     $ ns_reveal_name('twentyone')

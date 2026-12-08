@@ -197,6 +197,9 @@ label ns_ed_3_00822:
     ns_twob "Получилось?"
     "Я вспомнил, сколько раз её совершенно спокойное выражение лица заставляло меня сомневаться в собственных предположениях."
     ns_semyon "Практически ничего не понял."
+    if renpy.showing('ns_d1_twob') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twob') != ('pioneer_relaxed_soft_smile',):
+        show ns_ed_twob pioneer_relaxed_soft_smile as ns_d1_twob at renpy.get_at_list('ns_d1_twob')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "2B рассмеялась."
     show expression 'ns_ed_twob pioneer_idle_soft_smile' as ns_d1_twob at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)

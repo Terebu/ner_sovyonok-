@@ -78,6 +78,9 @@ label ns_ed_3_01012:
     ns_a2 "Серьёзно?"
     $ ns_reveal_name('twob')
     ns_twob "Да."
+    if renpy.showing('ns_d1_a2') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_a2') != ('pioneer_relaxed_gentle_smile',):
+        show ns_ed_a2 pioneer_relaxed_gentle_smile as ns_d1_a2 at renpy.get_at_list('ns_d1_a2')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "A2 рассмеялась."
     show expression 'ns_ed_twob pioneer_idle_soft_smile' as ns_d1_twob at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -96,6 +99,9 @@ label ns_ed_3_01012:
     ns_twob "Не возражаю."
     ns_twob "Мне всё равно нужен реванш."
     ns_semyon "Чувствую, зря я сюда пришёл."
+    if renpy.showing('ns_d1_a2') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_a2') != ('pioneer_relaxed_gentle_smile',):
+        show ns_ed_a2 pioneer_relaxed_gentle_smile as ns_d1_a2 at renpy.get_at_list('ns_d1_a2')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "A2 рассмеялась и снова убрала карты."
     show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.28)
     $ renpy.with_statement(Dissolve(.35), always=True)

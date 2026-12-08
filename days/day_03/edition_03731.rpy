@@ -21,7 +21,7 @@ label ns_ed_3_03731:
     $ ns_play_ambience('ambience_camp_center_day')
     "Машина продолжала приближаться."
     "Я уже собирался скрыться за бетонной плитой, когда справа, со стороны ближайшего здания, раздался голос."
-    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    show ns_ed_nines automata_idle_worried as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Семён!"
@@ -159,7 +159,7 @@ label ns_ed_3_03731:
     "Попытался разжать правую ладонь."
     "Ещё недавно я так крепко держался за руку Девятки, что теперь даже чувствовал небольшое напряжение в кисти."
     "9S посмотрел на меня."
-    show expression 'ns_ed_nines automata_idle_neutral' as ns_d1_nines at ns_middle(0.5)
+    show ns_ed_nines automata_idle_worried as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Семён, ты как?"

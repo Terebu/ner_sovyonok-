@@ -52,6 +52,9 @@ label ns_ed_3_02814:
     $ ns_reveal_name('sixo')
     ns_sixo "Очко команде Пополы!"
     "Я посмотрел на укатившийся мяч."
+    if renpy.showing('ns_d1_popola') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_popola') != ('pioneer_idle_gentle_smile',):
+        show ns_ed_popola pioneer_idle_gentle_smile as ns_d1_popola at renpy.get_at_list('ns_d1_popola')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Попола довольно улыбалась."
     ns_semyon "Вот и помогай после этого людям!"
     $ ns_reveal_name('popola')

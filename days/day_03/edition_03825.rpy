@@ -21,7 +21,7 @@ label ns_ed_3_03825:
     $ ns_play_ambience('ambience_camp_center_day')
     "Машина продолжала приближаться."
     "Я приготовился отступить за бетонную плиту, когда справа послышался скрежет металла."
-    show expression 'ns_ed_a2 automata_idle_neutral' as ns_d1_a2 at ns_middle(0.5)
+    show ns_ed_a2 automata_idle_skeptical as ns_d1_a2 at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('a2')
     ns_a2 "Семён!"
@@ -110,7 +110,7 @@ label ns_ed_3_03825:
     "Запястье продолжало саднить, а правая ладонь оказалась покрыта бетонной пылью."
     "Попытался отдышаться."
     "A2 подошла ближе и посмотрела на царапину."
-    show expression 'ns_ed_a2 automata_idle_neutral' as ns_d1_a2 at ns_middle(0.5)
+    show ns_ed_a2 automata_idle_skeptical as ns_d1_a2 at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('a2')
     ns_a2 "Рука двигается?"

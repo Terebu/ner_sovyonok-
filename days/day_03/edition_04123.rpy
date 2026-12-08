@@ -21,7 +21,7 @@ label ns_ed_3_04123:
     $ ns_play_ambience('ambience_camp_center_day')
     "Машина продолжала приближаться."
     "Я приготовился отступить за бетонную плиту, когда со стороны соседнего здания раздался знакомый голос."
-    show expression 'ns_ed_white automata_idle_neutral' as ns_d1_white at ns_middle(0.5)
+    show ns_ed_white automata_reserved_strict as ns_d1_white at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('white')
     ns_white "Семён!"
@@ -109,7 +109,7 @@ label ns_ed_3_04123:
     "Во рту пересохло, а пальцы неприятно дрожали."
     "Белая обернулась."
     "Её взгляд остановился на руке, которую я продолжал держать возле груди."
-    show expression 'ns_ed_white automata_idle_neutral' as ns_d1_white at ns_middle(0.5)
+    show ns_ed_white automata_reserved_strict as ns_d1_white at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('white')
     ns_white "Ты ранен?"
@@ -140,6 +140,9 @@ label ns_ed_3_04123:
     ns_semyon "Остановился камушек из ботинка вытряхнуть."
     ns_semyon "Потом пошёл дальше."
     ns_semyon "На ту тропинку даже не сворачивал."
+    if renpy.showing('ns_d1_white') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_white') != ('automata_reserved_strict',):
+        show ns_ed_white automata_reserved_strict as ns_d1_white at renpy.get_at_list('ns_d1_white')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Белая нахмурилась."
     "Несколько секунд она молчала."
     "Я ожидал, что сейчас она начнёт уточнять, возле какого дерева я остановился, насколько далеко успел уйти от эстрады и в какой момент увидел разрушенные здания."

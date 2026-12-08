@@ -130,11 +130,17 @@ label ns_ed_1_02216:
     ns_nines "Ну вот."
     ns_nines "Если бы Семёна к кому-нибудь другому поселили, мы бы сегодня приёмник вместе не слушали."
     ns_semyon "А ты бы тогда не делился со мной своим компотом."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_surprised',):
+        show ns_ed_nines pioneer_idle_surprised as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S удивлённо взглянул на стакан."
     $ ns_reveal_name('nines')
     ns_nines "Я с тобой не делился."
     ns_semyon "Вот видишь."
     ns_semyon "Ещё есть над чем работать."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_happy',):
+        show ns_ed_nines pioneer_idle_happy as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S рассмеялся."
     show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.35), always=True)

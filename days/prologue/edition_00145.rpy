@@ -51,6 +51,9 @@ label ns_ed_1_00145:
     ns_edition_sl "Серёж, подожди немного."
     ns_edition_sl "Если мы вашу коробку положим сверху, она не помнётся?"
     "Шурик заглянул в багажный отсек, оценивая свободное пространство."
+    if renpy.showing('ns_original_sh') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_original_sh') != ('serious', 'pioneer'):
+        show sh serious pioneer as ns_original_sh at renpy.get_at_list('ns_original_sh')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     ns_edition_sh "Главное, чтобы на неё ничего тяжёлого не поставили."
     ns_edition_sl "Тогда давайте сюда, ближе к краю."
     "Она показала на свободное место сбоку."
@@ -101,6 +104,9 @@ label ns_ed_1_00145:
     ns_edition_sl "Неужели забыл?"
     "Я перевёл взгляд на неё."
     ns_semyon "Такое забудешь…"
+    if renpy.showing('ns_original_sl') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_original_sl') != ('smile', 'pioneer'):
+        show sl smile pioneer as ns_original_sl at renpy.get_at_list('ns_original_sl')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Славя улыбнулась в ответ."
     "Пожалуй, объяснять ей, насколько хорошо я помнил этот автобус, не стоило."
     "Она протянула руку, и я передал ей сумку."

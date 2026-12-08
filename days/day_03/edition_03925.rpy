@@ -21,7 +21,7 @@ label ns_ed_3_03925:
     $ ns_play_ambience('ambience_camp_center_day')
     "Машина продолжала приближаться."
     "Я уже собирался отступить за бетонную плиту, когда справа от меня раздался чей-то голос."
-    show expression 'ns_ed_sixo automata_idle_neutral' as ns_d1_sixo at ns_middle(0.5)
+    show ns_ed_sixo automata_shy_upset as ns_d1_sixo at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Семён!"
@@ -159,7 +159,7 @@ label ns_ed_3_03925:
     hide ns_ed_frame
     $ renpy.with_statement(Dissolve(.65), always=True)
     "Несколько секунд она пыталась отдышаться, прижимая ладони к груди."
-    show expression 'ns_ed_sixo automata_idle_neutral' as ns_d1_sixo at ns_middle(0.5)
+    show ns_ed_sixo automata_shy_upset as ns_d1_sixo at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('sixo')
     ns_sixo "Ох…"
@@ -173,6 +173,9 @@ label ns_ed_3_03925:
     "Я посмотрел на собственные пальцы."
     "Они всё ещё заметно дрожали."
     ns_semyon "Да я, кажется, до сих пор не до конца понял, насколько сильно испугался."
+    if renpy.showing('ns_d1_sixo') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_sixo') != ('automata_shy_upset',):
+        show ns_ed_sixo automata_shy_upset as ns_d1_sixo at renpy.get_at_list('ns_d1_sixo')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "6O попыталась улыбнуться."
     "Однако с улицы снова донёсся глухой металлический удар."
     "Девушка тут же повернулась в сторону входа и придвинулась ко мне ближе."

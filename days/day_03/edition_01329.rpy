@@ -153,6 +153,9 @@ label ns_ed_3_01329:
     ns_semyon "Нет уж."
     ns_semyon "Теперь дело принципа."
     "Я откусил ещё кусочек, на этот раз значительно меньший."
+    if renpy.showing('ns_d1_a2') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_a2') != ('pioneer_relaxed_gentle_smile',):
+        show ns_ed_a2 pioneer_relaxed_gentle_smile as ns_d1_a2 at renpy.get_at_list('ns_d1_a2')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "A2 довольно улыбнулась."
     show expression 'ns_ed_a2 pioneer_idle_gentle_smile' as ns_d1_a2 at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)

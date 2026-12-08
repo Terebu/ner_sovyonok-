@@ -23,7 +23,7 @@ label ns_ed_3_03649:
     show ns_ed_cg ed3_d3cg_15_2b_rescue as ns_ed_frame zorder 100
     $ renpy.with_statement(Dissolve(.65), always=True)
     "Я крепче упёрся правой ладонью в бетонную плиту, собираясь отступить за неё."
-    show expression 'ns_ed_twob automata_idle_neutral' as ns_d1_twob at ns_middle(0.5)
+    show ns_ed_twob automata_idle_strict as ns_d1_twob at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twob')
     ns_twob "Семён!"

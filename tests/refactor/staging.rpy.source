@@ -64,16 +64,19 @@ label ns_refactor_staging:
     $ renpy.pause(.2,hard=True)
     $ rf_capture("appear_before")
     $ rf_prefix, rf_frame, rf_collect = "appear", 0, True
-    show expression "ns_ed_twob pioneer_idle_neutral" as ns_d1_twob at ns_middle(.5)
+    show ns_ed_twob pioneer_idle_neutral as ns_d1_twob at ns_middle(.5)
     $ renpy.with_statement(Dissolve(.8), always=True)
     $ rf_collect = False
     $ renpy.pause(.2,hard=True)
     $ rf_capture("appear_after")
     $ rf_capture("emotion_before")
-    $ rf_smile = next(image for (who,outfit,pose,emotion),image in ns_edition_costumes.items() if who=="twob" and outfit=="pioneer" and pose=="idle" and "smile" in emotion)
     $ rf_prefix, rf_frame, rf_collect = "emotion", 0, True
-    show expression rf_smile as ns_d1_twob at ns_middle(.5)
-    $ renpy.with_statement(Dissolve(.8), always=True)
+    $ rf_emotion_started=rf_time.time()
+    show ns_ed_twob pioneer_relaxed_soft_smile as ns_d1_twob at renpy.get_at_list("ns_d1_twob")[0]
+    $ renpy.with_statement(Dissolve(.35), always=True)
+    $ rf_check(rf_time.time()-rf_emotion_started>.30,"authored emotion dissolve duration")
+    $ rf_check(renpy.get_attributes("ns_d1_twob")==("pioneer_relaxed_soft_smile",),"authored pose selected")
+    $ rf_check(bool(renpy.get_at_list("ns_d1_twob")),"emotion placement retained")
     $ rf_collect = False
     $ renpy.pause(.2,hard=True)
     $ rf_capture("emotion_after")

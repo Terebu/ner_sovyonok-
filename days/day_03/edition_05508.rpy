@@ -66,6 +66,9 @@ label ns_ed_3_05528:
     "Однако отменять встречу только потому, что узнал о Белой нечто неожиданное, тоже не хотелось."
     ns_semyon "Не хочу пока ничего отменять."
     ns_semyon "Давайте завтра решим."
+    if renpy.showing('ns_d1_white') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_white') != ('pioneer_idle_slight_smile',):
+        show ns_ed_white pioneer_idle_slight_smile as ns_d1_white at renpy.get_at_list('ns_d1_white')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Белая чуть улыбнулась."
     show ns_ed_white pioneer_idle_slight_smile as ns_d1_white at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)

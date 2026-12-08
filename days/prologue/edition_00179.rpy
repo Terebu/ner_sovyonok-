@@ -71,7 +71,13 @@ label ns_ed_1_00179:
     "Алиса даже не повернула головы."
     ns_edition_al "Мы ещё даже не поехали."
     ns_edition_ul "Ну и что?"
+    if renpy.showing('ns_original_dv') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_original_dv') != ('normal', 'pioneer2'):
+        show dv normal pioneer2 as ns_original_dv at renpy.get_at_list('ns_original_dv')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     ns_edition_al "То, что я собираюсь спать."
+    if renpy.showing('ns_original_us') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_original_us') != ('grin', 'pioneer'):
+        show us grin pioneer as ns_original_us at renpy.get_at_list('ns_original_us')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     ns_edition_ul "Тогда разбудишь меня, когда захочешь играть."
     ns_edition_al "Угу."
     ns_edition_al "Обязательно."
@@ -141,12 +147,18 @@ label ns_ed_1_00179:
     "Она убрала лежавшую рядом книгу к себе на колени, освобождая место."
     ns_edition_mi "Спасибо!"
     "Девушка устроилась рядом, поставила сумочку у ног и тут же повернулась к соседке."
+    if renpy.showing('ns_original_mi') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_original_mi') != ('happy', 'pioneer'):
+        show mi happy pioneer as ns_original_mi at renpy.get_at_list('ns_original_mi')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     ns_edition_mi "Ой, представляешь, я чуть ноты в музыкальном клубе не оставила!"
     ns_edition_mi "Уже до ворот дошла, а потом вспомнила…"
     ns_edition_le "Совсем забыла?"
     ns_edition_mi "Ага!"
     ns_edition_mi "Я уже почти дошла до автобуса, а потом вдруг вспомнила, что оставила их там."
     ns_edition_mi "Пришлось возвращаться."
+    if renpy.showing('ns_original_un') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_original_un') != ('smile', 'pioneer'):
+        show un smile pioneer as ns_original_un at renpy.get_at_list('ns_original_un')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     ns_edition_le "Хорошо, что вспомнила до отправления."
     ns_edition_mi "Вот именно!"
     ns_edition_mi "А то пришлось бы потом искать, кто сможет их забрать."

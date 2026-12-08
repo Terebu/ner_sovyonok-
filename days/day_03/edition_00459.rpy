@@ -72,13 +72,19 @@ label ns_ed_3_00459:
     ns_white "Без лишних подробностей, но и без выдуманных причин."
     ns_semyon "Ну да."
     ns_semyon "А то к обеду уже будут рассказывать, что за спортивной площадкой медведя видели."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_happy',):
+        show ns_ed_nines pioneer_idle_happy as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Девятка рассмеялся."
     show ns_ed_white pioneer_idle_neutral as ns_d1_white at ns_middle(0.28)
-    show ns_ed_nines pioneer_idle_neutral as ns_d1_nines at ns_middle(0.72)
+    show ns_ed_nines pioneer_idle_happy as ns_d1_nines at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Причём каждый будет утверждать, что видел его лично."
     ns_semyon "А к ужину медведей станет трое."
+    if renpy.showing('ns_d1_white') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_white') != ('pioneer_idle_slight_smile',):
+        show ns_ed_white pioneer_idle_slight_smile as ns_d1_white at renpy.get_at_list('ns_d1_white')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Белая улыбнулась."
     ns_white "Вот именно этого нам и не нужно."
     "Она ещё раз посмотрела на начало тропинки, после чего направилась к основной аллее."
@@ -224,17 +230,20 @@ label ns_ed_3_00459:
     "21O посмотрела на моего соседа."
     $ ns_reveal_name('twentyone')
     ns_twentyone "Там найдётся свободное место?"
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_thinking_thoughtful',):
+        show ns_ed_nines pioneer_thinking_thoughtful as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Девятка задумался."
     hide ns_d1_twob
     hide ns_d1_white
     hide ns_d1_twentyone
-    show ns_ed_nines pioneer_idle_neutral as ns_d1_nines at ns_middle(0.5)
+    show ns_ed_nines pioneer_thinking_thoughtful as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('nines')
     ns_nines "Да."
     ns_nines "Возле стены есть свободный стол."
     ns_nines "Только лучше не ставить книги рядом с инструментами."
-    show ns_ed_nines pioneer_idle_neutral as ns_d1_nines at ns_middle(0.28)
+    show ns_ed_nines pioneer_thinking_thoughtful as ns_d1_nines at ns_middle(0.28)
     show ns_ed_twentyone pioneer_idle_neutral as ns_d1_twentyone at ns_middle(0.72)
     $ renpy.with_statement(Dissolve(.55), always=True)
     $ ns_reveal_name('twentyone')
@@ -273,7 +282,7 @@ label ns_ed_3_00459:
     "Мне бы, наверное, хватило просто написать, что в лесу что-то дважды щёлкнуло."
     "Девятке же хотелось уточнить даже промежуток между этими звуками."
     "2B наклонилась, рассматривая схему."
-    show ns_ed_nines pioneer_idle_neutral as ns_d1_nines at ns_middle(0.16)
+    show ns_ed_nines pioneer_thinking_thoughtful as ns_d1_nines at ns_middle(0.16)
     $ renpy.with_statement(Dissolve(.55), always=True)
     show ns_ed_twentyone pioneer_idle_neutral as ns_d1_twentyone at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.55), always=True)

@@ -25,6 +25,9 @@ label ns_ed_1_00814:
     ns_nines "Он общий."
     ns_semyon "Хорошо."
     ns_semyon "А какие-нибудь особые правила проживания у тебя имеются?"
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_thinking_thoughtful',):
+        show ns_ed_nines pioneer_thinking_thoughtful as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S задумался."
     $ ns_reveal_name('nines')
     ns_nines "Особые правила?"
@@ -34,6 +37,9 @@ label ns_ed_1_00814:
     ns_nines "А зачем мне решать, куда ты будешь складывать свои носки?"
     ns_semyon "Отличный ответ."
     ns_semyon "Мне нравится."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_gentle_smile',):
+        show ns_ed_nines pioneer_idle_gentle_smile as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S улыбнулся и прислонился к краю стола."
     show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -66,6 +72,9 @@ label ns_ed_1_00814:
     ns_nines "А ты умеешь танцевать?"
     "Я представил себя посреди танцплощадки, окружённого пионерами, и невольно покачал головой."
     ns_semyon "Если мои движения можно считать танцем."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_happy',):
+        show ns_ed_nines pioneer_idle_happy as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S рассмеялся."
     show expression 'ns_ed_nines pioneer_idle_gentle_smile' as ns_d1_nines at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)

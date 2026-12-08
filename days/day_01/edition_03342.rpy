@@ -79,6 +79,9 @@ label ns_ed_1_03342:
     $ ns_reveal_name('nines')
     ns_nines "А ещё составил список деталей, которые можно использовать для других проектов."
     ns_semyon "У вас там целый склад запчастей?"
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_thinking_thoughtful',):
+        show ns_ed_nines pioneer_thinking_thoughtful as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S немного задумался."
     $ ns_reveal_name('nines')
     ns_nines "Если считать разобранное оборудование, то практически."
@@ -98,6 +101,9 @@ label ns_ed_1_03342:
     $ ns_reveal_name('nines')
     ns_nines "И находишь?"
     ns_semyon "Иногда нахожу даже то, что не искал."
+    if renpy.showing('ns_d1_nines') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_nines') != ('pioneer_idle_happy',):
+        show ns_ed_nines pioneer_idle_happy as ns_d1_nines at renpy.get_at_list('ns_d1_nines')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "9S рассмеялся."
     ns_nines "Удобная система."
     ns_semyon "Главное — не пытаться её улучшать."

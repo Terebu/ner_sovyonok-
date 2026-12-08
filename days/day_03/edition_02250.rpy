@@ -55,6 +55,9 @@ label ns_ed_3_02250:
     ns_white "Смотря с чем пришёл."
     "Я развёл руками."
     ns_semyon "Сегодня даже без документов."
+    if renpy.showing('ns_d1_white') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_white') != ('pioneer_idle_slight_smile',):
+        show ns_ed_white pioneer_idle_slight_smile as ns_d1_white at renpy.get_at_list('ns_d1_white')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Белая улыбнулась."
     show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -84,6 +87,9 @@ label ns_ed_3_02250:
     "Я провёл пальцем вдоль обозначенного прохода."
     "Если оба стола действительно поставят там, где было нарисовано, желающие посмотреть книги окажутся практически на пути тех, кто собирается подняться на сцену."
     ns_semyon "Опять у нас всё на одном проходе сходится."
+    if renpy.showing('ns_d1_white') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_white') != ('pioneer_idle_slight_smile',):
+        show ns_ed_white pioneer_idle_slight_smile as ns_d1_white at renpy.get_at_list('ns_d1_white')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Белая посмотрела на рисунок и усмехнулась."
     show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -120,6 +126,9 @@ label ns_ed_3_02250:
     "Закончив запись, она сняла обе кружки с рисунка."
     ns_semyon "Вот видите."
     ns_semyon "Даже ничего переносить не пришлось."
+    if renpy.showing('ns_d1_white') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_white') != ('pioneer_idle_slight_smile',):
+        show ns_ed_white pioneer_idle_slight_smile as ns_d1_white at renpy.get_at_list('ns_d1_white')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Белая рассмеялась."
     show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -180,6 +189,9 @@ label ns_ed_3_02250:
     $ ns_reveal_name('white')
     ns_white "Например?"
     ns_semyon "Например, когда автобус уже стоит на остановке, а между тобой и ним внезапно оказывается лестница."
+    if renpy.showing('ns_d1_white') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_white') != ('pioneer_idle_slight_smile',):
+        show ns_ed_white pioneer_idle_slight_smile as ns_d1_white at renpy.get_at_list('ns_d1_white')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Белая рассмеялась."
     show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)
@@ -231,6 +243,9 @@ label ns_ed_3_02250:
     ns_semyon "Да."
     ns_semyon "Правда, пришлось ради носков перерыть всю сумку."
     ns_semyon "Они, естественно, оказались на самом дне."
+    if renpy.showing('ns_d1_white') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_white') != ('pioneer_idle_slight_smile',):
+        show ns_ed_white pioneer_idle_slight_smile as ns_d1_white at renpy.get_at_list('ns_d1_white')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "Белая рассмеялась."
     show expression 'ns_ed_white pioneer_idle_slight_smile' as ns_d1_white at ns_middle(0.5)
     $ renpy.with_statement(Dissolve(.35), always=True)

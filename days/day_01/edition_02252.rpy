@@ -85,6 +85,9 @@ label ns_ed_1_02252:
     ns_twob "Что ты подразумеваешь под бесполезным?"
     ns_semyon "Ну, допустим, провести половину дня на пляже."
     ns_semyon "Или просто полежать на кровати и ничего не делать."
+    if renpy.showing('ns_d1_twob') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_twob') != ('pioneer_arms_crossed_thoughtful',):
+        show ns_ed_twob pioneer_arms_crossed_thoughtful as ns_d1_twob at renpy.get_at_list('ns_d1_twob')[0]
+        $ renpy.with_statement(Dissolve(.35), always=True)
     "2B задумалась."
     $ ns_reveal_name('twob')
     ns_twob "Если это позволяет восстановить силы, занятие нельзя назвать бесполезным."
