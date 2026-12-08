@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "baseline": "58d41eb",
+  "changed_phrases": 16,
+  "current_edition_phrases": 8,
+  "files": 11,
+  "exactly_planned_string_changes": true,
+  "errors": []
+}
