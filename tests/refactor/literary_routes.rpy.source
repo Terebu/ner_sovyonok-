@@ -1,0 +1,104 @@
+# -*- coding: utf-8 -*-
+init 100050 python:
+    class LiteraryQa(object):
+        run=0
+        choices=0
+        says=0
+        visited=set()
+        current=set()
+        endings=set()
+        flags=[]
+        missing_cast={}
+        offcenter={}
+        say_meta={}
+    def literary_menu(items,*args,**kwargs):
+        options=[(caption,value) for caption,condition,value in items if value is not None and renpy.python.py_eval(condition)]
+        variant=LiteraryQa.run//8 if LiteraryQa.run<24 else (1 if LiteraryQa.run<26 else 0)
+        index=(LiteraryQa.run%8 if LiteraryQa.run<24 else (6+LiteraryQa.run%2)) if len(options)==8 else variant%len(options)
+        if any(c==u"Совместный вечер с Деволой и Пополой" for c,v in options):
+            index=1 if variant==2 or LiteraryQa.run>=24 else 0
+        LiteraryQa.choices+=1
+        return options[index][1]
+    def literary_say(who,what,*args,**kwargs):
+        LiteraryQa.says+=1
+        if what==u"Рядом со мной по-прежнему стояла 2B.":
+            rf_check(ns_v33_background=='ext_path_night' and renpy.showing('ns_d1_twob'),'memory returned to predawn and 2B')
+        if 'literary_d5_n9f1' in renpy.get_filename_line()[0] and what==u"Я открыл глаза.":
+            rf_check(renpy.showing('ns_d1_bg') and not renpy.showing('black'),'wake from sleep restores cabin')
+
+        filename,line=renpy.get_filename_line()
+        relative=filename.split("mods/Nier sovyonok/",1)[-1]
+        key=relative+":"+str(line)
+        cue=LiteraryQa.say_meta.get(key)
+        full_cg=renpy.showing('ns_ed_frame') or renpy.showing('ns611_cg_cutaway') or ns_v33_cg
+        if cue and not cue['offscreen'] and not full_cg and not renpy.showing('ns_d1_'+cue['person']):
+            LiteraryQa.missing_cast[key]=dict(cue=cue,what=what,file=relative,line=line,route=ns_edition_route)
+        tags=[t for t in renpy.get_showing_tags() if (t.startswith('ns_d1_') and t!='ns_d1_bg') or t.startswith('ns_original_')]
+        if len(tags)==1 and not full_cg:
+            transforms=renpy.get_at_list(tags[0])
+            if transforms:
+                transform=transforms[0]
+                context=getattr(getattr(transform,'context',None),'context',{})
+                position=context.get('pos',getattr(transform.state,'xpos',None))
+                if position!=.5:LiteraryQa.offcenter[key]=dict(tag=tags[0],position=position,file=relative,line=line)
+
+        if 'literary_d' in renpy.get_filename_line()[0] and renpy.showing('ns_d1_bg') and not renpy.showing('ns_ed_frame'):
+            rf_check(not renpy.showing('black'),('opaque blackout left over a background',renpy.get_filename_line()))
+        rf_check(not what.startswith((u"[IF",u"[BG",u"[SHOW",u"Общая ветка",u"Сцена D5-")),('technical marker in dialogue',what))
+    def literary_label(name,abnormal):
+        LiteraryQa.visited.add(name)
+        LiteraryQa.current.add(name)
+
+label ns_literary_routes_qa:
+    python:
+        for key in ['bg_x_path_seam', 'ext_aidpost_day', 'ext_aidpost_night', 'ext_aidpost_sunset', 'ext_apple_orchard_day', 'ext_beach_day', 'ext_beach_night', 'ext_beach_sunset', 'ext_boathouse_day', 'ext_boathouse_sunset', 'ext_camp_entrance_night', 'ext_clubs_day', 'ext_dining_hall_day', 'ext_dining_hall_near_day', 'ext_dining_hall_near_sunset', 'ext_house_of_mt_day', 'ext_house_of_mt_night', 'ext_house_of_mt_sunset', 'ext_house_of_un_day', 'ext_house_of_un_night', 'ext_library_day', 'ext_library_night', 'ext_ns_d3_bg03_stage_day', 'ext_ns_d3_bg03_stage_dusk', 'ext_ns_d3_bg03_stage_night', 'ext_path2_day', 'ext_path2_night', 'ext_path2_sunset', 'ext_path_day', 'ext_path_night', 'ext_path_sunset', 'ext_playground_day', 'ext_polyana_day', 'ext_square_day', 'ext_square_night', 'ext_square_sunset', 'ext_stage_normal_day', 'ext_washstand_day', 'int_aidpost_day', 'int_aidpost_night', 'int_clubs_male_day', 'int_dining_hall_day', 'int_dining_hall_people_sunset', 'int_dining_hall_sunset', 'int_house_of_mt_day', 'int_house_of_mt_night', 'int_house_of_mt_sunset', 'int_house_of_un_night', 'int_library_day', 'int_library_sunset', 'int_ns_d3_bg05_cabin_day']:
+            rf_check(renpy.has_image('ns_d1_bg v611_'+ns_v611_backgrounds.get(key,key),exact=True),('background not registered',key))
+        for key in ['ambience_boat_station_day', 'ambience_camp_center_day', 'ambience_camp_center_evening', 'ambience_camp_center_night', 'ambience_dining_hall_full', 'ambience_forest_day', 'ambience_forest_evening', 'ambience_int_cabin_day', 'ambience_int_cabin_night', 'ambience_int_clubs_day', 'ambience_lake_shore_day', 'ambience_lake_shore_evening', 'ambience_library_day', 'ambience_medstation_inside_day', 'ns_amb_park_birds']:
+            _ns_audio_resolve(key,ns_v611_ambience_files,ns_v611_amb_gains)
+    $ LiteraryQa.say_meta=rf_json.load(renpy.file('mods/Nier sovyonok/audit/literary_revision_3_0/say_meta.json'))
+    $ _ns_audio_resolve('sound/ambiences/hard_rain.ogg',{}, {})
+    $ main_menu=False
+    $ config.predict_statements=0
+    $ literary_original_say=renpy.exports.say
+    $ literary_original_menu=renpy.exports.menu
+    $ literary_original_with=renpy.with_statement
+    $ literary_original_label=config.label_callback
+    $ renpy.exports.say=literary_say
+    $ renpy.exports.menu=literary_menu
+    $ renpy.exports.with_statement=lambda *args,**kwargs:None
+    $ renpy.with_statement=renpy.exports.with_statement
+    $ config.label_callback=literary_label
+    $ config.label_overrides['ns_day_intro']='ns_launch_fast_day'
+    $ config.label_overrides['ns_rc4_continued']='ns_literary_route_end'
+    jump ns_v611_start
+
+label ns_literary_route_end:
+    python:
+        rf_check('ns_ed_3_05693' in LiteraryQa.current,'third night reached')
+        rf_check('ns_lit_d4_01a' in LiteraryQa.current,'day four reached')
+        rf_check('ns_lit_d5_tagb' in LiteraryQa.current,'fifth night reached')
+        rf_check(ns_edition_route==(LiteraryQa.run%8 if LiteraryQa.run<24 else (6+LiteraryQa.run%2)),('inherited route',ns_edition_route,LiteraryQa.run))
+        ending=ns_edition_flags.get('v6_d5_ending')
+        rf_check(ending,('missing finale',LiteraryQa.run,dict(ns_edition_flags)))
+        LiteraryQa.endings.add(ending)
+        LiteraryQa.flags.append(dict(run=LiteraryQa.run,route=ns_edition_route,ending=ending,choices=dict(ns_edition_flags)))
+        LiteraryQa.run+=1
+        rf_report('literary_progress',dict(ok=True,runs=LiteraryQa.run,endings=sorted(LiteraryQa.endings),says=LiteraryQa.says))
+        LiteraryQa.current=set()
+    if LiteraryQa.run<28:
+        jump ns_v611_start
+    python:
+        rf_check(len(LiteraryQa.endings)==18,('all authored endings',sorted(LiteraryQa.endings)))
+        renpy.exports.say=literary_original_say
+        renpy.exports.menu=literary_original_menu
+        renpy.exports.with_statement=literary_original_with
+        renpy.with_statement=literary_original_with
+        config.label_callback=literary_original_label
+        config.label_overrides.pop('ns_day_intro',None)
+        config.label_overrides.pop('ns_rc4_continued',None)
+        ns_day_silence()
+        rf_report('literary',dict(ok=True,routes=LiteraryQa.run,choices=LiteraryQa.choices,says=LiteraryQa.says,labels=len(LiteraryQa.visited),endings=sorted(LiteraryQa.endings),states=LiteraryQa.flags,missing_cast=LiteraryQa.missing_cast.values(),offcenter=LiteraryQa.offcenter.values()))
+        rf_check(not LiteraryQa.missing_cast,('unshown in-frame interlocutors',LiteraryQa.missing_cast.values()[:6]))
+        rf_check(not LiteraryQa.offcenter,('offcenter solo portraits',LiteraryQa.offcenter.values()[:6]))
+        nier_leave_interface()
+        renpy.quit()

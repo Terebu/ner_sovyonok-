@@ -1,0 +1,2012 @@
+[
+  {
+    "p": 12,
+    "title": "Сцена 1. Седьмая смена: последний вечер на площади",
+    "day": "Пролог",
+    "files": [
+      "days/prologue/edition_00018.rpy",
+      "days/prologue/edition_00145.rpy"
+    ]
+  },
+  {
+    "p": 381,
+    "title": "Сцена 2. Автобус и сон",
+    "day": "Пролог",
+    "files": [
+      "days/prologue/edition_00179.rpy"
+    ]
+  },
+  {
+    "p": 633,
+    "title": "Сцена 1. Снова утро. «Не Славя»",
+    "day": "1",
+    "files": [
+      "days/day_01/edition_00283.rpy",
+      "days/day_01/edition_00340.rpy"
+    ]
+  },
+  {
+    "p": 859,
+    "title": "Сцена 2. Знакомая дорога, незнакомые люди. Командующая Белая",
+    "day": "1",
+    "files": [
+      "days/day_01/edition_00452.rpy",
+      "days/day_01/edition_00515.rpy"
+    ]
+  },
+  {
+    "p": 1088,
+    "title": "Сцена 3. Правила проживания. Ключ. Сосед 9S",
+    "day": "1",
+    "files": [
+      "days/day_01/edition_00609.rpy",
+      "days/day_01/edition_00666.rpy",
+      "days/day_01/edition_00696.rpy"
+    ]
+  },
+  {
+    "p": 1342,
+    "title": "Сцена 4. Совместное проживание. По дороге в столовую",
+    "day": "1",
+    "files": [
+      "days/day_01/edition_00814.rpy",
+      "days/day_01/edition_00873.rpy"
+    ]
+  },
+  {
+    "p": 1612,
+    "title": "Сцена 5. Завтрак: Девола и Попола. Планы на утро",
+    "day": "1",
+    "files": [
+      "days/day_01/edition_00977.rpy",
+      "days/day_01/edition_01126.rpy"
+    ]
+  },
+  {
+    "p": 1900,
+    "title": "Сцена 6. Свободное утро. Спортивная площадка и A2",
+    "day": "1",
+    "files": [
+      "days/day_01/edition_01204.rpy",
+      "days/day_01/edition_01235.rpy"
+    ]
+  },
+  {
+    "p": 2166,
+    "title": "Сцена 7. Что-нибудь почитать. Библиотека и 21O",
+    "day": "1",
+    "files": [
+      "days/day_01/edition_01352.rpy"
+    ]
+  },
+  {
+    "p": 2404,
+    "title": "Сцена 8. Испытание громкоговорителя. Свободное время",
+    "day": "1",
+    "files": [
+      "days/day_01/edition_01496.rpy",
+      "days/day_01/edition_01621.rpy"
+    ]
+  },
+  {
+    "p": 2602,
+    "title": "Сцена 9. Медпункт",
+    "day": "1",
+    "files": [
+      "days/day_01/edition_01648.rpy"
+    ]
+  },
+  {
+    "p": 2946,
+    "title": "Сцена 10. Музыка из старой коробки",
+    "day": "1",
+    "files": [
+      "days/day_01/edition_01919.rpy"
+    ]
+  },
+  {
+    "p": 3227,
+    "title": "Сцена 11. Обед. Свободные места и старые привычки",
+    "day": "1",
+    "files": [
+      "days/day_01/edition_02098.rpy",
+      "days/day_01/edition_02178.rpy"
+    ]
+  },
+  {
+    "p": 3431,
+    "title": "Сцена 12. После обеда: 2B, озеро, камешки",
+    "day": "1",
+    "files": [
+      "days/day_01/edition_02252.rpy",
+      "days/day_01/edition_02302.rpy",
+      "days/day_01/edition_02454.rpy"
+    ]
+  },
+  {
+    "p": 3765,
+    "title": "Сцена 13. Пересадка цветов",
+    "day": "1",
+    "files": [
+      "days/day_01/edition_02494.rpy",
+      "days/day_01/edition_02552.rpy"
+    ]
+  },
+  {
+    "p": 3943,
+    "title": "Сцена 14. Полдник. Книга для цветовода",
+    "day": "1",
+    "files": [
+      "days/day_01/edition_02629.rpy",
+      "days/day_01/edition_02672.rpy"
+    ]
+  },
+  {
+    "p": 4128,
+    "title": "Сцена 15. Маленькие планы. Спортплощадка (вариант А)",
+    "day": "1",
+    "files": [
+      "days/day_01/edition_02785.rpy",
+      "days/day_01/edition_02847.rpy"
+    ]
+  },
+  {
+    "p": 4388,
+    "title": "Сцена 16. Никуда не спешить. Перед ужином (вариант Б)",
+    "day": "1",
+    "files": [
+      "days/day_01/edition_02957.rpy",
+      "days/day_01/edition_03033.rpy"
+    ]
+  },
+  {
+    "p": 4521,
+    "title": "Сцена 17. Ужин с Белой. Знакомая мелодия",
+    "day": "1",
+    "files": [
+      "days/day_01/edition_03047.rpy",
+      "days/day_01/edition_03133.rpy"
+    ]
+  },
+  {
+    "p": 4715,
+    "title": "Сцена 18. Концерт на двоих. Последняя песня",
+    "day": "1",
+    "files": [
+      "days/day_01/edition_03196.rpy",
+      "days/day_01/edition_03296.rpy"
+    ]
+  },
+  {
+    "p": 4917,
+    "title": "Сцена 19. Свет в окне. Пора спать",
+    "day": "1",
+    "files": [
+      "days/day_01/edition_03342.rpy",
+      "days/day_01/edition_03416.rpy"
+    ]
+  },
+  {
+    "p": 5085,
+    "title": "Сцена 1. Ещё пять минут",
+    "day": "2",
+    "files": [
+      "days/day_02/edition_00033.rpy"
+    ]
+  },
+  {
+    "p": 5243,
+    "title": "Сцена 2. Не по списку. Доска объявлений",
+    "day": "2",
+    "files": [
+      "days/day_02/edition_00155.rpy"
+    ]
+  },
+  {
+    "p": 5400,
+    "title": "Сцена 3. Пока только черновик. Белая просит список",
+    "day": "2",
+    "files": [
+      "days/day_02/edition_00310.rpy"
+    ]
+  },
+  {
+    "p": 5597,
+    "title": "Сцена 4. Один цветок на двоих",
+    "day": "2",
+    "files": [
+      "days/day_02/edition_00505.rpy"
+    ]
+  },
+  {
+    "p": 5758,
+    "title": "Сцена 5. Холодная пластинка",
+    "day": "2",
+    "files": [
+      "days/day_02/edition_00686.rpy"
+    ]
+  },
+  {
+    "p": 5903,
+    "title": "Сцена 6. У каждого свои планы. Развилка после обеда",
+    "day": "2",
+    "files": [
+      "days/day_02/edition_00820.rpy",
+      "days/day_02/edition_01087.rpy"
+    ]
+  },
+  {
+    "p": 6186,
+    "title": "Сцена 7. Ветка после обеда (2B): Немного свободного места",
+    "day": "2",
+    "files": [
+      "days/day_02/edition_01127.rpy"
+    ]
+  },
+  {
+    "p": 6362,
+    "title": "Сцена 8. Ветка после обеда (9S): Чтобы ничего не осталось",
+    "day": "2",
+    "files": [
+      "days/day_02/edition_01320.rpy"
+    ]
+  },
+  {
+    "p": 6669,
+    "title": "Сцена 9. Ветка после обеда (A2): За другой конец",
+    "day": "2",
+    "files": [
+      "days/day_02/edition_01574.rpy"
+    ]
+  },
+  {
+    "p": 6913,
+    "title": "Сцена 10. Ветка после обеда (6O): Цветы отправляются в путешествие",
+    "day": "2",
+    "files": [
+      "days/day_02/edition_01798.rpy"
+    ]
+  },
+  {
+    "p": 7160,
+    "title": "Сцена 11. Ветка после обеда (21O): Между страницами",
+    "day": "2",
+    "files": [
+      "days/day_02/edition_02012.rpy"
+    ]
+  },
+  {
+    "p": 7388,
+    "title": "Сцена 12. Ветка после обеда (Белая): Два листа",
+    "day": "2",
+    "files": [
+      "days/day_02/edition_02209.rpy"
+    ]
+  },
+  {
+    "p": 7617,
+    "title": "Сцена 13. Ветка после обеда (Девола): Пока свободны руки",
+    "day": "2",
+    "files": [
+      "days/day_02/edition_02430.rpy"
+    ]
+  },
+  {
+    "p": 7829,
+    "title": "Сцена 14. Ветка после обеда (Попола): До первого отскока",
+    "day": "2",
+    "files": [
+      "days/day_02/edition_02630.rpy"
+    ]
+  },
+  {
+    "p": 8069,
+    "title": "Сцена 15. Пока не освободится тележка. Эстрада",
+    "day": "2",
+    "files": [
+      "days/day_02/edition_02859.rpy"
+    ]
+  },
+  {
+    "p": 8421,
+    "title": "Сцена 16. Две колонки",
+    "day": "2",
+    "files": [
+      "days/day_02/edition_03169.rpy"
+    ]
+  },
+  {
+    "p": 8752,
+    "title": "Сцена 17. На сегодня хватит. Ужин и вечер на эстраде",
+    "day": "2",
+    "files": [
+      "days/day_02/edition_03492.rpy"
+    ]
+  },
+  {
+    "p": 9007,
+    "title": "Сцена 18. Когда 9S перестал улыбаться",
+    "day": "2",
+    "files": [
+      "days/day_02/edition_03689.rpy"
+    ]
+  },
+  {
+    "p": 9214,
+    "title": "Сцена 19. До завтра ничего не включаем",
+    "day": "2",
+    "files": [
+      "days/day_02/edition_03866.rpy"
+    ]
+  },
+  {
+    "p": 9368,
+    "title": "Сцена 20. Вторая ночь. «Чёрный слон»",
+    "day": "2",
+    "files": [
+      "days/day_02/edition_04017.rpy"
+    ]
+  },
+  {
+    "p": 9600,
+    "title": "Сцена 1. Пока не сядешь. Завтрак всё-таки будет",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_00063.rpy",
+      "days/day_03/edition_00162.rpy"
+    ]
+  },
+  {
+    "p": 9888,
+    "title": "Сцена 2. За спортивной площадкой",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_00279.rpy"
+    ]
+  },
+  {
+    "p": 10158,
+    "title": "Сцена 3. Дорога, которой пока не ходят. Объявление",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_00459.rpy"
+    ]
+  },
+  {
+    "p": 10395,
+    "title": "Сцена 4. В проходе не стоять. Подготовка эстрады",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_00622.rpy"
+    ]
+  },
+  {
+    "p": 10685,
+    "title": "Сцена 5. Ветка дня (2B): Бубновая десятка",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_00822.rpy",
+      "days/day_03/edition_00945.rpy",
+      "days/day_03/edition_01012.rpy"
+    ]
+  },
+  {
+    "p": 11001,
+    "title": "Сцена 6. Ветка дня (9S): Он всё равно прочитал",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_01075.rpy",
+      "days/day_03/edition_01124.rpy",
+      "days/day_03/edition_01239.rpy"
+    ]
+  },
+  {
+    "p": 11352,
+    "title": "Сцена 7. Ветка дня (A2): Кислое яблоко",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_01329.rpy",
+      "days/day_03/edition_01432.rpy",
+      "days/day_03/edition_01470.rpy",
+      "days/day_03/edition_01548.rpy"
+    ]
+  },
+  {
+    "p": 11704,
+    "title": "Сцена 8. Ветка дня (6O): Три карточки",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_01605.rpy",
+      "days/day_03/edition_01834.rpy",
+      "days/day_03/edition_01902.rpy"
+    ]
+  },
+  {
+    "p": 12087,
+    "title": "Сцена 9. Ветка дня (21O): Первый или второй том",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_01959.rpy",
+      "days/day_03/edition_02083.rpy",
+      "days/day_03/edition_02152.rpy",
+      "days/day_03/edition_02199.rpy"
+    ]
+  },
+  {
+    "p": 12417,
+    "title": "Сцена 10. Ветка дня (Белая): Летний чай",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_02250.rpy",
+      "days/day_03/edition_02405.rpy",
+      "days/day_03/edition_02446.rpy"
+    ]
+  },
+  {
+    "p": 12686,
+    "title": "Сцена 11. Ветка дня (Девола): Весной или с веслом",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_02481.rpy",
+      "days/day_03/edition_02628.rpy",
+      "days/day_03/edition_02694.rpy"
+    ]
+  },
+  {
+    "p": 12978,
+    "title": "Сцена 12. Ветка дня (Попола): Счёт помнят все",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_02723.rpy",
+      "days/day_03/edition_02763.rpy",
+      "days/day_03/edition_02814.rpy",
+      "days/day_03/edition_02867.rpy"
+    ]
+  },
+  {
+    "p": 13324,
+    "title": "Сцена 13. Вечер всё-таки начался. Чтения",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_03008.rpy"
+    ]
+  },
+  {
+    "p": 13593,
+    "title": "Сцена 14. У реки. Музыка ещё играет",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_03176.rpy"
+    ]
+  },
+  {
+    "p": 13867,
+    "title": "Сцена 15. Кувшин воды и конец вечера на эстраде",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_03314.rpy"
+    ]
+  },
+  {
+    "p": 14144,
+    "title": "Сцена 16. Не дорога к домику. Разрушенный город",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_03461.rpy"
+    ]
+  },
+  {
+    "p": 14367,
+    "title": "Сцена 17. Спасение: 2B и 9S",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_03649.rpy",
+      "days/day_03/edition_03731.rpy"
+    ]
+  },
+  {
+    "p": 14577,
+    "title": "Сцена 18. Спасение: A2 и 6O",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_03825.rpy",
+      "days/day_03/edition_03925.rpy"
+    ]
+  },
+  {
+    "p": 14799,
+    "title": "Сцена 19. Спасение: 21O и Белая",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_04032.rpy",
+      "days/day_03/edition_04123.rpy"
+    ]
+  },
+  {
+    "p": 15020,
+    "title": "Сцена 20. Спасение: Девола и Попола",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_04214.rpy",
+      "days/day_03/edition_04312.rpy"
+    ]
+  },
+  {
+    "p": 15228,
+    "title": "Сцена 21. Кому нужен человек. Укрытие под аркой",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_04407.rpy"
+    ]
+  },
+  {
+    "p": 15534,
+    "title": "Сцена 22. До ствола справа. Выход к лагерю",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_04682.rpy",
+      "days/day_03/edition_04704.rpy",
+      "days/day_03/edition_04716.rpy"
+    ]
+  },
+  {
+    "p": 15751,
+    "title": "Сцена 23. Что вы не сказали. Домик Белой",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_04863.rpy"
+    ]
+  },
+  {
+    "p": 16137,
+    "title": "Сцена 24. После возвращения: 2B, 9S, A2, 6O",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_05186.rpy",
+      "days/day_03/edition_05256.rpy",
+      "days/day_03/edition_05310.rpy",
+      "days/day_03/edition_05371.rpy"
+    ]
+  },
+  {
+    "p": 16422,
+    "title": "Сцена 25. После возвращения: 21O, Белая, Девола, Попола",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_05438.rpy",
+      "days/day_03/edition_05508.rpy",
+      "days/day_03/edition_05564.rpy",
+      "days/day_03/edition_05630.rpy"
+    ]
+  },
+  {
+    "p": 16688,
+    "title": "Сцена 26. Пока не гаси свет. Конец третьего дня",
+    "day": "3",
+    "files": [
+      "days/day_03/edition_05693.rpy"
+    ]
+  },
+  {
+    "p": 16814,
+    "title": "D4-01A. Лето продолжалось: подъём в домике",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_01a.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 16967,
+    "title": "D4-01B. Лето продолжалось: дорога и встречи в столовой",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_01b.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 17212,
+    "title": "D4-01C. Лето продолжалось: общий завтрак",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_01c.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 17288,
+    "title": "D4-02A. Кто-то уже смотрел: схема Белой",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_02a.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 17437,
+    "title": "D4-02B. Кто-то уже смотрел: данные и договорённость",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_02b.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 17616,
+    "title": "D4-03A. Без секретов на площади: сбор у эстрады",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_03a.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 17787,
+    "title": "D4-03B. Без секретов на площади: рассказ и две реакции",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_03b.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 17959,
+    "title": "D4-03C. Без секретов на площади: договорённость",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_03c.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 18094,
+    "title": "D4-04A. Старые помехи в архиве: первое прослушивание",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_04a.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 18211,
+    "title": "D4-04B. Старые помехи в архиве: сообщение на ленте",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_04b.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 18319,
+    "title": "D4-05A. Шкаф без номера: две старые смены",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_05a.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 18458,
+    "title": "D4-05B. Шкаф без номера: чужая подпись",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_05b.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 18605,
+    "title": "D4-06A. Говорить или молчать: спор совета",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_06a.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 18747,
+    "title": "D4-06B. Говорить или молчать: три решения",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_06b.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 18868,
+    "title": "D4-07A. Лагерь живёт по расписанию: выбор занятия",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_07a.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 18998,
+    "title": "D4-07B. Лагерь живёт по расписанию: первая партия",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_07b.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 19213,
+    "title": "D4-07C. Волейбол: 2B, 9S, A2 и 6O",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_07b.rpy"
+    ],
+    "nested": true
+  },
+  {
+    "p": 19407,
+    "title": "D4-07D. Волейбол: остальные варианты и окончание матча",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_07b.rpy"
+    ],
+    "nested": true
+  },
+  {
+    "p": 19675,
+    "title": "D4-07E. Лодочная станция: работа на пристани",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_07b.rpy"
+    ],
+    "nested": true
+  },
+  {
+    "p": 19893,
+    "title": "D4-07F. Лодочная станция: 2B, 9S, A2 и 6O",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_07b.rpy"
+    ],
+    "nested": true
+  },
+  {
+    "p": 20133,
+    "title": "D4-07G. Лодочная станция: 21O, Белая, Девола и Попола",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_07b.rpy"
+    ],
+    "nested": true
+  },
+  {
+    "p": 20351,
+    "title": "D4-07H. После дневных занятий: обед и тихий час",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_07h.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 20445,
+    "title": "D4-08. Своё время: восемь личных маршрутов",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_08.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 20531,
+    "title": "D4-B2A. 2B: картошка и кисель",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_b2a.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 20729,
+    "title": "D4-B2B. 2B: лишний патруль и выбор",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_b2b.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 20882,
+    "title": "D4-B2E1. 2B: разговор у воды",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_b2e1.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 20990,
+    "title": "D4-B2E2. 2B: романтический и дружеский варианты у воды",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_b2e2.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 21107,
+    "title": "D4-B2W. 2B: ночная вахта у леса",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_b2w.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 21312,
+    "title": "D4-N9A. 9S: сборка в мастерской",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_n9a.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 21465,
+    "title": "D4-N9B. 9S: замер на крыше клуба",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_n9b.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 21605,
+    "title": "D4-N9C. 9S: три варианта на крыше и спуск",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_n9c.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 21748,
+    "title": "D4-N9E1. Не только про прибор",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_n9e1.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 21826,
+    "title": "D4-N9E2. Не только про прибор",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_n9e2.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 21915,
+    "title": "D4-N9E3. Не только про прибор",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_n9e2.rpy"
+    ],
+    "nested": true
+  },
+  {
+    "p": 21998,
+    "title": "D4-N9W. Ночная вахта: сигнал на двое",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_n9w.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 22220,
+    "title": "D4-A2A. Карточная коробка и яблоки",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_a2a.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 22409,
+    "title": "D4-A2B. Карточная коробка и яблоки",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_a2b.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 22557,
+    "title": "D4-A2E1. Слишком близко для часового",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_a2e1.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 22631,
+    "title": "D4-A2E2. Слишком близко для часового",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_a2e2.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 22790,
+    "title": "D4-A2W. Ночная вахта: караул без приказов",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_a2w.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 22974,
+    "title": "D4-O6A. Карточка с кругом и этюдник",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_o6a.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 23063,
+    "title": "D4-O6B. Карточка с кругом и этюдник",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_o6b.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 23158,
+    "title": "D4-O6C. Карточка с кругом и этюдник",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_o6c.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 23270,
+    "title": "D4-O6E1. Закат для двоих",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_o6e1.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 23327,
+    "title": "D4-O6E2. Закат для двоих",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_o6e2.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 23452,
+    "title": "D4-O6W. Ночная вахта: мелки, звёзды и карта шва",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_o6w.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 23635,
+    "title": "D4-O21A. Второй том без номера",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_o21a.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 23713,
+    "title": "D4-O21B. Второй том без номера",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_o21b.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 23740,
+    "title": "D4-O21C. Второй том без номера",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_o21c.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 23817,
+    "title": "D4-O21E1. Вне графика",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_o21e1.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 23885,
+    "title": "D4-O21E2. Вне графика",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_o21e2.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 23979,
+    "title": "D4-O21W. Ночная вахта: формуляр и старый корешок",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_o21w.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 24135,
+    "title": "D4-WA. Чай без отчётов",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_wa.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 24225,
+    "title": "D4-WB. Чай без отчётов",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_wb.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 24270,
+    "title": "D4-WC. Чай без отчётов",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_wc.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 24357,
+    "title": "D4-WE1. Когда лагерь засыпает",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_we1.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 24416,
+    "title": "D4-WE2. Когда лагерь засыпает",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_we2.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 24543,
+    "title": "D4-WW. Ночная вахта: обход без погон",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_ww.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 24654,
+    "title": "D4-DEVA. Без вёсел и без репетиций",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_deva.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 24742,
+    "title": "D4-DEVB. Без вёсел и без репетиций",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_devb.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 24860,
+    "title": "D4-DEVE1. История у воды",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_deve1.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 24961,
+    "title": "D4-DEVE2. История у воды",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_deve1.rpy"
+    ],
+    "nested": true
+  },
+  {
+    "p": 25085,
+    "title": "D4-DEVW. Ночная вахта: аккорд на границе",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_devw.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 25245,
+    "title": "D4-POPA. Реванш без скидок",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_popa.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 25326,
+    "title": "D4-POPB. Реванш без скидок",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_popb.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 25457,
+    "title": "D4-POPE1. Отдельно от двоих",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_pope1.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 25529,
+    "title": "D4-POPE2. Отдельно от двоих",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_pope2.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 25641,
+    "title": "D4-POPW. Ночная вахта: право сказать «нет»",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_popw.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 25775,
+    "title": "D4-SISW. Вахта на троих у медпункта",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_sisw.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 25875,
+    "title": "D4-NIGHTA. Новый сигнал на старой частоте",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_nighta.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 25921,
+    "title": "D4-NIGHTB. Новый сигнал на старой частоте",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_nightb.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 25986,
+    "title": "D4-NIGHTC. Новый сигнал на старой частоте",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_nightc.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 26057,
+    "title": "D4-NIGHTD. Новый сигнал на старой частоте",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_nightd.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 26146,
+    "title": "D4-NIGHTE. Новый сигнал на старой частоте",
+    "day": "4",
+    "files": [
+      "days/day_04/literary_d4_nighte.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 26242,
+    "title": "D5-01A. Пятое утро",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_01a.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 26363,
+    "title": "D5-01B. Пятое утро",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_01b.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 26415,
+    "title": "D5-01C. Пятое утро",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_01c.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 26493,
+    "title": "D5-01D. Пятое утро",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_01d.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 26574,
+    "title": "D5-02A. Ответ по ту сторону",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_02a.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 26688,
+    "title": "D5-02B. Ответ по ту сторону",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_02b.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 26776,
+    "title": "D5-02C. Ответ по ту сторону",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_02c.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 26846,
+    "title": "D5-02D. Ответ по ту сторону",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_02d.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 26974,
+    "title": "D5-02E. Ответ по ту сторону",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_02e.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 27030,
+    "title": "D5-VOICE. Голос знает имя",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_voice.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 27198,
+    "title": "D5-03A. Лето принадлежит нам",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_03a.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 27270,
+    "title": "D5-WATCHA. Ночные пары",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_watcha.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 27353,
+    "title": "D5-WATCHB. Ночные пары",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_watchb.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 27405,
+    "title": "D5-03B. Лето принадлежит нам",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_03b.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 27493,
+    "title": "D5-03C. Лето принадлежит нам",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_03c.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 27596,
+    "title": "D5-03D. Лето принадлежит нам",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_03d.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 27679,
+    "title": "D5-B2A. Выходной без приказа",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_b2a.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 27815,
+    "title": "D5-B2B. Выходной без приказа",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_b2b.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 27981,
+    "title": "D5-B2PREP. Дежурство без формы",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_b2prep.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 28132,
+    "title": "Сцена D5-B2SEAM. Выбор у шва: черта на песке",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_b2seam.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 28264,
+    "title": "Сцена D5-B2CROSS. Короткая встреча",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_b2cross.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 28330,
+    "title": "Сцена D5-B2F1. До конца смены и дальше",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_b2f1.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 28436,
+    "title": "Сцена D5-B2F2. До конца смены и дальше",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_b2f1.rpy"
+    ],
+    "nested": true
+  },
+  {
+    "p": 28519,
+    "title": "Сцена D5-B2F3. До конца смены и дальше",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_b2f1.rpy"
+    ],
+    "nested": true
+  },
+  {
+    "p": 28616,
+    "title": "Сцена D5-N9A. Своя книга, своя страница",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_n9a.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 28756,
+    "title": "Сцена D5-N9B. Своя книга, своя страница",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_n9b.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 28879,
+    "title": "Сцена D5-N9RA. Переждать ливень в клубе",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_n9ra.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 28958,
+    "title": "Сцена D5-N9RB. Переждать ливень в клубе",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_n9rb.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 29086,
+    "title": "Сцена D5-N9SEAM. Выбор у шва: цена открытого канала",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_n9seam.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 29266,
+    "title": "Сцена D5-N9CROSS. Проверка по пути",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_n9cross.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 29366,
+    "title": "Сцена D5-N9F1. Рядом без сканера",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_n9f1.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 29513,
+    "title": "Сцена D5-N9F2. Рядом без сканера",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_n9f1.rpy"
+    ],
+    "nested": true
+  },
+  {
+    "p": 29575,
+    "title": "Сцена D5-N9F3. Рядом без сканера",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_n9f1.rpy"
+    ],
+    "nested": true
+  },
+  {
+    "p": 29765,
+    "title": "Сцена D5-A2A. Яблочный сад и честная игра",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_a2a.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 29882,
+    "title": "Сцена D5-A2B. Яблочный сад и честная игра",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_a2b.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 29979,
+    "title": "Сцена D5-A2CA. Дрова, костёр и чужие правила",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_a2ca.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 30081,
+    "title": "Сцена D5-A2CB. Дрова, костёр и чужие правила",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_a2cb.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 30194,
+    "title": "Сцена D5-A2SEAM. Выбор у шва: кто держит границу",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_a2seam.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 30361,
+    "title": "Сцена D5-A2CROSS. Пересечение на тропе",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_a2cross.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 30430,
+    "title": "Сцена D5-A2F1. Остаться по собственному выбору",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_a2f1.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 30626,
+    "title": "Сцена D5-A2F2. Остаться по собственному выбору",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_a2f1.rpy"
+    ],
+    "nested": true
+  },
+  {
+    "p": 30769,
+    "title": "Сцена D5-O6WALK. Цветные мелки на утреннем асфальте",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_o6walk.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 30915,
+    "title": "Сцена D5-O6A. Самый длинный рисунок",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_o6a.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 31073,
+    "title": "Сцена D5-O6B. Самый длинный рисунок",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_o6b.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 31230,
+    "title": "Сцена D5-O6SEAM. Выбор у шва: линия на земле",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_o6seam.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 31381,
+    "title": "Сцена D5-O6CROSS. Инспекция шедевра",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_o6cross.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 31479,
+    "title": "Сцена D5-O6F1. Настоящее лето",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_o6f1.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 31619,
+    "title": "Сцена D5-O6F2. Настоящее лето",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_o6f1.rpy"
+    ],
+    "nested": true
+  },
+  {
+    "p": 31785,
+    "title": "Сцена D5-O21A. Личное дело",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_o21a.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 31916,
+    "title": "Сцена D5-O21B. Личное дело",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_o21b.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 32045,
+    "title": "Сцена D5-O21L. Обед без дежурного журнала",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_o21l.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 32172,
+    "title": "Сцена D5-O21SEAM. Выбор у шва: протокол против совести",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_o21seam.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 32320,
+    "title": "Сцена D5-O21CROSS. Выходной без пропуска",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_o21cross.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 32396,
+    "title": "Сцена D5-O21F1. Право на собственный вечер",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_o21f1.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 32524,
+    "title": "Сцена D5-O21F2. Право на собственный вечер",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_o21f1.rpy"
+    ],
+    "nested": true
+  },
+  {
+    "p": 32657,
+    "title": "Сцена D5-WA. Вне должности",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_wa.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 32733,
+    "title": "Сцена D5-WB. Вне должности",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_wb.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 32834,
+    "title": "Сцена D5-WBA. Середина озера",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_wba.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 32915,
+    "title": "Сцена D5-WBB. Середина озера",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_wbb.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 33020,
+    "title": "Сцена D5-WSEAM. Выбор у шва: приказ на шестой день",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_wseam.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 33223,
+    "title": "Сцена D5-WCROSS. Мятный заговор",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_wcross.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 33293,
+    "title": "Сцена D5-WF1. Снятые погоны",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_wf1.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 33427,
+    "title": "Сцена D5-WF2. Снятые погоны",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_wf1.rpy"
+    ],
+    "nested": true
+  },
+  {
+    "p": 33545,
+    "title": "Сцена D5-DEVA. Песня, которую не нужно заслуживать",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_deva.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 33645,
+    "title": "Сцена D5-DEVB. Песня, которую не нужно заслуживать",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_devb.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 33765,
+    "title": "Сцена D5-DEVSTAGE. Настройка струн за кулисами",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_devstage.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 33871,
+    "title": "Сцена D5-DEVSEAM. Выбор у шва: нота, которой он не знает",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_devseam.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 34028,
+    "title": "Сцена D5-DEVCROSS. Проверка соавтора (кроссовер: Попола)",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_devcross.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 34091,
+    "title": "Сцена D5-DEVF1. Пока звучит гитара",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_devf1.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 34217,
+    "title": "Сцена D5-DEVF2. Пока звучит гитара",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_devf1.rpy"
+    ],
+    "nested": true
+  },
+  {
+    "p": 34337,
+    "title": "Сцена D5-POPA. День без расписания",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_popa.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 34426,
+    "title": "Сцена D5-POPB. День без расписания",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_popb.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 34562,
+    "title": "Сцена D5-POPGA. Травы, чай и старый плед",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_popga.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 34627,
+    "title": "Сцена D5-POPGB. Травы, чай и старый плед",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_popgb.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 34715,
+    "title": "Сцена D5-POPSEAM. Выбор у шва: страница без отчёта",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_popseam.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 34878,
+    "title": "Сцена D5-POPCROSS. Сестринская ревизия (кроссовер: Девола)",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_popcross.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 35018,
+    "title": "Сцена D5-SISDUET. Два голоса у воды",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_sisduet.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 35197,
+    "title": "Сцена D5-SISSEAM. Шов помнит два голоса",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_sisseam.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 35384,
+    "title": "Сцена D5-SISF1. Две руки, одна дорога",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_sisf1.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 35537,
+    "title": "Сцена D5-SISF2. Две руки, одна дорога",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_sisf1.rpy"
+    ],
+    "nested": true
+  },
+  {
+    "p": 35683,
+    "title": "Сцена D5-POPF1. Своё имя",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_popf1.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 35900,
+    "title": "Сцена D5-POPF2. Своё имя",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_popf1.rpy"
+    ],
+    "nested": true
+  },
+  {
+    "p": 36146,
+    "title": "Сцена D5-TAGA. Два дня до конца смены",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_taga.rpy"
+    ],
+    "nested": false
+  },
+  {
+    "p": 36152,
+    "title": "Сцена D5-TAGB. Два дня до конца смены",
+    "day": "5",
+    "files": [
+      "days/day_05/literary_d5_tagb.rpy"
+    ],
+    "nested": false
+  }
+]

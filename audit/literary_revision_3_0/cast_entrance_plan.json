@@ -1,0 +1,224 @@
+[
+  {
+    "file": "days/day_01/edition_00696.rpy",
+    "p": 1212,
+    "people": [
+      "nines"
+    ],
+    "reason": "Re-align the previously approved entrance with the shortened source dialogue."
+  },
+  {
+    "file": "days/day_01/edition_02629.rpy",
+    "p": 3973,
+    "people": [
+      "sixo"
+    ],
+    "reason": "Re-align the previously approved entrance with the shortened source dialogue."
+  },
+  {
+    "file": "days/day_01/edition_02672.rpy",
+    "p": 4013,
+    "people": [
+      "sixo"
+    ],
+    "reason": "Re-align the previously approved entrance with the shortened source dialogue."
+  },
+  {
+    "file": "days/day_02/edition_00310.rpy",
+    "p": 5533,
+    "people": [
+      "twentyone"
+    ],
+    "reason": "Re-align the previously approved entrance with the shortened source dialogue."
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "p": 6111,
+    "people": [
+      "twob"
+    ],
+    "reason": "Re-align the previously approved entrance with the shortened source dialogue."
+  },
+  {
+    "file": "days/day_03/edition_00622.rpy",
+    "p": 10507,
+    "people": [
+      "nines"
+    ],
+    "reason": "Re-align the previously approved entrance with the shortened source dialogue."
+  },
+  {
+    "file": "days/day_03/edition_01012.rpy",
+    "p": 10947,
+    "people": [
+      "a2"
+    ],
+    "reason": "Re-align the previously approved entrance with the shortened source dialogue."
+  },
+  {
+    "file": "days/day_03/edition_02152.rpy",
+    "p": 12310,
+    "people": [
+      "twentyone"
+    ],
+    "reason": "Re-align the previously approved entrance with the shortened source dialogue."
+  },
+  {
+    "file": "days/day_03/edition_02814.rpy",
+    "p": 13109,
+    "people": [
+      "popola"
+    ],
+    "reason": "Re-align the previously approved entrance with the shortened source dialogue."
+  },
+  {
+    "file": "days/day_04/literary_d4_03a.rpy",
+    "p": 17636,
+    "people": [
+      "white",
+      "nines"
+    ],
+    "reason": "Escorts emerge from White's cabin and remain together during the common investigation."
+  },
+  {
+    "file": "days/day_04/literary_d4_07h.rpy",
+    "p": 20369,
+    "people": [
+      "twentyone"
+    ],
+    "reason": "Finish work at the boathouse before leaving for lunch."
+  },
+  {
+    "file": "days/day_04/literary_d4_07h.rpy",
+    "p": 20395,
+    "people": [
+      "twentyone"
+    ],
+    "reason": "Semyon sits at 21O's table."
+  },
+  {
+    "file": "days/day_04/literary_d4_07h.rpy",
+    "p": 20404,
+    "people": [
+      "a2"
+    ],
+    "reason": "Camera turns to A2 at the nearby dining table."
+  },
+  {
+    "file": "days/day_04/literary_d4_o6w.rpy",
+    "p": 23454,
+    "people": [
+      "sixo"
+    ],
+    "reason": "6O is still accompanying Semyon when they meet White."
+  },
+  {
+    "file": "days/day_04/literary_d4_deve1.rpy",
+    "p": 25076,
+    "people": [
+      "devola"
+    ],
+    "reason": "Return from the campfire to the fork before the shared watch."
+  },
+  {
+    "file": "days/day_04/literary_d4_deve1.rpy",
+    "p": 25081,
+    "people": [
+      "popola"
+    ],
+    "reason": "Popola comes onto the aidpost porch carrying a torch."
+  },
+  {
+    "file": "days/day_04/literary_d4_pope2.rpy",
+    "p": 25632,
+    "people": [
+      "popola"
+    ],
+    "reason": "Popola opens the door to call her sister."
+  },
+  {
+    "file": "days/day_04/literary_d4_pope2.rpy",
+    "p": 25634,
+    "people": [
+      "devola"
+    ],
+    "reason": "Devola emerges through the doorway."
+  },
+  {
+    "file": "days/day_05/literary_d5_03a.rpy",
+    "p": 27241,
+    "people": [
+      "nines"
+    ],
+    "reason": "White asks 9S, who is present at the meeting, to quote the recording."
+  },
+  {
+    "file": "days/day_05/literary_d5_03d.rpy",
+    "p": 27598,
+    "people": [
+      "devola",
+      "popola"
+    ],
+    "reason": "The sisters are visible at the board when they propose the joint evening."
+  },
+  {
+    "file": "days/day_05/literary_d5_b2a.rpy",
+    "p": 27682,
+    "people": [
+      "twob"
+    ],
+    "reason": "2B is already walking with the bag beside Semyon."
+  },
+  {
+    "file": "days/day_05/literary_d5_n9ra.rpy",
+    "p": 28881,
+    "people": [
+      "nines"
+    ],
+    "reason": "9S brakes in front of the puddle during the run to the club."
+  },
+  {
+    "file": "days/day_05/literary_d5_n9seam.rpy",
+    "p": 29102,
+    "people": [
+      "white"
+    ],
+    "reason": "White appears on the path near the equipment."
+  },
+  {
+    "file": "days/day_05/literary_d5_n9seam.rpy",
+    "p": 29138,
+    "people": [
+      "white"
+    ],
+    "reason": "White returns from behind the bushes."
+  },
+  {
+    "file": "days/day_05/literary_d5_sisduet.rpy",
+    "p": 35020,
+    "people": [
+      "devola",
+      "popola"
+    ],
+    "reason": "The trio is walking toward the boathouse together."
+  },
+  {
+    "file": "days/day_05/literary_d5_sisseam.rpy",
+    "p": 35199,
+    "people": [
+      "devola",
+      "popola"
+    ],
+    "reason": "The trio returns along the forest path together."
+  },
+  {
+    "file": "days/day_05/literary_d5_sisseam.rpy",
+    "p": 35339,
+    "people": [
+      "devola",
+      "nines",
+      "white"
+    ],
+    "reason": "Devola returns with 9S and White after calling for help."
+  }
+]

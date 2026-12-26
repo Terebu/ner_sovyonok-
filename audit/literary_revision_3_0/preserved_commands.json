@@ -1,0 +1,478 @@
+[
+  {
+    "file": "days/day_01/edition_00283.rpy",
+    "preserved_commands": 31
+  },
+  {
+    "file": "days/day_01/edition_00340.rpy",
+    "preserved_commands": 67
+  },
+  {
+    "file": "days/day_01/edition_00452.rpy",
+    "preserved_commands": 57
+  },
+  {
+    "file": "days/day_01/edition_00515.rpy",
+    "preserved_commands": 73
+  },
+  {
+    "file": "days/day_01/edition_00609.rpy",
+    "preserved_commands": 40
+  },
+  {
+    "file": "days/day_01/edition_00666.rpy",
+    "preserved_commands": 29
+  },
+  {
+    "file": "days/day_01/edition_00696.rpy",
+    "preserved_commands": 84
+  },
+  {
+    "file": "days/day_01/edition_00814.rpy",
+    "preserved_commands": 56
+  },
+  {
+    "file": "days/day_01/edition_00873.rpy",
+    "preserved_commands": 97
+  },
+  {
+    "file": "days/day_01/edition_00977.rpy",
+    "preserved_commands": 128
+  },
+  {
+    "file": "days/day_01/edition_01126.rpy",
+    "preserved_commands": 101
+  },
+  {
+    "file": "days/day_01/edition_01204.rpy",
+    "preserved_commands": 37
+  },
+  {
+    "file": "days/day_01/edition_01235.rpy",
+    "preserved_commands": 104
+  },
+  {
+    "file": "days/day_01/edition_01352.rpy",
+    "preserved_commands": 90
+  },
+  {
+    "file": "days/day_01/edition_01496.rpy",
+    "preserved_commands": 124
+  },
+  {
+    "file": "days/day_01/edition_01621.rpy",
+    "preserved_commands": 30
+  },
+  {
+    "file": "days/day_01/edition_01648.rpy",
+    "preserved_commands": 219
+  },
+  {
+    "file": "days/day_01/edition_01919.rpy",
+    "preserved_commands": 161
+  },
+  {
+    "file": "days/day_01/edition_02098.rpy",
+    "preserved_commands": 65
+  },
+  {
+    "file": "days/day_01/edition_02178.rpy",
+    "preserved_commands": 69
+  },
+  {
+    "file": "days/day_01/edition_02252.rpy",
+    "preserved_commands": 50
+  },
+  {
+    "file": "days/day_01/edition_02302.rpy",
+    "preserved_commands": 84
+  },
+  {
+    "file": "days/day_01/edition_02454.rpy",
+    "preserved_commands": 43
+  },
+  {
+    "file": "days/day_01/edition_02494.rpy",
+    "preserved_commands": 42
+  },
+  {
+    "file": "days/day_01/edition_02552.rpy",
+    "preserved_commands": 52
+  },
+  {
+    "file": "days/day_01/edition_02629.rpy",
+    "preserved_commands": 50
+  },
+  {
+    "file": "days/day_01/edition_02672.rpy",
+    "preserved_commands": 96
+  },
+  {
+    "file": "days/day_01/edition_02785.rpy",
+    "preserved_commands": 65
+  },
+  {
+    "file": "days/day_01/edition_02847.rpy",
+    "preserved_commands": 80
+  },
+  {
+    "file": "days/day_01/edition_02957.rpy",
+    "preserved_commands": 78
+  },
+  {
+    "file": "days/day_01/edition_03033.rpy",
+    "preserved_commands": 21
+  },
+  {
+    "file": "days/day_01/edition_03047.rpy",
+    "preserved_commands": 78
+  },
+  {
+    "file": "days/day_01/edition_03133.rpy",
+    "preserved_commands": 81
+  },
+  {
+    "file": "days/day_01/edition_03196.rpy",
+    "preserved_commands": 83
+  },
+  {
+    "file": "days/day_01/edition_03296.rpy",
+    "preserved_commands": 65
+  },
+  {
+    "file": "days/day_01/edition_03342.rpy",
+    "preserved_commands": 75
+  },
+  {
+    "file": "days/day_01/edition_03416.rpy",
+    "preserved_commands": 59
+  },
+  {
+    "file": "days/day_02/edition_00033.rpy",
+    "preserved_commands": 79
+  },
+  {
+    "file": "days/day_02/edition_00155.rpy",
+    "preserved_commands": 104
+  },
+  {
+    "file": "days/day_02/edition_00310.rpy",
+    "preserved_commands": 137
+  },
+  {
+    "file": "days/day_02/edition_00505.rpy",
+    "preserved_commands": 106
+  },
+  {
+    "file": "days/day_02/edition_00686.rpy",
+    "preserved_commands": 44
+  },
+  {
+    "file": "days/day_02/edition_00820.rpy",
+    "preserved_commands": 193
+  },
+  {
+    "file": "days/day_02/edition_01087.rpy",
+    "preserved_commands": 32
+  },
+  {
+    "file": "days/day_02/edition_01127.rpy",
+    "preserved_commands": 79
+  },
+  {
+    "file": "days/day_02/edition_01320.rpy",
+    "preserved_commands": 123
+  },
+  {
+    "file": "days/day_02/edition_01574.rpy",
+    "preserved_commands": 103
+  },
+  {
+    "file": "days/day_02/edition_01798.rpy",
+    "preserved_commands": 124
+  },
+  {
+    "file": "days/day_02/edition_02012.rpy",
+    "preserved_commands": 110
+  },
+  {
+    "file": "days/day_02/edition_02209.rpy",
+    "preserved_commands": 112
+  },
+  {
+    "file": "days/day_02/edition_02430.rpy",
+    "preserved_commands": 131
+  },
+  {
+    "file": "days/day_02/edition_02630.rpy",
+    "preserved_commands": 114
+  },
+  {
+    "file": "days/day_02/edition_02859.rpy",
+    "preserved_commands": 136
+  },
+  {
+    "file": "days/day_02/edition_03169.rpy",
+    "preserved_commands": 204
+  },
+  {
+    "file": "days/day_02/edition_03492.rpy",
+    "preserved_commands": 144
+  },
+  {
+    "file": "days/day_02/edition_03689.rpy",
+    "preserved_commands": 84
+  },
+  {
+    "file": "days/day_02/edition_03866.rpy",
+    "preserved_commands": 101
+  },
+  {
+    "file": "days/day_02/edition_04017.rpy",
+    "preserved_commands": 130
+  },
+  {
+    "file": "days/day_03/edition_00063.rpy",
+    "preserved_commands": 68
+  },
+  {
+    "file": "days/day_03/edition_00162.rpy",
+    "preserved_commands": 79
+  },
+  {
+    "file": "days/day_03/edition_00279.rpy",
+    "preserved_commands": 117
+  },
+  {
+    "file": "days/day_03/edition_00459.rpy",
+    "preserved_commands": 146
+  },
+  {
+    "file": "days/day_03/edition_00622.rpy",
+    "preserved_commands": 228
+  },
+  {
+    "file": "days/day_03/edition_00822.rpy",
+    "preserved_commands": 63
+  },
+  {
+    "file": "days/day_03/edition_00945.rpy",
+    "preserved_commands": 54
+  },
+  {
+    "file": "days/day_03/edition_01012.rpy",
+    "preserved_commands": 69
+  },
+  {
+    "file": "days/day_03/edition_01075.rpy",
+    "preserved_commands": 58
+  },
+  {
+    "file": "days/day_03/edition_01124.rpy",
+    "preserved_commands": 102
+  },
+  {
+    "file": "days/day_03/edition_01239.rpy",
+    "preserved_commands": 74
+  },
+  {
+    "file": "days/day_03/edition_01329.rpy",
+    "preserved_commands": 71
+  },
+  {
+    "file": "days/day_03/edition_01432.rpy",
+    "preserved_commands": 36
+  },
+  {
+    "file": "days/day_03/edition_01470.rpy",
+    "preserved_commands": 56
+  },
+  {
+    "file": "days/day_03/edition_01548.rpy",
+    "preserved_commands": 45
+  },
+  {
+    "file": "days/day_03/edition_01605.rpy",
+    "preserved_commands": 143
+  },
+  {
+    "file": "days/day_03/edition_01834.rpy",
+    "preserved_commands": 50
+  },
+  {
+    "file": "days/day_03/edition_01902.rpy",
+    "preserved_commands": 52
+  },
+  {
+    "file": "days/day_03/edition_01959.rpy",
+    "preserved_commands": 87
+  },
+  {
+    "file": "days/day_03/edition_02083.rpy",
+    "preserved_commands": 56
+  },
+  {
+    "file": "days/day_03/edition_02152.rpy",
+    "preserved_commands": 35
+  },
+  {
+    "file": "days/day_03/edition_02199.rpy",
+    "preserved_commands": 49
+  },
+  {
+    "file": "days/day_03/edition_02250.rpy",
+    "preserved_commands": 104
+  },
+  {
+    "file": "days/day_03/edition_02405.rpy",
+    "preserved_commands": 43
+  },
+  {
+    "file": "days/day_03/edition_02446.rpy",
+    "preserved_commands": 37
+  },
+  {
+    "file": "days/day_03/edition_02481.rpy",
+    "preserved_commands": 108
+  },
+  {
+    "file": "days/day_03/edition_02628.rpy",
+    "preserved_commands": 51
+  },
+  {
+    "file": "days/day_03/edition_02694.rpy",
+    "preserved_commands": 36
+  },
+  {
+    "file": "days/day_03/edition_02723.rpy",
+    "preserved_commands": 53
+  },
+  {
+    "file": "days/day_03/edition_02763.rpy",
+    "preserved_commands": 50
+  },
+  {
+    "file": "days/day_03/edition_02814.rpy",
+    "preserved_commands": 43
+  },
+  {
+    "file": "days/day_03/edition_02867.rpy",
+    "preserved_commands": 126
+  },
+  {
+    "file": "days/day_03/edition_03008.rpy",
+    "preserved_commands": 150
+  },
+  {
+    "file": "days/day_03/edition_03176.rpy",
+    "preserved_commands": 147
+  },
+  {
+    "file": "days/day_03/edition_03314.rpy",
+    "preserved_commands": 114
+  },
+  {
+    "file": "days/day_03/edition_03461.rpy",
+    "preserved_commands": 56
+  },
+  {
+    "file": "days/day_03/edition_03649.rpy",
+    "preserved_commands": 46
+  },
+  {
+    "file": "days/day_03/edition_03731.rpy",
+    "preserved_commands": 53
+  },
+  {
+    "file": "days/day_03/edition_03825.rpy",
+    "preserved_commands": 64
+  },
+  {
+    "file": "days/day_03/edition_03925.rpy",
+    "preserved_commands": 60
+  },
+  {
+    "file": "days/day_03/edition_04032.rpy",
+    "preserved_commands": 57
+  },
+  {
+    "file": "days/day_03/edition_04123.rpy",
+    "preserved_commands": 57
+  },
+  {
+    "file": "days/day_03/edition_04214.rpy",
+    "preserved_commands": 58
+  },
+  {
+    "file": "days/day_03/edition_04312.rpy",
+    "preserved_commands": 61
+  },
+  {
+    "file": "days/day_03/edition_04407.rpy",
+    "preserved_commands": 261
+  },
+  {
+    "file": "days/day_03/edition_04682.rpy",
+    "preserved_commands": 32
+  },
+  {
+    "file": "days/day_03/edition_04704.rpy",
+    "preserved_commands": 22
+  },
+  {
+    "file": "days/day_03/edition_04716.rpy",
+    "preserved_commands": 104
+  },
+  {
+    "file": "days/day_03/edition_04863.rpy",
+    "preserved_commands": 330
+  },
+  {
+    "file": "days/day_03/edition_05186.rpy",
+    "preserved_commands": 65
+  },
+  {
+    "file": "days/day_03/edition_05256.rpy",
+    "preserved_commands": 39
+  },
+  {
+    "file": "days/day_03/edition_05310.rpy",
+    "preserved_commands": 57
+  },
+  {
+    "file": "days/day_03/edition_05371.rpy",
+    "preserved_commands": 64
+  },
+  {
+    "file": "days/day_03/edition_05438.rpy",
+    "preserved_commands": 68
+  },
+  {
+    "file": "days/day_03/edition_05508.rpy",
+    "preserved_commands": 62
+  },
+  {
+    "file": "days/day_03/edition_05564.rpy",
+    "preserved_commands": 56
+  },
+  {
+    "file": "days/day_03/edition_05630.rpy",
+    "preserved_commands": 69
+  },
+  {
+    "file": "days/day_03/edition_05693.rpy",
+    "preserved_commands": 77
+  },
+  {
+    "file": "days/prologue/edition_00018.rpy",
+    "preserved_commands": 95
+  },
+  {
+    "file": "days/prologue/edition_00145.rpy",
+    "preserved_commands": 51
+  },
+  {
+    "file": "days/prologue/edition_00179.rpy",
+    "preserved_commands": 89
+  }
+]
