@@ -1,0 +1,66 @@
+# -*- coding: utf-8 -*-
+init 100050 python:
+    def ns_extra_say(who,what,*args,**kwargs):
+        bg=ns_v33_background
+        if bg in ('ext_library_day','ext_ns_library_exterior_evening') or bg in ('ext_ns_d5_clubs_facade_heavy_rain','int_clubs_male_day'):
+            if bg in ns_extra_shots:return
+            renpy.ui.timer(1.1,action=Return())
+            ns_extra_original(who,what,*args,**kwargs)
+            rf_capture(bg)
+            ns_extra_shots.append(bg)
+            if bg=='ext_library_day':renpy.jump('ns_lit_d4_o21w')
+            if bg=='ext_ns_library_exterior_evening':renpy.jump('ns_lit_d5_n9ra')
+            rain='mods/Nier sovyonok/audio/ambience/hard_rain.ogg'
+            rf_check(renpy.music.get_playing(channel='ambience')==rain and renpy.music.get_loop(channel='ambience')==[rain], 'loop rain')
+            pos=renpy.music.get_pos(channel='ambience')
+            rf_check(pos is not None and pos>0,'rain decoder')
+            ns_extra_times.append(pos)
+            if bg=='int_clubs_male_day':renpy.jump('ns_extra_end')
+
+label ns_extra_check:
+    $ main_menu=False
+    $ nier_enter_interface()
+    $ ns_reset_story()
+    $ ns_v611_first_bg=False
+    $ ns_day_silence()
+    $ _preferences.transitions=2
+    $ ns_extra_times=[]
+    $ ns_extra_shots=[]
+    window hide
+    python:
+        import __builtin__
+        rf_check(len(ns_gallery_literary)==36,'36 backgrounds')
+        rf_check(len(set(item[1] for item in ns_gallery_literary))==36,'distinct')
+        rf_check(__builtin__.all(renpy.loadable(path) for title,path in ns_background_gallery_items['static']), 'gallery backgrounds')
+        rf_check(len(ns_cg_gallery_items)==43 and __builtin__.all(path==6 or renpy.loadable(path) for title,path in ns_cg_gallery_items),'gallery CG')
+    show screen ns_background_gallery
+    $ renpy.pause(1.0,hard=True)
+    $ rf_capture('gallery')
+    $ rf_press('ns_background_gallery','gallery_scenes')
+    $ renpy.pause(1.0,hard=True)
+    $ rf_capture('cg')
+    hide screen ns_background_gallery
+    scene
+    hide black
+    hide ns_ed_frame
+    show ns_d1_bg v611_int_ns_radio_room_day zorder -10
+    $ renpy.with_statement(Dissolve(.75),always=True)
+    $ renpy.pause(.3,hard=True)
+    $ rf_capture('radio')
+    show ns_d1_bg v611_ext_ns_path_seam zorder -10
+    $ renpy.with_statement(Dissolve(.75),always=True)
+    $ renpy.pause(.3,hard=True)
+    $ rf_capture('seam')
+    show ns_d1_bg v611_int_house_of_un_predawn zorder -10
+    $ renpy.with_statement(Dissolve(.75),always=True)
+    $ renpy.pause(.3,hard=True)
+    $ rf_capture('predawn')
+    $ ns_extra_original=renpy.exports.say
+    $ renpy.exports.say=ns_extra_say
+    jump ns_ed_1_01352
+
+label ns_extra_end:
+    $ renpy.exports.say=ns_extra_original
+    $ rf_report('extra',dict(ok=True,shots=ns_extra_shots,rain=ns_extra_times,cg=len(ns_cg_gallery_items),backgrounds=len(ns_background_gallery_items['static'])))
+    $ nier_leave_interface()
+    $ renpy.quit()

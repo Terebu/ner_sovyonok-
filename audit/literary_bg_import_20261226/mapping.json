@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-26",
+  "received_archives": [
+    "06_Fony_ISPR_Tolko_Pravki.zip",
+    "06_Fony_Vse_33sht_part1.zip",
+    "06_Fony_Vse_33sht_part4.zip"
+  ],
+  "missing_archives": [
+    "06_Fony_Vse_33sht_part2.zip",
+    "06_Fony_Vse_33sht_part3.zip"
+  ],
+  "corrections_match_full_set": true,
+  "installed": [
+    {"file": "ext_washstand_night.webp", "key": "ext_washstand_night", "scenes": ["days/day_01/edition_03416.rpy"]},
+    {"file": "bg_utility_building_exterior_day.webp", "key": "ext_warehouse_day", "scenes": ["days/day_02/edition_00505.rpy", "days/day_02/edition_01798.rpy"]},
+    {"file": "bg_camp_path_day.webp", "key": "ext_ns_camp_path_day", "scenes": ["days/day_05/literary_d5_01d.rpy", "days/day_05/literary_d5_03a.rpy", "days/day_05/literary_d5_popb.rpy"]},
+    {"file": "bg_d4_sandy_path_lake_steps.webp", "key": "ext_ns_d4_sandy_path_lake_steps", "scenes": ["days/day_04/literary_d4_07b.rpy"]},
+    {"file": "bg_utility_yard_gate_night.webp", "key": "ext_ns_utility_yard_gate_night", "scenes": ["days/day_04/literary_d4_a2w.rpy"]},
+    {"file": "bg_d5_cabin_dusk_lamp.webp", "key": "int_ns_d5_cabin_dusk_lamp", "scenes": ["days/day_05/literary_d5_b2f1.rpy"], "note": "DOCX 28382 dusk cabin of 2B with desk lamp and newspapers; predawn 28482 stays int_house_of_un_night"},
+    {"file": "bg_d5_clubs_facade_heavy_rain.webp", "key": "ext_ns_d5_clubs_facade_heavy_rain", "scenes": ["days/day_05/literary_d5_n9ra.rpy"]},
+    {"file": "bg_d5_clubs_porch_after_rain.webp", "key": "ext_ns_d5_clubs_porch_after_rain", "scenes": ["days/day_05/literary_d5_n9rb.rpy"]},
+    {"file": "bg_d5_evening_fence_path.webp", "key": "ext_ns_d5_evening_fence_path", "scenes": ["days/day_05/literary_d5_b2cross.rpy"]},
+    {"file": "bg_d5_muddy_path_boathouse_to_clubs_rain.webp", "key": "ext_ns_d5_muddy_path_boathouse_to_clubs_rain", "scenes": ["days/day_05/literary_d5_n9b.rpy"]},
+    {"file": "bg_d5_outer_cabin_veranda_night.webp", "key": "ext_ns_d5_outer_cabin_veranda_night", "scenes": ["days/day_05/literary_d5_b2f1.rpy"]},
+    {"file": "bg_path_to_orchard_evening.webp", "key": "ext_ns_path_to_orchard_evening", "scenes": ["days/day_05/literary_d5_a2cross.rpy"]},
+    {"file": "bg_veranda_semyon_nines_evening.webp", "key": "ext_ns_veranda_semyon_nines_evening", "scenes": ["days/day_05/literary_d5_n9f1.rpy"]},
+    {"file": "ext_apple_orchard_sunset.webp", "key": "ext_apple_orchard_sunset", "scenes": ["days/day_05/literary_d5_a2f1.rpy"]}
+  ]
+}

@@ -1,0 +1,160 @@
+[
+  {
+    "file": "bg_dining_kitchen_porch_day.webp",
+    "key": "ext_ns_dining_kitchen_porch_day",
+    "stock": false,
+    "paragraphs": [
+      20533,
+      20722
+    ]
+  },
+  {
+    "file": "bg_dining_service_entrance_day.webp",
+    "key": "ext_ns_dining_service_entrance_day",
+    "stock": false,
+    "paragraphs": [
+      27983
+    ]
+  },
+  {
+    "file": "bg_inner_garden_behind_aidpost_day.webp",
+    "key": "ext_aidpost_day",
+    "stock": true,
+    "paragraphs": [
+      34564
+    ]
+  },
+  {
+    "file": "bg_orchard_entrance_day.webp",
+    "key": "ext_ns_orchard_entrance_day",
+    "stock": false,
+    "paragraphs": [
+      23257
+    ]
+  },
+  {
+    "file": "bg_path_along_camp_fence_day.webp",
+    "key": "ext_ns_path_along_camp_fence_day",
+    "stock": false,
+    "paragraphs": [
+      20737
+    ]
+  },
+  {
+    "file": "bg_path_clubs_to_orchard_day.webp",
+    "key": "ext_clubs_day",
+    "stock": true,
+    "paragraphs": [
+      23029
+    ]
+  },
+  {
+    "file": "bg_path_orchard_to_stage_day.webp",
+    "key": "ext_stage_normal_day",
+    "stock": true,
+    "paragraphs": [
+      33763
+    ]
+  },
+  {
+    "file": "bg_path_orchard_to_utility_day.webp",
+    "key": "ext_path2_day",
+    "stock": true,
+    "paragraphs": [
+      29973
+    ]
+  },
+  {
+    "file": "bg_utility_yard_day.webp",
+    "key": "ext_ns_utility_yard_day",
+    "stock": false,
+    "paragraphs": [
+      29981
+    ]
+  },
+  {
+    "file": "ext_apple_orchard_day.webp",
+    "key": "ext_apple_orchard_day",
+    "stock": false,
+    "paragraphs": [
+      23067,
+      28646,
+      29767,
+      31833,
+      33547
+    ]
+  },
+  {
+    "file": "bg_common_campfire_evening.webp",
+    "key": "ext_ns_common_campfire_evening",
+    "stock": false,
+    "paragraphs": [
+      35910
+    ]
+  },
+  {
+    "file": "bg_dining_hall_exterior_evening.webp",
+    "key": "ext_dining_hall_away_sunset",
+    "stock": true,
+    "paragraphs": [
+      22792
+    ]
+  },
+  {
+    "file": "bg_dining_porch_evening.webp",
+    "key": "ext_dining_hall_near_sunset",
+    "stock": true,
+    "paragraphs": [
+      21127
+    ]
+  },
+  {
+    "file": "bg_gate_behind_library_night.webp",
+    "key": "ext_ns_gate_behind_library_night",
+    "stock": false,
+    "paragraphs": [
+      24010
+    ]
+  },
+  {
+    "file": "bg_library_exterior_evening.webp",
+    "key": "ext_ns_library_exterior_evening",
+    "stock": false,
+    "paragraphs": [
+      23819
+    ]
+  },
+  {
+    "file": "bg_path_along_utility_fence_night.webp",
+    "key": "ext_ns_path_along_utility_fence_night",
+    "stock": false,
+    "paragraphs": [
+      22815
+    ]
+  },
+  {
+    "file": "bg_path_near_admin_evening.webp",
+    "key": "ext_houses_sunset",
+    "stock": true,
+    "paragraphs": [
+      33155,
+      33206
+    ]
+  },
+  {
+    "file": "bg_path_near_dining_evening.webp",
+    "key": "ext_ns_path_near_dining_evening",
+    "stock": false,
+    "paragraphs": [
+      28124
+    ]
+  },
+  {
+    "file": "bg_path_north_edge_night.webp",
+    "key": "ext_path_night",
+    "stock": true,
+    "paragraphs": [
+      21136
+    ]
+  }
+]

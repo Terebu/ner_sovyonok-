@@ -1,0 +1,265 @@
+# -*- coding: utf-8 -*-
+label ns_bg_parts23:
+    $ main_menu=False
+    $ nier_enter_interface()
+    $ ns_reset_story()
+    $ ns_v611_first_bg=False
+    $ ns_day_silence()
+    $ _preferences.transitions=2
+    window hide
+    $ checked_bg23=[]
+    $ rf_check(ns_v611_backgrounds['ext_apple_orchard_day']=='ext_apple_orchard_day','orchard alias')
+    $ rf_check(renpy.has_image('ns_d1_bg v611_ext_ns_dining_kitchen_porch_day', exact=True), 'ext_ns_dining_kitchen_porch_day')
+    $ rf_check(ns_literary_background_files['ext_ns_dining_kitchen_porch_day'] in [item[1] for item in ns_background_gallery_items['static']], 'gallery ext_ns_dining_kitchen_porch_day')
+    hide ns_ed_frame
+    hide black
+    $ ns_v33_background = 'ext_ns_dining_kitchen_porch_day'
+    $ ns_v33_cg = None
+    $ ns_room_ambience('ext_ns_dining_kitchen_porch_day')
+    show ns_d1_bg v611_ext_ns_dining_kitchen_porch_day zorder -10
+    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ renpy.pause(.22,hard=True)
+    $ rf_check(renpy.get_image_bounds('ns_d1_bg')[2:]==(config.screen_width,config.screen_height) and not renpy.showing('black'),'ext_ns_dining_kitchen_porch_day')
+    $ rf_capture('ext_ns_dining_kitchen_porch_day')
+    $ checked_bg23.append(ns_v33_background)
+    $ rf_check(renpy.has_image('ns_d1_bg v611_ext_ns_dining_service_entrance_day', exact=True), 'ext_ns_dining_service_entrance_day')
+    $ rf_check(ns_literary_background_files['ext_ns_dining_service_entrance_day'] in [item[1] for item in ns_background_gallery_items['static']], 'gallery ext_ns_dining_service_entrance_day')
+    hide ns_ed_frame
+    hide black
+    $ ns_v33_background = 'ext_ns_dining_service_entrance_day'
+    $ ns_v33_cg = None
+    $ ns_room_ambience('ext_ns_dining_service_entrance_day')
+    show ns_d1_bg v611_ext_ns_dining_service_entrance_day zorder -10
+    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ renpy.pause(.22,hard=True)
+    $ rf_check(renpy.get_image_bounds('ns_d1_bg')[2:]==(config.screen_width,config.screen_height) and not renpy.showing('black'),'ext_ns_dining_service_entrance_day')
+    $ rf_capture('ext_ns_dining_service_entrance_day')
+    $ checked_bg23.append(ns_v33_background)
+    $ rf_check(renpy.has_image('ns_d1_bg v611_ext_aidpost_day', exact=True), 'ext_aidpost_day')
+    hide ns_ed_frame
+    hide black
+    $ ns_v33_background = 'ext_aidpost_day'
+    $ ns_v33_cg = None
+    $ ns_room_ambience('ext_aidpost_day')
+    show ns_d1_bg v611_ext_aidpost_day zorder -10
+    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ renpy.pause(.22,hard=True)
+    $ rf_check(renpy.get_image_bounds('ns_d1_bg')[2:]==(config.screen_width,config.screen_height) and not renpy.showing('black'),'ext_aidpost_day')
+    $ rf_capture('ext_aidpost_day')
+    $ checked_bg23.append(ns_v33_background)
+    $ rf_check(renpy.has_image('ns_d1_bg v611_ext_ns_orchard_entrance_day', exact=True), 'ext_ns_orchard_entrance_day')
+    $ rf_check(ns_literary_background_files['ext_ns_orchard_entrance_day'] in [item[1] for item in ns_background_gallery_items['static']], 'gallery ext_ns_orchard_entrance_day')
+    hide ns_ed_frame
+    hide black
+    $ ns_v33_background = 'ext_ns_orchard_entrance_day'
+    $ ns_v33_cg = None
+    $ ns_room_ambience('ext_ns_orchard_entrance_day')
+    show ns_d1_bg v611_ext_ns_orchard_entrance_day zorder -10
+    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ renpy.pause(.22,hard=True)
+    $ rf_check(renpy.get_image_bounds('ns_d1_bg')[2:]==(config.screen_width,config.screen_height) and not renpy.showing('black'),'ext_ns_orchard_entrance_day')
+    $ rf_capture('ext_ns_orchard_entrance_day')
+    $ checked_bg23.append(ns_v33_background)
+    $ rf_check(renpy.has_image('ns_d1_bg v611_ext_ns_path_along_camp_fence_day', exact=True), 'ext_ns_path_along_camp_fence_day')
+    $ rf_check(ns_literary_background_files['ext_ns_path_along_camp_fence_day'] in [item[1] for item in ns_background_gallery_items['static']], 'gallery ext_ns_path_along_camp_fence_day')
+    hide ns_ed_frame
+    hide black
+    $ ns_v33_background = 'ext_ns_path_along_camp_fence_day'
+    $ ns_v33_cg = None
+    $ ns_room_ambience('ext_ns_path_along_camp_fence_day')
+    show ns_d1_bg v611_ext_ns_path_along_camp_fence_day zorder -10
+    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ renpy.pause(.22,hard=True)
+    $ rf_check(renpy.get_image_bounds('ns_d1_bg')[2:]==(config.screen_width,config.screen_height) and not renpy.showing('black'),'ext_ns_path_along_camp_fence_day')
+    $ rf_capture('ext_ns_path_along_camp_fence_day')
+    $ checked_bg23.append(ns_v33_background)
+    $ rf_check(renpy.has_image('ns_d1_bg v611_ext_clubs_day', exact=True), 'ext_clubs_day')
+    hide ns_ed_frame
+    hide black
+    $ ns_v33_background = 'ext_clubs_day'
+    $ ns_v33_cg = None
+    $ ns_room_ambience('ext_clubs_day')
+    show ns_d1_bg v611_ext_clubs_day zorder -10
+    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ renpy.pause(.22,hard=True)
+    $ rf_check(renpy.get_image_bounds('ns_d1_bg')[2:]==(config.screen_width,config.screen_height) and not renpy.showing('black'),'ext_clubs_day')
+    $ rf_capture('ext_clubs_day')
+    $ checked_bg23.append(ns_v33_background)
+    $ rf_check(renpy.has_image('ns_d1_bg v611_ext_stage_normal_day', exact=True), 'ext_stage_normal_day')
+    hide ns_ed_frame
+    hide black
+    $ ns_v33_background = 'ext_stage_normal_day'
+    $ ns_v33_cg = None
+    $ ns_room_ambience('ext_stage_normal_day')
+    show ns_d1_bg v611_ext_stage_normal_day zorder -10
+    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ renpy.pause(.22,hard=True)
+    $ rf_check(renpy.get_image_bounds('ns_d1_bg')[2:]==(config.screen_width,config.screen_height) and not renpy.showing('black'),'ext_stage_normal_day')
+    $ rf_capture('ext_stage_normal_day')
+    $ checked_bg23.append(ns_v33_background)
+    $ rf_check(renpy.has_image('ns_d1_bg v611_ext_path2_day', exact=True), 'ext_path2_day')
+    hide ns_ed_frame
+    hide black
+    $ ns_v33_background = 'ext_path2_day'
+    $ ns_v33_cg = None
+    $ ns_room_ambience('ext_path2_day')
+    show ns_d1_bg v611_ext_path2_day zorder -10
+    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ renpy.pause(.22,hard=True)
+    $ rf_check(renpy.get_image_bounds('ns_d1_bg')[2:]==(config.screen_width,config.screen_height) and not renpy.showing('black'),'ext_path2_day')
+    $ rf_capture('ext_path2_day')
+    $ checked_bg23.append(ns_v33_background)
+    $ rf_check(renpy.has_image('ns_d1_bg v611_ext_ns_utility_yard_day', exact=True), 'ext_ns_utility_yard_day')
+    $ rf_check(ns_literary_background_files['ext_ns_utility_yard_day'] in [item[1] for item in ns_background_gallery_items['static']], 'gallery ext_ns_utility_yard_day')
+    hide ns_ed_frame
+    hide black
+    $ ns_v33_background = 'ext_ns_utility_yard_day'
+    $ ns_v33_cg = None
+    $ ns_room_ambience('ext_ns_utility_yard_day')
+    show ns_d1_bg v611_ext_ns_utility_yard_day zorder -10
+    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ renpy.pause(.22,hard=True)
+    $ rf_check(renpy.get_image_bounds('ns_d1_bg')[2:]==(config.screen_width,config.screen_height) and not renpy.showing('black'),'ext_ns_utility_yard_day')
+    $ rf_capture('ext_ns_utility_yard_day')
+    $ checked_bg23.append(ns_v33_background)
+    $ rf_check(renpy.has_image('ns_d1_bg v611_ext_apple_orchard_day', exact=True), 'ext_apple_orchard_day')
+    $ rf_check(ns_literary_background_files['ext_apple_orchard_day'] in [item[1] for item in ns_background_gallery_items['static']], 'gallery ext_apple_orchard_day')
+    hide ns_ed_frame
+    hide black
+    $ ns_v33_background = 'ext_apple_orchard_day'
+    $ ns_v33_cg = None
+    $ ns_room_ambience('ext_apple_orchard_day')
+    show ns_d1_bg v611_ext_apple_orchard_day zorder -10
+    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ renpy.pause(.22,hard=True)
+    $ rf_check(renpy.get_image_bounds('ns_d1_bg')[2:]==(config.screen_width,config.screen_height) and not renpy.showing('black'),'ext_apple_orchard_day')
+    $ rf_capture('ext_apple_orchard_day')
+    $ checked_bg23.append(ns_v33_background)
+    $ rf_check(renpy.has_image('ns_d1_bg v611_ext_ns_common_campfire_evening', exact=True), 'ext_ns_common_campfire_evening')
+    $ rf_check(ns_literary_background_files['ext_ns_common_campfire_evening'] in [item[1] for item in ns_background_gallery_items['static']], 'gallery ext_ns_common_campfire_evening')
+    hide ns_ed_frame
+    hide black
+    $ ns_v33_background = 'ext_ns_common_campfire_evening'
+    $ ns_v33_cg = None
+    $ ns_room_ambience('ext_ns_common_campfire_evening')
+    show ns_d1_bg v611_ext_ns_common_campfire_evening zorder -10
+    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ renpy.pause(.22,hard=True)
+    $ rf_check(renpy.get_image_bounds('ns_d1_bg')[2:]==(config.screen_width,config.screen_height) and not renpy.showing('black'),'ext_ns_common_campfire_evening')
+    $ rf_capture('ext_ns_common_campfire_evening')
+    $ checked_bg23.append(ns_v33_background)
+    $ rf_check(renpy.has_image('ns_d1_bg v611_ext_dining_hall_away_sunset', exact=True), 'ext_dining_hall_away_sunset')
+    hide ns_ed_frame
+    hide black
+    $ ns_v33_background = 'ext_dining_hall_away_sunset'
+    $ ns_v33_cg = None
+    $ ns_room_ambience('ext_dining_hall_away_sunset')
+    show ns_d1_bg v611_ext_dining_hall_away_sunset zorder -10
+    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ renpy.pause(.22,hard=True)
+    $ rf_check(renpy.get_image_bounds('ns_d1_bg')[2:]==(config.screen_width,config.screen_height) and not renpy.showing('black'),'ext_dining_hall_away_sunset')
+    $ rf_capture('ext_dining_hall_away_sunset')
+    $ checked_bg23.append(ns_v33_background)
+    $ rf_check(renpy.has_image('ns_d1_bg v611_ext_dining_hall_near_sunset', exact=True), 'ext_dining_hall_near_sunset')
+    hide ns_ed_frame
+    hide black
+    $ ns_v33_background = 'ext_dining_hall_near_sunset'
+    $ ns_v33_cg = None
+    $ ns_room_ambience('ext_dining_hall_near_sunset')
+    show ns_d1_bg v611_ext_dining_hall_near_sunset zorder -10
+    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ renpy.pause(.22,hard=True)
+    $ rf_check(renpy.get_image_bounds('ns_d1_bg')[2:]==(config.screen_width,config.screen_height) and not renpy.showing('black'),'ext_dining_hall_near_sunset')
+    $ rf_capture('ext_dining_hall_near_sunset')
+    $ checked_bg23.append(ns_v33_background)
+    $ rf_check(renpy.has_image('ns_d1_bg v611_ext_ns_gate_behind_library_night', exact=True), 'ext_ns_gate_behind_library_night')
+    $ rf_check(ns_literary_background_files['ext_ns_gate_behind_library_night'] in [item[1] for item in ns_background_gallery_items['static']], 'gallery ext_ns_gate_behind_library_night')
+    hide ns_ed_frame
+    hide black
+    $ ns_v33_background = 'ext_ns_gate_behind_library_night'
+    $ ns_v33_cg = None
+    $ ns_room_ambience('ext_ns_gate_behind_library_night')
+    show ns_d1_bg v611_ext_ns_gate_behind_library_night zorder -10
+    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ renpy.pause(.22,hard=True)
+    $ rf_check(renpy.get_image_bounds('ns_d1_bg')[2:]==(config.screen_width,config.screen_height) and not renpy.showing('black'),'ext_ns_gate_behind_library_night')
+    $ rf_capture('ext_ns_gate_behind_library_night')
+    $ checked_bg23.append(ns_v33_background)
+    $ rf_check(renpy.has_image('ns_d1_bg v611_ext_ns_library_exterior_evening', exact=True), 'ext_ns_library_exterior_evening')
+    $ rf_check(ns_literary_background_files['ext_ns_library_exterior_evening'] in [item[1] for item in ns_background_gallery_items['static']], 'gallery ext_ns_library_exterior_evening')
+    hide ns_ed_frame
+    hide black
+    $ ns_v33_background = 'ext_ns_library_exterior_evening'
+    $ ns_v33_cg = None
+    $ ns_room_ambience('ext_ns_library_exterior_evening')
+    show ns_d1_bg v611_ext_ns_library_exterior_evening zorder -10
+    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ renpy.pause(.22,hard=True)
+    $ rf_check(renpy.get_image_bounds('ns_d1_bg')[2:]==(config.screen_width,config.screen_height) and not renpy.showing('black'),'ext_ns_library_exterior_evening')
+    $ rf_capture('ext_ns_library_exterior_evening')
+    $ checked_bg23.append(ns_v33_background)
+    $ rf_check(renpy.has_image('ns_d1_bg v611_ext_ns_path_along_utility_fence_night', exact=True), 'ext_ns_path_along_utility_fence_night')
+    $ rf_check(ns_literary_background_files['ext_ns_path_along_utility_fence_night'] in [item[1] for item in ns_background_gallery_items['static']], 'gallery ext_ns_path_along_utility_fence_night')
+    hide ns_ed_frame
+    hide black
+    $ ns_v33_background = 'ext_ns_path_along_utility_fence_night'
+    $ ns_v33_cg = None
+    $ ns_room_ambience('ext_ns_path_along_utility_fence_night')
+    show ns_d1_bg v611_ext_ns_path_along_utility_fence_night zorder -10
+    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ renpy.pause(.22,hard=True)
+    $ rf_check(renpy.get_image_bounds('ns_d1_bg')[2:]==(config.screen_width,config.screen_height) and not renpy.showing('black'),'ext_ns_path_along_utility_fence_night')
+    $ rf_capture('ext_ns_path_along_utility_fence_night')
+    $ checked_bg23.append(ns_v33_background)
+    $ rf_check(renpy.has_image('ns_d1_bg v611_ext_houses_sunset', exact=True), 'ext_houses_sunset')
+    hide ns_ed_frame
+    hide black
+    $ ns_v33_background = 'ext_houses_sunset'
+    $ ns_v33_cg = None
+    $ ns_room_ambience('ext_houses_sunset')
+    show ns_d1_bg v611_ext_houses_sunset zorder -10
+    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ renpy.pause(.22,hard=True)
+    $ rf_check(renpy.get_image_bounds('ns_d1_bg')[2:]==(config.screen_width,config.screen_height) and not renpy.showing('black'),'ext_houses_sunset')
+    $ rf_capture('ext_houses_sunset')
+    $ checked_bg23.append(ns_v33_background)
+    $ rf_check(renpy.has_image('ns_d1_bg v611_ext_ns_path_near_dining_evening', exact=True), 'ext_ns_path_near_dining_evening')
+    $ rf_check(ns_literary_background_files['ext_ns_path_near_dining_evening'] in [item[1] for item in ns_background_gallery_items['static']], 'gallery ext_ns_path_near_dining_evening')
+    hide ns_ed_frame
+    hide black
+    $ ns_v33_background = 'ext_ns_path_near_dining_evening'
+    $ ns_v33_cg = None
+    $ ns_room_ambience('ext_ns_path_near_dining_evening')
+    show ns_d1_bg v611_ext_ns_path_near_dining_evening zorder -10
+    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ renpy.pause(.22,hard=True)
+    $ rf_check(renpy.get_image_bounds('ns_d1_bg')[2:]==(config.screen_width,config.screen_height) and not renpy.showing('black'),'ext_ns_path_near_dining_evening')
+    $ rf_capture('ext_ns_path_near_dining_evening')
+    $ checked_bg23.append(ns_v33_background)
+    $ rf_check(renpy.has_image('ns_d1_bg v611_ext_path_night', exact=True), 'ext_path_night')
+    hide ns_ed_frame
+    hide black
+    $ ns_v33_background = 'ext_path_night'
+    $ ns_v33_cg = None
+    $ ns_room_ambience('ext_path_night')
+    show ns_d1_bg v611_ext_path_night zorder -10
+    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ renpy.pause(.22,hard=True)
+    $ rf_check(renpy.get_image_bounds('ns_d1_bg')[2:]==(config.screen_width,config.screen_height) and not renpy.showing('black'),'ext_path_night')
+    $ rf_capture('ext_path_night')
+    $ checked_bg23.append(ns_v33_background)
+    $ rf_check(renpy.loadable(ns_literary_background_files['ext_ns_camp_path_day']),'ext_ns_camp_path_day')
+    show ns_d1_bg v611_ext_ns_camp_path_day zorder -10
+    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ renpy.pause(.22,hard=True)
+    $ rf_capture('ext_ns_camp_path_day')
+    $ checked_bg23.append('ext_ns_camp_path_day')
+    $ rf_check(renpy.loadable(ns_literary_background_files['ext_ns_path_to_orchard_evening']),'ext_ns_path_to_orchard_evening')
+    show ns_d1_bg v611_ext_ns_path_to_orchard_evening zorder -10
+    $ renpy.with_statement(Dissolve(.75), always=True)
+    $ renpy.pause(.22,hard=True)
+    $ rf_capture('ext_ns_path_to_orchard_evening')
+    $ checked_bg23.append('ext_ns_path_to_orchard_evening')
+    $ rf_report('bg23',dict(ok=True,frames=checked_bg23))
+    $ nier_leave_interface()
+    $ renpy.quit()

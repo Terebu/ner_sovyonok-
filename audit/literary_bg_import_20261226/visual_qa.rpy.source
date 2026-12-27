@@ -1,0 +1,152 @@
+# -*- coding: utf-8 -*-
+init 100040 python:
+    import time as litbg_time
+    class LitBgVisual(object):
+        captures=[]
+        blend=0
+        blend_on=False
+        next_blend=0
+        scene_seen=set()
+    def litbg_blend_tick():
+        if not LitBgVisual.blend_on or litbg_time.time()<LitBgVisual.next_blend:
+            return
+        LitBgVisual.next_blend=litbg_time.time()+.10
+        renpy.screenshot(ns_launch_dir+'/washstand_blend_%02d.png' % LitBgVisual.blend)
+        LitBgVisual.blend+=1
+    config.periodic_callbacks.append(litbg_blend_tick)
+    def litbg_show(key):
+        rf_check(renpy.has_image('ns_d1_bg v611_'+key, exact=True), ('registered', key))
+        rf_check(renpy.loadable(ns_literary_background_files[key]), ('loadable', key))
+        ns_background(key, transition=Dissolve(.75))
+        renpy.pause(.90, hard=True)
+        box=renpy.get_image_bounds('ns_d1_bg')
+        rf_check(box and box[2]==config.screen_width and box[3]==config.screen_height, ('full frame', key, box))
+        rf_check(ns_v33_background==key, ('background key', key, ns_v33_background))
+        rf_check(not renpy.showing('black'), ('black leftover', key))
+        rf_capture(key)
+        LitBgVisual.captures.append(key)
+    def litbg_scene_say(who, what, *args, **kwargs):
+        key=ns_v33_background
+        wanted={
+            'ext_washstand_night':'scene_washstand_night',
+            'ext_warehouse_day':'scene_warehouse_day',
+            'int_ns_d5_cabin_dusk_lamp':'scene_cabin_dusk_lamp',
+            'ext_ns_utility_yard_gate_night':'scene_utility_gate_night',
+            'ext_apple_orchard_sunset':'scene_orchard_sunset',
+        }
+        name=wanted.get(key)
+        renpy.ui.timer(1.0 if name and name not in LitBgVisual.scene_seen else .05, action=Return())
+        if name and name not in LitBgVisual.scene_seen and renpy.showing('ns_d1_bg') and not renpy.showing('ns_ed_frame'):
+            LitBgVisual.scene_seen.add(name)
+            rf_check(renpy.has_image('ns_d1_bg v611_'+key, exact=True), ('scene registered', key))
+            rf_check(not renpy.showing('black'), ('scene black leftover', key))
+            litbg_original_say(who, what, *args, **kwargs)
+            rf_capture(name)
+            if name=='scene_washstand_night':
+                renpy.jump('ns_lit_bg_scene_warehouse')
+            if name=='scene_warehouse_day':
+                renpy.jump('ns_lit_bg_scene_cabin')
+            if name=='scene_cabin_dusk_lamp':
+                renpy.jump('ns_lit_bg_scene_gate')
+            if name=='scene_utility_gate_night':
+                renpy.jump('ns_lit_bg_scene_orchard')
+            if name=='scene_orchard_sunset':
+                renpy.jump('ns_lit_bg_visual_done')
+        return litbg_original_say(who, what, *args, **kwargs)
+    def litbg_scene_menu(*args, **kwargs):
+        items=args[0] if args else kwargs.get('items')
+        if items:
+            return items[0][1]
+        return litbg_original_menu(*args, **kwargs)
+
+label ns_lit_bg_visual_qa:
+    $ main_menu=False
+    $ nier_enter_interface()
+    $ ns_reset_story()
+    $ ns_v611_first_bg=False
+    $ ns_day_silence()
+    $ _preferences.transitions=2
+    window hide
+    python:
+        rf_check(len(ns_literary_background_files)==14, ('fourteen literary backgrounds', len(ns_literary_background_files)))
+        gallery_paths=set(path for title,path in ns_background_gallery_items['static'])
+        for key, path in ns_literary_background_files.items():
+            rf_check(path in gallery_paths, ('gallery', key))
+            litbg_show(key)
+        rf_check(len(LitBgVisual.captures)==14, ('all backgrounds shown', LitBgVisual.captures))
+        rf_check(ns_v33_background.startswith('ext_'), 'last catalog frame is exterior orchard')
+    $ ns_background('int_ns_d5_cabin_dusk_lamp', transition=Dissolve(.75))
+    $ rf_check(ns_v33_background.startswith('int_'), 'dusk cabin keeps interior acoustics')
+    $ rf_capture('cabin_dusk_interior')
+    $ ns_background('ext_path_night', transition=Dissolve(.20))
+    $ rf_capture('washstand_before')
+    show ns_d1_bg v611_ext_washstand_night
+    $ renpy.transition(Dissolve(.75))
+    $ renpy.pause(.35, hard=True)
+    $ rf_capture('washstand_blend_mid')
+    $ renpy.pause(.50, hard=True)
+    $ ns_v33_background='ext_washstand_night'
+    $ rf_capture('washstand_after')
+    $ ns_background('int_ns_d5_cabin_dusk_lamp', transition=Dissolve(.30))
+    $ renpy.ui.timer(.2, action=Return())
+    $ renpy.pause()
+    if not rf_os.path.exists(ns_launch_dir+'/cabin_loaded'):
+        $ rf_check(not renpy.can_load('__ns_litbg_state'), 'reserved QA slot unused')
+        $ renpy.save('__ns_litbg_state')
+        $ open(ns_launch_dir+'/cabin_loaded','w').write('1')
+        $ ns_background('ext_square_day', transition=Dissolve(.30))
+        $ renpy.load('__ns_litbg_state')
+    $ renpy.ui.timer(.3, action=Return())
+    $ renpy.pause()
+    $ renpy.pause(.80, hard=True)
+    $ rf_check(ns_v33_background=='int_ns_d5_cabin_dusk_lamp', 'dusk cabin survives load')
+    $ rf_capture('cabin_loaded')
+    $ renpy.unlink_save('__ns_litbg_state')
+    $ litbg_original_say=renpy.exports.say
+    $ litbg_original_menu=renpy.exports.menu
+    $ renpy.exports.say=litbg_scene_say
+    $ renpy.exports.menu=litbg_scene_menu
+    jump ns_lit_bg_scene_washstand
+
+label ns_lit_bg_scene_washstand:
+    $ ns_reset_story()
+    $ ns_known_names=list(ns_character_names)
+    $ ns_v611_first_bg=False
+    jump ns_ed_1_03416
+
+label ns_lit_bg_scene_warehouse:
+    $ ns_reset_story()
+    $ ns_known_names=list(ns_character_names)
+    $ ns_v611_first_bg=False
+    jump ns_ed_2_00505
+
+label ns_lit_bg_scene_cabin:
+    $ ns_reset_story()
+    $ ns_known_names=list(ns_character_names)
+    $ ns_v611_first_bg=False
+    $ ns_edition_route=0
+    $ ns_edition_flags['day3_two_b_walk']=0
+    $ ns_edition_flags['v6_closeness']=3
+    jump ns_lit_d5_b2f1
+
+label ns_lit_bg_scene_gate:
+    $ ns_reset_story()
+    $ ns_known_names=list(ns_character_names)
+    $ ns_v611_first_bg=False
+    jump ns_lit_d4_a2w
+
+label ns_lit_bg_scene_orchard:
+    $ ns_reset_story()
+    $ ns_known_names=list(ns_character_names)
+    $ ns_v611_first_bg=False
+    $ ns_edition_route=2
+    $ ns_edition_flags['day3_a2_response']=1
+    $ ns_edition_flags['v6_closeness']=3
+    jump ns_lit_d5_a2f1
+
+label ns_lit_bg_visual_done:
+    python:
+        rf_check(LitBgVisual.scene_seen==set(['scene_washstand_night','scene_warehouse_day','scene_cabin_dusk_lamp','scene_utility_gate_night','scene_orchard_sunset']), ('real scenes captured', sorted(LitBgVisual.scene_seen)))
+        rf_report('literary_bg_visual', dict(ok=True, backgrounds=LitBgVisual.captures, scenes=sorted(LitBgVisual.scene_seen), actual_transitions=True, save_load=True, dissolve_midframe=True))
+        nier_leave_interface()
+        renpy.quit()

@@ -158,3 +158,41 @@ screen ns_day1_complete():
         text "Слава человечеству и котлетам" style "nier_ui_text" color "#d8d2bf" size 28 xalign 0.5
         textbutton "Вернуться в меню" style "nier_ui_button" text_style "nier_ui_button_text" action Return() xalign 0.5
     key "game_menu" action Return()
+
+init python:
+    def ns_space_edition_cast():
+        """Перед общим dissolve разнести пересекающиеся фигуры, сохранив их порядок и образы."""
+        import __builtin__ as builtin
+        row = []
+        for tag in renpy.get_showing_tags():
+            if not tag.startswith("ns_d1_") or tag == "ns_d1_bg":
+                continue
+            ats = renpy.get_at_list(tag)
+            if not ats:
+                continue
+            at = ats[0]
+            pos = getattr(getattr(at, "context", None), "context", {}).get("pos", at.state.xpos)
+            if pos is None:
+                continue
+            row.append((pos if isinstance(pos, float) else pos / float(config.screen_width), tag))
+        row.sort()
+        count = len(row)
+        if count < 2:
+            return
+        # В среднем плане плечи занимают около пятой части экрана.
+        slots = {2: (.28,.72), 3: (.16,.5,.84)}.get(count)
+        if slots and builtin.all(b[0]-a[0] >= .24 for a,b in zip(row,row[1:])):
+            return
+        for index, (old, tag) in enumerate(row):
+            if slots:
+                at = ns_middle(slots[index])
+            else:
+                scale = builtin.min(ns_scale(.92), config.screen_width*.95/(count*945.0))
+                at = Transform(xpos=(index+.5)/count, xanchor=.5, ypos=ns_scale(75), yanchor=0., zoom=scale)
+            attrs = renpy.get_attributes(tag) or ()
+            if attrs:
+                renpy.show(("ns_ed_"+tag[6:],)+tuple(attrs), tag=tag, at_list=[at])
+            else:
+                # show expression не записывает атрибуты костюма.
+                shown = renpy.game.context().scene_lists.get_displayable_by_tag("master", tag)
+                renpy.show(tag, what=shown.child, tag=tag, at_list=[at])

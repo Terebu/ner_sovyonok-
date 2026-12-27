@@ -853,6 +853,7 @@ init 51 python:
     renpy.image('ns_ed_cg ed1_7', Transform(Image('mods/Nier sovyonok/edition_2026/cg/day_01/Тихая улыбка у лодочного домика-4.webp'), xsize=config.screen_width, ysize=config.screen_height, fit='contain'))
     renpy.image('ns_ed_cg ed1_8', Transform(Image('mods/Nier sovyonok/edition_2026/cg/day_01/Тихий разговор у ночного радио-7.webp'), xsize=config.screen_width, ysize=config.screen_height, fit='contain'))
     ns_edition_gallery = [('День 2 · Держи здесь', 'mods/Nier sovyonok/edition_2026/cg/day_02/d2_01_2b_measure.webp'), ('День 2 · Вот, смотри', 'mods/Nier sovyonok/edition_2026/cg/day_02/d2_02_9s_notebook.webp'), ('День 2 · Сначала разворачиваем', 'mods/Nier sovyonok/edition_2026/cg/day_02/d2_03_a2_crate.webp'), ('День 2 · Зато горшок есть — POV', 'mods/Nier sovyonok/edition_2026/cg/day_02/d2_04_6o_pot_test.webp'), ('День 2 · Не спеши', 'mods/Nier sovyonok/edition_2026/cg/day_02/d2_05_21o_book.webp'), ('День 2 · Чай после двух листов', 'mods/Nier sovyonok/edition_2026/cg/day_02/d2_06_white_tea.webp'), ('День 2 · Что ты остался', 'mods/Nier sovyonok/edition_2026/cg/day_02/d2_07_devola_path.webp'), ('День 2 · До первого отскока', 'mods/Nier sovyonok/edition_2026/cg/day_02/d2_08_popola_volleyball.webp'), ('День 2 · Общий концерт', 'mods/Nier sovyonok/edition_2026/cg/day_02/d2_09_concert.webp'), ('День 2 · 9S рассматривает находку', 'mods/Nier sovyonok/edition_2026/cg/day_02/d2_10a_9s_inspection.webp'), ('День 2 · Один цветок на двоих', 'mods/Nier sovyonok/edition_2026/cg/day_02/d2_11_6o_bloom.webp'), ('День 3 · Серая кромка между деревьями', 'mods/Nier sovyonok/edition_2026/cg/day_03/d3cg_01_morning_gray_edge.webp'), ('День 3 · Финал карточной партии', 'mods/Nier sovyonok/edition_2026/cg/day_03/d3cg_02_2b_cards.webp'), ('День 3 · Он всё равно прочитал', 'mods/Nier sovyonok/edition_2026/cg/day_03/d3cg_03_9s_reading.webp'), ('День 3 · Кислое яблоко', 'mods/Nier sovyonok/edition_2026/cg/day_03/d3cg_04_a2_sour_apple.webp'), ('День 3 · Теперь стрелка верная', 'mods/Nier sovyonok/edition_2026/cg/day_03/d3cg_05_6o_left_arrow.webp'), ('День 3 · Отмеченная страница', 'mods/Nier sovyonok/edition_2026/cg/day_03/d3cg_06_21o_bookmarked_passage.webp'), ('День 3 · Кружки вместо столов', 'mods/Nier sovyonok/edition_2026/cg/day_03/d3cg_07_white_mug_plan.webp'), ('День 3 · Весной, Семён', 'mods/Nier sovyonok/edition_2026/cg/day_03/d3cg_08_devola_rehearsal.webp'), ('День 3 · Попола после матча', 'mods/Nier sovyonok/edition_2026/cg/day_03/d3cg_09_popola_after_match.webp'), ('День 3 · Сольное выступление Деволы', 'mods/Nier sovyonok/edition_2026/cg/day_03/d3cg_10_devola_concert.webp'), ('День 3 · Разрушенная улица и перекрёсток', 'mods/Nier sovyonok/edition_2026/cg/day_03/d3cg_11_city_machine.webp'), ('День 3 · В шкафу — моё имя', 'mods/Nier sovyonok/edition_2026/cg/day_03/d3cg_12_cabinet_name.webp'), ('День 3 · Арка, шкаф и обратный проход', 'mods/Nier sovyonok/edition_2026/cg/day_03/d3cg_13_return_opening.webp'), ('День 3 · Пока не гаси свет', 'mods/Nier sovyonok/edition_2026/cg/day_03/d3cg_14_leave_the_lamp.webp'), ('День 3 · Лицом к улице', 'mods/Nier sovyonok/edition_2026/cg/day_03/d3cg_15_2b_rescue.webp'), ('День 3 · Та же рука', 'mods/Nier sovyonok/edition_2026/cg/day_03/d3cg_16_9s_rescue.webp'), ('День 3 · Под секцией ограды', 'mods/Nier sovyonok/edition_2026/cg/day_03/d3cg_17_a2_rescue.webp'), ('День 3 · Сначала к столбику', 'mods/Nier sovyonok/edition_2026/cg/day_03/d3cg_18_6o_rescue.webp'), ('День 3 · Не наступай на решётку', 'mods/Nier sovyonok/edition_2026/cg/day_03/d3cg_19_21o_rescue.webp'), ('День 3 · Правее, вдоль стены', 'mods/Nier sovyonok/edition_2026/cg/day_03/d3cg_20_white_rescue.webp'), ('День 3 · Поднять створку', 'mods/Nier sovyonok/edition_2026/cg/day_03/d3cg_21_devola_rescue.webp'), ('День 3 · Успеть подхватить', 'mods/Nier sovyonok/edition_2026/cg/day_03/d3cg_22_popola_rescue.webp'), ('День 1 · 6О бережно держит корневой ком', 'mods/Nier sovyonok/edition_2026/cg/day_01/6О бережно держит корневой ком-5.webp'), ('День 1 · А2 с баскетбольным мячом на поле', 'mods/Nier sovyonok/edition_2026/cg/day_01/А2 с баскетбольным мячом на поле-2.webp'), ('День 1 · Богиня белья в лазарете', 'mods/Nier sovyonok/edition_2026/cg/day_01/Богиня белья в лазарете-3.webp'), ('День 1 · Возвращение в каюту при свете лампы', 'mods/Nier sovyonok/edition_2026/cg/day_01/Возвращение в каюту при свете лампы-8.webp'), ('День 1 · Пионерский значок на форме 2B', 'mods/Nier sovyonok/edition_2026/cg/day_01/Пионерский значок на форме 2B-1.webp'), ('День 1 · Сёстры с гитарой у сцены', 'mods/Nier sovyonok/edition_2026/cg/day_01/Сёстры с гитарой у сцены-6.webp'), ('День 1 · Тихая улыбка у лодочного домика', 'mods/Nier sovyonok/edition_2026/cg/day_01/Тихая улыбка у лодочного домика-4.webp'), ('День 1 · Тихий разговор у ночного радио', 'mods/Nier sovyonok/edition_2026/cg/day_01/Тихий разговор у ночного радио-7.webp')]
+    ns_edition_gallery.append((u"Билет · прозрачная накладка", "mods/Nier sovyonok/cg/overlays/bus_ticket.webp"))
 
 init 52 python:
     ns_v611_backgrounds.setdefault('bus_stop', 'bus_stop')
@@ -1086,3 +1087,70 @@ init 52 python:
     ns_v611_backgrounds.setdefault('semen_room_window', 'semen_room_window')
     renpy.image('ns_d1_bg v611_semen_room_window', 'images/bg/semen_room_window.jpg')
     ns_cg_gallery_items = [entry for entry in ns_cg_gallery_items if entry[1] == 6] + ns_edition_gallery
+
+# Supplied transparent foreground; native scene backgrounds remain visible.
+
+    ns_cg_gallery_items.extend([
+        ('Пролог · Рейс 410', 'mods/Nier sovyonok/edition_2026/cg/literary/bus_410.webp'),
+        ('День 1 · Багажный отсек', 'mods/Nier sovyonok/edition_2026/cg/literary/bus_luggage.webp'),
+        ('День 1 · Плата приёмника', 'mods/Nier sovyonok/edition_2026/cg/literary/radio_board.webp'),
+        ('День 1 · Громкоговоритель', 'mods/Nier sovyonok/edition_2026/cg/literary/square_speaker.webp'),
+        ('День 2 · Пластинка', 'mods/Nier sovyonok/edition_2026/cg/literary/metal_plate.webp'),
+        ('День 4 · Запись у ворот', 'mods/Nier sovyonok/edition_2026/cg/literary/gate_recording.webp'),
+        ('День 4 · Журнал регистрации', 'mods/Nier sovyonok/edition_2026/cg/literary/arrival_log.webp'),
+        ('День 4 · Оно нас считает', 'mods/Nier sovyonok/edition_2026/cg/literary/notebook_counting.webp'),
+        ('День 4 · Запись Семёна', 'mods/Nier sovyonok/edition_2026/cg/literary/letter_semyon.webp'),
+        ('День 4 · 2B на причале', 'mods/Nier sovyonok/edition_2026/cg/literary/2b_pier.webp'),
+        ('День 4 · 9S у озера', 'mods/Nier sovyonok/edition_2026/cg/literary/9s_lake_sunset.webp'),
+        ('День 4 · A2 на скамейке', 'mods/Nier sovyonok/edition_2026/cg/literary/a2_forest_bench.webp'),
+        ('День 4 · 6O на пляже', 'mods/Nier sovyonok/edition_2026/cg/literary/6o_beach.webp'),
+        ('День 4 · 21O на аллее', 'mods/Nier sovyonok/edition_2026/cg/literary/21o_alley.webp'),
+        ('День 4 · В домике Белой', 'mods/Nier sovyonok/edition_2026/cg/literary/white_cabin.webp'),
+        ('День 4 · Гитара Деволы', 'mods/Nier sovyonok/edition_2026/cg/literary/devola_lakeside_guitar.webp'),
+        ('День 4 · Попола у медпункта', 'mods/Nier sovyonok/edition_2026/cg/literary/popola_aidpost.webp'),
+        ('День 5 · Стабилизатор у шва', 'mods/Nier sovyonok/edition_2026/cg/literary/seam_stabilizer.webp'),
+    ])
+
+image ns_bus_ticket_overlay = "mods/Nier sovyonok/cg/overlays/bus_ticket.webp"
+image ns_lit_a2_forest_bench = im.Scale("mods/Nier sovyonok/edition_2026/cg/literary/a2_forest_bench.webp", 1920, 1080)
+image ns_lit_seam_stabilizer = im.Scale("mods/Nier sovyonok/edition_2026/cg/literary/seam_stabilizer.webp", 1920, 1080)
+image ns_lit_devola_lakeside_guitar = im.Scale("mods/Nier sovyonok/edition_2026/cg/literary/devola_lakeside_guitar.webp", 1920, 1080)
+image ns_lit_9s_lake_sunset = im.Scale("mods/Nier sovyonok/edition_2026/cg/literary/9s_lake_sunset.webp", 1920, 1080)
+image ns_lit_21o_alley = im.Scale("mods/Nier sovyonok/edition_2026/cg/literary/21o_alley.webp", 1920, 1080)
+image ns_lit_popola_aidpost = im.Scale("mods/Nier sovyonok/edition_2026/cg/literary/popola_aidpost.webp", 1920, 1080)
+image ns_lit_bus_410 = im.Scale("mods/Nier sovyonok/edition_2026/cg/literary/bus_410.webp", 1920, 1080)
+image ns_lit_bus_luggage = im.Scale("mods/Nier sovyonok/edition_2026/cg/literary/bus_luggage.webp", 1920, 1080)
+image ns_lit_arrival_log = im.Scale("mods/Nier sovyonok/edition_2026/cg/literary/arrival_log.webp", 1920, 1080)
+image ns_lit_notebook_counting = im.Scale("mods/Nier sovyonok/edition_2026/cg/literary/notebook_counting.webp", 1920, 1080)
+image ns_lit_letter_semyon = im.Scale("mods/Nier sovyonok/edition_2026/cg/literary/letter_semyon.webp", 1920, 1080)
+image ns_lit_metal_plate = im.Scale("mods/Nier sovyonok/edition_2026/cg/literary/metal_plate.webp", 1920, 1080)
+image ns_lit_radio_board = im.Scale("mods/Nier sovyonok/edition_2026/cg/literary/radio_board.webp", 1920, 1080)
+image ns_lit_square_speaker = im.Scale("mods/Nier sovyonok/edition_2026/cg/literary/square_speaker.webp", 1920, 1080)
+image ns_lit_gate_recording = im.Scale("mods/Nier sovyonok/edition_2026/cg/literary/gate_recording.webp", 1920, 1080)
+image ns_lit_white_cabin = im.Scale("mods/Nier sovyonok/edition_2026/cg/literary/white_cabin.webp", 1920, 1080)
+image ns_lit_6o_beach = im.Scale("mods/Nier sovyonok/edition_2026/cg/literary/6o_beach.webp", 1920, 1080)
+image ns_lit_2b_pier = im.Scale("mods/Nier sovyonok/edition_2026/cg/literary/2b_pier.webp", 1920, 1080)
+image ns_lit_seam_lens = LiveComposite((1920,1080), (0,0), "mods/Nier sovyonok/edition_2026/cg/literary/seam_forest.webp", (0,0), "mods/Nier sovyonok/edition_2026/cg/literary/seam_sphere.webp", (0,0), "mods/Nier sovyonok/edition_2026/cg/literary/seam_chars.webp")
+image ns_lit_seam_closed = LiveComposite((1920,1080), (0,0), "mods/Nier sovyonok/edition_2026/cg/literary/seam_forest.webp", (0,0), "mods/Nier sovyonok/edition_2026/cg/literary/seam_chars.webp")
+
+image ns_lit_interference:
+    contains:
+        "ns_lit_gate_recording"
+    contains:
+        "ns_lit_gate_recording"
+        crop (0, 0, 1920, 68)
+        alpha 0.0
+        pause 0.24
+        crop (0, 305, 1920, 68) ypos 305 xoffset 17 alpha .85
+        pause .065
+        crop (0, 540, 1920, 68) ypos 540 xoffset -12
+        pause .08
+        alpha 0.0
+        pause 2.85
+        repeat
+    contains:
+        Solid("#d3e0ce", xysize=(1920, 6))
+        alpha .16
+        ypos -6
+        linear 2.7 ypos 1080
+        repeat

@@ -1,0 +1,28 @@
+{
+  "source": "C:\\Users\\Admin\\Downloads\\cg_bus_ticket_transparent.webp",
+  "destination": "cg/overlays/bus_ticket.webp",
+  "sha256": "506a6685e3fd10a83803f52ad3207589fd4cc7b324a0e0b22067b478274a111e",
+  "mode": "RGBA",
+  "size": [
+    1920,
+    1080
+  ],
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "byte_identical": true,
+  "locations": [
+    {
+      "file": "days/prologue/edition_00018.rpy",
+      "start_p": 100,
+      "end_p": 104
+    },
+    {
+      "file": "days/day_01/edition_00283.rpy",
+      "start_p": 686,
+      "end_p": 687
+    }
+  ],
+  "gallery": true
+}

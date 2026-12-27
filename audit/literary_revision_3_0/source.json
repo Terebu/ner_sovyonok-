@@ -1,0 +1,23 @@
+{
+  "version": "LIT.3.0.1",
+  "date": "2026-12-24",
+  "document": "NieR_Sovyonok_Literary_Revision_3.0_Master.docx",
+  "sha256": "6fe4fe690a6aba962eb1a9c4acf6e2054ea4f58013074c8d2ac24811c8cd90ed",
+  "bytes": 1371750,
+  "paragraphs": 36254,
+  "scenes": 225,
+  "windows_first3": 17550,
+  "windows_last2": 23486,
+  "windows": 41036,
+  "updated_original_scene_files": 119,
+  "new_native_files": 140,
+  "production_functions_added": 0,
+  "production_callbacks_added": 0,
+  "new_audio_files": 0,
+  "new_image_files": 0,
+  "day3_route_inherits_day2": true,
+  "joint_evening_approved": true,
+  "protected_user_file": "days/prologue/001_v3p00.rpy",
+  "protected_user_sha256": "aa794c40394d41fca51fece720861ee1ac6c46932644561ea954d6b80278813a",
+  "backup": "C:\\Users\\Admin\\.codex\\visualizations\\2026\\11\\03\\01a1a0ee-ee5f-7060-b480-6d3f46cc1362\\literary_revision_3_0\\before_revision_3_0.zip"
+}

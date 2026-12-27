@@ -8317,5 +8317,173 @@
     "bytes": 3177654,
     "sha256": "76c47e2e23fc3b867624195087546165532dce78565828dd52ee731bec5d3f3e",
     "source_package": "NieR_Sovyonok_Day03_BG_18files.zip"
+  },
+  {
+    "file": "backgrounds/literary/bg_camp_path_day.webp",
+    "bytes": 2064748,
+    "sha256": "5e42ea5bdf4989e71a4b89976364e41b5b0abb1cdde2b58abdce1494fb08c9bb",
+    "source_package": "06_Fony literary backgrounds 26.12.2026"
+  },
+  {
+    "file": "backgrounds/literary/bg_d4_sandy_path_lake_steps.webp",
+    "bytes": 2778260,
+    "sha256": "762de68ca701ae1fb99cb1f106c1d8c92ac0b1561c88cffbb15503bc3d0ff51f",
+    "source_package": "06_Fony literary backgrounds 26.12.2026"
+  },
+  {
+    "file": "backgrounds/literary/bg_d5_cabin_dusk_lamp.webp",
+    "bytes": 1401568,
+    "sha256": "6ae9c79bb55d237b5b08b28454f13a4341baa783985b8fb9bb0fd028fca37f81",
+    "source_package": "06_Fony literary backgrounds 26.12.2026"
+  },
+  {
+    "file": "backgrounds/literary/bg_d5_clubs_facade_heavy_rain.webp",
+    "bytes": 2291914,
+    "sha256": "625ddbd49ddcf7ce519e482ac6c3858d8b0af50ccd4212d818bbbb1f852c66db",
+    "source_package": "06_Fony literary backgrounds 26.12.2026"
+  },
+  {
+    "file": "backgrounds/literary/bg_d5_clubs_porch_after_rain.webp",
+    "bytes": 2619540,
+    "sha256": "ca0da7ae8c989b900e5aea1af2b67fc671838397b8ef1784897d722fa2ac1ad0",
+    "source_package": "06_Fony literary backgrounds 26.12.2026"
+  },
+  {
+    "file": "backgrounds/literary/bg_d5_evening_fence_path.webp",
+    "bytes": 2313816,
+    "sha256": "d2f9bc792ee979ba0cde95890436c491bf68b2f1baf20bbb5bd902b3ed46bcd1",
+    "source_package": "06_Fony literary backgrounds 26.12.2026"
+  },
+  {
+    "file": "backgrounds/literary/bg_d5_muddy_path_boathouse_to_clubs_rain.webp",
+    "bytes": 2349822,
+    "sha256": "de674be02fda7dc654a1ae82e9c1f789f744cfa09e2d35f10dcc65aabc92e697",
+    "source_package": "06_Fony literary backgrounds 26.12.2026"
+  },
+  {
+    "file": "backgrounds/literary/bg_d5_outer_cabin_veranda_night.webp",
+    "bytes": 1949624,
+    "sha256": "6c05a0cd84e4f1d2bf84a6b56db50b4cd0a43aa0ad5a89ed26695422ce789159",
+    "source_package": "06_Fony literary backgrounds 26.12.2026"
+  },
+  {
+    "file": "backgrounds/literary/bg_path_to_orchard_evening.webp",
+    "bytes": 1791108,
+    "sha256": "7ee1942dfdc2d242bfb442ed818aee0a306166d0eb7c9e6492cfcce89cc25149",
+    "source_package": "06_Fony literary backgrounds 26.12.2026"
+  },
+  {
+    "file": "backgrounds/literary/bg_utility_building_exterior_day.webp",
+    "bytes": 2811866,
+    "sha256": "825a4e689761df95fb7f6653cad39196791282ad5007909ae8e53cc59e8a7288",
+    "source_package": "06_Fony literary backgrounds 26.12.2026"
+  },
+  {
+    "file": "backgrounds/literary/bg_utility_yard_gate_night.webp",
+    "bytes": 1806004,
+    "sha256": "60dd03eb5c889dd0c2cb3dcdd91cb88b82ad7edf7473b3c4c7b94d3fe25b573d",
+    "source_package": "06_Fony literary backgrounds 26.12.2026"
+  },
+  {
+    "file": "backgrounds/literary/bg_veranda_semyon_nines_evening.webp",
+    "bytes": 2460762,
+    "sha256": "fe4b7b800603f84f158b284f02a5e25055205ff0623753bf7894bc571c4a6172",
+    "source_package": "06_Fony literary backgrounds 26.12.2026"
+  },
+  {
+    "file": "backgrounds/literary/ext_apple_orchard_sunset.webp",
+    "bytes": 2748398,
+    "sha256": "d3af24f851662e40cc54cf8b9c2707531c75412f82727586b36b6d749a5e0868",
+    "source_package": "06_Fony literary backgrounds 26.12.2026"
+  },
+  {
+    "file": "backgrounds/literary/ext_washstand_night.webp",
+    "bytes": 1957858,
+    "sha256": "49275182c697d2a1774f9e7b150272cbb84b091219341a3128f0ec60eeca63dc",
+    "source_package": "06_Fony literary backgrounds 26.12.2026"
+  },
+  {
+    "file": "backgrounds/literary/bg_dining_kitchen_porch_day.webp",
+    "bytes": 2544836,
+    "sha256": "c56e4340b6aadb70853f427b4b1c5fe8bc8530e12e186c3d0415f8de85fbc4fd",
+    "source_package": "06_Fony_Vse_33sht_part2.zip"
+  },
+  {
+    "file": "backgrounds/literary/bg_dining_service_entrance_day.webp",
+    "bytes": 2627228,
+    "sha256": "f18211e4cb52ad317d4b74f3710bb441626a0552fae81e4b05c4bed73f8883e9",
+    "source_package": "06_Fony_Vse_33sht_part2.zip"
+  },
+  {
+    "file": "backgrounds/literary/bg_orchard_entrance_day.webp",
+    "bytes": 2266084,
+    "sha256": "52570cee94723f32199fe73694b3a109f1a1c4d808e3f55b43bd5e8bcd9678b4",
+    "source_package": "06_Fony_Vse_33sht_part2.zip"
+  },
+  {
+    "file": "backgrounds/literary/bg_path_along_camp_fence_day.webp",
+    "bytes": 1783486,
+    "sha256": "58a8cdcf77987ea66f0bc64cc1a6ef5ef4b6600fbb258b1d7a47d64f2f352505",
+    "source_package": "06_Fony_Vse_33sht_part2.zip"
+  },
+  {
+    "file": "backgrounds/literary/bg_utility_yard_day.webp",
+    "bytes": 2426956,
+    "sha256": "efcf3b83513979d32a0cf681781136bd4590e27a82787355f7ad45942c4fd322",
+    "source_package": "06_Fony_Vse_33sht_part2.zip"
+  },
+  {
+    "file": "backgrounds/literary/ext_apple_orchard_day.webp",
+    "bytes": 2653500,
+    "sha256": "157c14122cf13b076a9b8bb6f56a593496f06ad9f22de1710b0b77076bfa13ff",
+    "source_package": "06_Fony_Vse_33sht_part3.zip"
+  },
+  {
+    "file": "backgrounds/literary/bg_common_campfire_evening.webp",
+    "bytes": 2105398,
+    "sha256": "1d265bb9dd2a08df3f1840612cc6df77862e3927e85c140a9f781263ae41162f",
+    "source_package": "06_Fony_Vse_33sht_part3.zip"
+  },
+  {
+    "file": "backgrounds/literary/bg_gate_behind_library_night.webp",
+    "bytes": 1627156,
+    "sha256": "9050accc8967a439c96df62d9bafb3676cda465c79f04dd86c2c2b4bd4028412",
+    "source_package": "06_Fony_Vse_33sht_part3.zip"
+  },
+  {
+    "file": "backgrounds/literary/bg_library_exterior_evening.webp",
+    "bytes": 2326964,
+    "sha256": "9e610c018489316154f423e7645b30d8fd12eff8799494f693777ff78be72532",
+    "source_package": "06_Fony_Vse_33sht_part3.zip"
+  },
+  {
+    "file": "backgrounds/literary/bg_path_along_utility_fence_night.webp",
+    "bytes": 1749778,
+    "sha256": "abea82aca1217bb3827f92bfa67ca58a6fe2a63419effc0c68ae6cbc85f5afa3",
+    "source_package": "06_Fony_Vse_33sht_part3.zip"
+  },
+  {
+    "file": "backgrounds/literary/bg_path_near_dining_evening.webp",
+    "bytes": 2241596,
+    "sha256": "f28191c82ef87ed6866f0d2372debd9c1aa48efc006b59ba7f0c40b1d7c6f5d6",
+    "source_package": "06_Fony_Vse_33sht_part3.zip"
+  },
+  {
+    "file": "backgrounds/literary/bg_d4_radio_room_day.webp",
+    "bytes": 1867232,
+    "sha256": "4899d2bd2ff07906072f30393f112a20074bcbfd7c2d2f0e6598b8361ce500c8",
+    "source_package": "07_Fony_Dop_Radiorubka_i_Shov.zip"
+  },
+  {
+    "file": "backgrounds/literary/bg_x_path_seam.webp",
+    "bytes": 2706238,
+    "sha256": "ba28634b1fb7c033b5d603a530e3aab902b311c17340ccabd59f84338cde60d4",
+    "source_package": "загружено.webp"
+  },
+  {
+    "file": "backgrounds/literary/int_house_of_un_predawn.webp",
+    "bytes": 1367336,
+    "sha256": "18ae406d42a7b26297e87dd214c514919b720df7a1f7957dadc1921d094b3ab4",
+    "source_package": "07_Fony_Dop_Radiorubka_i_Shov.zip"
   }
 ]

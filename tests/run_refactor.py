@@ -4,7 +4,7 @@ import argparse,json,os,shutil,subprocess,sys,tempfile,time,uuid
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument('--case',required=True,choices=('audio','audio-state','staging','cg','cleanup','platform','routes','menu','edition','edition-visual','day3-bg','scale-shadow','editorial','webp','cast','cast-visual','center','expression-catalog','expression-visual','expressions','music-context','music-playback','cabin-visual','horn','environment','environment-state','environment-postflight'))
+    parser.add_argument('--case',required=True,choices=('audio','audio-state','staging','cg','cleanup','platform','routes','menu','edition','edition-visual','day3-bg','scale-shadow','editorial','webp','cast','cast-visual','center','expression-catalog','expression-visual','expressions','music-context','music-playback','cabin-visual','horn','environment','environment-state','environment-postflight','literary','rain-gallery','literary-visual'))
     parser.add_argument('--output',type=Path)
     args=parser.parse_args()
     root=Path(__file__).resolve().parent.parent
@@ -13,6 +13,9 @@ def main():
     if output.exists():raise RuntimeError('Use a new output directory')
     output.mkdir(parents=True)
     cases={
+      'rain-gallery':('refactor/rain_gallery.rpy.source','ns_extra_check','extra'),
+      'literary-visual':('refactor/literary_visual.rpy.source','ns_literary_visual_qa','literary_visual'),
+      'literary':('refactor/literary_routes.rpy.source','ns_literary_routes_qa','literary'),
       'audio':('audio_api/refactor_b_audio_qa.rpy.source','', 'architecture_audio_result'),
       'audio-state':('refactor/audio_state.rpy.source','ns_refactor_audio_state','audio_state'),
       'environment-state':('refactor/audio_state.rpy.source','ns_refactor_audio_state','audio_state'),

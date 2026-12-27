@@ -1,0 +1,186 @@
+# -*- coding: utf-8 -*-
+init 100050 python:
+    class LiteraryVisual(object):
+        phase=0
+        seen=set()
+        lines={}
+        captured=[]
+        transitions=None
+        end_seen_at=None
+    def literary_source_p():
+        filename,line=renpy.get_filename_line()
+        relative=filename.split("mods/Nier sovyonok/",1)[-1]
+        if relative not in LiteraryVisual.lines:
+            import re as lit_v_re
+            lines=renpy.file("mods/Nier sovyonok/"+relative).read().decode("utf-8").lstrip(u"\ufeff").splitlines()
+            lookup=[];current=-1
+            for source in lines:
+                match=lit_v_re.search(ur"# DOCX 3\.0: абзац (\d+)",source)
+                if match:current=int(match.group(1))-1
+                lookup.append(current)
+            LiteraryVisual.lines[relative]=lookup
+        return LiteraryVisual.lines[relative][line-1]
+    def literary_visual_say(who,what,*args,**kwargs):
+        p=literary_source_p()
+        phase=LiteraryVisual.phase
+        selected=None
+        if phase==0 and p in (16,100):selected='prologue_square' if p==16 else 'ticket_overlay'
+        elif phase==10 and p==348:selected='bus_410'
+        elif phase==1 and ('bus_interior' not in LiteraryVisual.seen or p==541):selected='bus_window' if p==541 else 'bus_interior'
+        elif phase==7 and p in (637,686,707):selected={637:'day1_empty_bus',686:'ticket_morning_overlay',707:'day1_empty_gates'}[p]
+        elif phase==7 and renpy.showing('ns611_cg_cutaway'):selected='day1_meeting_cg'
+        elif phase==7 and who is ns_twob and not ns_v33_cg and not renpy.showing('ns_ed_frame'):selected='day1_meeting_sprite'
+        elif phase==9 and len([t for t in renpy.get_showing_tags() if t.startswith('ns_d1_') and t!='ns_d1_bg'])>=4:selected='council_group'
+        elif phase==2 and p==16819:selected='day4_cabin'
+        elif phase==3 and p==18243:selected='terminal_message'
+        elif phase==8 and p>33450 and renpy.showing('ns_lit_caption'):selected='white_document'
+        elif phase==4 and (p==21025 or p>=21028):selected='dock_dialogue' if p==21025 else 'returned_from_cg'
+        elif phase==11:selected={2466:'square_voice',2483:'square_after'}.get(p)
+        elif phase==12:
+            if p==2690:renpy.jump('ns_ed_1_01781')
+            selected={2647:'aid_outside',2684:'aid_voice',2829:'aid_sheet',2836:'aid_return',2882:'aid_three'}.get(p)
+        if selected and selected not in LiteraryVisual.seen:
+            LiteraryVisual.seen.add(selected)
+            renpy.ui.timer(1.1,action=Return())
+            literary_visual_original_say(who,what,*args,**kwargs)
+            rf_capture(selected)
+            LiteraryVisual.captured.append(dict(name=selected,p=p,phase=phase,tags=sorted(renpy.get_showing_tags())))
+            if selected=='ticket_morning_overlay':rf_check(renpy.showing('ns_bus_ticket_cutaway') and renpy.showing('ns_d1_bg'),'ticket over existing gate background')
+            if selected=='terminal_message':rf_check(renpy.showing('ns_lit_caption'),'visible terminal text')
+            if selected=='ticket_overlay':rf_check(renpy.showing('ns_ed_frame'),'visible ticket')
+            if selected=='dock_dialogue':rf_check(renpy.showing('ns_d1_bg') and renpy.showing('ns_d1_twob') and renpy.showing('ns_ed_frame'),'dock and 2B')
+            if selected=='ticket_overlay':
+                LiteraryVisual.phase=10
+                renpy.jump('ns_ed_1_00145')
+            if selected=='bus_410':
+                rf_check(ns_v33_background=='ext_bus_sunset' and renpy.showing('ns_d1_bg') and renpy.showing('ns_original_sl') and renpy.showing('ns_ed_frame'),'bus and Slavya')
+                renpy.jump('ns_literary_visual_bus')
+            if selected=='bus_window':renpy.jump('ns_literary_visual_day1')
+            if selected=='day1_empty_gates':rf_check(ns_v33_background=='ext_camp_entrance_day' and not renpy.showing('ns_d1_twob'),'empty gates before 2B')
+            if selected=='day1_meeting_cg':rf_check(renpy.showing('ns611_cg_cutaway'),'animated meeting CG')
+            if selected=='day1_meeting_sprite':
+                LiteraryVisual.phase=11
+                renpy.jump('ns_ed_1_01496')
+            if selected=='square_after':
+                LiteraryVisual.phase=12
+                renpy.jump('ns_ed_1_01648')
+            if selected=='aid_three':renpy.jump('ns_literary_visual_day4')
+            if selected in ('day4_cabin','returned_from_cg'):rf_check(renpy.showing('ns_d1_bg') and not renpy.showing('black') and not renpy.showing('ns_ed_frame'),'visible real background')
+            if selected=='day4_cabin':renpy.jump('ns_literary_visual_council')
+            if selected=='council_group':renpy.jump('ns_literary_visual_terminal')
+            if selected=='ticket_morning_overlay':rf_check(renpy.showing('ns_bus_ticket_cutaway') and renpy.showing('ns_d1_bg'),'ticket over existing gate background')
+            if selected=='terminal_message':renpy.jump('ns_literary_visual_kiss')
+            if selected=='returned_from_cg':renpy.jump('ns_literary_visual_document')
+            if selected=='white_document':renpy.jump('ns_literary_visual_day5')
+    def literary_visual_tick():
+        if os.environ.get('NS_REFACTOR_CASE')!='ns_literary_visual_qa':return
+        if renpy.get_screen('ns_day_splash'):
+            name='day_%d_card'%ns_current_day
+            if name not in LiteraryVisual.seen:
+                LiteraryVisual.seen.add(name);rf_capture(name)
+        if renpy.get_screen('ns_rc4_continued_card') and 'fifth_end_card' not in LiteraryVisual.seen:
+            import time as lit_v_time
+            if LiteraryVisual.end_seen_at is None:LiteraryVisual.end_seen_at=lit_v_time.time()
+            if lit_v_time.time()-LiteraryVisual.end_seen_at<1.0:return
+            widget=renpy.get_widget('ns_rc4_continued_card','continued_day_caption')
+            rf_check(u'ПЯТЫЙ ДЕНЬ ЗАВЕРШЁН' in u''.join(widget.text),('fifth day caption',widget.text))
+            LiteraryVisual.seen.add('fifth_end_card');rf_capture('fifth_end_card')
+    config.periodic_callbacks.append(literary_visual_tick)
+
+label ns_literary_visual_qa:
+    $ main_menu=False
+    $ config.predict_statements=0
+    $ LiteraryVisual.transitions=_preferences.transitions
+    $ _preferences.transitions=2
+    $ literary_visual_original_say=renpy.exports.say
+    $ renpy.exports.say=literary_visual_say
+    python:
+        for title, path in ns_cg_gallery_items[-18:]:
+            rf_check(renpy.loadable(path), title)
+    scene black
+    show ns_lit_interference as ns_ed_frame zorder 100
+    play sound "mods/Nier sovyonok/audio/sfx/gate_static.ogg"
+    with Dissolve(.18)
+    pause .11
+    $ rf_capture("gate_noise")
+    hide ns_ed_frame
+    with Dissolve(.32)
+    show ns_lit_seam_stabilizer as ns_ed_frame zorder 100
+    with Dissolve(.55)
+    $ rf_capture("seam_open")
+    show ns_lit_seam_lens as ns_ed_frame zorder 100
+    with Dissolve(1.1)
+    $ rf_capture("seam_lens")
+    show ns_lit_seam_closed as ns_ed_frame zorder 100
+    with Dissolve(1.1)
+    $ rf_capture("seam_closed")
+    scene black with dissolve
+    jump ns_v611_start
+
+label ns_literary_visual_bus:
+    $ LiteraryVisual.phase=1
+    jump ns_ed_1_00179
+
+label ns_literary_visual_day1:
+    $ LiteraryVisual.phase=7
+    call ns_day_intro(1)
+    jump ns_ed_1_00283
+
+label ns_literary_visual_day4:
+    $ LiteraryVisual.phase=2
+    scene black
+    $ ns_v33_cg=None
+    $ ns_edition_route=0
+    $ ns_edition_flags['day3_save_record']=0
+    $ ns_edition_flags['day3_two_b_walk']=0
+    $ ns_edition_flags['v6_closeness']=3
+    $ ns_known_names=list(ns_character_names)
+    jump ns_lit_d4_01a
+
+label ns_literary_visual_council:
+    $ LiteraryVisual.phase=9
+    scene black
+    $ ns_v33_cg=None
+    jump ns_lit_d4_06a
+
+label ns_literary_visual_terminal:
+    $ LiteraryVisual.phase=3
+    scene black
+    $ ns_v33_cg=None
+    jump ns_lit_d4_04a
+
+label ns_literary_visual_kiss:
+    $ LiteraryVisual.phase=4
+    scene black
+    $ ns_v33_cg=None
+    jump ns_lit_d4_b2e1
+
+label ns_literary_visual_document:
+    $ LiteraryVisual.phase=8
+    $ ns_current_day=5
+    scene black
+    $ ns_v33_cg=None
+    $ ns_edition_route=5
+    $ ns_edition_flags['day3_white_tea']=1
+    $ ns_edition_flags['v6_closeness']=1
+    jump ns_lit_d5_wf1
+
+label ns_literary_visual_day5:
+    $ LiteraryVisual.phase=5
+    $ renpy.exports.say=literary_visual_original_say
+    call ns_day_intro(5)
+    $ config.label_overrides['nier_sovyonok_menu']='ns_literary_visual_done'
+    jump ns_rc4_continued
+
+label ns_literary_visual_done:
+    python:
+        rf_check(len(LiteraryVisual.captured)==23,('actual story visual frames',LiteraryVisual.captured))
+        rf_check('fifth_end_card' in LiteraryVisual.seen,'actual final card')
+        rf_check('day_4_card' in LiteraryVisual.seen and 'day_5_card' in LiteraryVisual.seen,'native day intros')
+        for channel in ('music','ambience','sound','nier_crowd'):
+            rf_check(not renpy.music.is_playing(channel=channel),('silence at ending',channel))
+        _preferences.transitions=LiteraryVisual.transitions
+        config.label_overrides.pop('nier_sovyonok_menu',None)
+        rf_report('literary_visual',dict(ok=True,actual_story_frames=LiteraryVisual.captured,actual_transitions=True,cards=sorted(LiteraryVisual.seen),ending_silence=True))
+        nier_leave_interface()
+        renpy.quit()
