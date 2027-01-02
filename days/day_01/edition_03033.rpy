@@ -18,7 +18,7 @@ label ns_ed_1_03033:
     $ renpy.with_statement(Dissolve(.45), always=True)
     # Ремарка сценария: Объединение веток.
     hide ns_ed_frame
-    $ ns_background('ext_dining_hall_near_day', transition=Dissolve(.75))
+    $ ns_background('ext_ns_camp_path_sunset', transition=Dissolve(.75))
     window auto
     $ ns_play_ambience('ambience_camp_center_day')
     # DOCX служебная ремарка, абзац 4506: Фон: ext_road_sunset — дорожка к столовой, закат (стандартный фон БЛ)
@@ -28,7 +28,7 @@ label ns_ed_1_03033:
     "Солнце опустилось низко, между стволами сосен легли длинные оранжевые полосы, а на дорожках постепенно появлялось всё больше народу."
     # DOCX 3.0: абзац 4509
     "Я не спеша пошёл к столовой."
-    # DOCX служебная ремарка, абзац 4510: Фон: ext_dining_hall_near_sunset — крыльцо столовой на закате (стандартный фон БЛ)
+    $ ns_background('ext_dining_hall_near_sunset', transition=Dissolve(.75))  # DOCX служебная ремарка, абзац 4510: Фон: ext_dining_hall_near_sunset — крыльцо столовой на закате (стандартный фон БЛ)
     # DOCX служебная ремарка, абзац 4511: Звук: негромкие разговоры пионеров, шаги по ступенькам, общий гул лагеря
     # DOCX 3.0: абзац 4512
     "У входа уже кучковались ребята, хотя горн на ужин ещё не трубил."

@@ -58,20 +58,20 @@ label ns_ed_1_02098:
     # DOCX служебная ремарка, абзац 3245: Фон: int_dining_hall_day — зал столовой «Совёнка», оживлённый обед (стандартный фон БЛ)
     # DOCX служебная ремарка, абзац 3246: Музыка: бодрая дневная тема столовой
     # DOCX служебная ремарка, абзац 3247: Амбиент: звон посуды, двигающиеся стулья, ровный гул голосов
-    # DOCX 3.0: абзац 3248
+    $ ns_background('int_dining_hall_people_day', transition=Dissolve(.75)); ns_play_ambience('ambience_dining_hall_full')  # DOCX 3.0: абзац 3248
     "Я взял поднос и оценил добычу."
-    hide ns_d1_nines
-    $ renpy.with_statement(Dissolve(.55), always=True)
-    hide ns_ed_frame
-    $ ns_background('int_dining_hall_people_day', transition=Dissolve(.75))
-    window auto
-    $ ns_play_ambience('ambience_dining_hall_full')
+    # Entry cue moved before first interior description: hide ns_d1_nines
+    # Entry cue moved before first interior description: $ renpy.with_statement(Dissolve(.55), always=True)
+    # Entry cue moved before first interior description: hide ns_ed_frame
+    # Entry cue moved before first interior description: $ ns_background('int_dining_hall_people_day', transition=Dissolve(.75))
+    # Entry cue moved before first interior description: window auto
+    # Entry cue moved before first interior description: $ ns_play_ambience('ambience_dining_hall_full')
     # DOCX 3.0: абзац 3249
     "Тарелка горячего супа, картофельное пюре с котлетой и стакан компота."
     # DOCX 3.0: абзац 3250
     "Без изысков, но после утренней беготни — самое то."
     # DOCX 3.0: абзац 3251
-    "От супа шёл пар, пахло горячей едой, свежим хлебом и сладким компотом."
+    "От супа шёл пар, пахло свежим хлебом."
     # DOCX 3.0: абзац 3252
     "Вокруг гремели ложки, двигались стулья, кто-то перекрикивался через весь зал, требуя передать соль."
     # DOCX 3.0: абзац 3253
@@ -147,7 +147,7 @@ label ns_ed_1_02098:
     # DOCX 3.0: абзац 3279
     ns_twob "Значит, уже обжились?"
     # DOCX 3.0: абзац 3280
-    ns_semyon "Вполне."
+    ns_semyon "Угу."
     # DOCX 3.0: абзац 3280
     ns_semyon "Теперь у нас в домике собственное радио."
     $ ns_reveal_name('nines')
@@ -168,10 +168,8 @@ label ns_ed_1_02098:
     "2B секунду посмотрела на нас обоих, потом вернулась к своей тарелке."
     # DOCX 3.0: абзац 3286
     "И тут я заметил одну простую вещь: рядом с её подносом не лежало никакого листка с поручениями."
-    # DOCX 3.0: абзац 3287
-    "За всё утро я уже привык, что 2B вечно куда-то идёт, что-то проверяет или передаёт распоряжения — так, будто у неё каждая минута расписана по графику."
     # DOCX 3.0: абзац 3288
-    "А сейчас просто сидела и обедала."
+    "Она просто сидела и обедала."
     # DOCX 3.0: абзац 3289
     ns_semyon "А ты уже закончила свой обход?"
     $ ns_reveal_name('twob')
@@ -245,5 +243,5 @@ label ns_ed_1_02098:
     # DOCX 3.0: абзац 3316
     "Правда, когда она снова подняла голову, лицо было совершенно спокойным."
     # DOCX 3.0: абзац 3317
-    "Значит, и до неё шутки иногда долетают."
+    # LIT31: redundant observation omitted.
     jump ns_ed_1_02178

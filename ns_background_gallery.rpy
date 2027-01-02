@@ -124,7 +124,7 @@ screen ns_background_gallery():
                 text_size 23
                 selected category == "sprites"
                 action [Function(renpy.transition, Dissolve(.35), always=True), end_preview + [SetScreenVariable("category", "sprites"), SetScreenVariable("picture", 0)]]
-            textbutton "Сцены":
+            textbutton "CG / Сцены":
                 id "gallery_scenes"
                 style "nier_ui_button"
                 text_style "nier_ui_button_text"
@@ -183,6 +183,7 @@ screen ns_background_gallery():
                 spacing 10
                 for index, entry in enumerate(entries[page_start:next_page], page_start):
                     textbutton entry[0]:
+                        id ("gallery_entry_%d" % index)
                         style "nier_ui_button"
                         text_style "nier_ui_button_text"
                         text_size 21

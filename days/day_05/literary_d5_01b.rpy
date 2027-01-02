@@ -51,9 +51,9 @@ label ns_lit_d5_01b:
                 show ns_ed_popola as ns_d1_popola at ns_middle((.5 + (1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0)) / ((1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0) + (1 if renpy.showing('ns_d1_popola') else 0)))
         $ renpy.with_statement(Dissolve(.55), always=True)
         # DOCX 3.0: абзац 26366
-        "Через стол, наискосок от меня, сидела 2B."
+        "Наискосок сидела 2B."
         # DOCX 3.0: абзац 26366
-        "Заметив, что я поднял взгляд, она молча подвинула к середине столешницы тарелку с двумя оставшимися кусочками хлеба."
+        "Она подвинула ко мне тарелку с двумя ломтями хлеба."
         # DOCX 3.0: абзац 26367
         ns_twob "Возьми, если не наелся."
         # DOCX 3.0: абзац 26367
@@ -66,20 +66,18 @@ label ns_lit_d5_01b:
         ns_semyon "Похоже, я сегодня больше треплюсь, чем завтракаю."
         # DOCX 3.0: абзац 26370
         ns_twob "В самый раз."
-        # DOCX 3.0: абзац 26371
-        "Я удивлённо поднял на неё глаза."
         # DOCX 3.0: абзац 26372
         ns_twob "Когда Девятка зашёл в столовую, у него было слишком напряжённое лицо."
         # DOCX 3.0: абзац 26372
         ns_twob "Сейчас хотя бы улыбается."
         # DOCX 3.0: абзац 26373
-        "Я покосился в сторону Девятки: тот наконец отложил карандаш и принялся за еду."
+        "Девятка наконец принялся за еду."
         # DOCX 3.0: абзац 26374
         ns_semyon "Выходит, шутки про сгущёнку приносят реальную пользу делу?"
         # DOCX 3.0: абзац 26375
         ns_twob "В данном случае — да."
         # DOCX 3.0: абзац 26376
-        "Она коротко улыбнулась и вернулась к своей тарелке, а я последовал её примеру."
+        "Она вернулась к тарелке."
         # DOCX 26377: HIDE 2B
         hide ns_d1_twob
         if renpy.showing('ns_d1_twob'):
@@ -168,7 +166,7 @@ label ns_lit_d5_01b:
                 show ns_ed_popola as ns_d1_popola at ns_middle((.5 + (1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0)) / ((1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0) + (1 if renpy.showing('ns_d1_popola') else 0)))
         $ renpy.with_statement(Dissolve(.55), always=True)
         # DOCX 3.0: абзац 26378
-        "Девятка смотрел на меня поверх раскрытой тетради: в одной руке у него всё ещё был зажат карандаш, а другой он уже подцепил вилку."
+        "Девятка смотрел на меня поверх тетради, с карандашом в одной руке и вилкой в другой."
         # DOCX 3.0: абзац 26379
         ns_semyon "Ты когда-нибудь собираешься убрать бумаги со стола?"
         # DOCX 3.0: абзац 26380
@@ -178,29 +176,23 @@ label ns_lit_d5_01b:
         # DOCX 3.0: абзац 26380
         ns_nines "Обещаю."
         # DOCX 3.0: абзац 26381
-        "Он положил вилку, потёр нос тыльной стороной ладони и снова наклонился к строчкам."
+        "Он положил вилку и потёр нос тыльной стороной ладони, оставив полоску графита."
         # DOCX 3.0: абзац 26381
-        "На самом кончике носа у него осталась чёткая тёмная полоска графита."
-        # DOCX 3.0: абзац 26381
-        "Я вытянул из-под края своего подноса бумажную салфетку и протянул ему."
+        "Я протянул салфетку."
         # DOCX 3.0: абзац 26382
         ns_semyon "У тебя карандаш на носу."
         # DOCX 3.0: абзац 26383
-        "Девятка удивлённо забрал салфетку и потёр нос."
-        # DOCX 3.0: абзац 26383
-        "Вышло только хуже: маленькое пятно размазалось в солидную серую полосу."
+        "Девятка потёр нос, но пятно лишь размазалось."
         # DOCX 3.0: абзац 26384
         ns_nines "Теперь чисто?"
         # DOCX 3.0: абзац 26385
         ns_semyon "Теперь у тебя полноценный боевой раскрас."
         # DOCX 3.0: абзац 26386
-        "Он глянул на испачканную бумажку и тихо рассмеялся."
+        "Он рассмеялся."
         # DOCX 3.0: абзац 26387
         ns_nines "Ладно, после завтрака умоюсь."
         # DOCX 3.0: абзац 26388
-        "Девятка дописал последнее слово, заложил карандаш между листами и захлопнул тетрадь."
-        # DOCX 3.0: абзац 26388
-        "Наконец-то запеканка получила его безраздельное внимание."
+        "Девятка дописал последнее слово, убрал карандаш и тетрадь, а запеканка наконец получила его внимание."
         # DOCX 26389: HIDE 9S
         hide ns_d1_nines
         if renpy.showing('ns_d1_twob'):
@@ -289,7 +281,9 @@ label ns_lit_d5_01b:
                 show ns_ed_popola as ns_d1_popola at ns_middle((.5 + (1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0)) / ((1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0) + (1 if renpy.showing('ns_d1_popola') else 0)))
         $ renpy.with_statement(Dissolve(.55), always=True)
         # DOCX 3.0: абзац 26390
-        "A2 перевела взгляд с моей тарелки на стоявший рядом с ней кувшинчик со сгущёнкой."
+        "A2 кивнула на кувшинчик со сгущёнкой."
+        # DOCX 3.0: абзац 26390
+        "Её яблоко я съел ещё перед выходом из домика."
         # DOCX 3.0: абзац 26391
         ns_a2 "Тебе плеснуть?"
         # DOCX 3.0: абзац 26392
@@ -303,13 +297,11 @@ label ns_lit_d5_01b:
         # DOCX 3.0: абзац 26394
         ns_a2 "Не хватало ещё, чтобы ты залил весь стол."
         # DOCX 3.0: абзац 26395
-        "Я подвинул тарелку поближе к ней; A2 аккуратно полила остатки запеканки сгущёнкой и вернула кувшинчик на место."
-        # DOCX 3.0: абзац 26395
-        "Затем она подтолкнула тарелку обратно ко мне и кивнула на белый край пластыря, выглянувший из-под рукава."
+        "A2 полила остатки запеканки, вернула тарелку и заметила пластырь."
         # DOCX 3.0: абзац 26396
         ns_a2 "Не дёргает?"
         # DOCX 3.0: абзац 26397
-        "Я согнул пальцы левой руки и взял вилку правой."
+        "Я согнул пальцы левой руки."
         # DOCX 3.0: абзац 26398
         ns_semyon "Уже почти не чувствую."
         # DOCX 3.0: абзац 26399
@@ -319,11 +311,11 @@ label ns_lit_d5_01b:
         # DOCX 3.0: абзац 26400
         ns_semyon "Даже если эта запеканка окажется моей последней ошибкой?"
         # DOCX 3.0: абзац 26401
-        "Она поднесла стакан ко рту, но перед самым глотком добавила:"
+        "Перед самым глотком она добавила:"
         # DOCX 3.0: абзац 26402
         ns_a2 "Максимум до первого поворота, если совсем развалишься."
         # DOCX 3.0: абзац 26403
-        "Я рассмеялся, а над краем её стакана дрогнул уголок губ."
+        "Я рассмеялся."
         # DOCX 26404: HIDE A2
         hide ns_d1_a2
         if renpy.showing('ns_d1_twob'):
@@ -412,9 +404,9 @@ label ns_lit_d5_01b:
                 show ns_ed_popola as ns_d1_popola at ns_middle((.5 + (1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0)) / ((1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0) + (1 if renpy.showing('ns_d1_popola') else 0)))
         $ renpy.with_statement(Dissolve(.55), always=True)
         # DOCX 3.0: абзац 26405
-        "6O перегнулась через стол."
+        "6O перегнулась через стол, едва не окунув косу в чай."
         # DOCX 3.0: абзац 26405
-        "Прядь её волос едва не окунулась в мой чай, и я поспешно переставил кружку на дальний угол подноса."
+        "Я переставил кружку."
         # DOCX 3.0: абзац 26406
         ns_sixo "Ты сегодня у ворот ещё не проходил?"
         # DOCX 3.0: абзац 26407
@@ -426,21 +418,19 @@ label ns_lit_d5_01b:
         # DOCX 3.0: абзац 26408
         ns_sixo "Я даже альбом захватила."
         # DOCX 3.0: абзац 26409
-        "Она приподняла с колен альбом и приоткрыла обложку — между первыми листами лежал остро отточенный карандаш."
+        "Она приоткрыла альбом: между листами лежал остро отточенный карандаш."
         # DOCX 3.0: абзац 26410
         ns_sixo "Сходим посмотреть, как только разберёмся в лесу?"
         # DOCX 3.0: абзац 26411
-        ns_semyon "Договорились."
+        ns_semyon "Давай."
         # DOCX 3.0: абзац 26411
         ns_semyon "Только сперва переживём нашу экспедицию."
-        # DOCX 3.0: абзац 26412
-        "Её пальцы на миг коснулись складки на моём рукаве: она аккуратно расправила ткань и убрала руку."
         # DOCX 3.0: абзац 26413
         ns_sixo "Переживём."
         # DOCX 3.0: абзац 26413
         ns_sixo "Рядом с тобой даже страшные штуки ведут себя приличнее."
         # DOCX 3.0: абзац 26414
-        "Пока она убирала альбом обратно на колени, я отодвинул её кружку подальше от локтя — она заметила это и улыбнулась."
+        "Она положила альбом на колени."
         # DOCX 26415: HIDE 6O
         hide ns_d1_sixo
         if renpy.showing('ns_d1_twob'):

@@ -73,13 +73,16 @@ screen nier_signal_background():
         id "nier_menu_video_background"
         at ns_v611_menu_fade
         # Keep working with the legacy renderer, which cannot run model shaders.
-        if renpy.get_renderer_info().get("models", False):
+        if not persistent.ns_menu_motion:
+            add "nier_menu_background_static" id "nier_menu_static_frame"
+        elif renpy.get_renderer_info().get("models", False):
             add "nier_menu_background" at nier_signal_effect
         else:
             add "nier_menu_background"
         add "mods/Nier sovyonok/ui/signal_grid.webp":
             xysize (config.screen_width, config.screen_height)
-        add Solid("#eee7d3"):
-            xsize config.screen_width
-            ysize int(config.screen_height * 0.025)
-            at nier_signal_sweep
+        if persistent.ns_menu_motion:
+            add Solid("#eee7d3"):
+                xsize config.screen_width
+                ysize int(config.screen_height * 0.025)
+                at nier_signal_sweep

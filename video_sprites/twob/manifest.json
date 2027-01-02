@@ -1,0 +1,748 @@
+{
+  "source_archive": "ASNAM_Nier_Sovyonok_FULL_VIDEO_2B_9S_QA39_UNVERIFIED.zip",
+  "source_sha256": "33b2a282084018e388da6ffd7d2fe687d4d0d4bc59a09129d9896db63c22cf08",
+  "states": {
+    "pioneer_arms_crossed_neutral": [
+      "crossed_neutral",
+      "video_sprites/twob/crossed_start.webp",
+      "video_sprites/twob/crossed_neutral_loop.webm"
+    ],
+    "pioneer_arms_crossed_thoughtful": [
+      "crossed_target",
+      "video_sprites/twob/crossed_end.webp",
+      "video_sprites/twob/crossed_target_loop.webm"
+    ],
+    "pioneer_idle_neutral": [
+      "surprised_neutral",
+      "video_sprites/twob/surprised_start.webp",
+      "video_sprites/twob/surprised_neutral_loop.webm"
+    ],
+    "pioneer_relaxed_soft_smile": [
+      "relaxed_target",
+      "video_sprites/twob/relaxed_end.webp",
+      "video_sprites/twob/relaxed_target_loop.webm"
+    ],
+    "automata_idle_neutral": [
+      "automata_neutral",
+      "video_sprites/twob/automata_start.webp",
+      "video_sprites/twob/automata_neutral_loop.webm"
+    ],
+    "automata_idle_strict": [
+      "automata_target",
+      "video_sprites/twob/automata_end.webp",
+      "video_sprites/twob/automata_target_loop.webm"
+    ],
+    "pioneer_idle_soft_smile": [
+      "idle_smile_target",
+      "video_sprites/twob/idle_smile_end.webp",
+      "video_sprites/twob/idle_smile_target_loop.webm"
+    ],
+    "pioneer_relaxed_neutral": [
+      "relaxed_neutral",
+      "video_sprites/twob/relaxed_start.webp",
+      "video_sprites/twob/relaxed_neutral_loop.webm"
+    ],
+    "pioneer_clipboard_neutral": [
+      "clipboard_neutral",
+      "video_sprites/twob/clipboard_start.webp",
+      "video_sprites/twob/clipboard_neutral_loop.webm"
+    ],
+    "pioneer_clipboard_thoughtful": [
+      "clipboard_target",
+      "video_sprites/twob/clipboard_end.webp",
+      "video_sprites/twob/clipboard_target_loop.webm"
+    ],
+    "pioneer_idle_surprised": [
+      "surprised_target",
+      "video_sprites/twob/surprised_end.webp",
+      "video_sprites/twob/surprised_target_loop.webm"
+    ]
+  },
+  "edges": [
+    {
+      "from": "pioneer_arms_crossed_neutral",
+      "to": "pioneer_arms_crossed_thoughtful",
+      "data": [
+        "crossed_forward",
+        "video_sprites/twob/crossed_move.webm",
+        5.75,
+        "video_sprites/twob/crossed_start.webp",
+        "video_sprites/twob/crossed_end.webp",
+        "crossed_target",
+        "video_sprites/twob/crossed_target_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_arms_crossed_thoughtful",
+      "to": "pioneer_arms_crossed_neutral",
+      "data": [
+        "crossed_reverse",
+        "video_sprites/twob/crossed_reverse_move.webm",
+        5.75,
+        "video_sprites/twob/crossed_end.webp",
+        "video_sprites/twob/crossed_start.webp",
+        "crossed_neutral",
+        "video_sprites/twob/crossed_neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_neutral",
+      "to": "pioneer_relaxed_soft_smile",
+      "data": [
+        "idle_relaxed_forward",
+        "video_sprites/twob/idle_relaxed_move.webm",
+        6.333333333333333,
+        "video_sprites/twob/idle_relaxed_start.webp",
+        "video_sprites/twob/idle_relaxed_end.webp",
+        "idle_relaxed_target",
+        "video_sprites/twob/idle_relaxed_target_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_relaxed_soft_smile",
+      "to": "pioneer_idle_neutral",
+      "data": [
+        "idle_relaxed_reverse",
+        "video_sprites/twob/idle_relaxed_reverse_move.webm",
+        6.333333333333333,
+        "video_sprites/twob/idle_relaxed_end.webp",
+        "video_sprites/twob/idle_relaxed_start.webp",
+        "idle_relaxed_neutral",
+        "video_sprites/twob/idle_relaxed_neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "automata_idle_neutral",
+      "to": "automata_idle_strict",
+      "data": [
+        "automata_forward",
+        "video_sprites/twob/automata_move.webm",
+        5.041666666666667,
+        "video_sprites/twob/automata_start.webp",
+        "video_sprites/twob/automata_end.webp",
+        "automata_target",
+        "video_sprites/twob/automata_target_loop.webm"
+      ]
+    },
+    {
+      "from": "automata_idle_strict",
+      "to": "automata_idle_neutral",
+      "data": [
+        "automata_reverse",
+        "video_sprites/twob/automata_reverse_move.webm",
+        5.041666666666667,
+        "video_sprites/twob/automata_end.webp",
+        "video_sprites/twob/automata_start.webp",
+        "automata_neutral",
+        "video_sprites/twob/automata_neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_neutral",
+      "to": "pioneer_idle_soft_smile",
+      "data": [
+        "idle_smile_forward",
+        "video_sprites/twob/idle_smile_move.webm",
+        5.041666666666667,
+        "video_sprites/twob/idle_smile_start.webp",
+        "video_sprites/twob/idle_smile_end.webp",
+        "idle_smile_target",
+        "video_sprites/twob/idle_smile_target_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_soft_smile",
+      "to": "pioneer_idle_neutral",
+      "data": [
+        "idle_smile_reverse",
+        "video_sprites/twob/idle_smile_reverse_move.webm",
+        5.041666666666667,
+        "video_sprites/twob/idle_smile_end.webp",
+        "video_sprites/twob/idle_smile_start.webp",
+        "idle_smile_neutral",
+        "video_sprites/twob/idle_smile_neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_relaxed_neutral",
+      "to": "pioneer_relaxed_soft_smile",
+      "data": [
+        "relaxed_forward",
+        "video_sprites/twob/relaxed_move.webm",
+        5.041666666666667,
+        "video_sprites/twob/relaxed_start.webp",
+        "video_sprites/twob/relaxed_end.webp",
+        "relaxed_target",
+        "video_sprites/twob/relaxed_target_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_relaxed_soft_smile",
+      "to": "pioneer_relaxed_neutral",
+      "data": [
+        "relaxed_reverse",
+        "video_sprites/twob/relaxed_reverse_move.webm",
+        5.041666666666667,
+        "video_sprites/twob/relaxed_end.webp",
+        "video_sprites/twob/relaxed_start.webp",
+        "relaxed_neutral",
+        "video_sprites/twob/relaxed_neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_clipboard_neutral",
+      "to": "pioneer_clipboard_thoughtful",
+      "data": [
+        "clipboard_forward",
+        "video_sprites/twob/clipboard_move.webm",
+        5.041666666666667,
+        "video_sprites/twob/clipboard_start.webp",
+        "video_sprites/twob/clipboard_end.webp",
+        "clipboard_target",
+        "video_sprites/twob/clipboard_target_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_clipboard_thoughtful",
+      "to": "pioneer_clipboard_neutral",
+      "data": [
+        "clipboard_reverse",
+        "video_sprites/twob/clipboard_reverse_move.webm",
+        5.041666666666667,
+        "video_sprites/twob/clipboard_end.webp",
+        "video_sprites/twob/clipboard_start.webp",
+        "clipboard_neutral",
+        "video_sprites/twob/clipboard_neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_neutral",
+      "to": "pioneer_idle_surprised",
+      "data": [
+        "surprised_forward",
+        "video_sprites/twob/surprised_move.webm",
+        4.541666666666667,
+        "video_sprites/twob/surprised_start.webp",
+        "video_sprites/twob/surprised_end.webp",
+        "surprised_target",
+        "video_sprites/twob/surprised_target_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_surprised",
+      "to": "pioneer_idle_neutral",
+      "data": [
+        "surprised_reverse",
+        "video_sprites/twob/surprised_reverse_move.webm",
+        4.541666666666667,
+        "video_sprites/twob/surprised_end.webp",
+        "video_sprites/twob/surprised_start.webp",
+        "surprised_neutral",
+        "video_sprites/twob/surprised_neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_neutral",
+      "to": "pioneer_arms_crossed_thoughtful",
+      "data": [
+        "bridge_forward",
+        "video_sprites/twob/bridge_forward.webm",
+        8.458333333333334,
+        "video_sprites/twob/surprised_start.webp",
+        "video_sprites/twob/crossed_end.webp",
+        "crossed_target",
+        "video_sprites/twob/crossed_target_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_arms_crossed_thoughtful",
+      "to": "pioneer_idle_neutral",
+      "data": [
+        "bridge_reverse",
+        "video_sprites/twob/bridge_reverse.webm",
+        8.458333333333334,
+        "video_sprites/twob/crossed_end.webp",
+        "video_sprites/twob/surprised_start.webp",
+        "surprised_neutral",
+        "video_sprites/twob/surprised_neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_relaxed_soft_smile",
+      "to": "pioneer_idle_soft_smile",
+      "data": [
+        "relaxed_soft_smile_to_idle_soft_smile",
+        "video_sprites/twob/relaxed_soft_smile_to_idle_soft_smile.webm",
+        7.541666666666667,
+        "video_sprites/twob/relaxed_end.webp",
+        "video_sprites/twob/idle_smile_end.webp",
+        "idle_smile_target",
+        "video_sprites/twob/idle_smile_target_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_soft_smile",
+      "to": "pioneer_relaxed_soft_smile",
+      "data": [
+        "idle_soft_smile_to_relaxed_soft_smile",
+        "video_sprites/twob/idle_soft_smile_to_relaxed_soft_smile.webm",
+        7.541666666666667,
+        "video_sprites/twob/idle_smile_end.webp",
+        "video_sprites/twob/relaxed_end.webp",
+        "relaxed_target",
+        "video_sprites/twob/relaxed_target_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_arms_crossed_neutral",
+      "to": "pioneer_idle_neutral",
+      "data": [
+        "arms_crossed_neutral_to_idle_neutral",
+        "video_sprites/twob/arms_crossed_neutral_to_idle_neutral.webm",
+        8.458333333333334,
+        "video_sprites/twob/crossed_start.webp",
+        "video_sprites/twob/surprised_start.webp",
+        "surprised_neutral",
+        "video_sprites/twob/surprised_neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_neutral",
+      "to": "pioneer_arms_crossed_neutral",
+      "data": [
+        "idle_neutral_to_arms_crossed_neutral",
+        "video_sprites/twob/idle_neutral_to_arms_crossed_neutral.webm",
+        8.458333333333334,
+        "video_sprites/twob/surprised_start.webp",
+        "video_sprites/twob/crossed_start.webp",
+        "crossed_neutral",
+        "video_sprites/twob/crossed_neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_arms_crossed_thoughtful",
+      "to": "pioneer_relaxed_soft_smile",
+      "data": [
+        "arms_crossed_thoughtful_to_relaxed_soft_smile",
+        "video_sprites/twob/arms_crossed_thoughtful_to_relaxed_soft_smile.webm",
+        4.916666666666667,
+        "video_sprites/twob/crossed_end.webp",
+        "video_sprites/twob/relaxed_end.webp",
+        "relaxed_target",
+        "video_sprites/twob/relaxed_target_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_relaxed_soft_smile",
+      "to": "pioneer_arms_crossed_thoughtful",
+      "data": [
+        "relaxed_soft_smile_to_arms_crossed_thoughtful",
+        "video_sprites/twob/relaxed_soft_smile_to_arms_crossed_thoughtful.webm",
+        4.916666666666667,
+        "video_sprites/twob/relaxed_end.webp",
+        "video_sprites/twob/crossed_end.webp",
+        "crossed_target",
+        "video_sprites/twob/crossed_target_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_relaxed_neutral",
+      "to": "pioneer_idle_neutral",
+      "data": [
+        "relaxed_neutral_to_idle_neutral",
+        "video_sprites/twob/relaxed_neutral_to_idle_neutral.webm",
+        4.416666666666667,
+        "video_sprites/twob/relaxed_start.webp",
+        "video_sprites/twob/surprised_start.webp",
+        "surprised_neutral",
+        "video_sprites/twob/surprised_neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_neutral",
+      "to": "pioneer_relaxed_neutral",
+      "data": [
+        "idle_neutral_to_relaxed_neutral",
+        "video_sprites/twob/idle_neutral_to_relaxed_neutral.webm",
+        4.416666666666667,
+        "video_sprites/twob/surprised_start.webp",
+        "video_sprites/twob/relaxed_start.webp",
+        "relaxed_neutral",
+        "video_sprites/twob/relaxed_neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_clipboard_neutral",
+      "to": "pioneer_idle_neutral",
+      "data": [
+        "clipboard_neutral_to_idle_neutral",
+        "video_sprites/twob/clipboard_neutral_to_idle_neutral.webm",
+        4.416666666666667,
+        "video_sprites/twob/clipboard_start.webp",
+        "video_sprites/twob/surprised_start.webp",
+        "surprised_neutral",
+        "video_sprites/twob/surprised_neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_neutral",
+      "to": "pioneer_clipboard_neutral",
+      "data": [
+        "idle_neutral_to_clipboard_neutral",
+        "video_sprites/twob/idle_neutral_to_clipboard_neutral.webm",
+        4.416666666666667,
+        "video_sprites/twob/surprised_start.webp",
+        "video_sprites/twob/clipboard_start.webp",
+        "clipboard_neutral",
+        "video_sprites/twob/clipboard_neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_neutral",
+      "to": "pioneer_clipboard_thoughtful",
+      "data": [
+        "idle_neutral_to_clipboard_thoughtful",
+        "video_sprites/twob/idle_neutral_to_clipboard_thoughtful.webm",
+        4.875,
+        "video_sprites/twob/surprised_start.webp",
+        "video_sprites/twob/clipboard_end.webp",
+        "clipboard_target",
+        "video_sprites/twob/clipboard_target_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_clipboard_thoughtful",
+      "to": "pioneer_idle_neutral",
+      "data": [
+        "clipboard_thoughtful_to_idle_neutral",
+        "video_sprites/twob/clipboard_thoughtful_to_idle_neutral.webm",
+        4.875,
+        "video_sprites/twob/clipboard_end.webp",
+        "video_sprites/twob/surprised_start.webp",
+        "surprised_neutral",
+        "video_sprites/twob/surprised_neutral_loop.webm"
+      ]
+    }
+  ],
+  "videos": {
+    "crossed_neutral_loop.webm": {
+      "sha256": "df93fb93e175711b2474dbbf76170e63c766798b55c944277578653e81247d75",
+      "bytes": 95630,
+      "frames": 48,
+      "seconds": 2.0,
+      "corner_alpha": 0
+    },
+    "crossed_target_loop.webm": {
+      "sha256": "d8d821ef021ca3e0a2ebd20a89b72828213e304500eabe97a298740e2d7ace75",
+      "bytes": 163214,
+      "frames": 62,
+      "seconds": 2.5833333333333335,
+      "corner_alpha": 0
+    },
+    "crossed_move.webm": {
+      "sha256": "8146b6c3e3188b88224f35e84dd529e9ea4eb4aaeec2a5f9b769734a9770c2e0",
+      "bytes": 465754,
+      "frames": 138,
+      "seconds": 5.75,
+      "corner_alpha": 0
+    },
+    "crossed_reverse_move.webm": {
+      "sha256": "b7271e52c7f4eb59ad4fc0104595a69bd94a23dc78d24bfdee78727a5bb7c32f",
+      "bytes": 456934,
+      "frames": 138,
+      "seconds": 5.75,
+      "corner_alpha": 0
+    },
+    "idle_relaxed_neutral_loop.webm": {
+      "sha256": "56219549bed5520023035e1a9817dd4f4a2b23cd15cc792e2f65f98c164ec8e5",
+      "bytes": 164847,
+      "frames": 39,
+      "seconds": 1.625,
+      "corner_alpha": 0
+    },
+    "idle_relaxed_target_loop.webm": {
+      "sha256": "044221355041d76af364fc0e783a7387eb754d35bac3fc757272a255c0a2c3ac",
+      "bytes": 204562,
+      "frames": 45,
+      "seconds": 1.875,
+      "corner_alpha": 0
+    },
+    "idle_relaxed_move.webm": {
+      "sha256": "2012f8ddf3b48b686cdc6194d8573f986389ef6e7c78986650b06ed0a60ec4bb",
+      "bytes": 1106417,
+      "frames": 152,
+      "seconds": 6.333333333333333,
+      "corner_alpha": 0
+    },
+    "idle_relaxed_reverse_move.webm": {
+      "sha256": "8f16fac33189ab6f6652f7bca9c1f94e6af9f5c2fad2225086815587ee23ffe6",
+      "bytes": 1134882,
+      "frames": 152,
+      "seconds": 6.333333333333333,
+      "corner_alpha": 0
+    },
+    "automata_neutral_loop.webm": {
+      "sha256": "74a8313cc1fb370f9d0fb864ed769cdf7844fefee8d75a68761b79715539df5e",
+      "bytes": 92897,
+      "frames": 48,
+      "seconds": 2.0,
+      "corner_alpha": 0
+    },
+    "automata_target_loop.webm": {
+      "sha256": "44cd174a07ce58a7a76131d5616500915ad45e0e73dfbaf199fb589ac7dc669f",
+      "bytes": 93869,
+      "frames": 96,
+      "seconds": 4.0,
+      "corner_alpha": 0
+    },
+    "automata_move.webm": {
+      "sha256": "3ba4245d74822193f9b6cd29b7ae468eb8a7ddecd151a27e05198e9abacf48b5",
+      "bytes": 78579,
+      "frames": 121,
+      "seconds": 5.041666666666667,
+      "corner_alpha": 0
+    },
+    "automata_reverse_move.webm": {
+      "sha256": "b06877afa96540a023bddbfe8a56005bf6ac7e81117f542364da43ce1088776b",
+      "bytes": 76438,
+      "frames": 121,
+      "seconds": 5.041666666666667,
+      "corner_alpha": 0
+    },
+    "idle_smile_neutral_loop.webm": {
+      "sha256": "e026fd2be6dfac053ce6dfb14248a754a8f85502be4cc4350c288ee1fa57814c",
+      "bytes": 107372,
+      "frames": 49,
+      "seconds": 2.0416666666666665,
+      "corner_alpha": 0
+    },
+    "idle_smile_target_loop.webm": {
+      "sha256": "1baa00f4c95d66d09118f9d655edc68a092bb185f6eb7ff45a882980a04e4a07",
+      "bytes": 143222,
+      "frames": 71,
+      "seconds": 2.9583333333333335,
+      "corner_alpha": 0
+    },
+    "idle_smile_move.webm": {
+      "sha256": "c45fa41bb239b33598be92a05c4b509b523886a606c39d7b3c180feee3cc1a8c",
+      "bytes": 219580,
+      "frames": 121,
+      "seconds": 5.041666666666667,
+      "corner_alpha": 0
+    },
+    "idle_smile_reverse_move.webm": {
+      "sha256": "e8b8a36c056132e5ea2db6a9b1ddb3e689b25a82fefe6f440d0550b765d131dd",
+      "bytes": 224854,
+      "frames": 121,
+      "seconds": 5.041666666666667,
+      "corner_alpha": 0
+    },
+    "relaxed_neutral_loop.webm": {
+      "sha256": "64b8c386ba0ae7bfaa2ef140996733ebebf10ccfa01d18661bf116c33812fdd5",
+      "bytes": 75741,
+      "frames": 49,
+      "seconds": 2.0416666666666665,
+      "corner_alpha": 0
+    },
+    "relaxed_target_loop.webm": {
+      "sha256": "c3536b91b66a6f8e0b922cfacdd54ce9682ba5eee7957e3e3382bc3e0d4de08f",
+      "bytes": 368621,
+      "frames": 97,
+      "seconds": 4.041666666666667,
+      "corner_alpha": 0
+    },
+    "relaxed_move.webm": {
+      "sha256": "e53ba0aa97b350bba8c6cef370ba39112e213f2db38fba1dd00db0cbcd627318",
+      "bytes": 622189,
+      "frames": 121,
+      "seconds": 5.041666666666667,
+      "corner_alpha": 0
+    },
+    "relaxed_reverse_move.webm": {
+      "sha256": "b486f74e5428699d5cd800e613fe5662d0352016a469f551ee908cce88e76eda",
+      "bytes": 630837,
+      "frames": 121,
+      "seconds": 5.041666666666667,
+      "corner_alpha": 0
+    },
+    "clipboard_neutral_loop.webm": {
+      "frames": 48,
+      "seconds": 2.0,
+      "corner_alpha": 0,
+      "bytes": 117485,
+      "sha256": "5b569130db98a432f8afcbfe66fbd161810fa414cc363268f40ca707772a90b7"
+    },
+    "clipboard_target_loop.webm": {
+      "frames": 96,
+      "seconds": 4.0,
+      "corner_alpha": 0,
+      "bytes": 220477,
+      "sha256": "5b924f6ecb34b78a7949e207c6f14274541cfc781b9d501c95d2a3f75c952e68"
+    },
+    "clipboard_move.webm": {
+      "frames": 121,
+      "seconds": 5.041666666666667,
+      "corner_alpha": 0,
+      "bytes": 290075,
+      "sha256": "84c277d1747a76bbce6a624f04ee5b69af034e44c54126781f055e5b957369db"
+    },
+    "clipboard_reverse_move.webm": {
+      "frames": 121,
+      "seconds": 5.041666666666667,
+      "corner_alpha": 0,
+      "bytes": 290202,
+      "sha256": "162a5a914f68ef733bff134d7839d0696e01e2bfe9f4e1f466ff435641977847"
+    },
+    "surprised_neutral_loop.webm": {
+      "sha256": "786682430bf60bd7964e77d67a2bd7c8ed7cc7b9599fad2e12e6db6fd9998aeb",
+      "bytes": 108898,
+      "frames": 48,
+      "seconds": 2.0,
+      "corner_alpha": 0
+    },
+    "surprised_target_loop.webm": {
+      "sha256": "fa9aa9dd5945e5c544b6674e484ab304288ac860a6f564dd32bac8a0859624ac",
+      "bytes": 391001,
+      "frames": 120,
+      "seconds": 5.0,
+      "corner_alpha": 0
+    },
+    "surprised_move.webm": {
+      "sha256": "f268abf558de705ffa837bedaff66f81d3f09e8f66e1326f87267bb4e6a10ce9",
+      "bytes": 298983,
+      "frames": 109,
+      "seconds": 4.541666666666667,
+      "corner_alpha": 0
+    },
+    "surprised_reverse_move.webm": {
+      "sha256": "3219c67c445835205ef31e79061f3be7d271126f67b98c10d5282711f135c14e",
+      "bytes": 297231,
+      "frames": 109,
+      "seconds": 4.541666666666667,
+      "corner_alpha": 0
+    },
+    "bridge_forward.webm": {
+      "sha256": "277b0301dab54415ba41f44d67ebab19fc2f92e0d6913e892d27229ba3700a2e",
+      "bytes": 1036716,
+      "frames": 203,
+      "seconds": 8.458333333333334,
+      "corner_alpha": 0
+    },
+    "bridge_reverse.webm": {
+      "sha256": "3e10584e0f36c28f6f3bb2cd0567811375fe18c210aab42a9edd2e6aeae9e222",
+      "bytes": 1036343,
+      "frames": 203,
+      "seconds": 8.458333333333334,
+      "corner_alpha": 0
+    },
+    "relaxed_soft_smile_to_idle_soft_smile.webm": {
+      "frames": 181,
+      "seconds": 7.541666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.00216847590373598,
+      "end_mae": 0.0030976899761962396,
+      "bytes": 1339201,
+      "sha256": "d936b7ee94c8205643896576867f8900ff855e4f462d917f919e24d09190d35e"
+    },
+    "idle_soft_smile_to_relaxed_soft_smile.webm": {
+      "frames": 181,
+      "seconds": 7.541666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.002184635479706286,
+      "end_mae": 0.003032445231178891,
+      "bytes": 1347098,
+      "sha256": "9f99b6cdd91f41c21a012bf095de9e6d4970ff268c386272d468325969f4cfaf"
+    },
+    "arms_crossed_neutral_to_idle_neutral.webm": {
+      "frames": 203,
+      "seconds": 8.458333333333334,
+      "corner_alpha": 0,
+      "start_mae": 0.0021409717179052693,
+      "end_mae": 0.003208209775679819,
+      "bytes": 1112321,
+      "sha256": "0c721f4445160ebe2faa2e84b22775ab939252676c9440e5a0c3f6b7bcce9cef"
+    },
+    "idle_neutral_to_arms_crossed_neutral.webm": {
+      "frames": 203,
+      "seconds": 8.458333333333334,
+      "corner_alpha": 0,
+      "start_mae": 0.002148446955942871,
+      "end_mae": 0.003192456174856774,
+      "bytes": 1093929,
+      "sha256": "0dbe27b5cd9f1f1016154967f24e5f936fe43bd6ac0a49f9f9808d3f2b7ebc4e"
+    },
+    "arms_crossed_thoughtful_to_relaxed_soft_smile.webm": {
+      "frames": 118,
+      "seconds": 4.916666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.002153072803195352,
+      "end_mae": 0.0033918441862341646,
+      "bytes": 712453,
+      "sha256": "d1f00931c5122ef3293b6daad69d8c3ce669844e6fc7fb66da77f5ad423b1cb6"
+    },
+    "relaxed_soft_smile_to_arms_crossed_thoughtful.webm": {
+      "frames": 118,
+      "seconds": 4.916666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.00216847590373598,
+      "end_mae": 0.0033369782841119987,
+      "bytes": 713458,
+      "sha256": "3c920bf64987881f6e6d7f585614ff63528cd1bc1311f4ecddaa21989a7b29a9"
+    },
+    "relaxed_neutral_to_idle_neutral.webm": {
+      "frames": 106,
+      "seconds": 4.416666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.0021701262809650608,
+      "end_mae": 0.0032282538529815217,
+      "bytes": 453564,
+      "sha256": "f230a11881286a910f24c70020c877f92643d9651e036fb2e6a4f0faeb031777"
+    },
+    "idle_neutral_to_relaxed_neutral.webm": {
+      "frames": 106,
+      "seconds": 4.416666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.002148446955942871,
+      "end_mae": 0.0032110654704268536,
+      "bytes": 447644,
+      "sha256": "0694cd8c873da39dae31060db9880152115b09f96c96ee59cfd4601661c63219"
+    },
+    "clipboard_neutral_to_idle_neutral.webm": {
+      "frames": 106,
+      "seconds": 4.416666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.0018255277676914388,
+      "end_mae": 0.0033144832264181395,
+      "bytes": 531022,
+      "sha256": "0ebb9ba43f0cf30ad1f18718a2113f7e6a0a986a13dcf2cd8596ff1aede87199"
+    },
+    "idle_neutral_to_clipboard_neutral.webm": {
+      "frames": 106,
+      "seconds": 4.416666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.002148446955942871,
+      "end_mae": 0.0029596357318647623,
+      "bytes": 527234,
+      "sha256": "7652a215db68490f9c8233b7cfaa2efd8edd883160610062909b306360cd6751"
+    },
+    "idle_neutral_to_clipboard_thoughtful.webm": {
+      "frames": 117,
+      "seconds": 4.875,
+      "corner_alpha": 0,
+      "start_mae": 0.002148446955942871,
+      "end_mae": 0.0027984862926652143,
+      "bytes": 703948,
+      "sha256": "bb671a3bbbac58f8e83e816f8b35cd25e219d6df26f7411d29b2c7b7fc6f3afd"
+    },
+    "clipboard_thoughtful_to_idle_neutral.webm": {
+      "frames": 117,
+      "seconds": 4.875,
+      "corner_alpha": 0,
+      "start_mae": 0.0018251394436375374,
+      "end_mae": 0.003071697480432502,
+      "bytes": 697436,
+      "sha256": "85bfd2e2b49c42430df0cabaccd845e118e8b25b25b479c2fb1c9cbe1deeac2f"
+    }
+  },
+  "note": "All native static fallbacks remain; exact animated transitions added by verified video pairs."
+}

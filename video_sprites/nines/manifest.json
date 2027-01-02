@@ -1,0 +1,1187 @@
+{
+  "source_archive": "ASNAM_Nier_Sovyonok_FULL_VIDEO_2B_9S_QA38_UNVERIFIED.zip",
+  "source_sha256": "31e5c0bdef103f13a99fb96f96fce4ebdf259c449705dcbacb18981bef1d8a09",
+  "states": {
+    "pioneer_idle_neutral": [
+      "neutral",
+      "video_sprites/nines/neutral.webp",
+      "video_sprites/nines/neutral_loop.webm"
+    ],
+    "pioneer_idle_gentle_smile": [
+      "smile",
+      "video_sprites/nines/smile.webp",
+      "video_sprites/nines/smile_loop.webm"
+    ],
+    "pioneer_idle_happy": [
+      "happy",
+      "video_sprites/nines/happy.webp",
+      "video_sprites/nines/happy_loop.webm"
+    ],
+    "pioneer_thinking_thoughtful": [
+      "thoughtful",
+      "video_sprites/nines/thoughtful.webp",
+      "video_sprites/nines/thoughtful_loop.webm"
+    ],
+    "pioneer_reading_gentle_smile": [
+      "reading",
+      "video_sprites/nines/reading.webp",
+      "video_sprites/nines/reading_loop.webm"
+    ],
+    "pioneer_idle_surprised": [
+      "surprised",
+      "video_sprites/nines/surprised.webp",
+      "video_sprites/nines/surprised_loop.webm"
+    ],
+    "automata_idle_worried": [
+      "automata_worried",
+      "video_sprites/nines/automata_worried.webp",
+      "video_sprites/nines/automata_worried_loop.webm"
+    ],
+    "automata_thinking_thoughtful": [
+      "automata_thoughtful",
+      "video_sprites/nines/automata_thoughtful.webp",
+      "video_sprites/nines/automata_thoughtful_loop.webm"
+    ],
+    "automata_idle_neutral": [
+      "automata_neutral",
+      "video_sprites/nines/automata_neutral.webp",
+      "video_sprites/nines/automata_neutral_loop.webm"
+    ],
+    "pioneer_reading_neutral": [
+      "reading_neutral",
+      "video_sprites/nines/reading_neutral.webp",
+      "video_sprites/nines/reading_neutral_loop.webm"
+    ],
+    "pioneer_reading_happy": [
+      "reading_happy",
+      "video_sprites/nines/reading_happy.webp",
+      "video_sprites/nines/reading_happy_loop.webm"
+    ],
+    "pioneer_reading_thoughtful": [
+      "reading_thoughtful",
+      "video_sprites/nines/reading_thoughtful.webp",
+      "video_sprites/nines/reading_thoughtful_loop.webm"
+    ],
+    "pioneer_reading_surprised": [
+      "reading_surprised",
+      "video_sprites/nines/reading_surprised.webp",
+      "video_sprites/nines/reading_surprised_loop.webm"
+    ],
+    "pioneer_shy_embarrassed": [
+      "shy",
+      "video_sprites/nines/shy.webp",
+      "video_sprites/nines/shy_loop.webm"
+    ]
+  },
+  "edges": [
+    {
+      "from": "pioneer_idle_neutral",
+      "to": "pioneer_idle_gentle_smile",
+      "data": [
+        "neutral_to_smile",
+        "video_sprites/nines/neutral_to_smile.webm",
+        5.041666666666667,
+        "video_sprites/nines/neutral.webp",
+        "video_sprites/nines/smile.webp",
+        "smile",
+        "video_sprites/nines/smile_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_gentle_smile",
+      "to": "pioneer_idle_neutral",
+      "data": [
+        "smile_to_neutral",
+        "video_sprites/nines/smile_to_neutral.webm",
+        5.041666666666667,
+        "video_sprites/nines/smile.webp",
+        "video_sprites/nines/neutral.webp",
+        "neutral",
+        "video_sprites/nines/neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_gentle_smile",
+      "to": "pioneer_idle_happy",
+      "data": [
+        "smile_to_happy",
+        "video_sprites/nines/smile_to_happy.webm",
+        6.333333333333333,
+        "video_sprites/nines/smile.webp",
+        "video_sprites/nines/happy.webp",
+        "happy",
+        "video_sprites/nines/happy_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_happy",
+      "to": "pioneer_idle_gentle_smile",
+      "data": [
+        "happy_to_smile",
+        "video_sprites/nines/happy_to_smile.webm",
+        6.333333333333333,
+        "video_sprites/nines/happy.webp",
+        "video_sprites/nines/smile.webp",
+        "smile",
+        "video_sprites/nines/smile_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_gentle_smile",
+      "to": "pioneer_thinking_thoughtful",
+      "data": [
+        "smile_to_thoughtful",
+        "video_sprites/nines/smile_to_thoughtful.webm",
+        11.041666666666666,
+        "video_sprites/nines/smile.webp",
+        "video_sprites/nines/thoughtful.webp",
+        "thoughtful",
+        "video_sprites/nines/thoughtful_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_thinking_thoughtful",
+      "to": "pioneer_idle_gentle_smile",
+      "data": [
+        "thoughtful_to_smile",
+        "video_sprites/nines/thoughtful_to_smile.webm",
+        11.041666666666666,
+        "video_sprites/nines/thoughtful.webp",
+        "video_sprites/nines/smile.webp",
+        "smile",
+        "video_sprites/nines/smile_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_gentle_smile",
+      "to": "pioneer_reading_gentle_smile",
+      "data": [
+        "smile_to_reading",
+        "video_sprites/nines/smile_to_reading.webm",
+        6.5,
+        "video_sprites/nines/smile.webp",
+        "video_sprites/nines/reading.webp",
+        "reading",
+        "video_sprites/nines/reading_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_reading_gentle_smile",
+      "to": "pioneer_idle_gentle_smile",
+      "data": [
+        "reading_to_smile",
+        "video_sprites/nines/reading_to_smile.webm",
+        6.5,
+        "video_sprites/nines/reading.webp",
+        "video_sprites/nines/smile.webp",
+        "smile",
+        "video_sprites/nines/smile_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_happy",
+      "to": "pioneer_idle_neutral",
+      "data": [
+        "happy_to_neutral",
+        "video_sprites/nines/happy_to_neutral.webm",
+        4.833333333333333,
+        "video_sprites/nines/happy.webp",
+        "video_sprites/nines/neutral.webp",
+        "neutral",
+        "video_sprites/nines/neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_neutral",
+      "to": "pioneer_idle_happy",
+      "data": [
+        "neutral_to_happy",
+        "video_sprites/nines/neutral_to_happy.webm",
+        4.833333333333333,
+        "video_sprites/nines/neutral.webp",
+        "video_sprites/nines/happy.webp",
+        "happy",
+        "video_sprites/nines/happy_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_neutral",
+      "to": "pioneer_thinking_thoughtful",
+      "data": [
+        "neutral_to_thoughtful",
+        "video_sprites/nines/neutral_to_thoughtful.webm",
+        3.9583333333333335,
+        "video_sprites/nines/neutral.webp",
+        "video_sprites/nines/thoughtful.webp",
+        "thoughtful",
+        "video_sprites/nines/thoughtful_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_thinking_thoughtful",
+      "to": "pioneer_idle_neutral",
+      "data": [
+        "thoughtful_to_neutral",
+        "video_sprites/nines/thoughtful_to_neutral.webm",
+        3.9583333333333335,
+        "video_sprites/nines/thoughtful.webp",
+        "video_sprites/nines/neutral.webp",
+        "neutral",
+        "video_sprites/nines/neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_gentle_smile",
+      "to": "pioneer_idle_surprised",
+      "data": [
+        "smile_to_surprised",
+        "video_sprites/nines/smile_to_surprised.webm",
+        4.666666666666667,
+        "video_sprites/nines/smile.webp",
+        "video_sprites/nines/surprised.webp",
+        "surprised",
+        "video_sprites/nines/surprised_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_surprised",
+      "to": "pioneer_idle_gentle_smile",
+      "data": [
+        "surprised_to_smile",
+        "video_sprites/nines/surprised_to_smile.webm",
+        4.666666666666667,
+        "video_sprites/nines/surprised.webp",
+        "video_sprites/nines/smile.webp",
+        "smile",
+        "video_sprites/nines/smile_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_neutral",
+      "to": "pioneer_idle_surprised",
+      "data": [
+        "neutral_to_surprised",
+        "video_sprites/nines/neutral_to_surprised.webm",
+        3.9583333333333335,
+        "video_sprites/nines/neutral.webp",
+        "video_sprites/nines/surprised.webp",
+        "surprised",
+        "video_sprites/nines/surprised_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_surprised",
+      "to": "pioneer_idle_neutral",
+      "data": [
+        "surprised_to_neutral",
+        "video_sprites/nines/surprised_to_neutral.webm",
+        3.9583333333333335,
+        "video_sprites/nines/surprised.webp",
+        "video_sprites/nines/neutral.webp",
+        "neutral",
+        "video_sprites/nines/neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_happy",
+      "to": "pioneer_idle_surprised",
+      "data": [
+        "happy_to_surprised",
+        "video_sprites/nines/happy_to_surprised.webm",
+        6.708333333333333,
+        "video_sprites/nines/happy.webp",
+        "video_sprites/nines/surprised.webp",
+        "surprised",
+        "video_sprites/nines/surprised_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_surprised",
+      "to": "pioneer_idle_happy",
+      "data": [
+        "surprised_to_happy",
+        "video_sprites/nines/surprised_to_happy.webm",
+        6.708333333333333,
+        "video_sprites/nines/surprised.webp",
+        "video_sprites/nines/happy.webp",
+        "happy",
+        "video_sprites/nines/happy_loop.webm"
+      ]
+    },
+    {
+      "from": "automata_idle_worried",
+      "to": "automata_thinking_thoughtful",
+      "data": [
+        "automata_worried_to_thoughtful",
+        "video_sprites/nines/automata_worried_to_thoughtful.webm",
+        4.416666666666667,
+        "video_sprites/nines/automata_worried.webp",
+        "video_sprites/nines/automata_thoughtful.webp",
+        "automata_thoughtful",
+        "video_sprites/nines/automata_thoughtful_loop.webm"
+      ]
+    },
+    {
+      "from": "automata_thinking_thoughtful",
+      "to": "automata_idle_worried",
+      "data": [
+        "automata_thoughtful_to_worried",
+        "video_sprites/nines/automata_thoughtful_to_worried.webm",
+        4.416666666666667,
+        "video_sprites/nines/automata_thoughtful.webp",
+        "video_sprites/nines/automata_worried.webp",
+        "automata_worried",
+        "video_sprites/nines/automata_worried_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_neutral",
+      "to": "pioneer_reading_neutral",
+      "data": [
+        "neutral_to_reading_neutral",
+        "video_sprites/nines/neutral_to_reading_neutral.webm",
+        7.541666666666667,
+        "video_sprites/nines/neutral.webp",
+        "video_sprites/nines/reading_neutral.webp",
+        "reading_neutral",
+        "video_sprites/nines/reading_neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_reading_neutral",
+      "to": "pioneer_idle_neutral",
+      "data": [
+        "reading_neutral_to_neutral",
+        "video_sprites/nines/reading_neutral_to_neutral.webm",
+        7.541666666666667,
+        "video_sprites/nines/reading_neutral.webp",
+        "video_sprites/nines/neutral.webp",
+        "neutral",
+        "video_sprites/nines/neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_gentle_smile",
+      "to": "pioneer_reading_happy",
+      "data": [
+        "smile_to_reading_happy",
+        "video_sprites/nines/smile_to_reading_happy.webm",
+        4.916666666666667,
+        "video_sprites/nines/smile.webp",
+        "video_sprites/nines/reading_happy.webp",
+        "reading_happy",
+        "video_sprites/nines/reading_happy_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_reading_happy",
+      "to": "pioneer_idle_gentle_smile",
+      "data": [
+        "reading_happy_to_smile",
+        "video_sprites/nines/reading_happy_to_smile.webm",
+        4.916666666666667,
+        "video_sprites/nines/reading_happy.webp",
+        "video_sprites/nines/smile.webp",
+        "smile",
+        "video_sprites/nines/smile_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_reading_happy",
+      "to": "pioneer_reading_thoughtful",
+      "data": [
+        "reading_happy_to_thoughtful",
+        "video_sprites/nines/reading_happy_to_thoughtful.webm",
+        4.916666666666667,
+        "video_sprites/nines/reading_happy.webp",
+        "video_sprites/nines/reading_thoughtful.webp",
+        "reading_thoughtful",
+        "video_sprites/nines/reading_thoughtful_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_reading_thoughtful",
+      "to": "pioneer_reading_happy",
+      "data": [
+        "reading_thoughtful_to_happy",
+        "video_sprites/nines/reading_thoughtful_to_happy.webm",
+        4.916666666666667,
+        "video_sprites/nines/reading_thoughtful.webp",
+        "video_sprites/nines/reading_happy.webp",
+        "reading_happy",
+        "video_sprites/nines/reading_happy_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_reading_neutral",
+      "to": "pioneer_reading_surprised",
+      "data": [
+        "reading_neutral_to_surprised",
+        "video_sprites/nines/reading_neutral_to_surprised.webm",
+        4.0,
+        "video_sprites/nines/reading_neutral.webp",
+        "video_sprites/nines/reading_surprised.webp",
+        "reading_surprised",
+        "video_sprites/nines/reading_surprised_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_reading_surprised",
+      "to": "pioneer_reading_neutral",
+      "data": [
+        "reading_surprised_to_neutral",
+        "video_sprites/nines/reading_surprised_to_neutral.webm",
+        4.0,
+        "video_sprites/nines/reading_surprised.webp",
+        "video_sprites/nines/reading_neutral.webp",
+        "reading_neutral",
+        "video_sprites/nines/reading_neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_happy",
+      "to": "pioneer_thinking_thoughtful",
+      "data": [
+        "idle_happy_to_thinking_thoughtful",
+        "video_sprites/nines/idle_happy_to_thinking_thoughtful.webm",
+        5.25,
+        "video_sprites/nines/happy.webp",
+        "video_sprites/nines/thoughtful.webp",
+        "thoughtful",
+        "video_sprites/nines/thoughtful_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_thinking_thoughtful",
+      "to": "pioneer_idle_happy",
+      "data": [
+        "thinking_thoughtful_to_idle_happy",
+        "video_sprites/nines/thinking_thoughtful_to_idle_happy.webm",
+        5.25,
+        "video_sprites/nines/thoughtful.webp",
+        "video_sprites/nines/happy.webp",
+        "happy",
+        "video_sprites/nines/happy_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_reading_surprised",
+      "to": "pioneer_idle_gentle_smile",
+      "data": [
+        "reading_surprised_to_idle_gentle_smile",
+        "video_sprites/nines/reading_surprised_to_idle_gentle_smile.webm",
+        5.791666666666667,
+        "video_sprites/nines/reading_surprised.webp",
+        "video_sprites/nines/smile.webp",
+        "smile",
+        "video_sprites/nines/smile_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_gentle_smile",
+      "to": "pioneer_reading_surprised",
+      "data": [
+        "idle_gentle_smile_to_reading_surprised",
+        "video_sprites/nines/idle_gentle_smile_to_reading_surprised.webm",
+        5.791666666666667,
+        "video_sprites/nines/smile.webp",
+        "video_sprites/nines/reading_surprised.webp",
+        "reading_surprised",
+        "video_sprites/nines/reading_surprised_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_reading_thoughtful",
+      "to": "pioneer_idle_gentle_smile",
+      "data": [
+        "reading_thoughtful_to_idle_gentle_smile",
+        "video_sprites/nines/reading_thoughtful_to_idle_gentle_smile.webm",
+        5.916666666666667,
+        "video_sprites/nines/reading_thoughtful.webp",
+        "video_sprites/nines/smile.webp",
+        "smile",
+        "video_sprites/nines/smile_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_gentle_smile",
+      "to": "pioneer_reading_thoughtful",
+      "data": [
+        "idle_gentle_smile_to_reading_thoughtful",
+        "video_sprites/nines/idle_gentle_smile_to_reading_thoughtful.webm",
+        5.916666666666667,
+        "video_sprites/nines/smile.webp",
+        "video_sprites/nines/reading_thoughtful.webp",
+        "reading_thoughtful",
+        "video_sprites/nines/reading_thoughtful_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_reading_neutral",
+      "to": "pioneer_reading_gentle_smile",
+      "data": [
+        "reading_neutral_to_reading_gentle_smile",
+        "video_sprites/nines/reading_neutral_to_reading_gentle_smile.webm",
+        7.541666666666667,
+        "video_sprites/nines/reading_neutral.webp",
+        "video_sprites/nines/reading.webp",
+        "reading",
+        "video_sprites/nines/reading_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_reading_gentle_smile",
+      "to": "pioneer_reading_neutral",
+      "data": [
+        "reading_gentle_smile_to_reading_neutral",
+        "video_sprites/nines/reading_gentle_smile_to_reading_neutral.webm",
+        7.541666666666667,
+        "video_sprites/nines/reading.webp",
+        "video_sprites/nines/reading_neutral.webp",
+        "reading_neutral",
+        "video_sprites/nines/reading_neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_neutral",
+      "to": "pioneer_reading_thoughtful",
+      "data": [
+        "idle_neutral_to_reading_thoughtful",
+        "video_sprites/nines/idle_neutral_to_reading_thoughtful.webm",
+        8.416666666666666,
+        "video_sprites/nines/neutral.webp",
+        "video_sprites/nines/reading_thoughtful.webp",
+        "reading_thoughtful",
+        "video_sprites/nines/reading_thoughtful_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_reading_thoughtful",
+      "to": "pioneer_idle_neutral",
+      "data": [
+        "reading_thoughtful_to_idle_neutral",
+        "video_sprites/nines/reading_thoughtful_to_idle_neutral.webm",
+        8.416666666666666,
+        "video_sprites/nines/reading_thoughtful.webp",
+        "video_sprites/nines/neutral.webp",
+        "neutral",
+        "video_sprites/nines/neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_reading_thoughtful",
+      "to": "pioneer_reading_gentle_smile",
+      "data": [
+        "reading_thoughtful_to_reading_gentle_smile",
+        "video_sprites/nines/reading_thoughtful_to_reading_gentle_smile.webm",
+        4.875,
+        "video_sprites/nines/reading_thoughtful.webp",
+        "video_sprites/nines/reading.webp",
+        "reading",
+        "video_sprites/nines/reading_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_reading_gentle_smile",
+      "to": "pioneer_reading_thoughtful",
+      "data": [
+        "reading_gentle_smile_to_reading_thoughtful",
+        "video_sprites/nines/reading_gentle_smile_to_reading_thoughtful.webm",
+        4.875,
+        "video_sprites/nines/reading.webp",
+        "video_sprites/nines/reading_thoughtful.webp",
+        "reading_thoughtful",
+        "video_sprites/nines/reading_thoughtful_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_reading_neutral",
+      "to": "pioneer_idle_gentle_smile",
+      "data": [
+        "reading_neutral_to_idle_gentle_smile",
+        "video_sprites/nines/reading_neutral_to_idle_gentle_smile.webm",
+        6.666666666666667,
+        "video_sprites/nines/reading_neutral.webp",
+        "video_sprites/nines/smile.webp",
+        "smile",
+        "video_sprites/nines/smile_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_gentle_smile",
+      "to": "pioneer_reading_neutral",
+      "data": [
+        "idle_gentle_smile_to_reading_neutral",
+        "video_sprites/nines/idle_gentle_smile_to_reading_neutral.webm",
+        6.666666666666667,
+        "video_sprites/nines/smile.webp",
+        "video_sprites/nines/reading_neutral.webp",
+        "reading_neutral",
+        "video_sprites/nines/reading_neutral_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_neutral",
+      "to": "pioneer_reading_gentle_smile",
+      "data": [
+        "idle_neutral_to_reading_gentle_smile",
+        "video_sprites/nines/idle_neutral_to_reading_gentle_smile.webm",
+        6.666666666666667,
+        "video_sprites/nines/neutral.webp",
+        "video_sprites/nines/reading.webp",
+        "reading",
+        "video_sprites/nines/reading_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_reading_gentle_smile",
+      "to": "pioneer_idle_neutral",
+      "data": [
+        "reading_gentle_smile_to_idle_neutral",
+        "video_sprites/nines/reading_gentle_smile_to_idle_neutral.webm",
+        6.666666666666667,
+        "video_sprites/nines/reading.webp",
+        "video_sprites/nines/neutral.webp",
+        "neutral",
+        "video_sprites/nines/neutral_loop.webm"
+      ]
+    }
+  ],
+  "videos": {
+    "neutral_loop.webm": {
+      "sha256": "0db65cf2d705a04a74c0c5e95b9b5b1965872067e6465a575b6d26b48daf8953",
+      "bytes": 66027,
+      "frames": 49,
+      "seconds": 2.0416666666666665,
+      "corner_alpha": 0
+    },
+    "smile_loop.webm": {
+      "sha256": "8de8431324ce5eb2b3672e8c2c3ba70389f440c572f2c3f111baebcbf2764008",
+      "bytes": 161924,
+      "frames": 97,
+      "seconds": 4.041666666666667,
+      "corner_alpha": 0
+    },
+    "happy_loop.webm": {
+      "sha256": "ed61a575ec9ed73f6a746a8bb06f4fa63bb67438acb1c3f6842245eb55c1f854",
+      "bytes": 115861,
+      "frames": 45,
+      "seconds": 1.875,
+      "corner_alpha": 0
+    },
+    "neutral_to_smile.webm": {
+      "sha256": "06a20cd16bfc1775965b096869668580307ee29733a0249bca64244886445959",
+      "bytes": 457840,
+      "frames": 121,
+      "seconds": 5.041666666666667,
+      "corner_alpha": 0
+    },
+    "smile_to_neutral.webm": {
+      "sha256": "a385f2198f8d021444e4dda6501ef186b58f5228929178aa8da7a247e8e2b270",
+      "bytes": 460067,
+      "frames": 121,
+      "seconds": 5.041666666666667,
+      "corner_alpha": 0
+    },
+    "smile_to_happy.webm": {
+      "sha256": "6eac9fd69affb8fe6f53144818dd821c175cad561ec7f26baee33783d2aab864",
+      "bytes": 615685,
+      "frames": 152,
+      "seconds": 6.333333333333333,
+      "corner_alpha": 0
+    },
+    "happy_to_smile.webm": {
+      "sha256": "7eb90ee37935886405a5dbcd32a8145cb293e5e44e80d43b9fc60d2dc3fc5bbe",
+      "bytes": 601876,
+      "frames": 152,
+      "seconds": 6.333333333333333,
+      "corner_alpha": 0
+    },
+    "smile_to_thoughtful.webm": {
+      "frames": 265,
+      "seconds": 11.041666666666666,
+      "corner_alpha": 0,
+      "start_mae": 0.002070909485193254,
+      "end_mae": 0.004963058783184056,
+      "bytes": 974138,
+      "sha256": "948382fb7fdaab1c635dfecc3c7e78e754f58e90049627000874acc72588a20f",
+      "max_adjacent_delta": 2.4149773120880127,
+      "join_delta": [
+        0.004257404711097479,
+        0.41728582978248596
+      ],
+      "source_clips": [
+        "smile_to_neutral.webm",
+        "neutral_loop.webm",
+        "neutral_to_thoughtful.webm"
+      ]
+    },
+    "thoughtful_to_smile.webm": {
+      "frames": 265,
+      "seconds": 11.041666666666666,
+      "corner_alpha": 0,
+      "start_mae": 0.004094472434035342,
+      "end_mae": 0.0026789732611151454,
+      "bytes": 1017081,
+      "sha256": "f8c27f3b09f0e2c6004e907dfce1291dd8b9af0718daa6d368c8b56437c5cbd2",
+      "max_adjacent_delta": 2.380889654159546,
+      "join_delta": [
+        0.48032146692276,
+        0.037019893527030945
+      ],
+      "source_clips": [
+        "thoughtful_to_neutral.webm",
+        "neutral_loop.webm",
+        "neutral_to_smile.webm"
+      ]
+    },
+    "thoughtful_loop.webm": {
+      "frames": 63,
+      "seconds": 2.625,
+      "corner_alpha": 0,
+      "start_mae": 0.00300407992415073,
+      "end_mae": 0.003004200960219479,
+      "bytes": 120933,
+      "sha256": "5a9fa1c6acc0e1a5807043dd6be2aa7eb51924f078fce0a3d8502bdd760f3736"
+    },
+    "smile_to_reading.webm": {
+      "frames": 156,
+      "seconds": 6.5,
+      "corner_alpha": 0,
+      "start_mae": 0.002070909485193254,
+      "end_mae": 0.0030561569535221497,
+      "bytes": 655494,
+      "sha256": "bf9031356ea5f838c1c838936d7e955b2d621a06d53ddb70dbc1bf644a023d65"
+    },
+    "reading_to_smile.webm": {
+      "frames": 156,
+      "seconds": 6.5,
+      "corner_alpha": 0,
+      "start_mae": 0.0026654411764705883,
+      "end_mae": 0.003096910806503671,
+      "bytes": 626503,
+      "sha256": "f3961a05d9e6b5b700344c2f0f58c5470533905c60dc0c07a459d983c5a5d6fb"
+    },
+    "reading_loop.webm": {
+      "frames": 61,
+      "seconds": 2.5416666666666665,
+      "corner_alpha": 0,
+      "start_mae": 0.0026654411764705883,
+      "end_mae": 0.0026655143024287902,
+      "bytes": 94696,
+      "sha256": "40c1bae62ae4fad622fbbf351e32b2214f09e0fc79b9b485e66971c56d74d3e9"
+    },
+    "happy_to_neutral.webm": {
+      "frames": 116,
+      "seconds": 4.833333333333333,
+      "corner_alpha": 0,
+      "start_mae": 0.002078988642782216,
+      "end_mae": 0.002964725550714113,
+      "bytes": 309362,
+      "sha256": "52a16785fbda14c70ca93ece00fee4cc0215333e12d04eb89c1c68404d808454"
+    },
+    "neutral_to_happy.webm": {
+      "frames": 116,
+      "seconds": 4.833333333333333,
+      "corner_alpha": 0,
+      "start_mae": 0.0020744687020898896,
+      "end_mae": 0.0029424032215766963,
+      "bytes": 312093,
+      "sha256": "95c5a7ceab7a19f6208ffa45cf671ab0553138c4bbd1f127dfb87f9ddc3f76c3"
+    },
+    "neutral_to_thoughtful.webm": {
+      "frames": 95,
+      "seconds": 3.9583333333333335,
+      "corner_alpha": 0,
+      "start_mae": 0.0020744687020898896,
+      "end_mae": 0.003223182946017913,
+      "bytes": 533843,
+      "sha256": "67284753c27d5e71e0e3b7a1fbf7a05a1060ad76781fb9e7dc685066e117f513"
+    },
+    "thoughtful_to_neutral.webm": {
+      "frames": 95,
+      "seconds": 3.9583333333333335,
+      "corner_alpha": 0,
+      "start_mae": 0.002242655884370209,
+      "end_mae": 0.0030646685628984106,
+      "bytes": 545620,
+      "sha256": "3b6d27d7226dbda41397e8442eebb1985a68a31770d1065708580af29f3b7007"
+    },
+    "smile_to_surprised.webm": {
+      "frames": 112,
+      "seconds": 4.666666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.002070909485193254,
+      "end_mae": 0.003314908113451142,
+      "bytes": 326517,
+      "sha256": "738c97294a5261e65f04d302b34a6f4e56f9114b92d8d8190381472632e299c4"
+    },
+    "surprised_to_smile.webm": {
+      "frames": 112,
+      "seconds": 4.666666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.002818816569837812,
+      "end_mae": 0.002904677791898652,
+      "bytes": 322106,
+      "sha256": "39da8d022a1f4e47939e9bba596c4785bbeaad465d6d75ed114939e15886e400"
+    },
+    "surprised_loop.webm": {
+      "frames": 79,
+      "seconds": 3.2916666666666665,
+      "corner_alpha": 0,
+      "start_mae": 0.002818816569837812,
+      "end_mae": 0.0028189237371903497,
+      "bytes": 238115,
+      "sha256": "33f9b546270793c0a30e145d197fb9a75b7f40a5e16dad62649e4ca94efacd78"
+    },
+    "neutral_to_surprised.webm": {
+      "frames": 95,
+      "seconds": 3.9583333333333335,
+      "corner_alpha": 0,
+      "start_mae": 0.0020744687020898896,
+      "end_mae": 0.0029523294400064554,
+      "bytes": 282929,
+      "sha256": "f409c81457af84d867d370570791fe19165b7e1b86f917d0076236a59b0ba595"
+    },
+    "surprised_to_neutral.webm": {
+      "frames": 95,
+      "seconds": 3.9583333333333335,
+      "corner_alpha": 0,
+      "start_mae": 0.002101975409505366,
+      "end_mae": 0.0030505855119825707,
+      "bytes": 279758,
+      "sha256": "4db41d11009e9817eb62eb94cdcfc395091e17ad8728b38eae563c724bb37dc5"
+    },
+    "happy_to_surprised.webm": {
+      "frames": 161,
+      "seconds": 6.708333333333333,
+      "corner_alpha": 0,
+      "start_mae": 0.002078988642782216,
+      "end_mae": 0.002608048646413298,
+      "bytes": 544396,
+      "sha256": "cdb7637082b1fa00985c7f206ba40a58d41db244b8537d0c94fcbcd3c9a4a9bd"
+    },
+    "surprised_to_happy.webm": {
+      "frames": 161,
+      "seconds": 6.708333333333333,
+      "corner_alpha": 0,
+      "start_mae": 0.002101975409505366,
+      "end_mae": 0.0025874157790688294,
+      "bytes": 533453,
+      "sha256": "41839f9aa66c81fddfb6c7e61d528dab991120f64f885e19cf21b1aa1aba1ec1"
+    },
+    "automata_worried_loop.webm": {
+      "frames": 21,
+      "seconds": 0.875,
+      "corner_alpha": 0,
+      "start_mae": 0.0025064388666989432,
+      "end_mae": 0.0025043547768901797,
+      "mean_temporal_mae": 0.001515679529270556,
+      "bytes": 133385,
+      "sha256": "dd01c8105b0188bec59f7ba6b9c765cdf733c32346dcec456e84ff6ee6a6d1ce"
+    },
+    "automata_thoughtful_loop.webm": {
+      "frames": 99,
+      "seconds": 4.125,
+      "corner_alpha": 0,
+      "start_mae": 0.0026450503812636165,
+      "end_mae": 0.002643106239409344,
+      "mean_temporal_mae": 0.0006313527211296042,
+      "bytes": 275025,
+      "sha256": "9f1857037ac1222982a594585e7fb05d8a83fe2b2f286b02a8a8bb38db556e26"
+    },
+    "automata_worried_to_thoughtful.webm": {
+      "frames": 106,
+      "seconds": 4.416666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.0025064388666989432,
+      "end_mae": 0.0031656706406842576,
+      "mean_temporal_mae": 0.0023223414331439026,
+      "bytes": 657487,
+      "sha256": "72a458e0c7c5ded295cee8fa3db030f4c8c2be0c7a73cd4481e1e1ce5680b3b3"
+    },
+    "automata_thoughtful_to_worried.webm": {
+      "frames": 106,
+      "seconds": 4.416666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.0026450503812636165,
+      "end_mae": 0.003068084049463407,
+      "mean_temporal_mae": 0.0023195132116632655,
+      "bytes": 651105,
+      "sha256": "c76f0a12a1ae8e5744ca94cf72c5500a0ab01f3652a810dd7975359639d0b7bc"
+    },
+    "automata_neutral_loop.webm": {
+      "frames": 97,
+      "seconds": 4.041666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.0025631404825304607,
+      "end_mae": 0.0025630988763818284,
+      "mean_temporal_mae": 0.00031238901087055174,
+      "bytes": 203804,
+      "sha256": "615c7149d7eaee161556db19c85ce8d0c933db836609a51fc945debacb8f79c9"
+    },
+    "neutral_to_reading_neutral.webm": {
+      "frames": 181,
+      "seconds": 7.541666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.0020744687020898896,
+      "end_mae": 0.0030319863027515534,
+      "bytes": 613210,
+      "sha256": "a848a6d1a61ac8411b133b76dfcef7cfd55a91f3f5f21289ef57f3541ed44495"
+    },
+    "reading_neutral_to_neutral.webm": {
+      "frames": 181,
+      "seconds": 7.541666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.0026689587872185914,
+      "end_mae": 0.0028986978536270475,
+      "bytes": 597173,
+      "sha256": "8e8b75d90c1c3453655b672f15d14665775f05782ef5479d1a315e309f03fb30"
+    },
+    "reading_neutral_loop.webm": {
+      "frames": 35,
+      "seconds": 1.4583333333333333,
+      "corner_alpha": 0,
+      "start_mae": 0.0026689587872185914,
+      "end_mae": 0.0026685376825627367,
+      "bytes": 64326,
+      "sha256": "5d06f33e28d3456870a046733487151481839d7258860aaae59b8c03ca87414c"
+    },
+    "smile_to_reading_happy.webm": {
+      "frames": 118,
+      "seconds": 4.916666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.002070909485193254,
+      "end_mae": 0.0032825826575486163,
+      "bytes": 690445,
+      "sha256": "c3efe65c9bdfa479e71af253a7a57ed3411052008900155c4e2e6eb5b4f9fbdb"
+    },
+    "reading_happy_to_smile.webm": {
+      "frames": 118,
+      "seconds": 4.916666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.0026842307653514082,
+      "end_mae": 0.003109541424594529,
+      "bytes": 673372,
+      "sha256": "ce8a76118d7074e8c1d99348ba9976c93067c1e35ccb4ead88e47b9157da9e77"
+    },
+    "reading_happy_loop.webm": {
+      "frames": 151,
+      "seconds": 6.291666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.0026842307653514082,
+      "end_mae": 0.0030403201404018395,
+      "bytes": 276828,
+      "sha256": "67decf3f612ab253edd4b147b2e022c1aa2faf4822151b3a1a055c305290f78d"
+    },
+    "reading_happy_to_thoughtful.webm": {
+      "frames": 118,
+      "seconds": 4.916666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.0020252057613168724,
+      "end_mae": 0.003252439633260712,
+      "bytes": 241996,
+      "sha256": "c3b39407abe2b2ce3fc5677c0a21818fa32c97e96e0928f60bc9241dbb6efb70"
+    },
+    "reading_thoughtful_to_happy.webm": {
+      "frames": 118,
+      "seconds": 4.916666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.002696338154603405,
+      "end_mae": 0.0026692840716533526,
+      "bytes": 239335,
+      "sha256": "1ff330145b45eec1699bca903522d75d0f3d1e6e41571e0efcc15081205cc032"
+    },
+    "reading_thoughtful_loop.webm": {
+      "frames": 125,
+      "seconds": 5.208333333333333,
+      "corner_alpha": 0,
+      "start_mae": 0.002696338154603405,
+      "end_mae": 0.0026964150629387555,
+      "bytes": 130012,
+      "sha256": "f9b766738a64dd64ca46a2b00eec4b3e466057e3f714346e135d984a1a88dc14"
+    },
+    "reading_neutral_to_surprised.webm": {
+      "frames": 96,
+      "seconds": 4.0,
+      "corner_alpha": 0,
+      "start_mae": 0.002007017570402647,
+      "end_mae": 0.0031993451444363758,
+      "bytes": 134418,
+      "sha256": "48ed96dbc41a56492a96091a01335b4143c3e78a47f58a8ed1b92d8f6f8a4afb"
+    },
+    "reading_surprised_to_neutral.webm": {
+      "frames": 96,
+      "seconds": 4.0,
+      "corner_alpha": 0,
+      "start_mae": 0.0026801584059549743,
+      "end_mae": 0.002587151012668442,
+      "bytes": 127900,
+      "sha256": "f393ce3b1d9a5a01ef37ee1e7e7420028b7f6abb0af71c55c9c6150721f2f2b4"
+    },
+    "reading_surprised_loop.webm": {
+      "frames": 197,
+      "seconds": 8.208333333333334,
+      "corner_alpha": 0,
+      "start_mae": 0.0026801584059549743,
+      "end_mae": 0.002881964617122569,
+      "bytes": 120271,
+      "sha256": "c98a447c803fae6900599bed40a4ab0c7c72870f1e12914b1a93b69cf9a5d05c"
+    },
+    "shy_loop.webm": {
+      "frames": 329,
+      "seconds": 13.708333333333334,
+      "corner_alpha": 0,
+      "start_mae": 0.002695619502945211,
+      "end_mae": 0.002944183460421206,
+      "mean_temporal_mae": 0.0005246329118412145,
+      "bytes": 698617,
+      "sha256": "f0696e3e4400e6dc498f6e14ff82a51a307830328199d1c3ed22e0984cdb91b6"
+    },
+    "idle_happy_to_thinking_thoughtful.webm": {
+      "frames": 126,
+      "seconds": 5.25,
+      "corner_alpha": 0,
+      "start_mae": 0.002078988642782216,
+      "end_mae": 0.003414685961833293,
+      "bytes": 769987,
+      "sha256": "c5ccb212a69ff70d9f6593146adf602da949a40dbae99abfff858399c6d26013"
+    },
+    "thinking_thoughtful_to_idle_happy.webm": {
+      "frames": 126,
+      "seconds": 5.25,
+      "corner_alpha": 0,
+      "start_mae": 0.002242655884370209,
+      "end_mae": 0.003227832748325668,
+      "bytes": 775492,
+      "sha256": "c6765601968226b494fdf9dbf895d5213cb327a38ca208237f50d49a5d535434"
+    },
+    "reading_surprised_to_idle_gentle_smile.webm": {
+      "frames": 139,
+      "seconds": 5.791666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.002011722847575244,
+      "end_mae": 0.002606811809085774,
+      "bytes": 794527,
+      "sha256": "d48a7281686917e9930233375e8e55d34ddcd4a195484dabbce9f2cc50081481"
+    },
+    "idle_gentle_smile_to_reading_surprised.webm": {
+      "frames": 139,
+      "seconds": 5.791666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.002070909485193254,
+      "end_mae": 0.0024418951222464295,
+      "bytes": 807321,
+      "sha256": "357e5ed46cbb8828e9d29abf22b38b75e1cd43ea78414dadb28d5b8710c27d0c"
+    },
+    "reading_thoughtful_to_idle_gentle_smile.webm": {
+      "frames": 142,
+      "seconds": 5.916666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.0020214208625837166,
+      "end_mae": 0.003074414488017429,
+      "bytes": 818122,
+      "sha256": "cdc7e89370c9c38e67838a897bf0753cda61cb9da38a5d60d798b76f71a0e390"
+    },
+    "idle_gentle_smile_to_reading_thoughtful.webm": {
+      "frames": 142,
+      "seconds": 5.916666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.002070909485193254,
+      "end_mae": 0.002988095598321633,
+      "bytes": 837616,
+      "sha256": "8207565814fa3e6a29d1bc9e29438532871d129b0035d9e09001ee24f241680c"
+    },
+    "reading_neutral_to_reading_gentle_smile.webm": {
+      "frames": 181,
+      "seconds": 7.541666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.002007017570402647,
+      "end_mae": 0.0027385671346727993,
+      "bytes": 344679,
+      "sha256": "fe67722635a481b380b1ef66c43713265fed501efb6f18287cbca224f62731ce"
+    },
+    "reading_gentle_smile_to_reading_neutral.webm": {
+      "frames": 181,
+      "seconds": 7.541666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.0019880439058339388,
+      "end_mae": 0.0027689736645687083,
+      "bytes": 352014,
+      "sha256": "53f877c5d84a33f4f79403367a08f32f5fb9840d456c1c55e15df542e255716c"
+    },
+    "idle_neutral_to_reading_thoughtful.webm": {
+      "frames": 202,
+      "seconds": 8.416666666666666,
+      "corner_alpha": 0,
+      "start_mae": 0.0020744687020898896,
+      "end_mae": 0.0030472683672234328,
+      "bytes": 1099459,
+      "sha256": "941bee9a6808c0c21af7a1228042c506cfeda718bf3995df36021e639fd0cf33"
+    },
+    "reading_thoughtful_to_idle_neutral.webm": {
+      "frames": 202,
+      "seconds": 8.416666666666666,
+      "corner_alpha": 0,
+      "start_mae": 0.0020214208625837166,
+      "end_mae": 0.003160822893972404,
+      "bytes": 1090744,
+      "sha256": "340d91b1d9f148e06aaff01c7d748948b6f5624e2bf4ffda3807274755e1dae9"
+    },
+    "reading_thoughtful_to_reading_gentle_smile.webm": {
+      "frames": 117,
+      "seconds": 4.875,
+      "corner_alpha": 0,
+      "start_mae": 0.0020214208625837166,
+      "end_mae": 0.0026418883139675627,
+      "bytes": 280055,
+      "sha256": "5aaa5821ddc6b559d6f9e5b76a2a004f2918d86e77415d2c534499092aafe896"
+    },
+    "reading_gentle_smile_to_reading_thoughtful.webm": {
+      "frames": 117,
+      "seconds": 4.875,
+      "corner_alpha": 0,
+      "start_mae": 0.0019880439058339388,
+      "end_mae": 0.0026140601044944726,
+      "bytes": 277294,
+      "sha256": "ab6cf0efeb6f847e301e4471068db7bbb2032d1cb7c45dcdc3846b6e943d7eea"
+    },
+    "reading_neutral_to_idle_gentle_smile.webm": {
+      "frames": 160,
+      "seconds": 6.666666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.002007017570402647,
+      "end_mae": 0.0031345227648672635,
+      "bytes": 845115,
+      "sha256": "42813b039085290147b9c61928a4842f2b19819f0a4148f628d69f6e9d4750c1"
+    },
+    "idle_gentle_smile_to_reading_neutral.webm": {
+      "frames": 160,
+      "seconds": 6.666666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.002070909485193254,
+      "end_mae": 0.0030502022310982006,
+      "bytes": 846450,
+      "sha256": "742821f5d21b8402dd6e3ac2af3847b42d6e647d16a887d229846a710a4c198b"
+    },
+    "idle_neutral_to_reading_gentle_smile.webm": {
+      "frames": 160,
+      "seconds": 6.666666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.0020744687020898896,
+      "end_mae": 0.002960351861938191,
+      "bytes": 798956,
+      "sha256": "bb0d607425605b5437c320098fb98b6c4a0af401886632d345b5c1411e7dd5cf"
+    },
+    "reading_gentle_smile_to_idle_neutral.webm": {
+      "frames": 160,
+      "seconds": 6.666666666666667,
+      "corner_alpha": 0,
+      "start_mae": 0.0019880439058339388,
+      "end_mae": 0.0031805063846526266,
+      "bytes": 786273,
+      "sha256": "f40b13e373fef55ba273a70199fe9937006d094c72c0affacbbbd8de426a1ae1"
+    }
+  },
+  "note": "Continuity correction: real existing bridges via animated neutral idle, queue rapid gesture requests, exact state anchors and native fallback preserved."
+}

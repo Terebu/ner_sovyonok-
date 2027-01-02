@@ -108,19 +108,24 @@ screen ns_sprite_preview(character_index, pose_index, emotion_index, calm, close
         use ns_sprite_preview_selector("Эмоция", emotion, "sprite_emotion",
             emotion_index, len(emotions), [])
 
-        if not original and outfit_index == 2:
+        if ns_graphics_sprite_animation_available and not original and outfit_index == 2:
             textbutton ("Ветер: выкл." if calm else "Ветер: вкл."):
                 id "sprite_wind"
                 style "nier_ui_button"
                 text_style "nier_ui_button_text"
                 text_size 23
                 action [Function(renpy.transition, Dissolve(.35), always=True), SetScreenVariable("sprite_calm", not calm)]
-        textbutton ("Анимация: выкл." if persistent.ns_sprite_reduce_fx else "Анимация: вкл."):
-            id "sprite_animation"
-            style "nier_ui_button"
-            text_style "nier_ui_button_text"
-            text_size 23
-            action [Function(renpy.transition, Dissolve(.35), always=True), ToggleField(persistent, "ns_sprite_reduce_fx"), Function(renpy.save_persistent)]
+        if ns_graphics_sprite_animation_available:
+            textbutton ("Анимация: выкл." if persistent.ns_sprite_reduce_fx else "Анимация: вкл."):
+                id "sprite_animation"
+                style "nier_ui_button"
+                text_style "nier_ui_button_text"
+                text_size 23
+                action [Function(renpy.transition, Dissolve(.35), always=True), ToggleField(persistent, "ns_sprite_reduce_fx"), Function(renpy.save_persistent)]
+        else:
+            text "Статичные спрайты":
+                style "nier_ui_text"
+                size 23
         textbutton ("Полный рост" if close else "Крупный план"):
             id "sprite_zoom"
             style "nier_ui_button"

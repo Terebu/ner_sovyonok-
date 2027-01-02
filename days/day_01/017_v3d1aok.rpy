@@ -17,7 +17,7 @@ label ns611_V3D1AOK:
     "Она посмотрела на свои ладони, смахнула с колен крошки и поднялась из-за стола."
     ns_a2 "Десять минут."
     ns_a2 "Мне ещё молоток вернуть."
-    $ ns_background('ext_path_day', transition=Dissolve(.75))
+    $ ns_background('ext_ns_camp_path_day', transition=Dissolve(.75))
     $ ns_play_ambience('ambience_forest_day')
     $ ns_show('a2', 'idle_neutral', 'center')
     "Мы вышли на узкую тропинку позади жилых домиков, где трава пахла нагретой пылью, а из кустов тянуло прохладой."

@@ -1,0 +1,597 @@
+{
+  "source": "Grok actual image-to-video",
+  "visual_review": "PASS — only listed assets",
+  "states": {
+    "pioneer_happy_happy": [
+      "pioneer_happy_happy",
+      "video_sprites/sixo/pioneer_happy_happy_poster.webp",
+      "video_sprites/sixo/pioneer_happy_happy_loop.webm"
+    ],
+    "pioneer_idle_neutral": [
+      "pioneer_idle_neutral",
+      "video_sprites/sixo/pioneer_idle_neutral_poster.webp",
+      "video_sprites/sixo/pioneer_idle_neutral_loop.webm"
+    ],
+    "pioneer_idle_surprised": [
+      "pioneer_idle_surprised",
+      "video_sprites/sixo/pioneer_idle_surprised_poster.webp",
+      "video_sprites/sixo/pioneer_idle_surprised_loop.webm"
+    ],
+    "pioneer_idle_happy": [
+      "pioneer_idle_happy",
+      "video_sprites/sixo/pioneer_idle_happy_poster.webp",
+      "video_sprites/sixo/pioneer_idle_happy_loop.webm"
+    ],
+    "pioneer_idle_curious": [
+      "pioneer_idle_curious",
+      "video_sprites/sixo/pioneer_idle_curious_poster.webp",
+      "video_sprites/sixo/pioneer_idle_curious_loop.webm"
+    ],
+    "pioneer_excited_delighted": [
+      "pioneer_excited_delighted",
+      "video_sprites/sixo/pioneer_excited_delighted_poster.webp",
+      "video_sprites/sixo/pioneer_excited_delighted_loop.webm"
+    ],
+    "automata_shy_upset": [
+      "automata_shy_upset",
+      "video_sprites/sixo/automata_shy_upset_poster.webp",
+      "video_sprites/sixo/automata_shy_upset_loop.webm"
+    ],
+    "automata_idle_neutral": [
+      "automata_idle_neutral",
+      "video_sprites/sixo/automata_idle_neutral_poster.webp",
+      "video_sprites/sixo/automata_idle_neutral_loop.webm"
+    ],
+    "pioneer_shy_upset": [
+      "pioneer_shy_upset",
+      "video_sprites/sixo/pioneer_shy_upset_poster.webp",
+      "video_sprites/sixo/pioneer_shy_upset_loop.webm"
+    ]
+  },
+  "edges": [
+    {
+      "from": "pioneer_happy_happy",
+      "to": "pioneer_idle_happy",
+      "data": [
+        "pioneer_happy_happy__to__pioneer_idle_happy",
+        "video_sprites/sixo/pioneer_happy_happy__to__pioneer_idle_happy.webm",
+        6.333333333333333,
+        "video_sprites/sixo/pioneer_happy_happy_poster.webp",
+        "video_sprites/sixo/pioneer_idle_happy_poster.webp",
+        "pioneer_idle_happy",
+        "video_sprites/sixo/pioneer_idle_happy_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_happy",
+      "to": "pioneer_happy_happy",
+      "data": [
+        "pioneer_idle_happy__to__pioneer_happy_happy",
+        "video_sprites/sixo/pioneer_idle_happy__to__pioneer_happy_happy.webm",
+        6.333333333333333,
+        "video_sprites/sixo/pioneer_idle_happy_poster.webp",
+        "video_sprites/sixo/pioneer_happy_happy_poster.webp",
+        "pioneer_happy_happy",
+        "video_sprites/sixo/pioneer_happy_happy_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_idle_neutral",
+      "to": "pioneer_happy_happy",
+      "data": [
+        "pioneer_idle_neutral__to__pioneer_happy_happy",
+        "video_sprites/sixo/pioneer_idle_neutral__to__pioneer_happy_happy.webm",
+        8.416666666666666,
+        "video_sprites/sixo/pioneer_idle_neutral_poster.webp",
+        "video_sprites/sixo/pioneer_happy_happy_poster.webp",
+        "pioneer_happy_happy",
+        "video_sprites/sixo/pioneer_happy_happy_loop.webm"
+      ]
+    },
+    {
+      "from": "pioneer_happy_happy",
+      "to": "pioneer_idle_neutral",
+      "data": [
+        "pioneer_happy_happy__to__pioneer_idle_neutral",
+        "video_sprites/sixo/pioneer_happy_happy__to__pioneer_idle_neutral.webm",
+        8.416666666666666,
+        "video_sprites/sixo/pioneer_happy_happy_poster.webp",
+        "video_sprites/sixo/pioneer_idle_neutral_poster.webp",
+        "pioneer_idle_neutral",
+        "video_sprites/sixo/pioneer_idle_neutral_loop.webm"
+      ]
+    }
+  ],
+  "assets": {
+    "pioneer_happy_happy_loop.webm": {
+      "bytes": 571353,
+      "sha256": "2415bad54a48114124b29909c57614617abeac139c26b44f47622e796b64f12a",
+      "seconds": 8.0,
+      "frames": 192,
+      "corner_alpha": 0,
+      "endpoint_mae": 0.002073733660130719,
+      "mean_motion": 0.0006913867192698293,
+      "visual_review": "PASS",
+      "source_sha256": "0bcff805cf38490372bc30942d129cd89caef0baeb72046abc8c71ed0535379c"
+    },
+    "pioneer_happy_happy_poster.webp": {
+      "bytes": 35720,
+      "sha256": "c469a6a3fce2f7de6ce21f2442787797d0f2724614988b235b92da8df4c5974d",
+      "corner_alpha": 0,
+      "visual_review": "PASS",
+      "source_sha256": "0bcff805cf38490372bc30942d129cd89caef0baeb72046abc8c71ed0535379c"
+    },
+    "pioneer_idle_neutral_loop.webm": {
+      "bytes": 379163,
+      "sha256": "6c103f3333b8dcce98e1d232aed3472699bdd654c91319a4199e176fbde28056",
+      "seconds": 8.0,
+      "frames": 192,
+      "corner_alpha": 0,
+      "endpoint_mae": 0.0017585456507705963,
+      "mean_motion": 0.0003388153642298494,
+      "visual_review": "PASS",
+      "source_sha256": "8a2ed2265d915b3e84fa2e8205994cf6e65d72628992ed7b8ffafbcf95f61f17"
+    },
+    "pioneer_idle_neutral_poster.webp": {
+      "bytes": 35994,
+      "sha256": "ba6e706bbde496c1cdbfedb81b18406d269665c588dfcd5d2b6bb86208abdee3",
+      "corner_alpha": 0,
+      "visual_review": "PASS",
+      "source_sha256": "8a2ed2265d915b3e84fa2e8205994cf6e65d72628992ed7b8ffafbcf95f61f17"
+    },
+    "pioneer_idle_surprised_loop.webm": {
+      "bytes": 213426,
+      "sha256": "63b2618e830caea54d2cb506ca3655cc3f9f3a729c5299e39883b2b1a1c9e032",
+      "seconds": 8.0,
+      "frames": 192,
+      "corner_alpha": 0,
+      "endpoint_mae": 0.0017287455620108125,
+      "mean_motion": 0.00011425361302170664,
+      "visual_review": "PASS",
+      "source_sha256": "ff02c76e09b41404c9ee2cc89087589d6215df39ef3be5ee97132b3cfd8ae819"
+    },
+    "pioneer_idle_surprised_poster.webp": {
+      "bytes": 35774,
+      "sha256": "bb97b91d0cb60dd9bd1da298518b8bc69b41cb10dc7ce36f775f2c11eb12f086",
+      "corner_alpha": 0,
+      "visual_review": "PASS",
+      "source_sha256": "ff02c76e09b41404c9ee2cc89087589d6215df39ef3be5ee97132b3cfd8ae819"
+    },
+    "pioneer_idle_happy_loop.webm": {
+      "bytes": 346564,
+      "sha256": "c034a535fbee5765b263e3e1b8e00f5b8e0cb1db4417b6490a0f038fbbb3fb05",
+      "seconds": 8.0,
+      "frames": 192,
+      "corner_alpha": 0,
+      "endpoint_mae": 0.001744113360364722,
+      "mean_motion": 0.0002427854225362823,
+      "visual_review": "PASS",
+      "source_sha256": "c14ccfdcea349529f54285a265745dcb48fe76bf729083794124b491521fea28"
+    },
+    "pioneer_idle_happy_poster.webp": {
+      "bytes": 37466,
+      "sha256": "5b49373dd45a894cd03def09d0c530a8ca3d41c59a86b8f27938074dbbd63e06",
+      "corner_alpha": 0,
+      "visual_review": "PASS",
+      "source_sha256": "c14ccfdcea349529f54285a265745dcb48fe76bf729083794124b491521fea28"
+    },
+    "pioneer_idle_curious_loop.webm": {
+      "bytes": 624159,
+      "sha256": "452a5637caae87d6f18b8e48c9fa4b94fe69fe95765c1dc20920d9593fcd8cfe",
+      "seconds": 8.0,
+      "frames": 192,
+      "corner_alpha": 0,
+      "endpoint_mae": 0.0017912405188412813,
+      "mean_motion": 0.0007696809162873992,
+      "visual_review": "PASS",
+      "source_sha256": "c6664938a34da103db752d8abb8cea54e15ed1fceb275362ed48ca974728e032"
+    },
+    "pioneer_idle_curious_poster.webp": {
+      "bytes": 36624,
+      "sha256": "8d7fc6434a6d93908d1e98f7e28d98329d39b8e4bcff88178d175341e2d722c4",
+      "corner_alpha": 0,
+      "visual_review": "PASS",
+      "source_sha256": "c6664938a34da103db752d8abb8cea54e15ed1fceb275362ed48ca974728e032"
+    },
+    "pioneer_excited_delighted_loop.webm": {
+      "bytes": 761675,
+      "sha256": "82b74a1d84888c546b499aca218774885238d679a1c23d2de9e599ee672a6063",
+      "seconds": 8.0,
+      "frames": 192,
+      "corner_alpha": 0,
+      "endpoint_mae": 0.002039485495844428,
+      "mean_motion": 0.0012079960680704317,
+      "visual_review": "PASS",
+      "source_sha256": "d967f2ed2dc5447ae786c979760e56c71f0dc7fa904ab2fce8481dd013ffd216"
+    },
+    "pioneer_excited_delighted_poster.webp": {
+      "bytes": 36668,
+      "sha256": "81518725c574ecc061630e586e99948210c1306dea765182b0d09f23fbd8c4e8",
+      "corner_alpha": 0,
+      "visual_review": "PASS",
+      "source_sha256": "d967f2ed2dc5447ae786c979760e56c71f0dc7fa904ab2fce8481dd013ffd216"
+    },
+    "automata_shy_upset_loop.webm": {
+      "bytes": 741228,
+      "sha256": "43c6a29014ebf16920d5f0b1076c4093b98e8b84998cc2a5fd1cd576bab48f97",
+      "seconds": 8.0,
+      "frames": 192,
+      "corner_alpha": 0,
+      "endpoint_mae": 0.0020557648470911,
+      "mean_motion": 0.001071875760436034,
+      "visual_review": "PASS",
+      "source_sha256": "4eed05e0bc2eb9f1d1244e6efc2db0519a4cfdf5b377cc73991260ac86412b0a"
+    },
+    "automata_shy_upset_poster.webp": {
+      "bytes": 39608,
+      "sha256": "1a812ecdab3e0d0d833248509e15c5da861fa6a2f142398199de7afff13c3dd2",
+      "corner_alpha": 0,
+      "visual_review": "PASS",
+      "source_sha256": "4eed05e0bc2eb9f1d1244e6efc2db0519a4cfdf5b377cc73991260ac86412b0a"
+    },
+    "automata_idle_neutral_loop.webm": {
+      "bytes": 577594,
+      "sha256": "b17492c1c7f45b58a8553c58d35d6e68bc379aa54520091254eaba29c734872a",
+      "seconds": 8.0,
+      "frames": 192,
+      "corner_alpha": 0,
+      "endpoint_mae": 0.0023685460037924633,
+      "mean_motion": 0.0006004803341736151,
+      "visual_review": "PASS",
+      "source_sha256": "865041c54dc2bb64353f3c1599c6bfd191cf849fd5a5e3aca24aba4f25dc6c7a"
+    },
+    "automata_idle_neutral_poster.webp": {
+      "bytes": 39180,
+      "sha256": "53ed68a91e6faff12a3a1a57af2a575fc3d653ea52a9cc9d034f94421a491d9f",
+      "corner_alpha": 0,
+      "visual_review": "PASS",
+      "source_sha256": "865041c54dc2bb64353f3c1599c6bfd191cf849fd5a5e3aca24aba4f25dc6c7a"
+    },
+    "pioneer_shy_upset_loop.webm": {
+      "bytes": 630879,
+      "sha256": "2a29780df82d9d6c326d1870026552b5ea3842dd00a7ba606f2900480fa43a90",
+      "seconds": 8.0,
+      "frames": 192,
+      "corner_alpha": 0,
+      "endpoint_mae": 0.002119490337287178,
+      "mean_motion": 0.0009032418219857264,
+      "visual_review": "PASS",
+      "source_sha256": "b3a12871eab862731bc434c6e788efcf52e9eddd0bf433cd579f22ea57b4d313"
+    },
+    "pioneer_shy_upset_poster.webp": {
+      "bytes": 37664,
+      "sha256": "ef055e4ab285cdc71fba6836837e48402494ed2f9f3632f9d6fa4bead5b47689",
+      "corner_alpha": 0,
+      "visual_review": "PASS",
+      "source_sha256": "b3a12871eab862731bc434c6e788efcf52e9eddd0bf433cd579f22ea57b4d313"
+    },
+    "pioneer_happy_happy__to__pioneer_idle_happy.webm": {
+      "frames": 152,
+      "seconds": 6.333333333333333,
+      "corner_alpha": 0,
+      "start_mae": 0.002323940430081498,
+      "end_mae": 0.00342893921972081,
+      "bytes": 1085022,
+      "sha256": "ce2e5ad4453e1788982e83a9c398ab4762f7993ac4737c5f5e58837f3a39c90b",
+      "source_sha256": "101fb53e6cbc65025407ea665247af06ac99a9b738f6ddb104172990d45fd930",
+      "source_frames": [
+        24,
+        165
+      ],
+      "pre_alignment_mae": [
+        0.007412328280077463,
+        0.007679412016864359
+      ],
+      "visual_review": "PASS"
+    },
+    "pioneer_idle_happy__to__pioneer_happy_happy.webm": {
+      "frames": 152,
+      "seconds": 6.333333333333333,
+      "corner_alpha": 0,
+      "start_mae": 0.0022815689804728473,
+      "end_mae": 0.0034071514665536995,
+      "bytes": 1060094,
+      "sha256": "8de4f30f4ed04f2446f37179852a33b6fa769e276d6003051b918622ba9756cb",
+      "source_sha256": "101fb53e6cbc65025407ea665247af06ac99a9b738f6ddb104172990d45fd930",
+      "source_frames": [
+        24,
+        165
+      ],
+      "pre_alignment_mae": [
+        0.007679412016864359,
+        0.007412328280077463
+      ],
+      "visual_review": "PASS"
+    },
+    "pioneer_idle_neutral__to__pioneer_happy_happy.webm": {
+      "frames": 202,
+      "seconds": 8.416666666666666,
+      "corner_alpha": 0,
+      "start_mae": 0.0022819346102638583,
+      "end_mae": 0.0032193097918179615,
+      "bytes": 977354,
+      "sha256": "e520f282635e899db19795356ea252e1b24defa30fc75275be18b3d9b9dcefa9",
+      "source_sha256": "b1e11133e5870d71096e19de4f65de5a53eb13dd8efe4d27237100486cfeebf1",
+      "source_frames": [
+        0,
+        191
+      ],
+      "pre_alignment_mae": [
+        0.005341843681917212,
+        0.005915950536593238
+      ],
+      "visual_review": "PASS",
+      "visual_review_note": "V2 braids remain coherent with physical swing beyond shoulder; real sleeve occlusion preserved; camera fixed, original emblems verified."
+    },
+    "pioneer_happy_happy__to__pioneer_idle_neutral.webm": {
+      "frames": 202,
+      "seconds": 8.416666666666666,
+      "corner_alpha": 0,
+      "start_mae": 0.002323940430081498,
+      "end_mae": 0.0031845207475994512,
+      "bytes": 983059,
+      "sha256": "0e3378809d2fe17071e80a93ee2a82b9a1fe2e5d8b107d079af2cfb97d94b0b4",
+      "source_sha256": "b1e11133e5870d71096e19de4f65de5a53eb13dd8efe4d27237100486cfeebf1",
+      "source_frames": [
+        0,
+        191
+      ],
+      "pre_alignment_mae": [
+        0.005915950536593238,
+        0.005341843681917212
+      ],
+      "visual_review": "PASS",
+      "visual_review_note": "V2 braids remain coherent with physical swing beyond shoulder; real sleeve occlusion preserved; camera fixed, original emblems verified."
+    }
+  },
+  "videos": {
+    "pioneer_happy_happy_loop.webm": {
+      "bytes": 571353,
+      "sha256": "2415bad54a48114124b29909c57614617abeac139c26b44f47622e796b64f12a",
+      "seconds": 8.0,
+      "frames": 192,
+      "corner_alpha": 0,
+      "endpoint_mae": 0.002073733660130719,
+      "mean_motion": 0.0006913867192698293,
+      "visual_review": "PASS",
+      "source_sha256": "0bcff805cf38490372bc30942d129cd89caef0baeb72046abc8c71ed0535379c"
+    },
+    "pioneer_idle_neutral_loop.webm": {
+      "bytes": 379163,
+      "sha256": "6c103f3333b8dcce98e1d232aed3472699bdd654c91319a4199e176fbde28056",
+      "seconds": 8.0,
+      "frames": 192,
+      "corner_alpha": 0,
+      "endpoint_mae": 0.0017585456507705963,
+      "mean_motion": 0.0003388153642298494,
+      "visual_review": "PASS",
+      "source_sha256": "8a2ed2265d915b3e84fa2e8205994cf6e65d72628992ed7b8ffafbcf95f61f17"
+    },
+    "pioneer_idle_surprised_loop.webm": {
+      "bytes": 213426,
+      "sha256": "63b2618e830caea54d2cb506ca3655cc3f9f3a729c5299e39883b2b1a1c9e032",
+      "seconds": 8.0,
+      "frames": 192,
+      "corner_alpha": 0,
+      "endpoint_mae": 0.0017287455620108125,
+      "mean_motion": 0.00011425361302170664,
+      "visual_review": "PASS",
+      "source_sha256": "ff02c76e09b41404c9ee2cc89087589d6215df39ef3be5ee97132b3cfd8ae819"
+    },
+    "pioneer_idle_happy_loop.webm": {
+      "bytes": 346564,
+      "sha256": "c034a535fbee5765b263e3e1b8e00f5b8e0cb1db4417b6490a0f038fbbb3fb05",
+      "seconds": 8.0,
+      "frames": 192,
+      "corner_alpha": 0,
+      "endpoint_mae": 0.001744113360364722,
+      "mean_motion": 0.0002427854225362823,
+      "visual_review": "PASS",
+      "source_sha256": "c14ccfdcea349529f54285a265745dcb48fe76bf729083794124b491521fea28"
+    },
+    "pioneer_idle_curious_loop.webm": {
+      "bytes": 624159,
+      "sha256": "452a5637caae87d6f18b8e48c9fa4b94fe69fe95765c1dc20920d9593fcd8cfe",
+      "seconds": 8.0,
+      "frames": 192,
+      "corner_alpha": 0,
+      "endpoint_mae": 0.0017912405188412813,
+      "mean_motion": 0.0007696809162873992,
+      "visual_review": "PASS",
+      "source_sha256": "c6664938a34da103db752d8abb8cea54e15ed1fceb275362ed48ca974728e032"
+    },
+    "pioneer_excited_delighted_loop.webm": {
+      "bytes": 761675,
+      "sha256": "82b74a1d84888c546b499aca218774885238d679a1c23d2de9e599ee672a6063",
+      "seconds": 8.0,
+      "frames": 192,
+      "corner_alpha": 0,
+      "endpoint_mae": 0.002039485495844428,
+      "mean_motion": 0.0012079960680704317,
+      "visual_review": "PASS",
+      "source_sha256": "d967f2ed2dc5447ae786c979760e56c71f0dc7fa904ab2fce8481dd013ffd216"
+    },
+    "automata_shy_upset_loop.webm": {
+      "bytes": 741228,
+      "sha256": "43c6a29014ebf16920d5f0b1076c4093b98e8b84998cc2a5fd1cd576bab48f97",
+      "seconds": 8.0,
+      "frames": 192,
+      "corner_alpha": 0,
+      "endpoint_mae": 0.0020557648470911,
+      "mean_motion": 0.001071875760436034,
+      "visual_review": "PASS",
+      "source_sha256": "4eed05e0bc2eb9f1d1244e6efc2db0519a4cfdf5b377cc73991260ac86412b0a"
+    },
+    "automata_idle_neutral_loop.webm": {
+      "bytes": 577594,
+      "sha256": "b17492c1c7f45b58a8553c58d35d6e68bc379aa54520091254eaba29c734872a",
+      "seconds": 8.0,
+      "frames": 192,
+      "corner_alpha": 0,
+      "endpoint_mae": 0.0023685460037924633,
+      "mean_motion": 0.0006004803341736151,
+      "visual_review": "PASS",
+      "source_sha256": "865041c54dc2bb64353f3c1599c6bfd191cf849fd5a5e3aca24aba4f25dc6c7a"
+    },
+    "pioneer_shy_upset_loop.webm": {
+      "bytes": 630879,
+      "sha256": "2a29780df82d9d6c326d1870026552b5ea3842dd00a7ba606f2900480fa43a90",
+      "seconds": 8.0,
+      "frames": 192,
+      "corner_alpha": 0,
+      "endpoint_mae": 0.002119490337287178,
+      "mean_motion": 0.0009032418219857264,
+      "visual_review": "PASS",
+      "source_sha256": "b3a12871eab862731bc434c6e788efcf52e9eddd0bf433cd579f22ea57b4d313"
+    },
+    "pioneer_happy_happy__to__pioneer_idle_happy.webm": {
+      "frames": 152,
+      "seconds": 6.333333333333333,
+      "corner_alpha": 0,
+      "start_mae": 0.002323940430081498,
+      "end_mae": 0.00342893921972081,
+      "bytes": 1085022,
+      "sha256": "ce2e5ad4453e1788982e83a9c398ab4762f7993ac4737c5f5e58837f3a39c90b",
+      "source_sha256": "101fb53e6cbc65025407ea665247af06ac99a9b738f6ddb104172990d45fd930",
+      "source_frames": [
+        24,
+        165
+      ],
+      "pre_alignment_mae": [
+        0.007412328280077463,
+        0.007679412016864359
+      ],
+      "visual_review": "PASS"
+    },
+    "pioneer_idle_happy__to__pioneer_happy_happy.webm": {
+      "frames": 152,
+      "seconds": 6.333333333333333,
+      "corner_alpha": 0,
+      "start_mae": 0.0022815689804728473,
+      "end_mae": 0.0034071514665536995,
+      "bytes": 1060094,
+      "sha256": "8de4f30f4ed04f2446f37179852a33b6fa769e276d6003051b918622ba9756cb",
+      "source_sha256": "101fb53e6cbc65025407ea665247af06ac99a9b738f6ddb104172990d45fd930",
+      "source_frames": [
+        24,
+        165
+      ],
+      "pre_alignment_mae": [
+        0.007679412016864359,
+        0.007412328280077463
+      ],
+      "visual_review": "PASS"
+    },
+    "pioneer_idle_neutral__to__pioneer_happy_happy.webm": {
+      "frames": 202,
+      "seconds": 8.416666666666666,
+      "corner_alpha": 0,
+      "start_mae": 0.0022819346102638583,
+      "end_mae": 0.0032193097918179615,
+      "bytes": 977354,
+      "sha256": "e520f282635e899db19795356ea252e1b24defa30fc75275be18b3d9b9dcefa9",
+      "source_sha256": "b1e11133e5870d71096e19de4f65de5a53eb13dd8efe4d27237100486cfeebf1",
+      "source_frames": [
+        0,
+        191
+      ],
+      "pre_alignment_mae": [
+        0.005341843681917212,
+        0.005915950536593238
+      ],
+      "visual_review": "PASS",
+      "visual_review_note": "V2 braids remain coherent with physical swing beyond shoulder; real sleeve occlusion preserved; camera fixed, original emblems verified."
+    },
+    "pioneer_happy_happy__to__pioneer_idle_neutral.webm": {
+      "frames": 202,
+      "seconds": 8.416666666666666,
+      "corner_alpha": 0,
+      "start_mae": 0.002323940430081498,
+      "end_mae": 0.0031845207475994512,
+      "bytes": 983059,
+      "sha256": "0e3378809d2fe17071e80a93ee2a82b9a1fe2e5d8b107d079af2cfb97d94b0b4",
+      "source_sha256": "b1e11133e5870d71096e19de4f65de5a53eb13dd8efe4d27237100486cfeebf1",
+      "source_frames": [
+        0,
+        191
+      ],
+      "pre_alignment_mae": [
+        0.005915950536593238,
+        0.005341843681917212
+      ],
+      "visual_review": "PASS",
+      "visual_review_note": "V2 braids remain coherent with physical swing beyond shoulder; real sleeve occlusion preserved; camera fixed, original emblems verified."
+    }
+  },
+  "actual_story_directions": 20,
+  "accepted_desktop_directions": 4,
+  "missing_desktop_directions": [
+    [
+      "pioneer_excited_delighted",
+      "pioneer_happy_happy"
+    ],
+    [
+      "pioneer_happy_happy",
+      "pioneer_idle_curious"
+    ],
+    [
+      "pioneer_happy_happy",
+      "pioneer_shy_upset"
+    ],
+    [
+      "pioneer_idle_curious",
+      "pioneer_happy_happy"
+    ],
+    [
+      "pioneer_idle_curious",
+      "pioneer_idle_happy"
+    ],
+    [
+      "pioneer_idle_happy",
+      "pioneer_idle_curious"
+    ],
+    [
+      "pioneer_idle_happy",
+      "pioneer_idle_neutral"
+    ],
+    [
+      "pioneer_idle_happy",
+      "pioneer_idle_surprised"
+    ],
+    [
+      "pioneer_idle_neutral",
+      "pioneer_excited_delighted"
+    ],
+    [
+      "pioneer_idle_neutral",
+      "pioneer_idle_curious"
+    ],
+    [
+      "pioneer_idle_neutral",
+      "pioneer_idle_happy"
+    ],
+    [
+      "pioneer_idle_neutral",
+      "pioneer_idle_surprised"
+    ],
+    [
+      "pioneer_idle_surprised",
+      "pioneer_happy_happy"
+    ],
+    [
+      "pioneer_idle_surprised",
+      "pioneer_idle_happy"
+    ],
+    [
+      "pioneer_idle_surprised",
+      "pioneer_idle_neutral"
+    ],
+    [
+      "pioneer_shy_upset",
+      "pioneer_idle_happy"
+    ]
+  ],
+  "fallback": "No invented bridges. Missing direct edge immediately uses the target genuine live loop, or native sprite when motion is disabled/unavailable.",
+  "source_archive": "ASNAM_Nier_Sovyonok_FULL_VIDEO_2B_9S_A2_QA41_UNVERIFIED.zip",
+  "source_sha256": "91e70771b37f7df0c3dcd9a684e5df862bcd912d0b5259b69d9984459ce39817"
+}

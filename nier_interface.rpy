@@ -270,6 +270,7 @@ screen nier_pause():
         textbutton "Сохранить" action ShowMenu("nier_slots", mode="save") xsize 600
         textbutton "Загрузить" action ShowMenu("nier_slots", mode="load") xsize 600
         textbutton "Настройки" action ShowMenu("nier_settings") xsize 600
+        textbutton "Графика" id "nier_pause_graphics" action Show("nier_graphics") xsize 600
         textbutton "Главное меню" action MainMenu() xsize 600
     key "game_menu" action Return()
 
@@ -338,25 +339,91 @@ screen nier_settings():
         bar value Preference("text speed") style ("nier_touch_slider" if renpy.variant("touch") else "nier_slider")
         text "Пауза при авточтении" style "nier_ui_text"
         bar value Preference("auto-forward time") style ("nier_touch_slider" if renpy.variant("touch") else "nier_slider")
-        hbox:
-            spacing 12
-            text "CG" style "nier_ui_text" yalign .5
-            for profile, title in (("high", "High"), ("low", "Low"), ("static", "Static")):
-                textbutton title:
-                    style "nier_ui_button"
-                    text_style "nier_ui_button_text"
-                    selected persistent.ns_cg_quality == profile
-                    action SetField(persistent, "ns_cg_quality", profile)
-        textbutton ("Анимация спрайтов: выкл." if persistent.ns_sprite_reduce_fx else "Анимация спрайтов: вкл."):
+        textbutton "Графика и анимация":
+            id "nier_settings_graphics"
             style "nier_ui_button"
             text_style "nier_ui_button_text"
-            action ToggleField(persistent, "ns_sprite_reduce_fx")
+            action Show("nier_graphics")
         hbox:
             spacing 16
             style_prefix "nier_ui"
             textbutton "Оконный" action Preference("display", "window")
             textbutton "Полный экран" action Preference("display", "fullscreen")
     key "game_menu" action Return()
+
+
+# Modal shared by main menu, pause and ordinary settings. Closing it must not Return
+# from the caller's call screen or native game-menu context.
+screen nier_graphics():
+    modal True
+    zorder 220
+    on "hide" action Function(renpy.save_persistent)
+    key "game_menu" action Hide("nier_graphics")
+    add Solid("#080b13c9")
+    frame:
+        xalign .5
+        yalign .5
+        xsize int(config.screen_width * .76)
+        padding (36, 28)
+        background Solid("#d8d2bffb")
+        vbox:
+            spacing int(config.screen_height * .018)
+            text "ГРАФИКА / ANIMATION":
+                style "nier_ui_text"
+                size int(config.screen_height * .038)
+                kerning 3
+            add Solid("#45483f") xsize int(config.screen_width * .70) ysize 2
+            text "Анимация иллюстраций (CG)" style "nier_ui_text"
+            hbox:
+                spacing 12
+                for profile, title in (("high", "Полная"), ("low", "Упрощённая"), ("static", "Статичная")):
+                    textbutton title:
+                        id ("nier_cg_" + profile)
+                        style "nier_ui_button"
+                        text_style "nier_ui_button_text"
+                        text_size int(config.screen_height * .024)
+                        selected persistent.ns_cg_quality == profile
+                        action [SetField(persistent, "ns_cg_quality", profile), Function(renpy.save_persistent)]
+            if ns_graphics_sprite_animation_available:
+                textbutton ("Анимация спрайтов: выкл." if persistent.ns_sprite_reduce_fx else "Анимация спрайтов: вкл."):
+                    id "nier_graphics_sprites"
+                    style "nier_ui_button"
+                    text_style "nier_ui_button_text"
+                    action [ToggleField(persistent, "ns_sprite_reduce_fx"), Function(renpy.save_persistent)]
+                if ns_graphics_video_transitions_available:
+                    textbutton ("Видеопереходы: вкл." if ns_video_transitions_enabled() else "Видеопереходы: выкл."):
+                        id "nier_graphics_video_transitions"
+                        style "nier_ui_button"
+                        text_style "nier_ui_button_text"
+                        sensitive not persistent.ns_sprite_reduce_fx
+                        action [SetField(persistent, "ns_sprite_video_transitions", not ns_video_transitions_enabled()), Function(renpy.save_persistent)]
+                else:
+                    text "Видеопереходы: дополнительный пакет не установлен.":
+                        id "nier_graphics_no_video_transitions"
+                        style "nier_ui_text"
+                        size int(config.screen_height * .023)
+                        xmaximum int(config.screen_width * .70)
+            else:
+                text "Спрайты: статичные. Пакет анимации не установлен.":
+                    id "nier_graphics_static_sprites"
+                    style "nier_ui_text"
+                    size int(config.screen_height * .024)
+                    xmaximum int(config.screen_width * .70)
+            textbutton ("Живое главное меню: вкл." if persistent.ns_menu_motion else "Живое главное меню: выкл."):
+                id "nier_graphics_motion"
+                style "nier_ui_button"
+                text_style "nier_ui_button_text"
+                action Function(ns_set_menu_motion, not persistent.ns_menu_motion)
+            text "Выключайте движение и эффекты для экономии ресурсов на слабом устройстве.":
+                style "nier_ui_text"
+                size int(config.screen_height * .023)
+                xmaximum int(config.screen_width * .70)
+            textbutton "Готово":
+                id "nier_graphics_close"
+                style "nier_ui_button"
+                text_style "nier_ui_button_text"
+                xalign 1.0
+                action Hide("nier_graphics")
 
 # Touch targets reuse the approved panel art and colors; no hover is required.
 style nier_quick_touch_button is nier_quick_button:

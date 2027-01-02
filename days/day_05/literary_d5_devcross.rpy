@@ -64,9 +64,7 @@ label ns_lit_d5_devcross:
             show ns_ed_popola as ns_d1_popola at ns_middle((.5 + (1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0)) / ((1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0) + (1 if renpy.showing('ns_d1_popola') else 0)))
     $ renpy.with_statement(Dissolve(.55), always=True)
     # DOCX 3.0: абзац 34031
-    "Мы шли вдоль лодочной станции, когда со стороны лагерной аллеи показалась Попола."
-    # DOCX 3.0: абзац 34031
-    "Заметив нас, она сразу свернула к воде."
+    "Со стороны лагерной аллеи к нам свернула Попола."
     # DOCX 34032: SHOW Попола справа
     show ns_ed_popola pioneer_idle_neutral as ns_d1_popola at ns_middle(.5)
     if renpy.showing('ns_d1_twob'):
@@ -118,32 +116,14 @@ label ns_lit_d5_devcross:
     ns_popola "Угу."
     # DOCX 3.0: абзац 34035
     ns_popola "Хотела уточнить, какие у тебя планы на вечер."
-    # DOCX 3.0: абзац 34036
-    "Она перевела взгляд на гитарный чехол у меня в руке."
     # DOCX 3.0: абзац 34037
     ns_popola "Семён, ты теперь официальный носильщик её гитары?"
     # DOCX 3.0: абзац 34038
     ns_semyon "Временно исполняющий обязанности ассистента музыканта."
-    # DOCX 3.0: абзац 34039
-    "Её взгляд тут же скользнул на моё левое запястье."
-    # DOCX 3.0: абзац 34039
-    "Я слегка приподнял чехол."
-    # DOCX 3.0: абзац 34040
-    ns_semyon "Не переживай, несу здоровой рукой."
-    # DOCX 3.0: абзац 34041
-    ns_popola "Вижу."
-    # DOCX 3.0: абзац 34041
-    ns_popola "Главное, чтобы не тянуло."
-    # DOCX 3.0: абзац 34042
-    ns_semyon "Всё отлично."
-    # DOCX 3.0: абзац 34043
-    "Девола с гордым видом прижала ладонь к обложке тетради."
     # DOCX 3.0: абзац 34044
     ns_devola "Между прочим, он не просто ассистент."
     # DOCX 3.0: абзац 34044
     ns_devola "Это мой новый соавтор."
-    # DOCX 3.0: абзац 34045
-    "Попола с живым интересом посмотрела на меня."
     # DOCX 3.0: абзац 34046
     ns_popola "Даже так?"
     # DOCX 3.0: абзац 34047
@@ -154,20 +134,14 @@ label ns_lit_d5_devcross:
     ns_semyon "Просто предложил сравнить два варианта."
     # DOCX 3.0: абзац 34049
     ns_devola "И обозвал мой уменьшённый септаккорд граблями."
-    # DOCX 3.0: абзац 34050
-    "Попола тихо рассмеялась."
     # DOCX 3.0: абзац 34051
     ns_popola "Неужели настолько суровый критик?"
     # DOCX 3.0: абзац 34052
     ns_devola "Беспощадный!"
     # DOCX 3.0: абзац 34053
     ns_semyon "Зато теперь припев звучит в разы чище."
-    # DOCX 3.0: абзац 34054
-    "Попола перевела взгляд на сестру."
     # DOCX 3.0: абзац 34055
     ns_popola "Правда?"
-    # DOCX 3.0: абзац 34056
-    "Девола на миг замялась, потом улыбнулась."
     # DOCX 3.0: абзац 34057
     ns_devola "Правда."
     # DOCX 3.0: абзац 34058
@@ -175,33 +149,23 @@ label ns_lit_d5_devcross:
     # DOCX 3.0: абзац 34059
     ns_devola "Только посмей!"
     # DOCX 3.0: абзац 34060
-    "Она рассмеялась и легонько хлопнула меня тетрадью по плечу."
-    # DOCX 3.0: абзац 34060
-    "Попола смотрела на нас с тёплой улыбкой."
+    "Девола легонько хлопнула меня тетрадью по плечу."
     # DOCX 3.0: абзац 34061
     ns_popola "Давно я не видела, чтобы ты с таким огнём рассказывала про незаконченную песню."
-    # DOCX 3.0: абзац 34062
-    "Девола опустила взгляд на тетрадь."
     # DOCX 3.0: абзац 34063
     ns_devola "А мне сегодня даже не хочется побыстрее поставить в ней точку."
     # DOCX 3.0: абзац 34063
     ns_devola "Просто интересно, куда она сама выведет."
     # DOCX 3.0: абзац 34064
     ns_popola "Вот и не гони её."
-    # DOCX 3.0: абзац 34065
-    "Она поправила ремень сумки на плече и оглянулась в сторону лагеря."
     # DOCX 3.0: абзац 34066
     ns_popola "Я ещё ненадолго заскочу в медпункт, а потом домой."
     # DOCX 3.0: абзац 34067
     ns_devola "Помощь нужна?"
-    # DOCX 3.0: абзац 34068
-    "Попола качнула головой."
     # DOCX 3.0: абзац 34069
     ns_popola "Нет, там дел на десять минут."
     # DOCX 3.0: абзац 34069
     ns_popola "Гуляйте спокойно."
-    # DOCX 3.0: абзац 34070
-    "Она повернулась ко мне."
     # DOCX 3.0: абзац 34071
     ns_popola "После ужина оставлю для вас две тарелки на веранде."
     # DOCX 3.0: абзац 34071
@@ -212,18 +176,14 @@ label ns_lit_d5_devcross:
     ns_popola "Только посуду потом не забудьте прибрать."
     # DOCX 3.0: абзац 34074
     ns_semyon "Ответственность за тарелки беру на себя."
-    # DOCX 3.0: абзац 34075
-    "Девола покосилась на меня."
     # DOCX 3.0: абзац 34076
     ns_devola "А чай — за мной!"
-    # DOCX 3.0: абзац 34077
-    "Попола улыбнулась."
     # DOCX 3.0: абзац 34078
     ns_popola "Замечательно."
     # DOCX 3.0: абзац 34078
     ns_popola "Значит, всё распределено."
     # DOCX 3.0: абзац 34079
-    "Она помахала нам на прощание и пошла обратно к лагерной дорожке."
+    "Попола повернула к лагерной дорожке."
     # DOCX 3.0: абзац 34080
     ns_popola "Хорошего вечера!"
     # DOCX 3.0: абзац 34081
@@ -273,9 +233,7 @@ label ns_lit_d5_devcross:
             show ns_ed_popola as ns_d1_popola at ns_middle((.5 + (1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0)) / ((1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0) + (1 if renpy.showing('ns_d1_popola') else 0)))
     $ renpy.with_statement(Dissolve(.55), always=True)
     # DOCX 3.0: абзац 34083
-    "Девола проводила сестру взглядом."
-    # DOCX 3.0: абзац 34083
-    "Затем обернулась ко мне и приподняла тетрадь."
+    "Девола приподняла тетрадь."
     # DOCX 3.0: абзац 34084
     ns_devola "Ну что, беспощадный соавтор?"
     # DOCX 3.0: абзац 34084
@@ -285,9 +243,7 @@ label ns_lit_d5_devcross:
     # DOCX 3.0: абзац 34086
     ns_devola "Зависит от самих правок."
     # DOCX 3.0: абзац 34087
-    "Я рассмеялся."
-    # DOCX 3.0: абзац 34087
-    "Она кивнула на тихий дальний край причала, где никого не было."
+    "Она кивнула на пустой дальний край причала."
     # DOCX 3.0: абзац 34088
     ns_devola "Пошли туда."
     # DOCX 3.0: абзац 34088
@@ -295,13 +251,7 @@ label ns_lit_d5_devcross:
     # DOCX 3.0: абзац 34089
     ns_semyon "Отличная мысль."
     # DOCX 3.0: абзац 34090
-    "Я удобнее перехватил ручку гитарного чехла правой ладонью."
-    # DOCX 3.0: абзац 34090
-    "Завёрнутая антоновка всё так же лежала в кармане шорт."
-    # DOCX 3.0: абзац 34090
-    "Девола прижала тетрадь к груди и зашагала к деревянному настилу."
-    # DOCX 3.0: абзац 34090
-    "Я пошёл за ней."
+    "Мы зашагали к настилу."
     # DOCX 34091: SFX негромкий плеск воды у причала
     # DOCX 34091: HIDE Девола
     hide ns_d1_devola

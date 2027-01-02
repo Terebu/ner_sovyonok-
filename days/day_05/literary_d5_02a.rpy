@@ -21,15 +21,13 @@ label ns_lit_d5_02a:
     # DOCX 26576: MUSIC just_think, плавный вход 2 с.; если трек уже звучит, продолжить
     $ ns_play_music('just_think', loop=True, restart=False, fadein=2.0)
     # DOCX 3.0: абзац 26577
-    "Под высокими соснами сразу стало ощутимо прохладнее, чем на залитой солнцем площади."
+    "Под соснами было прохладнее, по земле рассыпались пятна света."
     # DOCX 3.0: абзац 26577
-    "Свет пробивался сквозь плотные кроны и дробился на земле яркими пятнами, а под ботинками сухо похрустывала хвоя."
+    "Белая шла впереди."
     # DOCX 3.0: абзац 26577
-    "Белая шла впереди, то и дело сверяясь взглядом с изгибами тропинки."
+    "Девятка нёс стабилизатор за ручку; штырь покачивался на ремне, но провод держался крепко."
     # DOCX 3.0: абзац 26577
-    "Девятка нёс фазовый стабилизатор за ручку: при каждом шаге металлический штырь мерно покачивался у него на ремне, но смотанный провод держался крепко."
-    # DOCX 3.0: абзац 26577
-    "Я поправил рукав рубашки над пластырем и перешагнул через вылезший из земли сосновый корень."
+    "Под кедами хрустела хвоя."
     if (('b2', 'n9', 'a2', 'o6', 'o21', 'white', 'dev', 'pop')[ns_edition_route]) == "b2":
         # DOCX 26578: SHOW 2B
         show ns_ed_twob pioneer_idle_neutral as ns_d1_twob at ns_middle(.5)
@@ -75,25 +73,19 @@ label ns_lit_d5_02a:
                 show ns_ed_popola as ns_d1_popola at ns_middle((.5 + (1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0)) / ((1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0) + (1 if renpy.showing('ns_d1_popola') else 0)))
         $ renpy.with_statement(Dissolve(.55), always=True)
         # DOCX 3.0: абзац 26579
-        "На выходе с площади к нам присоединилась 2B."
-        # DOCX 3.0: абзац 26579
-        "Заметив, что я перешагнул корень и ускорил шаг, она молча поравнялась со мной."
+        "2B, присоединившаяся к нам у площади, поравнялась со мной."
         # DOCX 3.0: абзац 26580
         ns_twob "Семён, возле самого поворота держись рядом с остальными."
         # DOCX 3.0: абзац 26581
         ns_semyon "Даже если я замечу что-нибудь первым?"
         # DOCX 3.0: абзац 26582
         ns_twob "Тогда просто остановись и позови нас."
-        # DOCX 3.0: абзац 26583
-        "Я посмотрел вперёд по тропинке."
         # DOCX 3.0: абзац 26584
         ns_semyon "Ладно."
         # DOCX 3.0: абзац 26584
         ns_semyon "Самостоятельных географических открытий на сегодня не планирую."
         # DOCX 3.0: абзац 26585
         ns_twob "Вот и договорились."
-        # DOCX 3.0: абзац 26586
-        "Она легко перешагнула через корень и продолжила идти плечом к плечу со мной."
         # DOCX 26587: HIDE 2B
         hide ns_d1_twob
         if renpy.showing('ns_d1_twob'):
@@ -182,15 +174,13 @@ label ns_lit_d5_02a:
                 show ns_ed_popola as ns_d1_popola at ns_middle((.5 + (1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0)) / ((1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0) + (1 if renpy.showing('ns_d1_popola') else 0)))
         $ renpy.with_statement(Dissolve(.55), always=True)
         # DOCX 3.0: абзац 26588
-        "Девятка на ходу прижал чехол локтем, чтобы тот не стучал о корпус стабилизатора, и покосился на тропинку."
+        "Девятка прижал чехол локтем, чтобы он не стучал о корпус."
         # DOCX 3.0: абзац 26589
         ns_nines "Странное всё-таки чувство."
         # DOCX 3.0: абзац 26590
         ns_semyon "Какое именно?"
         # DOCX 3.0: абзац 26591
         ns_nines "Когда я впервые поймал эти помехи, то бродил по лагерю в одиночку и гадал, откуда они вообще лезут."
-        # DOCX 3.0: абзац 26592
-        "Он посмотрел на спину Белой, шедшей впереди."
         # DOCX 3.0: абзац 26593
         ns_nines "А теперь мы даже простую проверку делаем втроём."
         # DOCX 3.0: абзац 26594
@@ -287,9 +277,7 @@ label ns_lit_d5_02a:
                 show ns_ed_popola as ns_d1_popola at ns_middle((.5 + (1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0)) / ((1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0) + (1 if renpy.showing('ns_d1_popola') else 0)))
         $ renpy.with_statement(Dissolve(.55), always=True)
         # DOCX 3.0: абзац 26598
-        "A2, догнавшая нас у выхода с площади, всю первую половину пути шла молча."
-        # DOCX 3.0: абзац 26598
-        "Когда между стволами показался знакомый поворот, она сбавила шаг."
+        "A2 шла молча, пока между деревьями не показался поворот."
         # DOCX 3.0: абзац 26599
         ns_a2 "Паршивое всё-таки место."
         # DOCX 3.0: абзац 26600
@@ -298,22 +286,18 @@ label ns_lit_d5_02a:
         ns_a2 "После того, что мы там видели?"
         # DOCX 3.0: абзац 26601
         ns_a2 "Ещё бы."
-        # DOCX 3.0: абзац 26602
-        "Она бросила на меня короткий взгляд."
         # DOCX 3.0: абзац 26603
         ns_a2 "Только давай без гонок, кто первым добежит до поворота."
         # DOCX 3.0: абзац 26604
-        ns_semyon "Договорились."
+        ns_semyon "Ладно."
         # DOCX 3.0: абзац 26604
         ns_semyon "И это правило работает в обе стороны."
-        # DOCX 3.0: абзац 26605
-        "Она скептически приподняла бровь."
         # DOCX 3.0: абзац 26606
         ns_a2 "Даже на меня?"
         # DOCX 3.0: абзац 26607
         ns_semyon "На тебя — в первую очередь."
         # DOCX 3.0: абзац 26608
-        "Она коротко хмыкнула, но шаг выровняла и осталась рядом."
+        "Она хмыкнула и осталась рядом."
         # DOCX 26609: HIDE A2
         hide ns_d1_a2
         if renpy.showing('ns_d1_twob'):
@@ -402,17 +386,13 @@ label ns_lit_d5_02a:
                 show ns_ed_popola as ns_d1_popola at ns_middle((.5 + (1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0)) / ((1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0) + (1 if renpy.showing('ns_d1_popola') else 0)))
         $ renpy.with_statement(Dissolve(.55), always=True)
         # DOCX 3.0: абзац 26610
-        "6O встретила нас прямо у начала лесной тропинки."
-        # DOCX 3.0: абзац 26610
-        "Теперь она шагала рядом со мной, с живым интересом разглядывая подсвеченные солнцем ветви."
+        "6O шла рядом, разглядывая подсвеченные солнцем ветви."
         # DOCX 3.0: абзац 26611
         ns_sixo "Смотри, Семён!"
         # DOCX 3.0: абзац 26611
         ns_sixo "Здесь даже зелёный цвет совсем другой."
         # DOCX 3.0: абзац 26612
-        "Я поднял глаза следом за ней."
-        # DOCX 3.0: абзац 26612
-        "Молодые сосновые побеги действительно ярко выделялись на фоне старой тёмной хвои."
+        "Молодые побеги выделялись на фоне старой хвои."
         # DOCX 3.0: абзац 26613
         ns_sixo "А вон там белое пятнышко."
         # DOCX 3.0: абзац 26613
@@ -422,13 +402,11 @@ label ns_lit_d5_02a:
         # DOCX 3.0: абзац 26615
         ns_semyon "Не слишком ли оно белое для обычного солнца?"
         # DOCX 3.0: абзац 26616
-        "6O прищурилась туда ещё раз: косые лучи тянулись поперёк дорожки, но пятно лежало явно за ними."
+        "Косые лучи тянулись поперёк дорожки, но пятно лежало за ними."
         # DOCX 3.0: абзац 26617
-        ns_sixo "Подойдём поближе и разглядим."
+        ns_sixo "Скажем Белой."
         # DOCX 3.0: абзац 26617
-        ns_sixo "Только вместе."
-        # DOCX 3.0: абзац 26618
-        "Она улыбнулась и снова перевела взгляд на деревья."
+        ns_sixo "Если разрешит, разглядим вместе."
         # DOCX 26619: HIDE 6O
         hide ns_d1_sixo
         if renpy.showing('ns_d1_twob'):
@@ -527,11 +505,7 @@ label ns_lit_d5_02a:
         # DOCX 3.0: абзац 26622
         ns_twentyone "Иначе потом придётся восстанавливать хронологию по обрывкам памяти."
         # DOCX 3.0: абзац 26623
-        "Она захлопнула блокнот и опустила глаза под ноги."
-        # DOCX 3.0: абзац 26623
-        "Поперёк тропинки возле её ботинка лежала сухая палка."
-        # DOCX 3.0: абзац 26623
-        "21O осторожно тронула её носком, проверяя, не покатится ли, и только потом перешагнула."
+        "Она закрыла блокнот и перешагнула сухую ветку."
         # DOCX 3.0: абзац 26624
         ns_twentyone "Тебе тоже советую смотреть под ноги, а не только по сторонам."
         # DOCX 3.0: абзац 26625
@@ -541,7 +515,7 @@ label ns_lit_d5_02a:
         # DOCX 3.0: абзац 26626
         ns_twentyone "На первый раз воздержусь."
         # DOCX 3.0: абзац 26627
-        "Она убрала блокнот в карман и пошла дальше."
+        "Она убрала блокнот в карман."
         # DOCX 26628: HIDE 21O
         hide ns_d1_twentyone
         if renpy.showing('ns_d1_twob'):
@@ -630,31 +604,23 @@ label ns_lit_d5_02a:
                 show ns_ed_popola as ns_d1_popola at ns_middle((.5 + (1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0)) / ((1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0) + (1 if renpy.showing('ns_d1_popola') else 0)))
         $ renpy.with_statement(Dissolve(.55), always=True)
         # DOCX 3.0: абзац 26629
-        "Белая притормозила там, где тропинка заметно сужалась между кустами."
-        # DOCX 3.0: абзац 26629
-        "Дождавшись, пока мы с Девяткой подойдём вплотную, она указала на просвет между стволами."
+        "Белая притормозила у сужения тропинки и дождалась нас."
         # DOCX 3.0: абзац 26630
         ns_white "Дальше держимся плотной группой."
         # DOCX 3.0: абзац 26630
         ns_white "Увидим границу — без команды не приближаемся."
         # DOCX 3.0: абзац 26631
         ns_semyon "Понял."
-        # DOCX 3.0: абзац 26632
-        "Её взгляд скользнул по пластырю на моём запястье."
         # DOCX 3.0: абзац 26633
         ns_white "И никаких попыток проверить её в одиночку."
         # DOCX 3.0: абзац 26634
         ns_semyon "Тем более что после возвращения мне обещали чай."
-        # DOCX 3.0: абзац 26635
-        "Белая коротко улыбнулась."
         # DOCX 3.0: абзац 26636
         ns_white "Именно так."
         # DOCX 3.0: абзац 26636
         ns_white "И желательно дойти до него в полном составе."
         # DOCX 3.0: абзац 26637
         ns_semyon "Аргумент железный."
-        # DOCX 3.0: абзац 26638
-        "Она развернулась и снова повела нас по тропинке."
         # DOCX 26639: HIDE Белая
         hide ns_d1_white
         if renpy.showing('ns_d1_twob'):
@@ -743,27 +709,23 @@ label ns_lit_d5_02a:
                 show ns_ed_popola as ns_d1_popola at ns_middle((.5 + (1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0)) / ((1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0) + (1 if renpy.showing('ns_d1_popola') else 0)))
         $ renpy.with_statement(Dissolve(.55), always=True)
         # DOCX 3.0: абзац 26640
-        "Девола наклонилась, подняла с хвои короткую веточку, покрутила её в пальцах и отбросила в кусты."
+        "Девола подняла веточку и отбросила в кусты."
         # DOCX 3.0: абзац 26641
         ns_devola "Очень надеюсь, что сегодня никто не предложит потыкать в эту границу палкой."
         # DOCX 3.0: абзац 26642
         ns_semyon "А ты уже и инструмент себе присмотрела?"
         # DOCX 3.0: абзац 26643
         ns_devola "Именно поэтому и выкинула от греха подальше."
-        # DOCX 3.0: абзац 26644
-        "Она перевела взгляд на аппаратуру в руках Девятки."
         # DOCX 3.0: абзац 26645
-        ns_devola "Вчера одной гитарной ноты хватило, чтобы мы начали вздрагивать от каждого шороха в лесу."
+        ns_devola "Вчера у ограды я задумалась, что даже обычная нота могла бы вызвать отклик."
         # DOCX 3.0: абзац 26645
-        ns_devola "Хотя до сих пор не ясно, имел ли тот звук хоть какое-то отношение к гитаре."
+        ns_devola "Правда, до сих пор неясно, реагирует ли граница на звук."
         # DOCX 3.0: абзац 26646
         ns_semyon "Сегодня тоже не станем дёргать границу ради любопытства."
         # DOCX 3.0: абзац 26647
         ns_devola "Разумно."
         # DOCX 3.0: абзац 26647
         ns_devola "Пусть сперва наш главный инженер посмотрит, что там намерили его приборы."
-        # DOCX 3.0: абзац 26648
-        "Она поправила пионерский галстук и пошла дальше."
         # DOCX 26649: HIDE Девола
         hide ns_d1_devola
         if renpy.showing('ns_d1_twob'):
@@ -852,19 +814,15 @@ label ns_lit_d5_02a:
                 show ns_ed_popola as ns_d1_popola at ns_middle((.5 + (1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0)) / ((1 if renpy.showing('ns_d1_twob') else 0) + (1 if renpy.showing('ns_d1_nines') else 0) + (1 if renpy.showing('ns_d1_a2') else 0) + (1 if renpy.showing('ns_d1_sixo') else 0) + (1 if renpy.showing('ns_d1_twentyone') else 0) + (1 if renpy.showing('ns_d1_white') else 0) + (1 if renpy.showing('ns_d1_devola') else 0) + (1 if renpy.showing('ns_d1_popola') else 0)))
         $ renpy.with_statement(Dissolve(.55), always=True)
         # DOCX 3.0: абзац 26650
-        "Попола, догнавшая нас у выхода с площади, достала из кармана юбки знакомый тонкий блокнот в коричневой обложке."
-        # DOCX 3.0: абзац 26650
-        "Проверив, на месте ли заложенный между страницами карандаш, она убрала его обратно."
-        # DOCX 3.0: абзац 26650
-        "Я кивнул на карман."
+        "Попола показала тонкий коричневый блокнот с карандашом между страницами."
         # DOCX 3.0: абзац 26651
-        ns_semyon "Захватила вчерашние записи?"
+        ns_semyon "Записи для проверки?"
         # DOCX 3.0: абзац 26652
         ns_popola "Да."
         # DOCX 3.0: абзац 26652
-        ns_popola "Если услышим что-то похожее, будет с чем сверить."
-        # DOCX 3.0: абзац 26653
-        "Она придержала карман ладонью."
+        ns_popola "С ночи после города, когда мне показалось, что кто-то зовёт."
+        # DOCX 3.0: абзац 26652
+        ns_popola "Если услышим похожее, будет с чем сверить."
         # DOCX 3.0: абзац 26654
         ns_popola "Хотя одно совпадение ещё ничего не докажет."
         # DOCX 3.0: абзац 26655
@@ -873,8 +831,6 @@ label ns_lit_d5_02a:
         ns_popola "Именно."
         # DOCX 3.0: абзац 26656
         ns_popola "Не хочется услышать то, что сама себе заранее подсказала."
-        # DOCX 3.0: абзац 26657
-        "Я кивнул и перешагнул через очередной сосновый корень."
         # DOCX 26658: HIDE Попола
         hide ns_d1_popola
         if renpy.showing('ns_d1_twob'):
@@ -920,9 +876,9 @@ label ns_lit_d5_02a:
         $ renpy.with_statement(Dissolve(.55), always=True)
     # DOCX 26658: Пауза
     # DOCX 3.0: абзац 26659
-    "Чем ближе мы подходили к повороту, тем реже пробивались на тропинку солнечные пятна."
+    "Солнечных пятен становилось всё меньше."
     # DOCX 3.0: абзац 26659
-    "Впереди показалась знакомая разлапистая сосна, за которой дорожка круто уходила в сторону."
+    "Показалась знакомая разлапистая сосна у поворота."
     # DOCX 3.0: абзац 26659
     "Белая замедлила шаг."
     # DOCX 26660: SHOW Белая
@@ -973,11 +929,9 @@ label ns_lit_d5_02a:
     # DOCX 3.0: абзац 26661
     ns_white "Мы почти на месте."
     # DOCX 3.0: абзац 26662
-    "Я всмотрелся в просвет между стволами."
+    "Сначала я видел только кусты, сосны и рыжую хвою."
     # DOCX 3.0: абзац 26662
-    "В первую секунду ничего странного не было: те же кусты, те же сосны и рыжая хвоя под ногами."
-    # DOCX 3.0: абзац 26662
-    "Но стоило слегка повернуть голову, как прямо за ближайшими деревьями проступил кусок реальности, которому в этом лесу было совершенно не место."
+    "Стоило повернуть голову, как за деревьями проступило нечто совершенно чужое."
     # DOCX 26663: BG bg_x_path_seam
     $ ns_d1_time = "ДЕНЬ"
     hide ns_lit_caption
@@ -990,23 +944,17 @@ label ns_lit_d5_02a:
     show ns_d1_bg v611_ext_ns_path_seam zorder -10
     $ renpy.with_statement(Dissolve(.75), always=True)
     # DOCX 3.0: абзац 26664
-    "Прямо между зелёными сосновыми ветками стояла серая стена полуразрушенного корпуса."
+    "Между ветвями стояла серая стена полуразрушенного корпуса, у подножия — потрескавшийся асфальт."
     # DOCX 3.0: абзац 26664
-    "У её подножия тянулась полоса растрескавшегося асфальта."
-    # DOCX 3.0: абзац 26664
-    "Я замер на месте."
-    # DOCX 3.0: абзац 26664
-    "Стоило отвести взгляд на пару градусов в сторону, и часть бетонной стены снова пряталась за обычной лагерной зеленью."
+    "Под другим углом бетон снова скрывался за лагерной зеленью."
     # DOCX 3.0: абзац 26665
     ns_semyon "Вот оно."
-    # DOCX 3.0: абзац 26666
-    "Белая проследила за моим взглядом."
     # DOCX 3.0: абзац 26667
     ns_white "Вижу."
     # DOCX 3.0: абзац 26667
     ns_white "Ближе пока не шагаем."
     # DOCX 3.0: абзац 26668
-    "Девятка, шедший следом за мной, застыл прямо на полушаге."
+    "Девятка остановился."
     # DOCX 26669: SHOW 9S
     show ns_ed_nines pioneer_idle_neutral as ns_d1_nines at ns_middle(.5)
     if renpy.showing('ns_d1_twob'):
@@ -1053,41 +1001,27 @@ label ns_lit_d5_02a:
     # DOCX 3.0: абзац 26670
     ns_nines "Подождите."
     # DOCX 3.0: абзац 26671
-    "Он осторожно поставил корпус стабилизатора на ровную землю у своих ботинок."
+    "Он поставил стабилизатор на землю и вынул приёмник из чехла."
     # DOCX 3.0: абзац 26671
-    "Затем расстегнул молнию чехла и вытащил ночной приёмник."
+    "Нажал боковую клавишу: на экране побежали знакомые строки."
     # DOCX 3.0: абзац 26671
-    "Дисплей оставался тёмным; Девятка нажал боковую клавишу, и по экрану побежали знакомые строки."
-    # DOCX 3.0: абзац 26671
-    "Вверху вспыхнул маленький зелёный маркер."
-    # DOCX 3.0: абзац 26671
-    "Я шагнул к Девятке сбоку, не сокращая дистанции до самой границы."
+    "Я подошёл сбоку, не приближаясь к границе."
     # DOCX 3.0: абзац 26672
     ns_semyon "Прежний сигнал?"
     # DOCX 3.0: абзац 26673
     ns_nines "Сейчас проверю."
     # DOCX 3.0: абзац 26674
-    "Он дождался следующего обновления и вгляделся в цифры координат."
-    # DOCX 3.0: абзац 26674
-    "Прошло несколько секунд."
-    # DOCX 3.0: абзац 26674
-    "Маркер вспыхнул снова."
+    "Он дождался обновления координат."
     # DOCX 3.0: абзац 26675
     ns_nines "Да."
     # DOCX 3.0: абзац 26675
     ns_nines "Интервал без изменений — ровно четыре секунды."
-    # DOCX 3.0: абзац 26676
-    "Белая перевела взгляд на серую стену между соснами."
     # DOCX 3.0: абзац 26677
     ns_white "Выходит, сигнал ловится и прямо здесь?"
     # DOCX 3.0: абзац 26678
     ns_nines "Да."
     # DOCX 3.0: абзац 26678
-    ns_nines "И идёт с той же самой периодичностью, что и ночью в домике."
-    # DOCX 3.0: абзац 26679
-    "Я посмотрел с экрана на стык между сосновым лесом и бетоном."
-    # DOCX 3.0: абзац 26679
-    "Неподвижная серая стена всё так же торчала между ветками."
+    ns_nines "Тот же сигнал, что ночью."
     # DOCX 3.0: абзац 26680
     ns_semyon "Не похоже на случайную трещину."
     # DOCX 3.0: абзац 26681
@@ -1100,11 +1034,7 @@ label ns_lit_d5_02a:
     # DOCX 3.0: абзац 26684
     "Я мысленно досчитал до четырёх."
     # DOCX 26685: SFX повторный электронный импульс
-    # DOCX 3.0: абзац 26686
-    "Зелёный маркер снова мигнул."
-    # DOCX 3.0: абзац 26686
-    "Ещё четыре секунды."
     # DOCX 26687: SFX короткий электронный импульс
     # DOCX 3.0: абзац 26688
-    "Ритм держался мёртво, не сбиваясь ни на долю секунды."
+    "Ритм не сбивался."
     jump ns_lit_d5_02b

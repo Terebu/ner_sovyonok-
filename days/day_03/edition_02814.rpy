@@ -18,8 +18,6 @@ label ns_ed_3_02814:
     # DOCX служебная ремарка, абзац 13107: Вариант 2. По другую сторону сетки
     # DOCX 3.0: абзац 13108
     ns_semyon "А давай я сегодня встану против тебя."
-    # DOCX 3.0: абзац 13109
-    "Попола удивлённо приподняла брови."
     # LIT3: physical entrance/return at source paragraph 13110
     if (not renpy.showing('ns_d1_popola')) and not renpy.showing('ns_ed_frame') and not renpy.showing('ns611_cg_cutaway') and not ns_v33_cg:
         show expression 'ns_ed_popola pioneer_idle_neutral' as ns_d1_popola at ns_middle(0.5)
@@ -85,8 +83,6 @@ label ns_ed_3_02814:
     ns_popola "Ну смотри."
     # DOCX 3.0: абзац 13117
     ns_popola "Тогда готовься ловить мои подачи."
-    # DOCX 3.0: абзац 13118
-    "Я бросил взгляд на дальнюю линию чужой площадки."
     # DOCX 3.0: абзац 13119
     "Похоже, я только что добровольно подписал себе приговор."
     # DOCX 3.0: абзац 13120
@@ -101,8 +97,6 @@ label ns_ed_3_02814:
     ns_sixo "Счёт веду я!"
     # DOCX 3.0: абзац 13122
     "Я обогнул стойку сетки и занял свободный край в противоположной команде."
-    # DOCX 3.0: абзац 13123
-    "Попола весело помахала мне с той стороны, и я махнул в ответ."
     # DOCX служебная ремарка, абзац 13124: IF во второй день Семён помогал Пополе с подачами
     # DOCX 3.0: абзац 13125
     if (ns_edition_route == 7):
@@ -127,8 +121,6 @@ label ns_ed_3_02814:
     $ ns_reveal_name('sixo')
     # DOCX 3.0: абзац 13135
     ns_sixo "Очко команде Пополы!"
-    # DOCX 3.0: абзац 13136
-    "Я проводил глазами укатившийся мяч."
     if renpy.showing('ns_d1_popola') and not renpy.showing('ns_ed_frame') and not ns_v33_cg and renpy.get_attributes('ns_d1_popola') != ('pioneer_idle_gentle_smile',):
         show ns_ed_popola pioneer_idle_gentle_smile as ns_d1_popola at renpy.get_at_list('ns_d1_popola')[0]
         $ renpy.with_statement(Dissolve(.35), always=True)
@@ -178,8 +170,6 @@ label ns_ed_3_02814:
     $ ns_reveal_name('popola')
     # DOCX 3.0: абзац 13156
     ns_popola "Вижу!"
-    # DOCX 3.0: абзац 13157
-    "Она улыбнулась и шагнула обратно на место."
     show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.28)
     $ renpy.with_statement(Dissolve(.35), always=True)
     # DOCX 3.0: абзац 13158
@@ -207,12 +197,12 @@ label ns_ed_3_02814:
     # DOCX 3.0: абзац 13166
     ns_popola "Только не надейся, что мы третью отдадим просто так."
     # DOCX 3.0: абзац 13167
-    ns_semyon "Даже в знак благодарности за мой вклад в твой прогресс?"
+    ns_semyon "Даже в знак благодарности за моё упорное сопротивление?"
     $ ns_reveal_name('popola')
     # DOCX 3.0: абзац 13168
     ns_popola "Тем более поэтому."
     # DOCX 3.0: абзац 13169
-    "Я рассмеялся и вернулся на свою линию."
+    "Я вернулся на свою линию."
     show expression 'ns_ed_popola pioneer_idle_gentle_smile' as ns_d1_popola at ns_middle(0.28)
     $ renpy.with_statement(Dissolve(.35), always=True)
     jump ns_ed_3_02867

@@ -8,6 +8,18 @@ init 10 python:
 # Авторская тема главного меню. Сохранять при обновлениях OST.
 define nier_menu_music = "mods/Nier sovyonok/mm_filess/The_Unremembered_Hours.ogg"
 define nier_menu_movie = "mods/Nier sovyonok/mm_filess/menu_background.webm"
+default persistent.ns_menu_motion = True
+image nier_menu_background_static = im.Scale("mods/Nier sovyonok/mm_filess/menu_background_static.webp", config.screen_width, config.screen_height)
+
+init python:
+    def ns_set_menu_motion(enabled):
+        persistent.ns_menu_motion = enabled
+        if not enabled:
+            renpy.music.stop(channel="nier_menu_video")
+        renpy.save_persistent()
+
+transform ns_menu_no_glitch:
+    xoffset 0
 
 # Separate movie channel: muting the video never mutes the menu music.
 image nier_menu_background = Movie(play=nier_menu_movie,
@@ -55,6 +67,7 @@ transform ns_v611_menu_fade:
 screen nier_sovyonok_main_menu():
     modal True
     default nier_button_hover = False
+    default nier_social_hover = ""
     default nier_starting = False
     use nier_signal_background
     add Solid("#070b101c")
@@ -75,7 +88,7 @@ screen nier_sovyonok_main_menu():
         sensitive not nier_starting
         action [SetScreenVariable("nier_starting", True), Function(renpy.music.stop, channel="music", fadeout=0.62)]
         mouse "nier_link"
-        at nier_menu_glitch
+        at (nier_menu_glitch if persistent.ns_menu_motion else ns_menu_no_glitch)
 
         fixed:
             # Inset hairline frame and side markers echo the game's UI.
@@ -112,18 +125,19 @@ screen nier_sovyonok_main_menu():
                 yalign 0.5
                 xysize (10, 10)
                 rotate 45
-            text "Начать путешествие":
-                align (0.5, 0.5)
-                size int(config.screen_height * 0.031)
-                kerning 2
-                color "#60e6ec"
-                at nier_menu_chromatic(-1, nier_button_hover)
-            text "Начать путешествие":
-                align (0.5, 0.5)
-                size int(config.screen_height * 0.031)
-                kerning 2
-                color "#ec6584"
-                at nier_menu_chromatic(1, nier_button_hover)
+            if persistent.ns_menu_motion:
+                text "Начать путешествие":
+                    align (0.5, 0.5)
+                    size int(config.screen_height * 0.031)
+                    kerning 2
+                    color "#60e6ec"
+                    at nier_menu_chromatic(-1, nier_button_hover)
+                text "Начать путешествие":
+                    align (0.5, 0.5)
+                    size int(config.screen_height * 0.031)
+                    kerning 2
+                    color "#ec6584"
+                    at nier_menu_chromatic(1, nier_button_hover)
             text "Начать путешествие":
                 align (0.5, 0.5)
                 size int(config.screen_height * 0.031)
@@ -141,6 +155,17 @@ screen nier_sovyonok_main_menu():
         sensitive not nier_starting
         action Show("ns_background_gallery")
 
+    textbutton "Графика":
+        id "nier_graphics_button"
+        style "nier_ui_button"
+        text_style "nier_ui_button_text"
+        text_size 24
+        xalign 0.72
+        yalign 0.955
+        padding (32, 10)
+        sensitive not nier_starting
+        action Show("nier_graphics")
+
     textbutton "Credits":
         id "nier_credits_button"
         style "nier_ui_button"
@@ -151,6 +176,32 @@ screen nier_sovyonok_main_menu():
         padding (32, 10)
         sensitive not nier_starting
         action Show("ns_v33_credits_screen")
+
+    # ASNAM social links. External sites open only on an explicit press.
+    hbox:
+        xpos int(config.screen_width * 0.035)
+        yalign 0.955
+        spacing int(config.screen_height * 0.012)
+
+        for social_id, social_idle, social_hover, social_url, social_alt in (
+            ("nier_telegram_button", "mods/Nier sovyonok/ui/social_telegram_idle.png", "mods/Nier sovyonok/ui/social_telegram.png", "https://t.me/falling_into_silence", "Telegram ASNAM"),
+            ("nier_github_button", "mods/Nier sovyonok/ui/social_github_idle.png", "mods/Nier sovyonok/ui/social_github.png", "https://github.com/Terebu/ner_sovyonok-", "GitHub NieR: Совёнок")):
+
+            button:
+                id social_id
+                style "nier_ui_button"
+                xysize (max(48, int(config.screen_height * 0.072)), max(48, int(config.screen_height * 0.072)))
+                padding (0, 0)
+                sensitive not nier_starting
+                alt social_alt
+                hovered SetScreenVariable("nier_social_hover", social_id)
+                unhovered SetScreenVariable("nier_social_hover", "")
+                action OpenURL(social_url)
+                mouse "nier_link"
+
+                add (social_hover if nier_social_hover == social_id else social_idle):
+                    align (0.5, 0.5)
+                    xysize (int(config.screen_height * 0.043), int(config.screen_height * 0.043))
 
     if nier_starting:
         add Solid("#000") at ns_v611_menu_fade
